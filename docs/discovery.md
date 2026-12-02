@@ -1,6 +1,6 @@
 # Discovery — new lka.lt
 
-Status: **discovery complete, awaiting decisions listed under "Open items"**. No production code yet.
+Status: **discovery complete, awaiting open items (§6) and stack/sitemap approval**. No production code yet.
 Last updated: 2026-12-02.
 
 This file records what we know, where it came from, and what is still open. Every fact below is marked with its source. Nothing here is invented; gaps are listed as open items.
@@ -16,7 +16,7 @@ This file records what we know, where it came from, and what is still open. Ever
 | Style book `LKA_stiliaus_knyga.pdf` (uploaded in chat) | Read in full: 45 pages, Adobe InDesign, created 2024-01-11. **Not committed** (see §2.6). |
 | https://www.lka.lt/ | **Not accessible from the build environment.** Cloudflare returns HTTP 403 with a bot challenge. We did not try to bypass it. The facts in the brief about the current site (colours, fonts, navigation, problems) are taken as given but **not independently verified**. |
 | Web Archive copy of lka.lt | Rate-limited (HTTP 429) from the build environment; not used. |
-| Government Resolution No. 480 | See §5. |
+| Government Resolution No. 480 | Only the act's header was read (INFOLEX); the official registers block automated access. See §5. |
 
 ---
 
@@ -114,7 +114,86 @@ The repository is public. The style book contains a named staff member's phone n
 
 ## 5. Government Resolution No. 480
 
-_Research in progress; this section will be filled in with the mandatory sections and how they apply to LKA._
+**Verification status: partial.** e-tar.lt, e-seimas.lrs.lt, lrv.lt (incl. VSSA/IVPK) and the Web Archive all blocked automated access from the build environment. The only part of the act read directly was its header, preamble and resolution points 1–2, on INFOLEX (https://www.infolex.lt/ta/68510). **The Description (Aprašas) itself, where the requirements are, was not read.** Everything marked *secondary* comes from:
+- VSSA news summaries
+- other institutions' compliant sites and accessibility statements
+- vendor articles
+
+Point numbers are deliberately left out where they could not be confirmed. → Open item O13.
+
+### 5.1 Version and applicability
+- **Title:** Government Resolution No. 480 of 2003-04-18, "Dėl Bendrųjų reikalavimų valstybės ir savivaldybių institucijų ir įstaigų interneto svetainėms ir mobiliosioms programoms".
+- **Current consolidated version:** in force since **2026-03-01**, after amendment by Resolution No. 918 of 2025-12-17 (TAR 2025-12-18, No. 2025-21876). *Read in the act header.*
+- **Legal basis:** Law on the Right to Obtain Information and Data Re-use; transposes Directive (EU) 2016/2102. **Supervisor:** the State Digital Solutions Agency (VSSA). *Read in the act header.*
+- **Applies to LKA:** almost certainly. LKA is a state higher-education institution under KAM, and the Directive covers public-sector bodies. Not checked: LKA's exact legal form, and whether any national-defence exemption applies. The reduced scope that schools cite does not apply to universities. → Open item O14.
+
+### 5.2 What the 2026 version changed (*secondary*: VSSA notice summarised in search results, 2026-04-01)
+- A representative home page is mandatory, carrying all prescribed information.
+- **The section structure is fixed.** Sections may be added, but the main sections and sub-sections must not be renamed.
+- Easy-to-read Lithuanian and Lithuanian Sign Language information is required.
+- Information must be updated at least every 3 months; foreign-language information is required.
+- VSSA's most common findings:
+  - no "Informacijos rodyklė"
+  - section names that differ from the Description
+  - no foreign-language information
+  - content in the wrong section
+
+### 5.3 Mandatory sections, as used on compliant sites (*secondary*; exact list to be confirmed from the Description)
+
+| Section | Sub-sections seen |
+|---|---|
+| Struktūra ir kontaktai | — |
+| Teisinė informacija | Teisės aktai; Teisės aktų projektai; Tyrimai ir analizės; Teisės aktų pažeidimai; Galiojančio teisinio reguliavimo poveikio ex post vertinimas |
+| Veiklos sritys | — |
+| Korupcijos prevencija | — |
+| Administracinė informacija | Nuostatai; Planavimo dokumentai; Darbo užmokestis; Paskatinimai ir apdovanojimai; Viešieji pirkimai; Biudžeto vykdymo ataskaitų rinkiniai; Finansinių ataskaitų rinkiniai; Ūkio subjektų priežiūra; Tarnybiniai lengvieji automobiliai |
+| Paslaugos | — |
+| Atviri duomenys | — |
+| Asmens duomenų apsauga | — |
+| Pranešėjų apsauga | — |
+| Nuorodos | — |
+| Dažniausiai užduodami klausimai | — |
+| Informacijos rodyklė | — |
+
+- **Also seen, not confirmed as required:** Lengvai suprantama kalba, Gestų kalba, Konsultavimasis.
+- **Not confirmed as required:** "Apie įstaigą", "Naujienos", "Karjera", "Svetainės medis". The new site will keep the institutional pages the current site has anyway.
+- **Home-page identity block** (older wording, *secondary*): the state coat of arms or registered logo, the institution's name, legal form, address, legal-entity code, the register where its data is held, and VAT code.
+
+### 5.4 Accessibility requirements (*secondary*)
+- **Standard:** LST EN 301 549, equivalent to WCAG 2.1 AA. Our target is WCAG 2.2 AA, which exceeds it.
+- **Accessibility statement** („Atitikties paraiška“, often titled „Prieinamumo paraiška“), on the VSSA template under Implementing Decision (EU) 2018/1523. It contains:
+  - date prepared and last reviewed
+  - assessment method (simplified monitoring per Decision (EU) 2018/1524)
+  - compliance status and a list of inaccessible content with reasons
+  - a feedback contact
+  - the complaint route to VSSA
+
+  It is reviewed at least yearly.
+- **Easy-to-read Lithuanian:** follow the Vilnius University easy-to-read guidelines and the Minister of Social Security and Labour's order A1-784 (2023-11-29).
+- **Lithuanian Sign Language:** information marked with the official sign-language icon.
+
+### 5.5 Related acts the site must also satisfy
+- Directive (EU) 2016/2102 and Implementing Decisions 2018/1523 and 2018/1524
+- Law on Whistleblower Protection
+- Public Procurement Law
+- Public Sector Accountability Law
+- Law on the State Coat of Arms
+- GDPR and the Law on Legal Protection of Personal Data
+- Law on Electronic Communications (cookie consent)
+- Cybersecurity Law and Government Resolution No. 716 (electronic information security)
+- KAM internal IT/security rules
+
+The last three were not researched here and need confirmation with LKA legal/IT.
+
+### 5.6 Not found anywhere accessible
+Requirements on domain, hosting location, HTTPS, RSS, sitemap, retention/archiving, and cookies/analytics. These are to be read from the Description directly (O13).
+
+### 5.7 How this shapes the build
+- The sitemap will use the **exact Description section names** in Lithuanian, as fixed CMS page types that editors cannot rename.
+- An **"Informacijos rodyklė"** will be generated automatically.
+- The accessibility statement will follow the VSSA template.
+- A **"last updated" date** will show on every page.
+- The CMS will raise a reminder when a mandatory section hasn't been touched for 3 months.
 
 ---
 
@@ -134,9 +213,11 @@ _Research in progress; this section will be filled in with the mandatory section
 | O10 | Server details: OS/version, whether Cloudflare (or another CDN/WAF) stays in front, how deployments may reach the server (CI push over SSH, or pull from a registry), backup policy, TLS certificates. | LKA IT |
 | O11 | Visual reference of the current site. Since lka.lt can't be fetched from the build environment, either screenshots (phone and desktop) committed to `/brand/reference/`, or a temporary Cloudflare allow-rule for an identified crawler. | Owner / IT |
 | O12 | Integrations to confirm: `mano.lka.lt` SSO link, journal/library/conference subdomains, YouTube channel, social accounts, events calendar source. | Owner |
+| O13 | **Text of the current Resolution 480 Description** (version since 2026-03-01). Either open https://www.e-tar.lt/portal/lt/legalAct/TAR.3FB3953EFFDC/asr in a browser and save it as PDF or text into `docs/legal/`, or have LKA legal provide its checklist. This confirms the section list and point numbers in §5. | Owner / legal |
+| O14 | Confirm that LKA falls under Resolution 480 without any national-defence exemption, and who at LKA is responsible for the accessibility statement and the 3-month updates. | LKA legal |
 
 ---
 
 ## 7. Next step
 
-Once the Resolution 480 summary is added: propose the technology stack (with current versions checked against official docs) and a draft sitemap for approval, then build the visual direction options (§ "How we work together", step 2).
+Propose the technology stack (with current versions checked against official docs) and a draft sitemap for approval, then build the visual direction options (§ "How we work together", step 2).
