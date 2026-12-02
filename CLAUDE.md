@@ -3,7 +3,8 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Discovery done → awaiting approval of `docs/stack-proposal.md` and `docs/sitemap.md`.** No production code exists yet.
+**Stack (D13) and sitemap (D14) approved → next: visual direction options** (coded prototypes, screenshots in `docs/design/`). No production code exists yet.
+Also read `docs/stack-proposal.md` and `docs/sitemap.md`.
 Read first:
 - `docs/discovery.md`: facts, owner decisions, open items
 - `docs/decisions.md`: decision log
@@ -11,7 +12,7 @@ Read first:
 - `brand/reference/`: screenshots of the current site
 
 ## Ground rules
-- **The repository is public.** Never commit secrets, server hostnames/IPs, internal URLs, admin paths, personal data, or the style book PDF.
+- **The repository is public, by owner decision D15.** Never commit secrets, server hostnames/IPs, internal URLs, admin paths, personal data, or the style book PDF.
 - **Brand authority:** style book SVP-602D (summarised in `docs/discovery.md` §2). Font: Arial, self-hosted as Arimo. Colours: purple `#760038`, gold `#FDB913`, silver `#C0C0C0`, ink `#231F20`, olive `#889152`. Never use purple on dark or gold on white for text or essential UI.
 - **Never invent facts** (admission requirements, dates, numbers, names). Mark copy we write as `DRAFT` for owner review.
 - Resolution 480 section names (`docs/compliance-480.md`) are fixed by law: never rename them.

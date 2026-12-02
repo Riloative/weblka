@@ -1,6 +1,6 @@
 # Technology stack proposal
 
-Status: **PROPOSAL, awaiting owner approval.** Versions checked on 2026-12-02 against the npm registry, nodejs.org, postgresql.org, Docker Hub, and each project's own documentation or licence.
+Status: **APPROVED by the owner on 2026-12-02 (D13).** Versions checked on 2026-12-02 against the npm registry, nodejs.org, postgresql.org, Docker Hub, and each project's own documentation or licence.
 
 ## Constraints this must satisfy (from discovery)
 - **Hosting:**

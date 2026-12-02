@@ -1,6 +1,6 @@
 # Draft sitemap and information architecture
 
-Status: **DRAFT, awaiting owner approval.** It is built from three sources:
+Status: **APPROVED by the owner on 2026-12-02 (D14)**; to be refined after the content inventory. It is built from three sources:
 - the current navigation, confirmed in the screenshots
 - the brief's audiences
 - the mandatory structure of Resolution 480 (p. 13)

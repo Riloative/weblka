@@ -279,7 +279,7 @@ Also required:
 | O1 | Is SVP-602D formally approved and current? The cover's date and order number are blank in our copy. | G9 |
 | O2 | May the style book PDF be committed to the public repo, or kept outside it? | Owner / G9 |
 | O3 | Registration form. *Fields now known from the screenshot (§2.7).* Still open: who receives the data and how; the retention period; whether a DPIA exists; whether the form must stay on lka.lt or could move to an existing KAM system. | Admissions + DPO |
-| O4 | Is it acceptable for the repository to stay **public**? Recommended: make it private, or keep it public with strict hygiene (no infrastructure details). | Owner |
+| O4 | ~~Public or private repository~~ **Resolved (D15):** it stays public, with strict hygiene. | — |
 | O5 | Newsletter: which service sends it today, where the subscriber list lives, and whether consent records exist. | Owner / IT |
 | O6 | CMS Made Simple MySQL dump + `uploads/` export (D6), with personal data stripped. | LKA IT |
 | O7 | Official logo masters (SVG/EPS, all variants and sub-unit logos) and the official slide template. | G9 |
@@ -300,4 +300,4 @@ Also required:
 
 ## 7. Next step
 
-Stack: `docs/stack-proposal.md`. Sitemap: `docs/sitemap.md`. Both await owner approval. After approval: build the visual direction options as coded pages, with screenshots in `docs/design/`.
+Stack: `docs/stack-proposal.md`. Sitemap: `docs/sitemap.md`. Both approved (D13, D14). Next: build the visual direction options as coded pages, with screenshots in `docs/design/`.
