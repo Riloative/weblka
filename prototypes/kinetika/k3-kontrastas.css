@@ -1,0 +1,79 @@
+/* K3 "Kontrastas": Kinetika's dark cinema for big moments, light pages for reading.
+   Rounded media, burgundy deck for the steps, sticky side panel on inner pages. */
+:root { --bg: #121011; --radius: 20px; --radius-media: 24px; }
+.a11y-icon { display: none; }
+@media (min-width: 48rem) { .a11y-icon { display: grid; } }
+@media (min-width: 85rem) { .inline-nav { display: block; } .brand { margin-right: var(--space-l); } .inline-nav { margin-right: auto; } }
+
+/* Home hero: split with video card */
+.k3-hero, .k3-page-hero { position: relative; overflow: clip; isolation: isolate; }
+.k3-hero { padding-block: var(--space-2xl) var(--space-3xl); background: radial-gradient(80% 90% at 85% 20%, #3a0a22 0%, var(--bg) 60%); }
+.k3-word { position: absolute; z-index: -1; left: 50%; bottom: -0.12em; transform: translateX(-50%); font-size: clamp(5rem, 19vw, 21rem); font-weight: 700; letter-spacing: -0.06em; line-height: 0.8; text-transform: uppercase; white-space: nowrap; color: transparent; -webkit-text-stroke: 1.5px rgb(253 185 19 / 0.22); }
+.k3-hero-grid { display: grid; gap: var(--space-2xl); align-items: center; }
+.k3-hero-text { display: grid; gap: var(--space-l); }
+.k3-hero h1 { font-size: clamp(2.9rem, 1rem + 6.4vw, 7.6rem); letter-spacing: -0.05em; line-height: 0.9; max-width: 11ch; }
+.k3-hero .lead { color: #e9e3e5; }
+.k3-status { font-size: var(--step--1); }
+.k3-video { position: relative; border-radius: var(--radius-media); aspect-ratio: 4 / 5; place-items: start start !important; overflow: hidden; }
+.k3-video > span { margin: var(--space-m) !important; max-width: 70%; border-radius: 12px !important; }
+.k3-video .hero-pause { right: var(--space-m); bottom: var(--space-m); }
+@media (min-width: 64rem) { .k3-hero-grid { grid-template-columns: 1.15fr 0.85fr; } .k3-video { aspect-ratio: 4 / 5; max-height: 74svh; } }
+@media (max-width: 63.99rem) { .k3-video { aspect-ratio: 16 / 11; } }
+
+/* Audience tiles on light */
+.tiles { display: grid; gap: var(--space-s); }
+.tile { position: relative; display: grid; grid-template-rows: auto 1fr auto; gap: var(--space-xs); min-height: 13rem; padding: var(--space-l); border-radius: var(--radius); background: #fff; text-decoration: none; box-shadow: 0 1px 2px rgb(35 31 32 / 0.06), 0 10px 30px -18px rgb(35 31 32 / 0.35); transition: background 0.25s, color 0.25s, transform 0.25s; }
+.tile .n { color: var(--lka-purple); font-weight: 700; font-size: var(--step--1); letter-spacing: 0.1em; }
+.tile strong { align-self: end; font-size: clamp(1.5rem, 1rem + 1.6vw, 2.4rem); letter-spacing: -0.035em; line-height: 1.02; }
+.tile .d { color: var(--muted); font-size: var(--step--1); }
+.tile svg { position: absolute; top: var(--space-l); right: var(--space-l); color: var(--lka-purple); transition: transform 0.25s; }
+.tile:hover { background: var(--lka-purple); color: #fff; transform: translateY(-3px); --focus-color: var(--lka-gold); }
+.tile:hover .n, .tile:hover svg { color: var(--lka-gold); }
+.tile:hover .d { color: #f8e9f0; }
+.tile:hover svg { transform: rotate(45deg); }
+@media (min-width: 40rem) { .tiles { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 64rem) { .tiles { grid-template-columns: repeat(3, 1fr); } }
+
+/* Steps: burgundy deck */
+.deck-sec { background: linear-gradient(180deg, var(--bg), #1f000f 25%, #1f000f 75%, var(--bg)); }
+.deck-side h2 { font-size: clamp(2.2rem, 1rem + 4.4vw, 5.2rem); }
+
+/* Proof on light */
+.k3-proof-grid { display: grid; gap: var(--space-2xl); align-items: center; }
+.k3-proof h2 { font-size: clamp(2.4rem, 0.8rem + 6vw, 7rem); margin-block: var(--space-s) var(--space-l); }
+.k3-proof .plus { color: var(--lka-purple); }
+.k3-proof .lead { color: var(--muted); margin-bottom: var(--space-xl); }
+.k3-proof-ph { border-radius: var(--radius-media); aspect-ratio: 4 / 5; }
+@media (min-width: 64rem) { .k3-proof-grid { grid-template-columns: 1.2fr 0.8fr; } }
+
+/* News on light */
+.k3-news-grid { display: grid; gap: var(--space-2xl); }
+.k3-news .events { padding: var(--space-l); border-radius: var(--radius); background: #fff; }
+@media (min-width: 80rem) { .k3-news-grid { grid-template-columns: 3fr 1fr; } }
+
+/* Inner page hero: dark band with rounded photo */
+.k3-page-hero { padding-block: var(--space-2xl); background: radial-gradient(80% 100% at 90% 10%, #3a0a22 0%, var(--bg) 60%); }
+.k3-page-hero .k3-word { font-size: clamp(4rem, 14vw, 15rem); }
+.k3-page-hero-grid { display: grid; gap: var(--space-xl); align-items: end; }
+.k3-page-hero-grid > div:first-child { display: grid; gap: var(--space-l); }
+.k3-page-hero h1 { font-size: clamp(2.5rem, 0.8rem + 6vw, 7rem); letter-spacing: -0.05em; line-height: 0.92; max-width: 14ch; }
+.k3-page-hero .lead { color: #e9e3e5; }
+.k3-page-hero .lead a { color: #fff; }
+.k3-page-ph { border-radius: var(--radius-media); aspect-ratio: 4 / 3; }
+@media (min-width: 64rem) { .k3-page-hero-grid { grid-template-columns: 1.3fr 0.7fr; } }
+
+/* Inner content on light with sticky side card */
+.k3-doc-grid { display: grid; gap: var(--space-2xl); }
+.k3-side .side-card { background: var(--lka-ink); color: #fff; border: 0; --muted: #d6d0d1; --text: #fff; --focus-color: var(--lka-gold); }
+.k3-side .side-card p, .k3-side .side-card li { color: #d6d0d1; }
+.k3-side .side-card .gap { color: #fff; }
+@media (min-width: 64rem) { .k3-doc-grid { grid-template-columns: 1fr 20rem; align-items: start; } .k3-side { position: sticky; top: calc(var(--hdr-h) + var(--space-l)); } }
+.k3-doc .acc summary::after { background: #fff; }
+.k3-doc .mod { background: #fff; border: 0; box-shadow: 0 1px 2px rgb(35 31 32 / 0.06), 0 10px 30px -18px rgb(35 31 32 / 0.35); }
+.k3-doc .field input { background: #fff; border-color: rgb(35 31 32 / 0.3); }
+
+/* Article on light */
+.k3-article-in { max-width: 46rem; }
+.k3-article .pull { border-left-color: var(--lka-purple); }
+@media (min-width: 72rem) { .k3-article .article-fig { margin-inline: -8rem; } }
+.related { background: var(--bg); }

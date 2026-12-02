@@ -3,7 +3,7 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Stack (D13) and sitemap (D14) approved. Direction E „Kinetika“ chosen (D17); its variations E1–E3 (round 3) await the owner's choice.** See `docs/design/README.md`. Prototypes (not production code) are in `prototypes/`.
+**Stack (D13) and sitemap (D14) approved. Direction E „Kinetika“ chosen (D17). The owner wants whole-site style options (D18): K1 „Kino“, K2 „Tipografija“ and K3 „Kontrastas“ (round 4, four pages each, `prototypes/kinetika/`) await the owner's choice.** See `docs/design/README.md`. Prototypes (not production code) are in `prototypes/`.
 Also read `docs/stack-proposal.md` and `docs/sitemap.md`.
 Read first:
 - `docs/discovery.md`: facts, owner decisions, open items
@@ -28,4 +28,5 @@ Read first:
 
 ## Commands
 - View prototypes: `python3 -m http.server 8765 -d prototypes`, then open `http://127.0.0.1:8765/`. Fonts don't load over `file://`.
+- Rebuild the Kinetika style prototypes after editing content: `python3 prototypes/kinetika/build.py`.
 - Production commands will be added in the foundations phase.
