@@ -1,0 +1,19 @@
+# Decision log
+
+Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
+
+## 2026-12-02 — Discovery
+- **[owner] D1** The style book SVP-602D is the brand authority. Prototypes use the logo extracted from the PDF; official masters are required before production.
+- **[owner] D2** Hosting on LKA's own Linux VM with Docker.
+- **[owner] D3** Typography follows the style book: Arial, self-hosted as Arimo (metric-compatible, OFL).
+- **[owner] D4** Self-hosted headless CMS for non-technical editors; static rebuild on publish.
+- **[owner] D5** Draft → review → publish workflow with a designated approver.
+- **[owner] D6** Migrate from a CMS Made Simple MySQL dump plus `uploads/`.
+- **[owner] D7** Primary CTA "Register for selection" with an automatic seasonal fallback to "How to apply".
+- **[owner] D8** Replace reCAPTCHA with non-tracking spam protection.
+- **[owner] D9** Self-hosted cookieless analytics.
+- **[owner] D10** Curated English core, not a full mirror.
+- **[owner] D11** Design options use neutral placeholders instead of photos.
+- **[owner] D12** No hard deadline; phased launch is acceptable.
+- **[impl]** The style book PDF is kept out of the public repo; only non-sensitive facts are recorded.
+- **[impl]** No attempt to bypass Cloudflare on lka.lt; reference material will come from the owner or IT.
