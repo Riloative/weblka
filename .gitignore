@@ -66,3 +66,8 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Owner-supplied photos of identifiable people: kept out of the public repo until approved
+prototypes/kinetika/_photos/
+prototypes/kinetika/k1-kino-foto/
+docs/design/_private/

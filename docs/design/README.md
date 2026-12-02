@@ -23,7 +23,7 @@ Prototypes are in `prototypes/` (static HTML/CSS, not production code). Open `pr
 | | K1 „Kino“ | K2 „Tipografija“ | K3 „Kontrastas“ |
 |---|---|---|---|
 | **Idea** | Photography and video lead every page | Type is the image | Dark cinema for the big moments, light pages for reading |
-| **Navigation** | Top-bar menu on desktop, plus a full-screen menu with huge links (originally full-screen only; changed after owner feedback) | Numbered top-bar menu, plus a full-screen menu | Numbered top-bar menu, plus a full-screen menu |
+| **Navigation** | **Menu button only** (D19), opening a full-screen menu: huge links, quick links, accessibility links and a registration photo card | Numbered top-bar menu, plus a full-screen menu | Numbered top-bar menu, plus a full-screen menu |
 | **Home hero** | Letterboxed full-screen video, giant headline | Giant uppercase headline mixing solid and outlined words, with a photo window set into the text | Split: headline beside a tall rounded video card, with an outlined „LYDERIAI“ behind |
 | **Signature effects** | A statement that **fills in word by word** as you scroll; a poster rail of audiences; a full-screen „Bakalauras + Leitenantas“ | A scrolling band of values; an oversized audience index; news dates as giant outlined numbers; a gold hairline grid | Light audience tiles that fill purple on hover; light "what you get" and news sections |
 | **Four steps** | Pinned, sliding **sideways** in panels | Pinned **chapters**, one step at a time, with a dot rail | A **deck of cards** stacking up, the last one gold |
@@ -54,6 +54,8 @@ Prototypes are in `prototypes/` (static HTML/CSS, not production code). Open `pr
 | K1 | [k1-kino-home-desktop.mp4](kinetika/motion/k1-kino-home-desktop.mp4) | [k1-kino-home-phone.mp4](kinetika/motion/k1-kino-home-phone.mp4) |
 | K2 | [k2-tipografija-home-desktop.mp4](kinetika/motion/k2-tipografija-home-desktop.mp4) | [k2-tipografija-home-phone.mp4](kinetika/motion/k2-tipografija-home-phone.mp4) |
 | K3 | [k3-kontrastas-home-desktop.mp4](kinetika/motion/k3-kontrastas-home-desktop.mp4) | [k3-kontrastas-home-phone.mp4](kinetika/motion/k3-kontrastas-home-phone.mp4) |
+
+**K1 with real LKA photos:** these screenshots and videos are **not in the public repo** (photos of identifiable cadets). They are shared with the owner directly and kept in the gitignored `docs/design/_private/`.
 
 **K1 desktop set (1440 px):** `kinetika/k1-desktop/` holds first screens, full pages, the pinned steps with motion on, the word-by-word statement, and a scroll video of each of the four pages.
 

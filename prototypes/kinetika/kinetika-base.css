@@ -347,13 +347,47 @@ figcaption { margin-top: var(--space-xs); font-size: var(--step--1); color: var(
 /* Hero pause button placement */
 .hero-pause { position: absolute; right: var(--gutter); bottom: var(--space-l); z-index: 2; }
 
-/* Top-bar menu from laptop widths (≈1150px) in all three styles; compact until 1360px.
+/* Top-bar menu from laptop widths (≈1150px) in K2 and K3 (K1 keeps the menu button only, D19); compact until 1360px.
    Numbers and the easy-to-read / sign-language icons move into the full menu at the compact size. */
 @media (min-width: 72rem) {
-  .v-k1-kino .inline-nav, .v-k2-tipografija .inline-nav, .v-k3-kontrastas .inline-nav { display: block; margin-right: auto; }
-  .v-k1-kino .brand, .v-k2-tipografija .brand, .v-k3-kontrastas .brand { margin-right: var(--space-l); }
+  .v-k2-tipografija .inline-nav, .v-k3-kontrastas .inline-nav { display: block; margin-right: auto; }
+  .v-k2-tipografija .brand, .v-k3-kontrastas .brand { margin-right: var(--space-l); }
 }
 @media (min-width: 72rem) and (max-width: 84.99rem) {
   .inline-nav .n, .hdr .a11y-icon { display: none !important; }
   .inline-nav ul { gap: 1.1rem; }
+}
+
+/* ---------- Real photos inside placeholder frames ---------- */
+.ph.has-photo { isolation: isolate; background-image: none; }
+.ph.has-photo > img.photo { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.ph > .credit { position: absolute; top: auto !important; left: auto !important; max-width: none !important; margin: 0 !important; right: var(--space-s); bottom: var(--space-s); z-index: 1; padding: 0.2em 0.6em; border-radius: 999px; background: rgb(0 0 0 / 0.6); color: #fff; font-size: 0.7rem; }
+
+/* ---------- Menu: open state ---------- */
+.menu { background: radial-gradient(70% 60% at 85% 10%, #3a0a22 0%, var(--lka-ink-950) 60%); }
+.menu-btn[aria-expanded="true"] { background: #fff; color: var(--lka-ink); border-color: #fff; }
+.menu-btn .bars i { transition: transform 0.25s; }
+.menu-btn[aria-expanded="true"] .bars i:first-child { transform: translateY(3px) rotate(45deg); }
+.menu-btn[aria-expanded="true"] .bars i:last-child { transform: translateY(-3px) rotate(-45deg); }
+.menu-feature { position: relative; display: flex !important; flex-direction: column; justify-content: flex-end; gap: var(--space-xs); min-height: 17rem; aspect-ratio: auto; padding: var(--space-l); border-radius: var(--radius-media); color: #fff; text-decoration: none; isolation: isolate; overflow: hidden; place-items: initial; }
+.menu-feature::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgb(0 0 0 / 0.1) 10%, rgb(0 0 0 / 0.55) 45%, rgb(0 0 0 / 0.92)); }
+.menu-feature { order: -1; }                         /* phones: card right after the big links */
+@media (min-width: 64rem) {
+  .menu-grid { grid-template-columns: 1.25fr 1.15fr; align-items: start; }
+  .menu-main a { font-size: clamp(2.2rem, 0.6rem + 3.6vw, 4.6rem); }
+  .menu-side { grid-template-columns: 1fr 1.1fr; column-gap: var(--space-xl); align-items: start; }
+  .menu-side > div { grid-column: 1; }
+  .menu-feature { order: 0; grid-column: 2; grid-row: 1 / span 3; min-height: 100%; }
+}
+.menu-feature > span { background: none !important; backdrop-filter: none !important; padding: 0 !important; margin: 0 !important; border-radius: 0 !important; font-size: inherit !important; }
+.menu-feature .mf-k { color: var(--lka-gold); font-size: var(--step--1) !important; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
+.menu-feature strong { font-size: var(--step-2); letter-spacing: -0.03em; line-height: 1.05; max-width: 16ch; }
+.menu-feature .mf-go { display: inline-flex; align-items: center; gap: 0.5em; font-weight: 700; color: var(--lka-gold); }
+.menu-feature:hover strong { text-decoration: underline; text-decoration-color: var(--lka-gold); }
+@media (prefers-reduced-motion: no-preference) {
+  .menu[data-open="true"] { animation: k-menu-in 0.3s ease both; }
+  .menu[data-open="true"] .menu-main li { animation: k-menu-item 0.55s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--i, 0) * 45ms + 60ms); }
+  .menu[data-open="true"] .menu-side > * { animation: k-menu-item 0.55s cubic-bezier(.2,.7,.2,1) 0.32s both; }
+  @keyframes k-menu-in { from { opacity: 0; } }
+  @keyframes k-menu-item { from { opacity: 0; transform: translateY(28px); } }
 }

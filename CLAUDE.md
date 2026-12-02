@@ -18,7 +18,7 @@ Read first:
 - Resolution 480 section names (`docs/compliance-480.md`) are fixed by law: never rename them.
 - Lithuanian is the default at `/`; English lives under `/en/` (a curated subset).
 - Nothing third-party loads before consent. Self-host fonts, assets and analytics.
-- Strip EXIF/GPS from every image.
+- Strip EXIF/GPS from every image. Owner-supplied photos of identifiable people stay out of Git (gitignored `_photos/`, `k1-kino-foto/`, `docs/design/_private/`) until the owner approves publishing them.
 - Ask the owner about brand, content, legal, hosting and anything irreversible; decide implementation details yourself and record them in `docs/decisions.md`.
 
 ## Workflow

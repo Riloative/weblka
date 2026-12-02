@@ -10,7 +10,7 @@ from pathlib import Path
 OUT = Path(__file__).parent
 
 VARIANTS = {
-    "k1-kino": {"code": "K1", "name": "Kino", "desc": "kinematografinė: nuotraukos ir vaizdo įrašai veda kiekvieną puslapį", "nav": "inline", "steps": "h"},
+    "k1-kino": {"code": "K1", "name": "Kino", "desc": "kinematografinė: nuotraukos ir vaizdo įrašai veda kiekvieną puslapį, meniu – mygtuke", "nav": "overlay", "steps": "h"},
     "k2-tipografija": {"code": "K2", "name": "Tipografija", "desc": "tipografinė: didžiulis šriftas, nuotraukų langeliai, turinio rodyklė", "nav": "inline", "steps": "c"},
     "k3-kontrastas": {"code": "K3", "name": "Kontrastas", "desc": "tamsūs kinematografiniai akcentai ir šviesūs skaitymo puslapiai", "nav": "inline", "steps": "deck"},
 }
@@ -63,7 +63,8 @@ def sprite():
 </svg>"""
 
 
-def head(slug, v, page_title):
+def head(slug, v, page_title, css_slug=None):
+    css_slug = css_slug or slug
     return f"""<!doctype html>
 <html lang="lt" class="no-js">
 <head>
@@ -75,11 +76,11 @@ def head(slug, v, page_title):
 <link rel="stylesheet" href="../../assets/base.css">
 <link rel="stylesheet" href="../../assets/modern.css">
 <link rel="stylesheet" href="../kinetika-base.css">
-<link rel="stylesheet" href="../{slug}.css">
+<link rel="stylesheet" href="../{css_slug}.css">
 <script src="../../assets/nav.js" defer></script>
 <script src="../../assets/modern.js" defer></script>
 </head>
-<body class="v-{slug}">
+<body class="v-{css_slug}">
 {sprite()}
 <a class="skip-link" href="#turinys">Pereiti prie turinio</a>
 """
@@ -102,7 +103,7 @@ def header(v, active):
         )
         inline = f'<nav class="inline-nav" aria-label="Pagrindinis meniu"><ul role="list">{items}</ul></nav>'
     main = "".join(
-        f'<li><a href="{"stojantiesiems.html" if n == "Stojantiesiems" else "#"}"><span class="n" aria-hidden="true">0{i}</span>{n}</a></li>' for i, n in enumerate(NAV, 1)
+        f'<li style="--i:{i}"><a href="{"stojantiesiems.html" if n == "Stojantiesiems" else "#"}"><span class="n" aria-hidden="true">0{i}</span>{n}</a></li>' for i, n in enumerate(NAV, 1)
     )
     return f"""<header class="hdr">
   <div class="hdr-in">
@@ -128,6 +129,7 @@ def header(v, active):
       <div><h2>Greitai</h2><ul role="list"><li><a href="stojantiesiems.html#registracija">Registracija atrankai</a></li><li><a href="stojantiesiems.html#kelias">Kaip stoti</a></li><li><a href="programa.html">Studijų programos</a></li><li><a href="#">Renginių kalendorius</a></li></ul></div>
       <div><h2>Prieinamumas</h2><ul role="list"><li><a href="#">Lengvai suprantama kalba</a></li><li><a href="#">Gestų kalba</a></li><li><a href="#">Informacijos rodyklė</a></li><li><a href="#">Paieška</a></li></ul></div>
       <div><h2>Kita</h2><ul role="list"><li><a href="#">Prisijungti (mano.lka.lt)</a></li><li><a href="#" lang="en" hreflang="en">English</a></li><li><a href="#">Institucinė informacija</a></li></ul></div>
+      <a class="menu-feature ph ph--purple" href="stojantiesiems.html#registracija" style="--ph-x:60%;--ph-y:30%"><span class="mf-k">Registracija atrankai</span><strong>Tapk karininku, kuriuo pasitiki Lietuva</strong><span class="mf-go">Registruokis {ARROW}</span></a>
     </div>
   </nav>
 </div>
@@ -548,6 +550,88 @@ def article(slug, v):
     return f'<main id="turinys">\n{hero}<article aria-labelledby="page-h">{content}</article>{related}</main>\n'
 
 
+# ---------------------------------------------------------------- PHOTO VARIANT (owner-supplied photos, not committed)
+import re
+
+PHOTOS = {
+    "zygis": ("zygis", 1254, "Kariūnai su šalmais ir ginklais žygiuoja kolona miško keliu", None),
+    "rikiuote": ("rikiuote", 1200, "Kariūnai su žaliomis beretėmis išsirikiavę akademijos aikštėje", "Nuotr. Eimantas Genys"),
+}
+HERO_BY_PAGE = {"index": ("zygis", "50% 30%"), "stojantiesiems": ("rikiuote", "50% 40%"), "programa": ("zygis", "75% 30%"), "naujiena": ("rikiuote", "30% 40%")}
+ROT = {
+    "poster": [("zygis", "58% 30%"), ("rikiuote", "92% 40%"), ("zygis", "86% 30%"), ("rikiuote", "58% 40%"), ("zygis", "32% 45%"), ("rikiuote", "30% 40%")],
+    "panel-media": [("rikiuote", "60% 40%"), ("zygis", "56% 30%"), ("rikiuote", "92% 40%"), ("zygis", "86% 35%")],
+    "story": [("zygis", "58% 18%"), ("zygis", "84% 22%"), ("rikiuote", "93% 35%"), ("rikiuote", "60% 35%")],
+    "news": [("rikiuote", "50% 50%"), ("zygis", "50% 40%"), ("rikiuote", "25% 50%")],
+}
+
+
+def img_tag(key, pos, alt="", eager=False, sizes="100vw"):
+    name, w, _, _ = PHOTOS[key]
+    load = 'loading="eager" fetchpriority="high"' if eager else 'loading="lazy"'
+    return (f'<img class="photo" src="../_photos/{name}-{w}.webp" srcset="../_photos/{name}-800.webp 800w, ../_photos/{name}-{w}.webp {w}w" '
+            f'sizes="{sizes}" alt="{alt}" {load} decoding="async" style="object-position:{pos}">')
+
+
+def with_photos(html, page):
+    counters = {k: 0 for k in ROT}
+
+    def repl(m):
+        tag, cls, rest = m.group(1), m.group(2), m.group(3)
+        big = None
+        if "k1-hero-media" in cls:
+            key, pos = HERO_BY_PAGE[page]; big = (key, pos, True)
+        elif "k1-proof-media" in cls:
+            key, pos = "rikiuote", "50% 50%"; big = (key, pos, False)
+        elif "menu-feature" in cls:
+            key, pos = "zygis", "58% 30%"
+        elif "poster" in cls:
+            kind = "poster"
+        elif "panel-media" in cls:
+            kind = "panel-media"
+        elif "--ratio:3/4" in rest:
+            kind = "story"
+        elif "--ratio:16/10" in rest:
+            kind = "news"
+        elif "--ratio:16/9" in rest:
+            key, pos = "zygis", "50% 40%"; big = (key, pos, False)
+        else:
+            return m.group(0)
+        if big:
+            key, pos, eager = big
+            alt = PHOTOS[key][2]
+            credit = f'<span class="credit">{PHOTOS[key][3]}</span>' if PHOTOS[key][3] else ""
+            img = img_tag(key, pos, alt, eager) + credit
+        elif "menu-feature" in cls:
+            img = img_tag(key, pos, "", False, "(min-width: 64rem) 30vw, 100vw")
+        else:
+            seq = ROT[kind]; key, pos = seq[counters[kind] % len(seq)]; counters[kind] += 1
+            img = img_tag(key, pos, "", False, "(min-width: 48rem) 33vw, 80vw")
+        return f'<{tag} class="{cls} has-photo"{rest}>{img}'
+
+    html = re.sub(r'<(div|a) class="([^"]*\bph\b[^"]*)"([^>]*)>', repl, html)
+    # drop the placeholder labels inside photo frames (keep poster/menu text spans)
+    html = re.sub(r'(has-photo"[^>]*>(?:<img [^>]*>)(?:<span class="credit">[^<]*</span>)?)<span>[^<]*</span>', r'\1', html)
+    # no video supplied: still photo hero, so no pause control
+    html = re.sub(r'<button class="pause-btn hero-pause".*?</button><span id="hero-video" hidden></span>', "", html, flags=re.S)
+    html = html.replace("Nuotraukos – vietos rezervavimas", "Nuotraukos – LKA pavyzdžiai (laikomi ne viešoje saugykloje)")
+    return html
+
+
+def build_photo_variant():
+    if not (OUT / "_photos" / "zygis-800.webp").exists():
+        return 0
+    v = dict(VARIANTS["k1-kino"]); slug = "k1-kino"
+    d = OUT / "k1-kino-foto"; d.mkdir(exist_ok=True)
+    for page, ptitle in PAGES:
+        active = None
+        html = head(slug, v, ptitle) + banner(v, page) + header(v, active)
+        html += {"index": home, "stojantiesiems": admissions, "programa": programme, "naujiena": article}[page](slug, v)
+        html += footer()
+        (d / f"{page}.html").write_text(with_photos(html, page), encoding="utf-8")
+    return len(PAGES)
+
+
 def build():
     for slug, v in VARIANTS.items():
         d = OUT / slug
@@ -558,7 +642,8 @@ def build():
             html += {"index": home, "stojantiesiems": admissions, "programa": programme, "naujiena": article}[page](slug, v)
             html += footer()
             (d / f"{page}.html").write_text(html, encoding="utf-8")
-    print("built", len(VARIANTS) * len(PAGES), "pages")
+    n = build_photo_variant()
+    print("built", len(VARIANTS) * len(PAGES), "pages" + (f" + {n} K1 photo pages (not committed)" if n else ""))
 
 
 if __name__ == "__main__":
