@@ -3,7 +3,7 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Stack (D13) and sitemap (D14) approved. Design decision 1 (overall visual direction): round 1 (A–C) was rejected as too similar to the current site; round 2 (D–F) is awaiting the owner's choice.** See `docs/design/README.md`. Prototypes (not production code) are in `prototypes/`.
+**Stack (D13) and sitemap (D14) approved. Direction E „Kinetika“ chosen (D17); its variations E1–E3 (round 3) await the owner's choice.** See `docs/design/README.md`. Prototypes (not production code) are in `prototypes/`.
 Also read `docs/stack-proposal.md` and `docs/sitemap.md`.
 Read first:
 - `docs/discovery.md`: facts, owner decisions, open items
@@ -23,6 +23,7 @@ Read first:
 
 ## Workflow
 - Develop on the assigned feature branch; one PR per phase (foundations → components → templates → migration → hardening → launch).
+- The owner loves the pinned admission section (the page holds while the 4 steps are scrolled). Keep it, built in CSS (scroll-driven + sticky), with a reduced-motion fallback.
 - Design choices: the owner wants a clearly **modern** look, not an evolution of the current site (round 1 was rejected as "boring"). Build 2–3 coded options, take Playwright screenshots at phone, tablet and desktop widths, commit them to `docs/design/`, recommend one, and wait for the owner.
 
 ## Commands

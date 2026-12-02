@@ -1,0 +1,51 @@
+/* E2 "Bordo": deep burgundy-black base, gold hairlines; headline reveals word by word;
+   admission steps stack like a deck of cards while the section holds still. */
+:root {
+  --bg: #16040c;
+  --muted: #cdbdc4;              /* 11.1:1 on --bg */
+  --rule: rgb(253 185 19 / 0.18);
+}
+.site-header { background: rgb(22 4 12 / 0.75); }
+.hero-media::after { background: radial-gradient(120% 90% at 70% 30%, transparent 0%, rgb(22 4 12 / 0.55) 55%, rgb(22 4 12 / 0.96) 100%), linear-gradient(180deg, transparent 50%, var(--bg)); }
+
+/* Headline: word-by-word reveal (transform only, no opacity, so text paints immediately) */
+.hero h1 .w { display: inline-block; overflow: clip; vertical-align: top; padding-bottom: 0.14em; margin-bottom: -0.14em; }
+.hero h1 .w > span { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero h1 .w > span { animation: word-up 0.85s cubic-bezier(.2,.7,.2,1) both; animation-delay: calc(var(--d) * 90ms + 120ms); }
+  @keyframes word-up { from { transform: translateY(110%); } }
+}
+
+/* Marquee: gold on burgundy with hairlines */
+.marquee { background: #23061a; border-block: 1px solid rgb(253 185 19 / 0.45); }
+.marquee-track span { color: var(--lka-gold); }
+.marquee-track span::after { background: #fff; }
+
+/* Audience index hover in brand purple on burgundy base */
+.aud-index a::before { background: var(--lka-purple); }
+
+/* Admission: stacked cards */
+.stack { background: none; }
+.stack .path-side h2 { font-size: clamp(2.2rem, 1rem + 4.4vw, 5.2rem); }
+.stack-list { display: grid; gap: 4vh; }
+.card { display: grid; border-radius: 28px; overflow: hidden; border: 1px solid rgb(253 185 19 / 0.25); background: #3a0a22; box-shadow: 0 -24px 60px -24px rgb(0 0 0 / 0.9); min-height: min(64svh, 34rem); }
+.card:nth-child(2) { background: #4a0c2c; }
+.card:nth-child(3) { background: #5d1037; }
+.card:nth-child(4) { background: var(--lka-gold); color: var(--lka-ink); --focus-color: var(--lka-purple); }
+.card-body { padding: var(--space-xl) var(--space-l); display: flex; flex-direction: column; justify-content: center; gap: var(--space-s); }
+.card .step-n { font-size: clamp(4.5rem, 2.5rem + 7vw, 9rem); font-weight: 700; line-height: 0.8; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px var(--lka-gold); margin-bottom: var(--space-m); }
+.card:nth-child(4) .step-n { -webkit-text-stroke-color: var(--lka-ink); }
+.card h3 { font-size: clamp(1.8rem, 1rem + 2.4vw, 3rem); }
+.card p { color: #ecdde3; max-width: 40ch; }
+.card .date { color: var(--lka-gold); font-weight: 700; }
+.card:nth-child(4) p, .card:nth-child(4) .date { color: var(--lka-ink); }
+.card-media { aspect-ratio: 16 / 9; }
+@media (min-width: 48rem) { .card { grid-template-columns: 1.1fr 1fr; } .card-media { aspect-ratio: auto; } }
+@media (prefers-reduced-motion: no-preference) {
+  .card { position: sticky; top: calc(64px + 3vh + var(--i) * 1.6rem); }
+  .stack-list { padding-bottom: 8vh; }
+}
+@media (max-width: 47.99rem) { .card { min-height: 0; } .card-media { order: -1; aspect-ratio: 16 / 7; } .card-body { padding: var(--space-l); } .card .step-n { font-size: 3.6rem; margin-bottom: var(--space-xs); } .card h3 { font-size: 1.6rem; } }
+
+/* Footer slogan stays ≥ 3:1 on the burgundy base */
+.slogan { color: #8a7680; }

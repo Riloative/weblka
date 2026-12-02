@@ -2,6 +2,11 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-02 — Direction E chosen; E variations
+- **[owner] D17** Direction **E „Kinetika“** chosen. The owner especially liked the pinned admission section, where the page holds while the four steps are scrolled through. They asked for a couple of ways to take E forward.
+- **[impl]** Round 3 built: E1 „Naktis“ (horizontal pinned panels), E2 „Bordo“ (stacked sticky cards), E3 „Diena ir naktis“ (pinned chapters with crossfade, plus light content sections). Recommendation: E3. Awaiting owner choice.
+- **[impl]** Pinned sections use CSS scroll-driven animations and `position: sticky` only, with no JS scroll hijacking. Under reduced motion or without support they fall back to a plain list. The "register" CTA stays visible while pinned.
+
 ## 2026-12-02 — Design direction, round 2
 - **[owner] D16** Round 1 (A „Tradicija“, B „Akademija“, C „Rikiuotė“) rejected: "looks very similar to what we have now… boring… need something modern". Asked for three new, modern options.
 - **[impl]** Round 2 built: D „Bento“, E „Kinetika“, F „Monumentas“ (`prototypes/directions/`), with screenshots and scroll videos in `docs/design/directions-r2/`. Recommendation: D, borrowing E's sticky admission story. Awaiting owner choice.

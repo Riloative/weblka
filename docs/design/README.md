@@ -1,10 +1,66 @@
 # Design decision 1: overall visual direction
 
-Status: **Round 2 awaiting the owner's choice.** You rejected round 1 (A–C) on 2026-12-02 because it "looks very similar to what we have now… boring". It is kept below for the record.
+Status: **E „Kinetika“ chosen by the owner (D17, 2026-12-02).** Three variations of E (E1–E3) are now **awaiting the owner's choice**. Rounds 1 and 2 are kept below for the record.
 
 Prototypes are in `prototypes/` (static HTML/CSS, not production code). Open `prototypes/index.html` through a local web server, e.g. `python3 -m http.server -d prototypes`, because fonts don't load over `file://`.
 
-## Round 2: modern directions
+## Round 3: three ways to take E „Kinetika“ forward
+
+You particularly liked the moment where **the page holds still while you scroll through the four admission steps** (a pinned, or sticky, scroll section). Each variation keeps that idea but does it differently, and also changes the mood of the page.
+
+| | E1 „Naktis“ | E2 „Bordo“ | E3 „Diena ir naktis“ |
+|---|---|---|---|
+| **Mood** | E's black and gold, refined; the outlined „LYDERIAI“ drifts as you scroll | Deep burgundy-black with gold hairlines; the headline rises in word by word | Cinematic dark sections alternate with light "day" sections for easy reading |
+| **The four steps** | The section **pins and the steps slide in sideways**, each a full panel with its own photo, while a gold progress bar fills | The steps are **cards that stack on top of each other like a deck** as you scroll; the last card, „Kvietimas studijuoti“, is gold | The screen pins and the steps play as **chapters, one at a time**: each fades in and out, and a dot rail shows where you are |
+| **Phone** | Panels slide sideways; the "register" button stays on screen | Shortened cards stack and each stays fully readable | A compact dot rail at the top, one step at a time below |
+| **Best for** | The "wow" of the original E, with a stronger pinned moment | The most emotional, ceremonial feel; it works in every browser | Long-term practicality: light sections make content-heavy pages comfortable |
+
+**Pinned steps, frame by frame (motion on).** Watch the videos for the real effect:
+
+| | Desktop | Phone | Videos |
+|---|---|---|---|
+| E1 | ![E1 desktop](e-variants/e1-naktis-desktop-pinned-steps.webp) | ![E1 phone](e-variants/e1-naktis-phone-pinned-steps.webp) | [desktop](e-variants/motion/e1-naktis-desktop.mp4) · [phone](e-variants/motion/e1-naktis-phone.mp4) |
+| E2 | ![E2 desktop](e-variants/e2-bordo-desktop-pinned-steps.webp) | ![E2 phone](e-variants/e2-bordo-phone-pinned-steps.webp) | [desktop](e-variants/motion/e2-bordo-desktop.mp4) · [phone](e-variants/motion/e2-bordo-phone.mp4) |
+| E3 | ![E3 desktop](e-variants/e3-diena-naktis-desktop-pinned-steps.webp) | ![E3 phone](e-variants/e3-diena-naktis-phone-pinned-steps.webp) | [desktop](e-variants/motion/e3-diena-naktis-desktop.mp4) · [phone](e-variants/motion/e3-diena-naktis-phone.mp4) |
+
+**Full pages, in their static form.** This is what visitors with reduced motion see:
+- E1: [phone](e-variants/e1-naktis-phone-full.webp) · [tablet](e-variants/e1-naktis-tablet-full.webp) · [desktop](e-variants/e1-naktis-desktop-full.webp)
+- E2: [phone](e-variants/e2-bordo-phone-full.webp) · [tablet](e-variants/e2-bordo-tablet-full.webp) · [desktop](e-variants/e2-bordo-desktop-full.webp)
+- E3: [phone](e-variants/e3-diena-naktis-phone-full.webp) · [tablet](e-variants/e3-diena-naktis-tablet-full.webp) · [desktop](e-variants/e3-diena-naktis-desktop-full.webp)
+
+### Recommendation (round 3)
+**E3 „Diena ir naktis“.**
+- **The steps:** its one-step-at-a-time chapters give the strongest version of the pinned moment you liked. Each step gets the whole screen, and the dot rail always shows "where am I".
+- **The rest of the site:** the light sections solve E's main weakness, because study programmes, news and the legal sections read best on a light background.
+- **The alternatives:** E1 is the closest to what you saw, with a bigger moment. E2 is the most ceremonial, and its stacking works even in older browsers.
+
+The pieces combine freely: for example, E2's burgundy palette with E3's chapters.
+
+### How the pinned section behaves (all variations)
+- **Mechanism:**
+  - built with CSS only (scroll-driven animations plus `position: sticky`), with no JavaScript scroll hijacking
+  - the visitor's own scrolling drives it, so it never moves on its own and never traps the page
+- **Fallback:** with **reduced motion** turned on, or in a browser without scroll-driven animations, the steps show as a normal list. E2's deck uses only `sticky`, which works everywhere, and is turned off under reduced motion.
+- **All content is always in the page**, in reading order, for screen readers and search engines.
+- **The "register" button** stays on screen throughout the pinned section.
+- **Length:** the pinned section adds about 3–4 screen-heights of scrolling. The exact length can be tuned once real content is in.
+
+### Verified (round 3, 2026-12-02)
+- **Static form:** axe-core 4 (WCAG 2.0/2.1/2.2 A+AA and best practices) reports **no violations** at 390, 820 and 1440px. **No page-level horizontal overflow** at 320, 360, 390, 768, 820, 1024, 1280, 1440 and 1920px (with motion enabled).
+- **Pinned state:** with motion on and the page paused mid-pin, axe reports **no violations** on phone (390px) or desktop (1440px).
+- **Recordings:** scroll videos at 1280×720 and 390×844 show the pin, slide, stack and chapter effects.
+
+**Not verified yet:**
+- real iOS Safari and Android devices (scroll-driven animations need current Safari)
+- screen readers
+- 200% zoom
+- Lighthouse
+
+---
+
+## Round 2: modern directions (E „Kinetika“ chosen)
+
+You rejected round 1 (A–C) on 2026-12-02 because it "looks very similar to what we have now… boring".
 
 **What changed from round 1:**
 - **Structure:** every option has a different page structure, not only different colours. Round 1 shared one skeleton.
@@ -85,7 +141,7 @@ Full pages: [phone](directions-r2/e-kinetika-phone-full.webp) · [tablet](direct
 
 Full pages: [phone](directions-r2/f-monumentas-phone-full.webp) · [tablet](directions-r2/f-monumentas-tablet-full.webp) · [desktop](directions-r2/f-monumentas-desktop-full.webp) · **motion: [f-monumentas-scroll.mp4](directions-r2/motion/f-monumentas-scroll.mp4)**
 
-### Recommendation (round 2)
+### Recommendation (round 2, not taken: you chose E)
 **D „Bento“ as the system, borrowing E's sticky four-step admission story for the admissions page.**
 - **Why D:**
   - it's the most modern-feeling option that still works for *every* template: programmes, news, legal sections
