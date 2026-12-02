@@ -2,6 +2,12 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-02 — Design direction, round 2
+- **[owner] D16** Round 1 (A „Tradicija“, B „Akademija“, C „Rikiuotė“) rejected: "looks very similar to what we have now… boring… need something modern". Asked for three new, modern options.
+- **[impl]** Round 2 built: D „Bento“, E „Kinetika“, F „Monumentas“ (`prototypes/directions/`), with screenshots and scroll videos in `docs/design/directions-r2/`. Recommendation: D, borrowing E's sticky admission story. Awaiting owner choice.
+- **[impl]** Scroll-linked reveals use CSS `animation-timeline: view()` as progressive enhancement only. Any self-moving element gets a pause button and starts paused under reduced motion.
+- **[impl]** The Columns of Gediminas path, extracted from the emblem, is used as a motif in prototypes. G9 approval is needed before production.
+
 ## 2026-12-02 — Design direction options
 - **[impl]** Three homepage directions built as static prototypes (`prototypes/`): A „Tradicija“, B „Akademija“, C „Rikiuotė“. Screenshots are in `docs/design/directions/`. Recommendation: B, with C's purple hero on the homepage and admissions pages. Awaiting owner choice.
 - **[impl]** The emblem was extracted as vector SVG from style book pp. 5–6 for prototypes only. Arimo variable font (OFL) is self-hosted from `@fontsource-variable/arimo` 5.3.0.
