@@ -10,7 +10,7 @@ from pathlib import Path
 OUT = Path(__file__).parent
 
 VARIANTS = {
-    "k1-kino": {"code": "K1", "name": "Kino", "desc": "kinematografinė: nuotraukos ir vaizdo įrašai, viso ekrano meniu", "nav": "overlay", "steps": "h"},
+    "k1-kino": {"code": "K1", "name": "Kino", "desc": "kinematografinė: nuotraukos ir vaizdo įrašai veda kiekvieną puslapį", "nav": "inline", "steps": "h"},
     "k2-tipografija": {"code": "K2", "name": "Tipografija", "desc": "tipografinė: didžiulis šriftas, nuotraukų langeliai, turinio rodyklė", "nav": "inline", "steps": "c"},
     "k3-kontrastas": {"code": "K3", "name": "Kontrastas", "desc": "tamsūs kinematografiniai akcentai ir šviesūs skaitymo puslapiai", "nav": "inline", "steps": "deck"},
 }

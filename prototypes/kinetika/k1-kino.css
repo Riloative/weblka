@@ -1,8 +1,9 @@
-/* K1 "Kino": cinematic. Photography and video lead every page; full-screen menu at every size;
+/* K1 "Kino": cinematic. Photography and video lead every page; numbered top-bar menu on desktop plus a full-screen menu;
    letterboxed hero; poster rails; a statement that fills in word by word as you scroll. */
 :root { --bg: #0e0c0d; --radius: 0px; --radius-media: 0px; }
 .a11y-icon { display: none; }
 @media (min-width: 48rem) { .a11y-icon { display: grid; } }
+@media (min-width: 85rem) { .inline-nav { display: block; } .brand { margin-right: var(--space-l); } .inline-nav { margin-right: auto; } }
 
 /* Hero: letterboxed full screen */
 .k1-hero, .k1-page-hero { position: relative; display: grid; isolation: isolate; overflow: clip; }

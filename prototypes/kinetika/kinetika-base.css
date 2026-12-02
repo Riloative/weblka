@@ -346,3 +346,14 @@ figcaption { margin-top: var(--space-xs); font-size: var(--step--1); color: var(
 
 /* Hero pause button placement */
 .hero-pause { position: absolute; right: var(--gutter); bottom: var(--space-l); z-index: 2; }
+
+/* Top-bar menu from laptop widths (≈1150px) in all three styles; compact until 1360px.
+   Numbers and the easy-to-read / sign-language icons move into the full menu at the compact size. */
+@media (min-width: 72rem) {
+  .v-k1-kino .inline-nav, .v-k2-tipografija .inline-nav, .v-k3-kontrastas .inline-nav { display: block; margin-right: auto; }
+  .v-k1-kino .brand, .v-k2-tipografija .brand, .v-k3-kontrastas .brand { margin-right: var(--space-l); }
+}
+@media (min-width: 72rem) and (max-width: 84.99rem) {
+  .inline-nav .n, .hdr .a11y-icon { display: none !important; }
+  .inline-nav ul { gap: 1.1rem; }
+}

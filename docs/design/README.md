@@ -23,7 +23,7 @@ Prototypes are in `prototypes/` (static HTML/CSS, not production code). Open `pr
 | | K1 „Kino“ | K2 „Tipografija“ | K3 „Kontrastas“ |
 |---|---|---|---|
 | **Idea** | Photography and video lead every page | Type is the image | Dark cinema for the big moments, light pages for reading |
-| **Navigation** | Full-screen menu with huge links at every size | Numbered inline menu, plus a full-screen menu | Numbered inline menu, plus a full-screen menu |
+| **Navigation** | Top-bar menu on desktop, plus a full-screen menu with huge links (originally full-screen only; changed after owner feedback) | Numbered top-bar menu, plus a full-screen menu | Numbered top-bar menu, plus a full-screen menu |
 | **Home hero** | Letterboxed full-screen video, giant headline | Giant uppercase headline mixing solid and outlined words, with a photo window set into the text | Split: headline beside a tall rounded video card, with an outlined „LYDERIAI“ behind |
 | **Signature effects** | A statement that **fills in word by word** as you scroll; a poster rail of audiences; a full-screen „Bakalauras + Leitenantas“ | A scrolling band of values; an oversized audience index; news dates as giant outlined numbers; a gold hairline grid | Light audience tiles that fill purple on hover; light "what you get" and news sections |
 | **Four steps** | Pinned, sliding **sideways** in panels | Pinned **chapters**, one step at a time, with a dot rail | A **deck of cards** stacking up, the last one gold |
