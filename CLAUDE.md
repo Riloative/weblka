@@ -3,7 +3,7 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Stack (D13) and sitemap (D14) approved → next: visual direction options** (coded prototypes, screenshots in `docs/design/`). No production code exists yet.
+**Stack (D13) and sitemap (D14) approved. Design decision 1 (overall visual direction) is awaiting the owner's choice:** see `docs/design/README.md`. Prototypes (not production code) are in `prototypes/`.
 Also read `docs/stack-proposal.md` and `docs/sitemap.md`.
 Read first:
 - `docs/discovery.md`: facts, owner decisions, open items
@@ -26,4 +26,5 @@ Read first:
 - Design choices: build 2–3 coded options, take Playwright screenshots at phone, tablet and desktop widths, commit them to `docs/design/`, recommend one, and wait for the owner.
 
 ## Commands
-_None yet: to be added with the foundations phase._
+- View prototypes: `python3 -m http.server 8765 -d prototypes`, then open `http://127.0.0.1:8765/`. Fonts don't load over `file://`.
+- Production commands will be added in the foundations phase.

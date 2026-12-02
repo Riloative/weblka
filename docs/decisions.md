@@ -2,6 +2,11 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-02 — Design direction options
+- **[impl]** Three homepage directions built as static prototypes (`prototypes/`): A „Tradicija“, B „Akademija“, C „Rikiuotė“. Screenshots are in `docs/design/directions/`. Recommendation: B, with C's purple hero on the homepage and admissions pages. Awaiting owner choice.
+- **[impl]** The emblem was extracted as vector SVG from style book pp. 5–6 for prototypes only. Arimo variable font (OFL) is self-hosted from `@fontsource-variable/arimo` 5.3.0.
+- **[impl]** `hyphens: auto` rejected because it breaks Lithuanian headings; headings use `overflow-wrap` only.
+
 ## 2026-12-02 — Stack, sitemap and repository approved
 - **[owner] D13** Stack approved: Astro (static) + Payload CMS (Postgres) + small forms API + Caddy, Docker on LKA's Linux VM (`docs/stack-proposal.md`).
 - **[owner] D14** Sitemap approved as drafted (`docs/sitemap.md`). Top menu: Stojantiesiems · Studijos · Mokslas · Apie LKA · Naujienos · Kontaktai. To be refined after the content inventory.
