@@ -14,9 +14,10 @@ This file records what we know, where it came from, and what is still open. Ever
 | Repository `riloative/weblka` | Empty apart from a C/C++ `.gitignore` (to be replaced). **The repository is public.** |
 | `/brand` folder named in the brief | Does not exist. No saved homepage copy, no logo files. |
 | Style book `LKA_stiliaus_knyga.pdf` (uploaded in chat) | Read in full: 45 pages, Adobe InDesign, created 2024-01-11. **Not committed** (see §2.6). |
+| Owner's screenshots of lka.lt (2026-12-02) | Homepage, admissions page, registration form, strategy page, 2025 news archive. Committed to `brand/reference/`. See §2.7. |
 | https://www.lka.lt/ | **Not accessible from the build environment.** Cloudflare returns HTTP 403 with a bot challenge. We did not try to bypass it. The facts in the brief about the current site (colours, fonts, navigation, problems) are taken as given but **not independently verified**. |
 | Web Archive copy of lka.lt | Rate-limited (HTTP 429) from the build environment; not used. |
-| Government Resolution No. 480 | Only the act's header was read (INFOLEX); the official registers block automated access. See §5. |
+| Government Resolution No. 480 | Consolidated text in force since 2026-03-01, supplied by the owner as PDF and read in full. See §5. |
 
 ---
 
@@ -75,6 +76,45 @@ Olive and ink were sampled from the rendered PDF (pp. 7, 15, 42), not taken from
 - Photography rules (p. 31): photographing on military territory requires permission from the heads of G2/3/5 and G9; soldiers in photos must comply with uniform regulations. Leadership portraits are half-turned, standing, with the LKA battle flag visible on the right (p. 32).
 - Style questions go to the G9 department (p. 44).
 
+### 2.7 Current site: observations from the owner's screenshots (`brand/reference/`)
+- **Look.** Near-black page, deep-burgundy header band over a darkened photo, white cards, burgundy round icon buttons, and gold line icons. Labels are uppercase with wide letter-spacing. Utility icons sit top right: search, easy-to-read, sign language, sitemap, LT switcher.
+- **Homepage, top to bottom:**
+  - news carousel next to the events calendar
+  - newsletter sign-up with three checkboxes (Stojantiesiems / Skaitantiems / Alumnams), next to a reCAPTCHA badge
+  - teaser "Dar nesusipažinote su LKA? Užsiregistruokite į įžanginį pokalbį…"
+  - "Apie LKA" text block
+  - "Bakalauro diplomas / leitenanto laipsnis" photo collage
+  - photo carousel
+  - video library carousel
+- **Admissions page ("Stojantiesiems"):**
+  - four numbered steps: 1 Atranka, 2 Sveikatos patikra, 3 Prašymas studijuoti, 4 Kvietimas studijuoti
+  - buttons "Registruokis" and "Pasiruošk ir dalyvauk"
+  - published admissions contact: tel. +370 682 31 072, lka.atranka@mil.lt
+  - accordions: Reikalavimai stojantiesiems, Konkursinis balas, Papildomi balai
+
+  This is a good basis for the new step-by-step journey.
+- **Registration form** (a modal on the admissions page):
+  - fields: Vardas*, Pavardė*, El. paštas*, Telefonas*, Gyvenamoji vieta (city or village only), and Mokykla + year of (expected) secondary-school completion
+  - submit button "Siųsti", with reCAPTCHA
+  - **no privacy notice or purpose statement is visible next to the form**
+- **Cookie banner.** It says cookies are used "statistikos ir rinkodaros tikslais", which confirms marketing tracking today.
+- **Strategy page:**
+  - left sub-navigation
+  - accordions (Misija, Vizija, Uždavinys, Rengimo ir ugdymo pagrindas, Kariūno credo)
+  - downloadable reports for 2021–2025
+  - a large **strategy infographic delivered as an image with all its text inside**, which needs an accessible HTML equivalent
+  - the slogan in italic serif
+- **News archive (2025):** one very long page; most cards have no image; titles are truncated; year navigation sits on the left.
+- **Footer:**
+  - address, phone, lka@mil.lt and legal-entity code
+  - akademijos.budetojas@mil.lt
+  - Instagram, Facebook and YouTube
+  - "Naudinga informacija" links: Stojantiesiems, Struktūra ir kontaktai, Veiklos sritys, Nuorodos, Karjera
+  - Slapukų parinktys, Duomenų apsauga
+  - "© 2024"
+  - "Sukurta: TEXUS"
+- **Current top-level navigation (confirmed):** APIE LKA, STOJANTIESIEMS, STUDIJUOJANTIEMS, KARIAMS/DARBUOTOJAMS, SKAITANTIEMS, TARNYBA LK, NAUJIENOS.
+
 ### 2.6 Why the PDF is not committed
 The repository is public. The style book contains a named staff member's phone number and email (sample invitation, p. 38), and we don't know whether LKA publishes the book. Only the non-sensitive facts above are recorded. → Open item O2.
 
@@ -112,88 +152,123 @@ The repository is public. The style book contains a named staff member's phone n
 
 ---
 
-## 5. Government Resolution No. 480
+## 5. Government Resolution No. 480: what applies to LKA
 
-**Verification status: partial.** e-tar.lt, e-seimas.lrs.lt, lrv.lt (incl. VSSA/IVPK) and the Web Archive all blocked automated access from the build environment. The only part of the act read directly was its header, preamble and resolution points 1–2, on INFOLEX (https://www.infolex.lt/ta/68510). **The Description (Aprašas) itself, where the requirements are, was not read.** Everything marked *secondary* comes from:
-- VSSA news summaries
-- other institutions' compliant sites and accessibility statements
-- vendor articles
+**Source:** the consolidated text of the Description (*Aprašas*) in force since **2026-03-01**, last amended by Resolution No. 918 of 2025-12-17 (TAR 2025-21876). You supplied it as PDF; the canonical copy is https://www.e-tar.lt/portal/lt/legalAct/TAR.3FB3953EFFDC/asr. Point numbers below are from that text; "13.3¹" etc. are superscript sub-points. The PDF is not committed, because its file metadata contains a private email address. The point-by-point checklist is in `docs/compliance-480.md`.
 
-Point numbers are deliberately left out where they could not be confirmed. → Open item O13.
+### 5.1 Questions about applicability (for LKA legal: O15–O17)
+- **Mano vyriausybė portal, p. 3 ¶2.** Some bodies must publish the mandatory information in the **"Mano vyriausybė" portal** (lrv.lt) instead of their own site: ministries, institutions under ministries, and "kitos šioms įstaigoms pavaldžios biudžetinės įstaigos, … įgaliotos atlikti viešąjį administravimą". Whether LKA, a state budget institution under KAM, is "authorised to perform public administration" decides whether the mandatory sections live on lka.lt or on lrv.lt. The current lka.lt hosts them itself.
+- **Public-service exemption, p. 3 ¶7.** Institutions that **provide public services to persons** are exempt from p. 13.2 "Teisinė informacija", and from p. 10 only if their founding documents allow advertising. Higher education is a public service, so LKA may be exempt. Under p. 14, an exempt section must still exist and say why the information isn't provided, unless the requirement doesn't apply at all.
+- **National-defence exemption, p. 17.** The head of the institution may approve a list of positions whose contact details, functions and requirements are **not published**, or published only in summary, and may withhold information on commissions and working groups. This is the legal basis for operational-security limits on staff listings (p. 16.3, 16.4, 16.9).
 
-### 5.1 Version and applicability
-- **Title:** Government Resolution No. 480 of 2003-04-18, "Dėl Bendrųjų reikalavimų valstybės ir savivaldybių institucijų ir įstaigų interneto svetainėms ir mobiliosioms programoms".
-- **Current consolidated version:** in force since **2026-03-01**, after amendment by Resolution No. 918 of 2025-12-17 (TAR 2025-12-18, No. 2025-21876). *Read in the act header.*
-- **Legal basis:** Law on the Right to Obtain Information and Data Re-use; transposes Directive (EU) 2016/2102. **Supervisor:** the State Digital Solutions Agency (VSSA). *Read in the act header.*
-- **Applies to LKA:** almost certainly. LKA is a state higher-education institution under KAM, and the Directive covers public-sector bodies. Not checked: LKA's exact legal form, and whether any national-defence exemption applies. The reduced scope that schools cite does not apply to universities. → Open item O14.
+### 5.2 Mandatory structure (p. 13)
+Section names must stay as the act names them. Menu headings must be ≤ 4 meaningful words. Sections may be added, but none removed (p. 14).
 
-### 5.2 What the 2026 version changed (*secondary*: VSSA notice summarised in search results, 2026-04-01)
-- A representative home page is mandatory, carrying all prescribed information.
-- **The section structure is fixed.** Sections may be added, but the main sections and sub-sections must not be renamed.
-- Easy-to-read Lithuanian and Lithuanian Sign Language information is required.
-- Information must be updated at least every 3 months; foreign-language information is required.
-- VSSA's most common findings:
-  - no "Informacijos rodyklė"
-  - section names that differ from the Description
-  - no foreign-language information
-  - content in the wrong section
-
-### 5.3 Mandatory sections, as used on compliant sites (*secondary*; exact list to be confirmed from the Description)
-
-| Section | Sub-sections seen |
+| Point | Section / area |
 |---|---|
-| Struktūra ir kontaktai | — |
-| Teisinė informacija | Teisės aktai; Teisės aktų projektai; Tyrimai ir analizės; Teisės aktų pažeidimai; Galiojančio teisinio reguliavimo poveikio ex post vertinimas |
-| Veiklos sritys | — |
-| Korupcijos prevencija | — |
-| Administracinė informacija | Nuostatai; Planavimo dokumentai; Darbo užmokestis; Paskatinimai ir apdovanojimai; Viešieji pirkimai; Biudžeto vykdymo ataskaitų rinkiniai; Finansinių ataskaitų rinkiniai; Ūkio subjektų priežiūra; Tarnybiniai lengvieji automobiliai |
-| Paslaugos | — |
-| Atviri duomenys | — |
-| Asmens duomenų apsauga | — |
-| Pranešėjų apsauga | — |
-| Nuorodos | — |
-| Dažniausiai užduodami klausimai | — |
-| Informacijos rodyklė | — |
+| 13.1 | Struktūra ir kontaktinė informacija |
+| 13.2 | Teisinė informacija → Teisės aktai; Teisės aktų projektai; Tyrimai ir analizės; Teisės aktų pažeidimai; Galiojančio teisinio reguliavimo poveikio ex post vertinimas *(see 5.1)* |
+| 13.3 | Veiklos sritys |
+| 13.3¹ | Pranešėjų apsauga |
+| 13.4 | Korupcijos prevencija |
+| 13.5 | Administracinė informacija → Nuostatai; Planavimo dokumentai; Darbo užmokestis; Paskatinimai ir apdovanojimai; Viešieji pirkimai; Biudžeto vykdymo ataskaitų rinkiniai; Finansinių ataskaitų rinkiniai; Ūkio subjektų priežiūra; Tarnybiniai lengvieji automobiliai; Lėšos veiklai viešinti |
+| 13.6 | Paslaugos |
+| 13.7 | Atviri duomenys |
+| 13.8 | Asmens duomenų apsauga |
+| 13.9 | Nuorodos |
+| 13.10 | Dažniausiai užduodami klausimai |
+| 13.11 | Konsultavimasis su visuomene |
 
-- **Also seen, not confirmed as required:** Lengvai suprantama kalba, Gestų kalba, Konsultavimasis.
-- **Not confirmed as required:** "Apie įstaigą", "Naujienos", "Karjera", "Svetainės medis". The new site will keep the institutional pages the current site has anyway.
-- **Home-page identity block** (older wording, *secondary*): the state coat of arms or registered logo, the institution's name, legal form, address, legal-entity code, the register where its data is held, and VAT code.
+Also required:
+- **Informacijos rodyklė** (p. 28)
+- **job competitions and vacancies** (p. 29)
+- **site-wide keyword search** (p. 30)
 
-### 5.4 Accessibility requirements (*secondary*)
-- **Standard:** LST EN 301 549, equivalent to WCAG 2.1 AA. Our target is WCAG 2.2 AA, which exceeds it.
-- **Accessibility statement** („Atitikties paraiška“, often titled „Prieinamumo paraiška“), on the VSSA template under Implementing Decision (EU) 2018/1523. It contains:
-  - date prepared and last reviewed
-  - assessment method (simplified monitoring per Decision (EU) 2018/1524)
-  - compliance status and a list of inaccessible content with reasons
-  - a feedback contact
-  - the complaint route to VSSA
+### 5.3 Home page and site-wide requirements
+- **p. 9, identity block** at the top: the state coat of arms and/or the LKA logo (if registered as a trademark → O18) and the institution's name. On the home page: **legal form, registered address, legal-entity code, the register holding its data, VAT code (if a VAT payer), and contacts** (phone, email, social accounts). The current footer shows the address, phone, email and code 211959040, but **not the legal form or the register**.
+- **p. 9, update dates** must be shown for structure, contacts, news and the FAQ.
+- **p. 9, subscription.** If news or events are shown on the home page, visitors must be able to **subscribe by email or another format**. → newsletter **and** RSS/Atom.
+- **p. 9, easy-to-read and sign language.** On the home page, or in a section marked with the official easy-to-read and sign-language icons: name, address, contacts and how to subscribe, in **easy-to-read Lithuanian and Lithuanian Sign Language (video)**.
+- **p. 7:** two-way contact, by email and/or a question form.
+- **p. 8:** cybersecurity under the Cybersecurity Law and **Government Resolution No. 818** (2018-08-13), not No. 716 as noted earlier.
+- **p. 10–11:** no commercial advertising; banners only for self-promotion or partner institutions and events.
+- **p. 12, languages:**
+  - all content in Lithuanian
+  - **service information and the FAQ must also be in English**
+  - for institutions providing public services, a **list of browser auto-translation plug-ins** next to the language switcher
+- **p. 15, freshness:**
+  - only current, legally valid information
+  - updated as it changes, **at least every 3 months**
+  - easy-to-read and sign-language information updated **at the same time**
+  - foreign-language versions updated **at the same time** as the Lithuanian
+- **p. 18:** published staff emails use the form `vardas.pavarde@domain`, without Lithuanian letters.
 
-  It is reviewed at least yearly.
-- **Easy-to-read Lithuanian:** follow the Vilnius University easy-to-read guidelines and the Minister of Social Security and Labour's order A1-784 (2023-11-29).
-- **Lithuanian Sign Language:** information marked with the official sign-language icon.
+### 5.4 Section contents (summary; full checklist in `docs/compliance-480.md`)
+- **16 Struktūra ir kontaktinė informacija:**
+  - management structure diagram
+  - head's photo, CV and performance agreement
+  - **agendas** of the head and deputies
+  - staff list with contacts and functions (limited by p. 17)
+  - customer-service contact, hours and languages
+  - units and their functions
+  - commissions and working groups
+- **19 Teisinė informacija:**
+  - legal acts with links to TAR
+  - signed agreements
+  - de-identified ombudsman, state-audit and court decisions, and disciplinary offences, published **within 5 / 3 working days** and kept **≥ 1 year**
+- **20¹ Pranešėjų apsauga:** who may report, how, the form under Resolution No. 1133, rights and guarantees.
+- **21 Korupcijos prevencija:** action plan and results, risk analysis, positions requiring vetting, how to report, the responsible person.
+- **22 Administracinė informacija:**
+  - salaries per position: quarterly, **within 10 working days of the quarter start**
+  - awards: quarterly
+  - procurement
+  - budget and financial reports
+  - official cars
+  - **publicity spending**: twice a year, by 15 Aug and 15 Feb
+- **23 Paslaugos:**
+  - services grouped as administrative, public, administered or other, with links to the e-government gateway
+  - a **way for users to rate each service by voting or commenting**
+  - service information also in easy-to-read and sign language
+- **24 Atviri duomenys:** links to datasets on data.gov.lt and re-use conditions.
+- **25 Asmens duomenų apsauga:**
+  - personal-data and **video-surveillance** processing rules
+  - the data-subject rights procedure and request forms
+  - **DPO name and contacts**
+- **27 Nuorodos:** related institutions, units and the owner (KAM).
+- **27¹ DUK.**
+- **27² Konsultavimasis su visuomene:** with links to "Mano vyriausybė" consultations.
+- **32–35 Legal acts:** LKA acts in TAR published **within 3 working days**.
 
-### 5.5 Related acts the site must also satisfy
-- Directive (EU) 2016/2102 and Implementing Decisions 2018/1523 and 2018/1524
-- Law on Whistleblower Protection
-- Public Procurement Law
-- Public Sector Accountability Law
-- Law on the State Coat of Arms
-- GDPR and the Law on Legal Protection of Personal Data
-- Law on Electronic Communications (cookie consent)
-- Cybersecurity Law and Government Resolution No. 716 (electronic information security)
-- KAM internal IT/security rules
+### 5.5 Accessibility (chapters V–VI)
+- **Standard:** LST EN 301 549 **V3.2.1 (2021-03)** (p. 39), which is WCAG 2.1 AA. Our target of WCAG 2.2 AA exceeds it.
+- **Exemptions (p. 43):**
+  - office documents published before 2018-09-23
+  - pre-recorded media published before 2020-09-23
+  - live media
+  - third-party content LKA doesn't control
+  - archived content not updated since 2019-09-23
 
-The last three were not researched here and need confirmation with LKA legal/IT.
+  The school exemption (p. 44) does **not** apply to LKA.
+- **Accessibility statement ("atitikties paraiška"), p. 46–49:**
+  - follows the EU model statement
+  - reviewed **at least yearly** and after major changes
+  - must include a feedback mechanism and the complaint route to the authorised institution (VSSA)
+  - LKA must reply **within 10 working days**, and supply accessible alternatives **within 20 working days** (p. 50)
+- **p. 58:** no commercial software required to view the site; documents in open formats (HTML, PDF).
+- **p. 57:** a designated person or unit responsible for site content. **p. 59:** the head of LKA is accountable.
 
-### 5.6 Not found anywhere accessible
-Requirements on domain, hosting location, HTTPS, RSS, sitemap, retention/archiving, and cookies/analytics. These are to be read from the Description directly (O13).
-
-### 5.7 How this shapes the build
-- The sitemap will use the **exact Description section names** in Lithuanian, as fixed CMS page types that editors cannot rename.
-- An **"Informacijos rodyklė"** will be generated automatically.
-- The accessibility statement will follow the VSSA template.
-- A **"last updated" date** will show on every page.
-- The CMS will raise a reminder when a mandatory section hasn't been touched for 3 months.
+### 5.6 How this shapes the build
+- Mandatory sections become **fixed CMS page types** with locked Lithuanian titles. Each shows a "last updated" date, and empty or not-applicable areas show the p. 14 explanation.
+- The **CMS reminds** owners of time-bound items:
+  - salaries quarterly and awards quarterly
+  - publicity spending twice a year
+  - all mandatory pages untouched for > 3 months
+- When the Lithuanian page changes, the CMS flags the **English twin as out of date** (p. 15).
+- **Informacijos rodyklė** is generated from the page tree at build time, alongside an HTML sitemap. **Pagefind** static search covers p. 30.
+- **RSS/Atom feeds** for news and events, plus the newsletter (p. 9).
+- **Service rating** (p. 23): a small, anonymous, rate-limited "Was this helpful?" vote with an optional comment, handled by the forms API.
+- Easy-to-read and sign-language pages are **first-class page types**: sign-language video is self-hosted with captions and a transcript.
+- The language switcher includes a list of browser translation plug-ins (p. 12), pending confirmation that p. 12's public-service clause applies.
 
 ---
 
@@ -203,7 +278,7 @@ Requirements on domain, hosting location, HTTPS, RSS, sitemap, retention/archivi
 |---|---|---|
 | O1 | Is SVP-602D formally approved and current? The cover's date and order number are blank in our copy. | G9 |
 | O2 | May the style book PDF be committed to the public repo, or kept outside it? | Owner / G9 |
-| O3 | Registration form: which fields; who receives the data and how; the retention period; whether a DPIA exists; whether the form must stay on lka.lt or could move to an existing KAM system. | Admissions + DPO |
+| O3 | Registration form. *Fields now known from the screenshot (§2.7).* Still open: who receives the data and how; the retention period; whether a DPIA exists; whether the form must stay on lka.lt or could move to an existing KAM system. | Admissions + DPO |
 | O4 | Is it acceptable for the repository to stay **public**? Recommended: make it private, or keep it public with strict hygiene (no infrastructure details). | Owner |
 | O5 | Newsletter: which service sends it today, where the subscriber list lives, and whether consent records exist. | Owner / IT |
 | O6 | CMS Made Simple MySQL dump + `uploads/` export (D6), with personal data stripped. | LKA IT |
@@ -211,13 +286,18 @@ Requirements on domain, hosting location, HTTPS, RSS, sitemap, retention/archivi
 | O8 | Approved photo set (15–30 images) for the final design, cleared under the G2/3/5 and G9 rules. | G9 |
 | O9 | Admissions facts for the "How to apply" page: dates, requirements (age, health, fitness, grades), steps. To be taken from existing lka.lt content or admissions staff, never invented. | Admissions |
 | O10 | Server details: OS/version, whether Cloudflare (or another CDN/WAF) stays in front, how deployments may reach the server (CI push over SSH, or pull from a registry), backup policy, TLS certificates. | LKA IT |
-| O11 | Visual reference of the current site. Since lka.lt can't be fetched from the build environment, either screenshots (phone and desktop) committed to `/brand/reference/`, or a temporary Cloudflare allow-rule for an identified crawler. | Owner / IT |
+| O11 | ~~Visual reference of the current site~~. **Resolved:** five desktop screenshots supplied. Phone screenshots of the homepage and admissions page would still help. | Owner |
 | O12 | Integrations to confirm: `mano.lka.lt` SSO link, journal/library/conference subdomains, YouTube channel, social accounts, events calendar source. | Owner |
-| O13 | **Text of the current Resolution 480 Description** (version since 2026-03-01). Either open https://www.e-tar.lt/portal/lt/legalAct/TAR.3FB3953EFFDC/asr in a browser and save it as PDF or text into `docs/legal/`, or have LKA legal provide its checklist. This confirms the section list and point numbers in §5. | Owner / legal |
-| O14 | Confirm that LKA falls under Resolution 480 without any national-defence exemption, and who at LKA is responsible for the accessibility statement and the 3-month updates. | LKA legal |
+| O13 | ~~Text of the current Resolution 480 Description~~ **Resolved:** consolidated text supplied and read (§5). (version since 2026-03-01). Either open https://www.e-tar.lt/portal/lt/legalAct/TAR.3FB3953EFFDC/asr in a browser and save it as PDF or text into `docs/legal/`, or have LKA legal provide its checklist. Original request: save the act into `docs/legal/` or obtain LKA legal's checklist. | — |
+| O14 | Who at LKA is responsible for site content (p. 57), the accessibility statement and the 3-month updates. | LKA |
+| O15 | **Does p. 3 ¶2 require LKA to publish the mandatory information on the "Mano vyriausybė" portal (lrv.lt)?** This depends on whether LKA is "authorised to perform public administration". If yes, the mandatory sections move off lka.lt and the sitemap changes. | LKA legal |
+| O16 | Does the public-service exemption (p. 3 ¶7) remove "Teisinė informacija" (13.2) for LKA? Does p. 12 (English for services, translation-plug-in list) apply? Recommendation: keep "Teisinė informacija" anyway, since the current site has "Teisiniai dokumentai". | LKA legal |
+| O17 | The p. 17 list of positions whose contacts and functions are **not published** for national-security reasons. This drives what the staff directory shows. | LKA commandant's office / G2 |
+| O18 | Is the LKA logo registered as a trademark with the State Patent Bureau (p. 9)? If not, the state coat of arms may be needed in the header. | G9 / legal |
+| O19 | Which of LKA's activities count as "paslaugos" (p. 23)? Probably studies, admissions, courses, library and document requests. Who answers service ratings? | LKA |
 
 ---
 
 ## 7. Next step
 
-Propose the technology stack (with current versions checked against official docs) and a draft sitemap for approval, then build the visual direction options (§ "How we work together", step 2).
+Stack: `docs/stack-proposal.md`. Sitemap: `docs/sitemap.md`. Both await owner approval. After approval: build the visual direction options as coded pages, with screenshots in `docs/design/`.

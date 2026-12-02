@@ -2,6 +2,11 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-02 — Stack and sitemap proposals
+- **[impl]** Resolution 480 analysed from the consolidated text in force since 2026-03-01; the checklist is in `docs/compliance-480.md`. The PDF is not committed because its file metadata contains a private email address.
+- **[impl]** Owner's screenshots of the current site committed to `brand/reference/` (no EXIF present).
+- **[impl]** Proposed: Astro 7 (static) + Payload 3 (Postgres 18) + a Hono forms API + Caddy, on Node 26 LTS in a pnpm monorepo. Strapi was rejected because review workflows are Enterprise-only; Directus because of its source-available MSCL licence. Awaiting owner approval.
+
 ## 2026-12-02 — Discovery
 - **[owner] D1** The style book SVP-602D is the brand authority. Prototypes use the logo extracted from the PDF; official masters are required before production.
 - **[owner] D2** Hosting on LKA's own Linux VM with Docker.
