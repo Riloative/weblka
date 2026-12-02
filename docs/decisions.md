@@ -2,6 +2,9 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-02 — Menu links without numbers
+- **[owner] D20** No numbers (01–06) next to the main sections in the full-screen menu; text only. Applied to the full-screen menu in all K styles. K2/K3 top-bar numbers and the step numbers 01–04 are unchanged.
+
 ## 2026-12-02 — K1: menu button only; first real photos
 - **[owner] D19** K1 keeps **only the "Meniu" button** (no menu text in the top bar). The full-screen menu now has staggered link entrance (reduced-motion safe), an X state on the button, and a registration photo card. On desktop it has three columns (big links, quick links, photo card); on phones the card sits right after the big links.
 - **[owner]** Two LKA photos were supplied (a column march; a beret formation). **No video exists**, so the K1 hero is a still photo with no pause control.

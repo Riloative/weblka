@@ -103,7 +103,7 @@ def header(v, active):
         )
         inline = f'<nav class="inline-nav" aria-label="Pagrindinis meniu"><ul role="list">{items}</ul></nav>'
     main = "".join(
-        f'<li style="--i:{i}"><a href="{"stojantiesiems.html" if n == "Stojantiesiems" else "#"}"><span class="n" aria-hidden="true">0{i}</span>{n}</a></li>' for i, n in enumerate(NAV, 1)
+        f'<li style="--i:{i}"><a href="{"stojantiesiems.html" if n == "Stojantiesiems" else "#"}">{n}</a></li>' for i, n in enumerate(NAV, 1)
     )
     return f"""<header class="hdr">
   <div class="hdr-in">
