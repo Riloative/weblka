@@ -55,6 +55,8 @@ Prototypes are in `prototypes/` (static HTML/CSS, not production code). Open `pr
 | K2 | [k2-tipografija-home-desktop.mp4](kinetika/motion/k2-tipografija-home-desktop.mp4) | [k2-tipografija-home-phone.mp4](kinetika/motion/k2-tipografija-home-phone.mp4) |
 | K3 | [k3-kontrastas-home-desktop.mp4](kinetika/motion/k3-kontrastas-home-desktop.mp4) | [k3-kontrastas-home-phone.mp4](kinetika/motion/k3-kontrastas-home-phone.mp4) |
 
+**K1 desktop set (1440 px):** `kinetika/k1-desktop/` holds first screens, full pages, the pinned steps with motion on, the word-by-word statement, and a scroll video of each of the four pages.
+
 **Full pages, static form:** `kinetika/<style>-<page>-<phone|desktop>-full.webp`, for example [K2 admissions, desktop](kinetika/k2-tipografija-stojantiesiems-desktop-full.webp) and [K3 programme, phone](kinetika/k3-kontrastas-programa-phone-full.webp).
 
 ### Recommendation (round 4)
