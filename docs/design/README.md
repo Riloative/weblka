@@ -67,6 +67,26 @@ Prototypes are in `prototypes/` (static HTML/CSS, not production code). Open `pr
   - Choose **K1** if LKA can supply strong video and photography for launch.
   - Parts can also be combined, for example K2's style with K3's light reading pages for the legal sections.
 
+### Speed and smoothness measured (2026-12-02, prototypes on a local server)
+| Home page | Lighthouse performance (mobile) | LCP (mobile, throttled) | CLS | Total blocking time | Page weight | Frames over 34 ms while scrolling (phone, CPU 4× slower) |
+|---|---|---|---|---|---|---|
+| E „Kinetika“ | 98 | 2.2 s | 0 | 0 ms | 242 KB | 0 % |
+| D „Bento“ | 98 | 2.2 s | 0 | 0 ms | 246 KB | 0 % |
+| F „Monumentas“ | 91 | 2.9 s | 0 | 0 ms | 372 KB | 0 % |
+| K1 „Kino“ | 96 | 2.6 s | 0 | 0 ms | 255 KB | 0 % |
+| K2 „Tipografija“ | 96 | 2.6 s | 0.001 | 0 ms | 257 KB | 0 % |
+| K3 „Kontrastas“ | 97 | 2.3 s | 0 | 0 ms | 256 KB | 0 % |
+
+All candidates are fast and hold 60 fps, because motion is pure CSS run by the browser's graphics engine, with no JavaScript scroll handling. Accessibility scored 100 on all six.
+
+**What the numbers hide:**
+- **SEO 54 is deliberate.** Prototypes are marked `noindex` and have no page descriptions.
+- **Most of today's weight** is the unsubsetted Arimo font file (97 KB) and the 81 KB emblem SVG. Both shrink in production.
+- **Real photos change the ranking:**
+  - in **K2**, the largest element on the first screen is the headline *text*, so it stays fast with photos added
+  - **K1** and **E** put a full-screen photo or video first, which becomes the heaviest element
+  - **K3** sits in between
+
 ### Verified (round 4, 2026-12-02)
 - **Automated accessibility:** axe-core 4 (WCAG 2.0/2.1/2.2 A+AA and best practices) at 390, 820 and 1440px reports **no violations on any of the 12 pages**, in their static form.
 - **Pinned state:** with motion on and the steps section pinned mid-way, axe reports **no violations** on the home and admissions pages of all three styles, at 390 and 1440px.
