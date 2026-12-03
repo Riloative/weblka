@@ -25,8 +25,11 @@ services:
     environment:
       SITE_ADDRESS: ${SITE_ADDRESS:?set SITE_ADDRESS}
       SITE_ROBOTS: ${SITE_ROBOTS:-noindex, nofollow}
+      SITE_URL: ${SITE_URL}
+      SITE_ALIASES: ${SITE_ALIASES:-http://alias.invalid}
     volumes:
       - ./caddy/web.Caddyfile:/etc/caddy/Caddyfile:ro
+      - ${REDIRECTS_FILE:-./caddy/redirects.caddy}:/etc/caddy/redirects.caddy:ro
       - site:/srv/site:ro
       - web-data:/data
       - web-config:/config

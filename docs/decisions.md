@@ -2,6 +2,15 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Redirects, launch checklist, CMS profile pictures
+- **[impl]** Redirects from old addresses are a checked list (`deploy/redirects.tsv`) turned into a web-server table (`deploy/caddy/redirects.caddy`) by `pnpm redirects`; details in `docs/redirects.md`. The check refuses anything that would hide a new page, lead off the site, lead nowhere, or chain.
+- **[impl]** **The list is empty.** Old addresses come from the old site's export (O6); the live site refuses automated readers, and none were guessed. Old addresses with query strings are not supported yet; whether they are needed is unknown until the export arrives.
+- **[impl]** Other names of the site (`SITE_ALIASES`, for example the bare domain) redirect to the main address with the path kept.
+- **[impl]** `docs/launch-checklist.md` lists everything that must be true before go-live, with the launch-day order and the way back.
+- **[impl]** The CMS admin panel asked gravatar.com for editors' profile pictures, sending a hash of each editor's email address to a third party. Switched to the built-in picture (`admin.avatar: "default"`); the panel now loads nothing from outside.
+- **[impl]** Screenshots of the CMS with labelled test content: `docs/design/cms/admin/`.
+- **[open]** Seen while taking them: an author is shown the button "Paskelbti pakeitimus" although the server refuses it; Payload's own Lithuanian uses "Projektas" for a draft and "Lokalė" for language; the sign-in service's pages are in English.
+
 ## 2026-12-03 — Hardening: full content security policy, security.txt, read-only containers
 - **[impl]** Full CSP on the public site: `default-src 'none'`, own scripts and styles only, no `unsafe-inline`. To get there the build stopped inlining scripts and styles, and the two uses of `style` attributes (menu stagger, photo frame proportions) moved into stylesheets. One fixed inline line remains, allowed by hash. Described in `docs/security.md`.
 - **[impl]** `tests/e2e/csp.spec.ts` loads every page under the policy read from the Caddyfile and fails on anything blocked; verified that it does fail under a broken policy.

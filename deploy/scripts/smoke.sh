@@ -18,6 +18,8 @@ cat >"$ENV" <<VARS
 SITE_ADDRESS=:80
 SITE_URL=http://$WEB
 SITE_ROBOTS=noindex, nofollow
+SITE_ALIASES=http://old.weblka.test
+REDIRECTS_FILE=$WORK/redirects.caddy
 WEB_HTTP_BIND=$WEB
 WEB_HTTPS_BIND=127.0.0.1:18444
 ADMIN_HOST=$ADMIN_HOST
@@ -41,6 +43,14 @@ FORMS_ALTCHA_HMAC_KEY=$(rand)
 FORMS_REGISTRATION_PUBLIC_KEY=$(head -c 32 /dev/urandom | base64 | tr '+/' '-_' | tr -d '=\n')
 FORMS_REGISTRATION_RETENTION_DAYS=1
 VARS
+# A test table of old addresses, in the format `pnpm redirects` writes.
+cat >"$WORK/redirects.caddy" <<'TABLE'
+map {path} {moved_to} {
+	"/lt/senas-puslapis.html" "/stojantiesiems/"
+	default ""
+}
+TABLE
+chmod 644 "$WORK/redirects.caddy"
 cp authelia/users.example.yml "$WORK/users.yml"
 chmod 644 "$WORK/users.yml"
 
@@ -92,6 +102,12 @@ echo "$headers" | grep -i '^content-security-policy:' | grep -q "unsafe-inline" 
 curl -s --noproxy '*' "http://$WEB/.well-known/security.txt" | grep -q '^Contact: mailto:security@example.test' || fail "security.txt"
 curl -s --noproxy '*' -D - -o /dev/null "http://$WEB/api/forms/challenge" | grep -qi "^content-security-policy: default-src 'none'" || fail "forms API policy"
 ok "security and cache headers, content security policy, security.txt"
+
+moved=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' "http://$WEB/lt/senas-puslapis.html?x=1")
+[ "$moved" = "301 http://$WEB/stojantiesiems/" ] || fail "old address should move for good to the new page (got $moved)"
+alias=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' -H 'Host: old.weblka.test' "http://$WEB/apie/?a=1")
+[ "$alias" = "301 http://$WEB/apie/?a=1" ] || fail "another name of the site should send to the main address (got $alias)"
+ok "redirects: old address, other site name"
 
 [ "$(status "http://$WEB/api/forms/health")" = 404 ] || fail "forms health check must not be public"
 [ "$(status "http://$WEB/api/forms/challenge")" = 200 ] || fail "forms API through the web server"

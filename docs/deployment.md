@@ -64,7 +64,8 @@ On the server, in a checkout of this repository:
 4. `cd deploy && docker compose build && docker compose up -d`
 5. Open the editors' entrance, sign in, enrol a second factor. The CMS then asks you to create the first administrator: **do this at once**.
 6. In the CMS create a user with the role "Svetainės generatorius", enable its API key, put the key in `deploy/.env` as `CMS_API_KEY`, then `docker compose up -d builder`. The first real build starts by itself.
-7. At launch set `SITE_ROBOTS=all`. Until then every page is sent with "noindex".
+7. At launch set `SITE_ROBOTS=all`. Until then every page is sent with "noindex". The full order of steps is in `docs/launch-checklist.md`.
+8. `SITE_ALIASES` lists other names of the site (the bare domain) that should send visitors to the main address (`docs/redirects.md`).
 
 The database is prepared on first start by `deploy/db/init.sh`. CMS database changes are applied by the CMS itself when it starts.
 
@@ -99,7 +100,7 @@ Checked by hand once (not automated): password alone does not open the CMS; pass
 
 ## Not done yet
 
-- **Redirects** from old lka.lt addresses, and the bare-domain to `www` redirect (needs the migration inventory).
+- **The redirect list is empty.** The mechanism is built and tested (`docs/redirects.md`); the old addresses come with the old site's export (O6).
 - **Analytics** (self-hosted, D9) is not in the stack yet.
 - **Image delivery.** The server builds images from a checkout. Whether CI should publish images for the server to pull depends on O10.
 - **Monitoring and alerts** (site down, build failed, backup missing, certificate expiring).

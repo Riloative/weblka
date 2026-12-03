@@ -8,7 +8,8 @@
     "preview": "astro preview --host 127.0.0.1 --port 4321 --ignore-lock",
     "check": "astro check",
     "test": "vitest run",
-    "e2e": "playwright test --trace off"
+    "e2e": "playwright test --trace off",
+    "redirects": "node scripts/redirects.ts"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",

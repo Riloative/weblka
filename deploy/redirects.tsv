@@ -1,0 +1,9 @@
+# Redirects from addresses of the old website to pages of the new one (docs/redirects.md).
+# One per line: old address, a TAB, new address. Both start with "/". Lines starting with # are notes.
+#
+#   /lt/old-page.html	/stojantiesiems/
+#
+# After any change run `pnpm redirects` and commit both this file and deploy/caddy/redirects.caddy.
+#
+# The list is empty on purpose: old addresses will come from the old site's export (open item O6).
+# Nothing here may be guessed.

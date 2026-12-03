@@ -74,7 +74,7 @@ Secret scanning over the full history (gitleaks), dependency audit (fails on hig
 - A penetration test and an independent accessibility audit before launch.
 - Web-server access-log retention (personal data) and backup retention: decisions for LKA IT and the data protection officer (O10).
 - Container images are referenced by version tag, not pinned by digest.
-- Redirects from old addresses (needs the migration inventory).
+- The list of redirects from old addresses is empty until the old site's export arrives (`docs/redirects.md`).
 
 ## Needed from LKA
 

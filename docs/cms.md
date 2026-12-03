@@ -88,3 +88,11 @@ CMS_TEST_DATABASE_URL=postgres://... pnpm --filter @weblka/cms test
 - Installing on an LKA server (`docs/deployment.md`); one sign-in instead of two if LKA has an identity provider (O10).
 - Reminders to review institutional pages every 3 months (the "last reviewed" date field exists).
 - Password-reset email (no mail server configured: an administrator resets passwords).
+
+## Known rough edges
+
+- An author sees the button "Paskelbti pakeitimus" on a published item. Pressing it is refused by the server ("Jums neleidžiama atlikti šio veiksmo."), as intended, but the button should not be there.
+- Payload's own Lithuanian translation says "Projektas" for a draft and "Lokalė" for language. These can be overridden.
+- Profile pictures are the built-in ones. The default would ask gravatar.com, a third party, with a hash of each editor's address.
+
+Screenshots with labelled test content: `docs/design/cms/admin/`.

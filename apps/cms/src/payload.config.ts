@@ -35,6 +35,8 @@ export default buildConfig({
   secret: required("PAYLOAD_SECRET", 32),
   admin: {
     user: Users.slug,
+    // The built-in profile picture. The default asks gravatar.com, a third party, with a hash of each editor's address.
+    avatar: "default",
     importMap: { baseDir: path.resolve(dirname) },
     meta: { titleSuffix: " – LKA turinio valdymas", robots: "noindex, nofollow" },
   },

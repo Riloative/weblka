@@ -14,7 +14,8 @@
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",
     "test": "pnpm -r test",
-    "e2e": "pnpm --filter @weblka/web e2e"
+    "e2e": "pnpm --filter @weblka/web e2e",
+    "redirects": "pnpm --filter @weblka/web redirects"
   },
   "devDependencies": {
     "eslint": "^10.16.0",

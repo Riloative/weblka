@@ -8,9 +8,24 @@
 	# }
 }
 
+# Other names of the site (the bare domain, old names) send everyone to the main address, keeping the path.
+# SITE_ALIASES is a comma-separated list; when it is empty this block matches nothing real.
+{$SITE_ALIASES:http://alias.invalid} {
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+	redir {$SITE_URL}{uri} 301
+}
+
 {$SITE_ADDRESS} {
 	root * /srv/site/current
 	encode zstd gzip
+
+	# Addresses of the old website (docs/redirects.md). The table is generated from deploy/redirects.tsv.
+	import redirects.caddy
+	@moved expression `{moved_to} != ""`
+	redir @moved {moved_to} 301
 
 	header {
 		Strict-Transport-Security "max-age=31536000"
