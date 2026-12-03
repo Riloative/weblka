@@ -2,6 +2,18 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Phase 3b: CMS
+- **[impl]** `apps/cms` built: Payload 3.94 on PostgreSQL (schema `cms`), admin panel in Lithuanian with English as an option. Collections: news, events, pages, media, documents, users. Full description in `docs/cms.md`; first editor guide (Lithuanian, DRAFT) in `docs/editor-guide.md`.
+- **[impl]** Roles: author, translator, approver, admin, plus a non-human `builder` that reads published content with an API key. The `admissions` role from the stack proposal is dropped: registrations are no longer readable through any server (see the forms entry), so the CMS has nothing to show for it.
+- **[impl]** The publish rule is enforced on the outcome, inside the database transaction: a change by someone who may not publish is rolled back if it altered the live document. The first version of this rule passed its tests for the wrong reason; a positive test (an author saving a draft over a published story) exposed it, and it was rewritten.
+- **[impl]** No anonymous access, no GraphQL, no cross-origin access, cookies `SameSite=Strict`, lockout after 5 failed logins. MFA is to be enforced by a sign-in proxy (deployment phase, O10).
+- **[impl]** Uploads are re-encoded to WebP on arrival, which strips EXIF and GPS (tested). SVG is refused. Documents are PDF only.
+- **[impl]** Pages are a fixed set tied to the website's route table. Editors cannot add or rename pages, which protects the Resolution 480 section names.
+- **[impl]** The website reads published **news** from the CMS at build time (`CMS_URL`, `CMS_API_KEY`); without them it builds sample news as before. Rich text goes through our own allowlist serializer instead of a Payload package, so the static site has no dependency on the CMS code and cannot emit markup an editor typed. A failed CMS request fails the build.
+- **[impl]** English content never falls back to Lithuanian: an empty English field means there is no English version (D10).
+- **[impl]** TypeScript stays at 6.0.x for the CMS too. Next.js is pinned to the version the Payload template is tested with (16.4.6).
+- **[open]** Not connected to the website yet: events, page texts, images, documents. Not built: sign-in proxy, builder service, review reminders.
+
 ## 2026-12-03 — Phase 3a: forms API
 - **[impl]** `apps/forms` built: a small Hono service for the registration and newsletter forms. Full description in `docs/forms.md`.
 - **[impl]** Spam protection is self-hosted ALTCHA proof of work (D8), plus a honeypot, a minimum fill time, Origin and Fetch-Metadata checks, per-client rate limits and replay protection. No cookies and no session, so there is no CSRF token to steal: cross-site posts are refused by origin.

@@ -8,3 +8,8 @@ brand
 apps/web/public
 apps/web/src/styles/k1
 *.md
+.next
+apps/cms/src/payload-types.ts
+apps/cms/src/migrations
+apps/cms/src/app/(payload)
+apps/cms/next-env.d.ts

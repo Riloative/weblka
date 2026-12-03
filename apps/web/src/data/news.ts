@@ -1,9 +1,10 @@
 import type { Tone } from "./home";
+import { cmsEnabled, fetchNews } from "../lib/cms";
 
 /**
- * SAMPLE news entries so the list and article templates can be built and tested.
- * Real news will come from the CMS, migrated from the current site (open item O6).
- * These pages are marked `noindex` and carry a visible notice.
+ * News for the site. When the build is connected to the CMS (CMS_URL and CMS_API_KEY), these are the published
+ * stories. Otherwise they are SAMPLE entries so the templates can be built and tested; sample pages are marked
+ * `noindex` and carry a visible notice.
  */
 export interface NewsItem {
   slug: string;
@@ -12,8 +13,10 @@ export interface NewsItem {
   lead: string;
   category: string;
   tone: Tone;
-  /** Slug of the English version, when one exists (English news is a curated selection, D10). */
-  en: { slug: string; title: string; lead: string; category: string } | null;
+  /** Body as HTML made from the CMS rich text (src/lib/richtext.ts). Absent on sample entries. */
+  bodyHtml?: string;
+  /** The English version, when one exists (English news is a curated selection, D10). */
+  en: { slug: string; title: string; lead: string; category: string; bodyHtml?: string } | null;
 }
 
 const filler = {
@@ -28,7 +31,7 @@ const filler = {
 };
 export const sampleBody = filler;
 
-export const news: NewsItem[] = [
+const sampleNews: NewsItem[] = [
   {
     slug: "pavyzdine-naujiena-1",
     date: "2026-12-02",
@@ -71,6 +74,14 @@ export const news: NewsItem[] = [
     en: null,
   },
 ];
+
+/** True while the site shows sample entries instead of real news. */
+export const newsIsSample = !cmsEnabled;
+
+const TONES: Tone[] = ["warm", "purple", "olive", "ink"];
+export const news: NewsItem[] = cmsEnabled
+  ? (await fetchNews()).map((n, i) => ({ ...n, tone: TONES[i % TONES.length] ?? "ink" }))
+  : sampleNews;
 
 export const yearOf = (item: NewsItem): string => item.date.slice(0, 4);
 export const ltPath = (item: NewsItem): string => `/naujienos/${yearOf(item)}/${item.slug}/`;

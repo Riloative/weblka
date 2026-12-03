@@ -9,3 +9,6 @@ brand
 prototypes
 **/test-results
 **/playwright-report
+**/.next
+apps/cms/media
+apps/cms/documents

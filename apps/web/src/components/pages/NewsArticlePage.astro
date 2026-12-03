@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Media from "../Media.astro";
 import PageHero from "../page/PageHero.astro";
-import { enPath, ltPath, news, sampleBody, type NewsItem } from "../../data/news";
+import { enPath, ltPath, news, newsIsSample, sampleBody, type NewsItem } from "../../data/news";
 import { formatDate, t, type Locale } from "../../lib/i18n";
 import { href } from "../../lib/routes";
 
@@ -37,6 +37,7 @@ const jsonLd = {
   publisher: { "@type": "CollegeOrUniversity", name: t(locale, "site.name"), url: site.href },
 };
 const share = encodeURIComponent(selfUrl);
+const bodyHtml = locale === "lt" ? item.bodyHtml : item.en?.bodyHtml;
 ---
 
 <Base
@@ -46,7 +47,7 @@ const share = encodeURIComponent(selfUrl);
   title={title}
   description={lead}
   updated={new Date(item.date)}
-  noindex
+  noindex={newsIsSample}
 >
   <PageHero
     locale={locale}
@@ -62,19 +63,29 @@ const share = encodeURIComponent(selfUrl);
   </PageHero>
   <article class="sec k1-article" aria-labelledby="page-h">
     <div class="wrap k1-article-in">
-      <p class="muted sample-note">{t(locale, "news.sampleNotice")}</p>
-      <div class="prose">
-        <p class="lead">{lead}</p>
-        {sampleBody[locale].map((p) => (
-          <p>{p}</p>
-        ))}
-      </div>
-      <figure class="media article-fig">
-        <Media tone="olive" ratio="16/9" label={t(locale, "media.placeholder")} />
-      </figure>
-      <div class="prose">
-        <p>{sampleBody[locale][0]}</p>
-      </div>
+      {newsIsSample ? (
+        <>
+          <p class="muted sample-note">{t(locale, "news.sampleNotice")}</p>
+          <div class="prose">
+            <p class="lead">{lead}</p>
+            {sampleBody[locale].map((p) => (
+              <p>{p}</p>
+            ))}
+          </div>
+          <figure class="media article-fig">
+            <Media tone="olive" ratio="16/9" label={t(locale, "media.placeholder")} />
+          </figure>
+          <div class="prose">
+            <p>{sampleBody[locale][0]}</p>
+          </div>
+        </>
+      ) : (
+        <div class="prose">
+          <p class="lead">{lead}</p>
+          {/* Built by an allowlist serializer that escapes all text (src/lib/richtext.ts). */}
+          <Fragment set:html={bodyHtml ?? ""} />
+        </div>
+      )}
       <p class="share">
         <span class="muted">{t(locale, "news.share")}</span>
         <a href={`https://www.facebook.com/sharer/sharer.php?u=${share}`} rel="noopener noreferrer">

@@ -1,6 +1,9 @@
 # Dependencies and build output
 node_modules/
 dist/
+.next/
+next-env.d.ts
+*.tsbuildinfo
 .astro/
 .pnpm-store/
 coverage/
@@ -24,3 +27,7 @@ test-results/
 prototypes/kinetika/_photos/
 prototypes/kinetika/k1-kino-foto/
 docs/design/_private/
+
+# CMS uploads (content, not code)
+apps/cms/media/
+apps/cms/documents/

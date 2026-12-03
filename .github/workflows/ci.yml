@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     services:
-      # Throwaway database for the forms API's integration tests. Not a secret: it exists only for this job.
+      # Throwaway database for the forms API's and the CMS's integration tests. Not a secret: it exists only for this job.
       postgres:
         image: postgres:18
         env:
@@ -28,6 +28,7 @@ jobs:
           --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
     env:
       FORMS_TEST_DATABASE_URL: postgres://postgres:ci-only@localhost:5432/postgres
+      CMS_TEST_DATABASE_URL: postgres://postgres:ci-only@localhost:5432/postgres
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -79,6 +80,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Build the forms API image
         run: docker build -f apps/forms/Dockerfile -t weblka-forms:ci .
+      - name: Build the CMS image
+        run: docker build -f apps/cms/Dockerfile -t weblka-cms:ci .
 
   security:
     name: Secrets and dependency scan
