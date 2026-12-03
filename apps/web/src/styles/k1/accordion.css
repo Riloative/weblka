@@ -1,45 +1,9 @@
 /* Accordions (details/summary). */
 /* ---------- Accordions ---------- */
-.acc {
-  border-top: 1px solid var(--rule);
-}
-.acc details {
-  border-bottom: 1px solid var(--rule);
-}
-.acc summary {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: var(--space-m);
-  min-height: 64px;
-  padding-block: var(--space-m);
-  font-size: var(--step-1);
-  font-weight: 700;
-  letter-spacing: -0.02em;
-  cursor: pointer;
-  list-style: none;
-}
-.acc summary::-webkit-details-marker {
-  display: none;
-}
-.acc summary::after {
-  content: "+";
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  border: 1px solid var(--rule);
-  font-size: 1.4rem;
-  color: var(--gold);
-  transition: transform 0.2s;
-}
-.acc details[open] summary::after {
-  transform: rotate(45deg);
-}
-.acc .acc-body {
-  padding-bottom: var(--space-l);
-  color: var(--muted);
-  max-width: var(--measure);
-}
+.acc { border-top: 1px solid var(--rule); }
+.acc details { border-bottom: 1px solid var(--rule); }
+.acc summary { display: flex; justify-content: space-between; align-items: center; gap: var(--space-m); min-height: 64px; padding-block: var(--space-m); font-size: var(--step-1); font-weight: 700; letter-spacing: -0.02em; cursor: pointer; list-style: none; }
+.acc summary::-webkit-details-marker { display: none; }
+.acc summary::after { content: "+"; flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--rule); font-size: 1.4rem; color: var(--gold); transition: transform 0.2s; }
+.acc details[open] summary::after { transform: rotate(45deg); }
+.acc .acc-body { padding-bottom: var(--space-l); color: var(--muted); max-width: var(--measure); }

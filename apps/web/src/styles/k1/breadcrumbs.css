@@ -1,20 +1,6 @@
 /* Breadcrumbs. */
 /* ---------- Breadcrumbs ---------- */
-.crumbs ol {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4em;
-  font-size: var(--step--1);
-  color: var(--muted);
-}
-.crumbs li + li::before {
-  content: "/";
-  margin-right: 0.4em;
-  color: var(--gold);
-}
-.crumbs a {
-  color: inherit;
-}
-.crumbs [aria-current] {
-  color: var(--text);
-}
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 0.4em; font-size: var(--step--1); color: var(--muted); }
+.crumbs li + li::before { content: "/"; margin-right: 0.4em; color: var(--gold); }
+.crumbs a { color: inherit; }
+.crumbs [aria-current] { color: var(--text); }

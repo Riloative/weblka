@@ -1,198 +1,49 @@
 /* Pinned admission steps: horizontal panels. Falls back to a plain list. */
 /* ---------- Pinned admission steps: three mechanics ---------- */
-.step-n {
-  display: block;
-  font-weight: 700;
-  line-height: 0.8;
-  letter-spacing: -0.06em;
-  color: transparent;
-  -webkit-text-stroke: 1.5px var(--lka-gold);
-}
-.steps-date {
-  color: var(--lka-gold);
-  font-weight: 700;
-}
+.step-n { display: block; font-weight: 700; line-height: 0.8; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px var(--lka-gold); }
+.steps-date { color: var(--lka-gold); font-weight: 700; }
 
 /* (a) Horizontal panels */
-.pin-h {
-  padding-block: var(--space-3xl);
-}
-.pin-h .pin-head,
-.pin-h .pin-track,
-.pin-h .pin-foot {
-  width: min(100% - 2 * var(--gutter), var(--container));
-  margin-inline: auto;
-}
-.pin-h .pin-head {
-  display: grid;
-  gap: var(--space-l);
-  margin-bottom: var(--space-xl);
-}
-.pin-h .pin-meta {
-  display: grid;
-  gap: var(--space-m);
-  align-content: end;
-}
-.progress {
-  height: 4px;
-  background: rgb(255 255 255 / 0.15);
-  border-radius: 4px;
-  overflow: hidden;
-}
-.progress span {
-  display: block;
-  height: 100%;
-  background: var(--lka-gold);
-  transform-origin: left;
-}
-.pin-h .pin-track {
-  display: grid;
-  gap: var(--space-m);
-}
-.panel {
-  display: grid;
-  border: 1px solid var(--rule);
-  border-radius: var(--radius);
-  background: var(--surface);
-  overflow: hidden;
-}
-.panel-media {
-  aspect-ratio: 16 / 10;
-}
-.panel-body {
-  padding: var(--space-xl) var(--space-l);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: var(--space-s);
-}
-.panel .step-n {
-  font-size: clamp(4rem, 2.5rem + 7vw, 9.5rem);
-  margin-bottom: var(--space-s);
-}
-.panel h3 {
-  font-size: clamp(1.6rem, 1rem + 2.4vw, 3rem);
-}
-.panel p {
-  color: var(--muted);
-  max-width: 40ch;
-}
-.pin-h .pin-foot {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: var(--space-m);
-  margin-top: var(--space-l);
-  font-size: var(--step--1);
-  color: var(--muted);
-}
-.pin-h .pin-foot a {
-  color: var(--text);
-}
-@media (min-width: 48rem) {
-  .panel {
-    grid-template-columns: 1.1fr 1fr;
-  }
-  .panel-media {
-    aspect-ratio: auto;
-    min-height: 20rem;
-  }
-}
-@media (min-width: 64rem) {
-  .pin-h .pin-head {
-    grid-template-columns: 1fr 1fr;
-    align-items: end;
-  }
-}
+.pin-h { padding-block: var(--space-3xl); }
+.pin-h .pin-head, .pin-h .pin-track, .pin-h .pin-foot { width: min(100% - 2 * var(--gutter), var(--container)); margin-inline: auto; }
+.pin-h .pin-head { display: grid; gap: var(--space-l); margin-bottom: var(--space-xl); }
+.pin-h .pin-meta { display: grid; gap: var(--space-m); align-content: end; }
+.progress { height: 4px; background: rgb(255 255 255 / 0.15); border-radius: 4px; overflow: hidden; }
+.progress span { display: block; height: 100%; background: var(--lka-gold); transform-origin: left; }
+.pin-h .pin-track { display: grid; gap: var(--space-m); }
+.panel { display: grid; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
+.panel-media { aspect-ratio: 16 / 10; }
+.panel-body { padding: var(--space-xl) var(--space-l); display: flex; flex-direction: column; justify-content: center; gap: var(--space-s); }
+.panel .step-n { font-size: clamp(4rem, 2.5rem + 7vw, 9.5rem); margin-bottom: var(--space-s); }
+.panel h3 { font-size: clamp(1.6rem, 1rem + 2.4vw, 3rem); }
+.panel p { color: var(--muted); max-width: 40ch; }
+.pin-h .pin-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-m); margin-top: var(--space-l); font-size: var(--step--1); color: var(--muted); }
+.pin-h .pin-foot a { color: var(--text); }
+@media (min-width: 48rem) { .panel { grid-template-columns: 1.1fr 1fr; } .panel-media { aspect-ratio: auto; min-height: 20rem; } }
+@media (min-width: 64rem) { .pin-h .pin-head { grid-template-columns: 1fr 1fr; align-items: end; } }
 
 /* Enhanced behaviour: only with motion allowed and browser support */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
-    @keyframes k-slide {
-      to {
-        transform: translateX(calc(-100% + 100vw));
-      }
-    }
-    @keyframes k-grow {
-      from {
-        transform: scaleX(0);
-      }
-      to {
-        transform: scaleX(1);
-      }
-    }
-    .pin-h {
-      height: 420vh;
-      padding: 0;
-      view-timeline-name: --pinh;
-    }
-    .pin-h .pin-sticky {
-      position: sticky;
-      top: var(--hdr-h);
-      height: calc(100svh - var(--hdr-h));
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      gap: clamp(1rem, 3vh, 2rem);
-      overflow: hidden;
-    }
-    .pin-h .pin-head {
-      margin-bottom: 0;
-    }
-    .pin-h .pin-track {
-      display: flex;
-      width: max-content;
-      margin: 0;
-      padding-inline: var(--gutter);
-      gap: var(--space-l);
-      animation: k-slide linear both;
-      animation-timeline: --pinh;
-      animation-range: contain 0% contain 100%;
-    }
-    .pin-h .panel {
-      width: min(84vw, 62rem);
-      height: min(54svh, 32rem);
-    }
-    .pin-h .panel-media {
-      min-height: 0;
-      height: 100%;
-    }
-    .pin-h .progress span {
-      animation: k-grow linear both;
-      animation-timeline: --pinh;
-      animation-range: contain 0% contain 100%;
-    }
+    @keyframes k-slide { to { transform: translateX(calc(-100% + 100vw)); } }
+    @keyframes k-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .pin-h { height: 420vh; padding: 0; view-timeline-name: --pinh; }
+    .pin-h .pin-sticky { position: sticky; top: var(--hdr-h); height: calc(100svh - var(--hdr-h)); display: flex; flex-direction: column; justify-content: center; gap: clamp(1rem, 3vh, 2rem); overflow: hidden; }
+    .pin-h .pin-head { margin-bottom: 0; }
+    .pin-h .pin-track { display: flex; width: max-content; margin: 0; padding-inline: var(--gutter); gap: var(--space-l); animation: k-slide linear both; animation-timeline: --pinh; animation-range: contain 0% contain 100%; }
+    .pin-h .panel { width: min(84vw, 62rem); height: min(54svh, 32rem); }
+    .pin-h .panel-media { min-height: 0; height: 100%; }
+    .pin-h .progress span { animation: k-grow linear both; animation-timeline: --pinh; animation-range: contain 0% contain 100%; }
     @media (max-width: 47.99rem) {
-      .pin-h .panel {
-        grid-template-rows: 34% 1fr;
-        height: min(50svh, 30rem);
-      }
-      .pin-h .panel-media {
-        aspect-ratio: auto;
-      }
-      .pin-h .panel-body {
-        padding: var(--space-l);
-        justify-content: start;
-      }
-      .pin-h .panel .step-n {
-        font-size: 3.6rem;
-        margin-bottom: var(--space-2xs);
-      }
-      .pin-h .panel h3 {
-        font-size: 1.5rem;
-      }
-      .pin-h .pin-intro {
-        display: none;
-      }
-      .pin-h .pin-head {
-        gap: var(--space-s);
-      }
-      .pin-h .pin-head h2 {
-        font-size: 2.2rem;
-      }
-      .pin-h .pin-foot {
-        margin-top: 0;
-      }
+      .pin-h .panel { grid-template-rows: 34% 1fr; height: min(50svh, 30rem); }
+      .pin-h .panel-media { aspect-ratio: auto; }
+      .pin-h .panel-body { padding: var(--space-l); justify-content: start; }
+      .pin-h .panel .step-n { font-size: 3.6rem; margin-bottom: var(--space-2xs); }
+      .pin-h .panel h3 { font-size: 1.5rem; }
+      .pin-h .pin-intro { display: none; }
+      .pin-h .pin-head { gap: var(--space-s); }
+      .pin-h .pin-head h2 { font-size: 2.2rem; }
+      .pin-h .pin-foot { margin-top: 0; }
     }
   }
 }
