@@ -1,5 +1,6 @@
 ---
-import { localizePath, t, type Locale } from "../../lib/i18n";
+import { t, type Locale } from "../../lib/i18n";
+import { href } from "../../lib/routes";
 
 interface Props {
   locale: Locale;
@@ -45,7 +46,7 @@ const { locale } = Astro.props;
           </svg>
         </button>
       </div>
-      <a class="rss" href={localizePath("/naujienos/rss.xml", locale)}>
+      <a class="rss" href={href("newsFeed", locale)}>
         {t(locale, "newsletter.rss")}
       </a>
     </form>

@@ -22,35 +22,32 @@ import "../styles/k1/k1.css";
 import Icons from "../components/Icons.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import { LOCALES, localizePath, t, type Locale } from "../lib/i18n";
+import { LOCALES, t, type Locale } from "../lib/i18n";
+import { hasLocale, href, type RouteId } from "../lib/routes";
 
 interface Props {
   locale: Locale;
-  /** Locale-neutral path of this page, e.g. "/" or "/stojantiesiems/". */
-  path: string;
+  /** Which page this is (src/lib/routes.ts). Drives canonical, hreflang and the language switcher. */
+  route: RouteId;
   title?: string;
   description?: string;
-  /** Locales this page exists in. Drives hreflang and the language switcher. */
-  availableIn?: readonly Locale[];
   /** Keep out of search engines (error pages, drafts). */
   noindex?: boolean;
   updated?: Date;
 }
 const {
   locale,
-  path,
+  route,
   title,
   description = t(locale, "site.description"),
-  availableIn = LOCALES,
   noindex = false,
   updated = new Date(),
 } = Astro.props;
 
 const site = Astro.site ?? new URL("https://www.lka.lt");
-const abs = (l: Locale) => new URL(localizePath(path, l), site).href;
+const availableIn = LOCALES.filter((l) => hasLocale(route, l));
+const abs = (l: Locale) => new URL(href(route, l), site).href;
 const fullTitle = title ? `${title} – ${t(locale, "site.name")}` : t(locale, "site.name");
-const other: Locale = locale === "lt" ? "en" : "lt";
-const alternatePath = availableIn.includes(other) ? path : null;
 ---
 
 <!doctype html>
@@ -83,7 +80,7 @@ const alternatePath = availableIn.includes(other) ? path : null;
     <a class="skip-link" href="#turinys">
       {t(locale, "a11y.skip")}
     </a>
-    <Header locale={locale} alternatePath={alternatePath} />
+    <Header locale={locale} route={route} />
     <main id="turinys">
       <slot />
     </main>

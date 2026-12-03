@@ -1,5 +1,6 @@
 ---
-import { isoDate, localizePath, t, type Locale, type MessageKey } from "../lib/i18n";
+import { isoDate, t, type Locale, type MessageKey } from "../lib/i18n";
+import { href, linkLocale, type RouteId } from "../lib/routes";
 
 interface Props {
   locale: Locale;
@@ -8,23 +9,21 @@ interface Props {
 const { locale, updated } = Astro.props;
 
 // Section names fixed by Government Resolution No. 480, p. 13 (docs/compliance-480.md). Never rename the Lithuanian ones.
-const institutional: { key: MessageKey; path: string }[] = [
-  { key: "inst.structure", path: "/struktura-ir-kontaktai/" },
-  { key: "inst.legal", path: "/teisine-informacija/" },
-  { key: "inst.activities", path: "/veiklos-sritys/" },
-  { key: "inst.whistleblowers", path: "/praneseju-apsauga/" },
-  { key: "inst.anticorruption", path: "/korupcijos-prevencija/" },
-  { key: "inst.administrative", path: "/administracine-informacija/" },
-  { key: "inst.services", path: "/paslaugos/" },
-  { key: "inst.openData", path: "/atviri-duomenys/" },
-  { key: "inst.dataProtection", path: "/asmens-duomenu-apsauga/" },
-  { key: "inst.links", path: "/nuorodos/" },
-  { key: "inst.faq", path: "/duk/" },
-  { key: "inst.consultation", path: "/konsultavimasis/" },
-  { key: "inst.careers", path: "/karjera/" },
+const institutional: { key: MessageKey; route: RouteId }[] = [
+  { key: "inst.structure", route: "instStructure" },
+  { key: "inst.legal", route: "instLegal" },
+  { key: "inst.activities", route: "instActivities" },
+  { key: "inst.whistleblowers", route: "instWhistleblowers" },
+  { key: "inst.anticorruption", route: "instAnticorruption" },
+  { key: "inst.administrative", route: "instAdministrative" },
+  { key: "inst.services", route: "instServices" },
+  { key: "inst.openData", route: "instOpenData" },
+  { key: "inst.dataProtection", route: "instDataProtection" },
+  { key: "inst.links", route: "instLinks" },
+  { key: "inst.faq", route: "instFaq" },
+  { key: "inst.consultation", route: "instConsultation" },
+  { key: "inst.careers", route: "instCareers" },
 ];
-// The institutional sections exist in Lithuanian; English gets only the curated subset later (D10).
-const instLocale: Locale = "lt";
 ---
 
 <footer class="ftr">
@@ -57,7 +56,7 @@ const instLocale: Locale = "lt";
         <ul role="list" class="two-col">
           {institutional.map((item) => (
             <li>
-              <a href={localizePath(item.path, instLocale)} hreflang="lt">
+              <a href={href(item.route, locale)} hreflang={linkLocale(item.route, locale)}>
                 {t(locale, item.key)}
               </a>
             </li>
@@ -89,13 +88,13 @@ const instLocale: Locale = "lt";
       <p>{t(locale, "footer.rights", { year: updated.getFullYear() })}</p>
       <ul role="list">
         <li>
-          <a href={localizePath("/prieinamumas/", locale)}>{t(locale, "footer.accessibilityStatement")}</a>
+          <a href={href("accessibility", locale)}>{t(locale, "footer.accessibilityStatement")}</a>
         </li>
         <li>
-          <a href={localizePath("/informacijos-rodykle/", locale)}>{t(locale, "nav.siteIndex")}</a>
+          <a href={href("siteIndex", locale)}>{t(locale, "nav.siteIndex")}</a>
         </li>
         <li>
-          <a href={localizePath("/slapukai/", locale)}>{t(locale, "footer.cookies")}</a>
+          <a href={href("cookies", locale)}>{t(locale, "footer.cookies")}</a>
         </li>
       </ul>
       <p>

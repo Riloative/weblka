@@ -1,4 +1,5 @@
 import type { MessageKey } from "../lib/i18n";
+import type { RouteId } from "../lib/routes";
 
 /**
  * Home page content model. Until the CMS exists (phase "content migration"), this file stands in for it.
@@ -9,16 +10,16 @@ export type Tone = "purple" | "ink" | "olive" | "warm" | "grey";
 export interface Audience {
   title: MessageKey;
   desc: MessageKey;
-  path: string;
+  route: RouteId;
   tone: Tone;
 }
 export const audiences: Audience[] = [
-  { title: "aud.applicants", desc: "aud.applicantsDesc", path: "/stojantiesiems/", tone: "purple" },
-  { title: "aud.parents", desc: "aud.parentsDesc", path: "/stojantiesiems/tevams/", tone: "warm" },
-  { title: "aud.soldiers", desc: "aud.soldiersDesc", path: "/studijos/kariams/", tone: "olive" },
-  { title: "aud.research", desc: "aud.researchDesc", path: "/mokslas/", tone: "ink" },
-  { title: "aud.media", desc: "aud.mediaDesc", path: "/naujienos/spaudai/", tone: "grey" },
-  { title: "aud.community", desc: "aud.communityDesc", path: "/studijos/bendruomenei/", tone: "purple" },
+  { title: "aud.applicants", desc: "aud.applicantsDesc", route: "admissions", tone: "purple" },
+  { title: "aud.parents", desc: "aud.parentsDesc", route: "parents", tone: "warm" },
+  { title: "aud.soldiers", desc: "aud.soldiersDesc", route: "soldiers", tone: "olive" },
+  { title: "aud.research", desc: "aud.researchDesc", route: "research", tone: "ink" },
+  { title: "aud.media", desc: "aud.mediaDesc", route: "press", tone: "grey" },
+  { title: "aud.community", desc: "aud.communityDesc", route: "community", tone: "purple" },
 ];
 
 export interface Step {

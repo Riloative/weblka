@@ -1,6 +1,7 @@
 ---
 import { audiences } from "../../data/home";
-import { localizePath, t, type Locale } from "../../lib/i18n";
+import { t, type Locale } from "../../lib/i18n";
+import { href } from "../../lib/routes";
 
 interface Props {
   locale: Locale;
@@ -19,7 +20,7 @@ const { locale } = Astro.props;
     <ul class="rail" role="list" aria-label={t(locale, "home.audRail")}>
       {audiences.map((a) => (
         <li>
-          <a class:list={["poster", "ph", `ph--${a.tone}`]} href={localizePath(a.path, locale)}>
+          <a class:list={["poster", "ph", `ph--${a.tone}`]} href={href(a.route, locale)}>
             <strong>{t(locale, a.title)}</strong>
             <span class="p-d">{t(locale, a.desc)}</span>
           </a>

@@ -1,16 +1,17 @@
 ---
 import Base from "../layouts/Base.astro";
-import { localizePath, t } from "../lib/i18n";
+import { t } from "../lib/i18n";
+import { href } from "../lib/routes";
 // One static 404 for the whole site; it shows both languages because the server cannot know which one was meant.
 ---
 
-<Base locale="lt" path="/404/" title={t("lt", "notFound.title")} availableIn={["lt"]} noindex>
+<Base locale="lt" route="notFound" title={t("lt", "notFound.title")} noindex>
   <section class="sec">
     <div class="wrap">
       <h1>{t("lt", "notFound.title")}</h1>
       <p class="lead muted">{t("lt", "notFound.text")}</p>
       <p>
-        <a class="btn btn-gold" href={localizePath("/", "lt")}>
+        <a class="btn btn-gold" href={href("home", "lt")}>
           {t("lt", "notFound.home")}
         </a>
       </p>
@@ -18,7 +19,7 @@ import { localizePath, t } from "../lib/i18n";
         <h2>{t("en", "notFound.title")}</h2>
         <p class="lead muted">{t("en", "notFound.text")}</p>
         <p>
-          <a class="btn btn-line" href={localizePath("/", "en")}>
+          <a class="btn btn-line" href={href("home", "en")}>
             {t("en", "notFound.home")}
           </a>
         </p>

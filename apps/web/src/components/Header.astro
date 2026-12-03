@@ -1,29 +1,30 @@
 ---
-import { localizePath, t, type Locale } from "../lib/i18n";
+import { t, type Locale } from "../lib/i18n";
+import { href, switchHref, type RouteId } from "../lib/routes";
 
 interface Props {
   locale: Locale;
-  /** Locale-neutral path of the equivalent page in the other language, or null when none exists. */
-  alternatePath: string | null;
+  /** The current page, so the language switcher can find its twin. */
+  route: RouteId;
 }
-const { locale, alternatePath } = Astro.props;
+const { locale, route } = Astro.props;
 const other: Locale = locale === "lt" ? "en" : "lt";
 // Graceful fallback: when there is no equivalent page, the switcher goes to the other language's home page.
-const otherHref = localizePath(alternatePath ?? "/", other);
+const otherHref = switchHref(route, other);
 
 const sections = [
-  { key: "nav.admissions", path: "/stojantiesiems/" },
-  { key: "nav.studies", path: "/studijos/" },
-  { key: "nav.research", path: "/mokslas/" },
-  { key: "nav.about", path: "/apie/" },
-  { key: "nav.news", path: "/naujienos/" },
-  { key: "nav.contacts", path: "/kontaktai/" },
+  { key: "nav.admissions", route: "admissions" },
+  { key: "nav.studies", route: "studies" },
+  { key: "nav.research", route: "research" },
+  { key: "nav.about", route: "about" },
+  { key: "nav.news", route: "news" },
+  { key: "nav.contacts", route: "contacts" },
 ] as const;
 ---
 
 <header class="hdr">
   <div class="hdr-in">
-    <a class="brand" href={localizePath("/", locale)}>
+    <a class="brand" href={href("home", locale)}>
       <img src="/brand/lka-emblem.svg" alt="" width="34" height="39" />
       <span class="brand-name">
         {t(locale, "site.nameLine1")}
@@ -34,7 +35,7 @@ const sections = [
     <div class="hdr-tools">
       <span class="lang">
         <a
-          href={localizePath("/", "lt")}
+          href={switchHref(route, "lt")}
           lang="lt"
           hreflang="lt"
           aria-current={locale === "lt" ? "true" : undefined}
@@ -42,7 +43,7 @@ const sections = [
           LT<span class="visually-hidden"> – Lietuvių</span>
         </a>
         <a
-          href={locale === "en" ? localizePath("/", "en") : otherHref}
+          href={switchHref(route, "en")}
           lang="en"
           hreflang="en"
           aria-current={locale === "en" ? "true" : undefined}
@@ -50,30 +51,26 @@ const sections = [
           EN<span class="visually-hidden"> – English</span>
         </a>
       </span>
-      <a
-        class="icon-btn a11y-icon"
-        href={localizePath("/lengvai-suprantama-kalba/", "lt")}
-        aria-label={t(locale, "a11y.easyRead")}
-      >
+      <a class="icon-btn a11y-icon" href={href("easyRead", locale)} aria-label={t(locale, "a11y.easyRead")}>
         <svg width="20" height="20" aria-hidden="true">
           <use href="#i-easy"></use>
         </svg>
       </a>
       <a
         class="icon-btn a11y-icon"
-        href={localizePath("/gestu-kalba/", "lt")}
+        href={href("signLanguage", locale)}
         aria-label={t(locale, "a11y.signLanguage")}
       >
         <svg width="20" height="20" aria-hidden="true">
           <use href="#i-sign"></use>
         </svg>
       </a>
-      <a class="icon-btn" href={localizePath("/paieska/", locale)} aria-label={t(locale, "a11y.search")}>
+      <a class="icon-btn" href={href("search", locale)} aria-label={t(locale, "a11y.search")}>
         <svg width="20" height="20" aria-hidden="true">
           <use href="#i-search"></use>
         </svg>
       </a>
-      <a class="btn btn-gold btn-sm" href={localizePath("/stojantiesiems/#registracija", locale)}>
+      <a class="btn btn-gold btn-sm" href={href("admissions", locale, "#registracija")}>
         {t(locale, "cta.registerShort")}
       </a>
       <button class="menu-btn" type="button" data-nav-toggle aria-expanded="false" aria-controls="meniu">
@@ -92,7 +89,7 @@ const sections = [
     <ul class="menu-main" role="list">
       {sections.map((s, i) => (
         <li style={`--i:${i + 1}`}>
-          <a href={localizePath(s.path, locale)}>{t(locale, s.key)}</a>
+          <a href={href(s.route, locale)}>{t(locale, s.key)}</a>
         </li>
       ))}
     </ul>
@@ -101,16 +98,16 @@ const sections = [
         <h2>{t(locale, "nav.quick")}</h2>
         <ul role="list">
           <li>
-            <a href={localizePath("/stojantiesiems/#registracija", locale)}>{t(locale, "nav.register")}</a>
+            <a href={href("admissions", locale, "#registracija")}>{t(locale, "nav.register")}</a>
           </li>
           <li>
-            <a href={localizePath("/stojantiesiems/#kelias", locale)}>{t(locale, "nav.howToApply")}</a>
+            <a href={href("admissions", locale, "#kelias")}>{t(locale, "nav.howToApply")}</a>
           </li>
           <li>
-            <a href={localizePath("/studijos/", locale)}>{t(locale, "nav.programmes")}</a>
+            <a href={href("studies", locale)}>{t(locale, "nav.programmes")}</a>
           </li>
           <li>
-            <a href={localizePath("/renginiai/", locale)}>{t(locale, "nav.events")}</a>
+            <a href={href("events", locale)}>{t(locale, "nav.events")}</a>
           </li>
         </ul>
       </div>
@@ -118,16 +115,16 @@ const sections = [
         <h2>{t(locale, "nav.accessibility")}</h2>
         <ul role="list">
           <li>
-            <a href="/lengvai-suprantama-kalba/">{t(locale, "a11y.easyRead")}</a>
+            <a href={href("easyRead", locale)}>{t(locale, "a11y.easyRead")}</a>
           </li>
           <li>
-            <a href="/gestu-kalba/">{t(locale, "a11y.signLanguage")}</a>
+            <a href={href("signLanguage", locale)}>{t(locale, "a11y.signLanguage")}</a>
           </li>
           <li>
-            <a href={localizePath("/informacijos-rodykle/", locale)}>{t(locale, "nav.siteIndex")}</a>
+            <a href={href("siteIndex", locale)}>{t(locale, "nav.siteIndex")}</a>
           </li>
           <li>
-            <a href={localizePath("/paieska/", locale)}>{t(locale, "a11y.search")}</a>
+            <a href={href("search", locale)}>{t(locale, "a11y.search")}</a>
           </li>
         </ul>
       </div>
@@ -145,11 +142,11 @@ const sections = [
             </a>
           </li>
           <li>
-            <a href={localizePath("/apie/", locale)}>{t(locale, "nav.institutional")}</a>
+            <a href={href("about", locale)}>{t(locale, "nav.institutional")}</a>
           </li>
         </ul>
       </div>
-      <a class="menu-feature ph ph--purple" href={localizePath("/stojantiesiems/#registracija", locale)}>
+      <a class="menu-feature ph ph--purple" href={href("admissions", locale, "#registracija")}>
         <span class="mf-k">{t(locale, "menu.featureKicker")}</span>
         <strong>{t(locale, "home.title")}</strong>
         <span class="mf-go">
