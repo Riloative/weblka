@@ -1,4 +1,7 @@
-import { DEFAULT_LOCALE, type Locale } from "./i18n";
+import type { Locale } from "./i18n";
+
+// Kept local (not imported from i18n.ts) so this file has no runtime imports and can be used by tests and tools.
+const DEFAULT_LOCALE: Locale = "lt";
 
 /**
  * One entry per page: its Lithuanian path and, where a curated English page exists or is planned (D10), its English path.

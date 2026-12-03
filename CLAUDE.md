@@ -3,7 +3,7 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Built so far** (`apps/web`): foundations, the home page, the route table, inner-page components and the admissions page (LT + EN). Next: study programme page, news list and article, institutional (Resolution 480) page template, then a broken-link check.
+**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Built so far** (`apps/web`, 29 pages): foundations, home, admissions, study programme, news list and article (sample content, `noindex`), and all 13 institutional (Resolution 480) sections as templates. Next: the 17 routes in `NOT_BUILT_YET` (`tests/e2e/all-pages.spec.ts`), starting with the hubs (studies, research, about, contacts) and the legally required ones (site index, accessibility statement, easy-to-read, sign language, search, RSS).
 Read first:
 - `docs/decisions.md`: decision log (newest first)
 - `docs/discovery.md`: facts, owner decisions, open items
@@ -19,6 +19,8 @@ Read first:
 - Styles: `tokens.css` (design tokens) → `global.css` (fonts, reset, a11y) → `styles/k1/*.css` (one file per component, imported in order in `Base.astro`).
 - `src/lib/routes.ts`: every page's LT and EN path. Always link with `href(routeId, locale)`; never hand-write paths. Add new pages here first.
 - `src/components/page/*`: inner-page building blocks. `src/components/pages/*`: whole pages shared by both languages; `src/pages/**` files are thin wrappers that pick the locale.
+- Content-generated pages (news articles) pass `paths` to `Base.astro`; route-table pages pass only `route`.
+- Every new page is checked automatically by `tests/e2e/all-pages.spec.ts`. When you build a page listed in its `NOT_BUILT_YET`, remove it from that list.
 - `src/components/home/*`: home page sections. `src/data/home.ts`: typed stand-in for CMS content; `null` = fact not supplied → render `Gap`.
 - CSS is minified with **esbuild**, not Lightning CSS (which breaks `animation-timeline`). Do not change this without re-running the pinned-steps test.
 - Planned, not built yet: `apps/cms` (Payload), `apps/forms` (forms API), containers.

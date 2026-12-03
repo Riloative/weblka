@@ -19,6 +19,7 @@ import "../styles/k1/footer.css";
 import "../styles/k1/shared.css";
 import "../styles/k1/newsletter.css";
 import "../styles/k1/k1.css";
+import "../styles/k1/pages.css";
 import Icons from "../components/Icons.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
@@ -31,6 +32,12 @@ interface Props {
   route: RouteId;
   title?: string;
   description?: string;
+  /**
+   * For pages generated from content (news articles): this page's own path per language, without the /en prefix.
+   * `null` means the page does not exist in that language. Overrides the route table for canonical, hreflang
+   * and the language switcher.
+   */
+  paths?: Record<Locale, string | null>;
   /** Keep out of search engines (error pages, drafts). */
   noindex?: boolean;
   updated?: Date;
@@ -38,6 +45,7 @@ interface Props {
 const {
   locale,
   route,
+  paths,
   title,
   description = t(locale, "site.description"),
   noindex = false,
@@ -45,8 +53,14 @@ const {
 } = Astro.props;
 
 const site = Astro.site ?? new URL("https://www.lka.lt");
-const availableIn = LOCALES.filter((l) => hasLocale(route, l));
-const abs = (l: Locale) => new URL(href(route, l), site).href;
+const pathIn = (l: Locale): string | null => {
+  if (paths) return paths[l] === null ? null : (l === "lt" ? "" : "/en") + paths[l];
+  return hasLocale(route, l) ? href(route, l) : null;
+};
+const availableIn = LOCALES.filter((l) => pathIn(l) !== null);
+const abs = (l: Locale) => new URL(pathIn(l) ?? href("home", l), site).href;
+// Language switcher: the twin page, or the other language's home page when there is none.
+const switchTo = { lt: pathIn("lt") ?? href("home", "lt"), en: pathIn("en") ?? href("home", "en") };
 const fullTitle = title ? `${title} – ${t(locale, "site.name")}` : t(locale, "site.name");
 ---
 
@@ -80,7 +94,7 @@ const fullTitle = title ? `${title} – ${t(locale, "site.name")}` : t(locale, "
     <a class="skip-link" href="#turinys">
       {t(locale, "a11y.skip")}
     </a>
-    <Header locale={locale} route={route} />
+    <Header locale={locale} switchTo={switchTo} />
     <main id="turinys">
       <slot />
     </main>

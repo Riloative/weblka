@@ -1,0 +1,14 @@
+---
+import NewsArticlePage from "../../../components/pages/NewsArticlePage.astro";
+import { news, yearOf, type NewsItem } from "../../../data/news";
+
+export function getStaticPaths() {
+  return news.map((item) => ({ params: { year: yearOf(item), slug: item.slug }, props: { item } }));
+}
+interface Props {
+  item: NewsItem;
+}
+const { item } = Astro.props;
+---
+
+<NewsArticlePage locale="lt" item={item} />

@@ -1,0 +1,55 @@
+---
+import Base from "../../layouts/Base.astro";
+import Gap from "../Gap.astro";
+import PageHero from "../page/PageHero.astro";
+import { isoDate, t, type Locale, type MessageKey } from "../../lib/i18n";
+import { ROUTES, hasLocale, href, type RouteId } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+  route: RouteId;
+}
+const { locale, route } = Astro.props;
+// Sections required by Government Resolution No. 480, p. 13. Their Lithuanian names are fixed by law.
+const INST_ROUTES = (Object.keys(ROUTES) as RouteId[]).filter((id) => id.startsWith("inst"));
+const keyOf = (id: RouteId) => `inst.${id.charAt(4).toLowerCase()}${id.slice(5)}` as MessageKey;
+const title = t(locale, keyOf(route));
+const updated = new Date();
+---
+
+<Base locale={locale} route={route} title={title}>
+  <PageHero
+    locale={locale}
+    eyebrow={t(locale, "page.institutionalNav")}
+    title={title}
+    trail={[{ route: "about", label: t(locale, "nav.about") }]}
+    tone="ink"
+    compact
+  />
+  <div class="sec">
+    <div class="wrap inst-grid">
+      <div class="k1-doc-in">
+        <div class="prose">
+          <p>
+            <Gap>{t(locale, "page.sectionPending")}</Gap>
+          </p>
+        </div>
+        <p class="muted updated">
+          {t(locale, "page.updated")} <time datetime={isoDate(updated)}>{isoDate(updated)}</time>
+        </p>
+      </div>
+      <nav class="inst-nav" aria-label={t(locale, "page.sectionsNav")}>
+        <ul role="list">
+          {INST_ROUTES.filter((id) => locale === "lt" || hasLocale(id, "en")).map((id) => (
+            <li>
+              <a href={href(id, locale)} aria-current={id === route ? "page" : undefined}>
+                {t(locale, keyOf(id))}
+              </a>
+            </li>
+          ))}
+        </ul>
+        {locale === "en" && <p class="muted">{t(locale, "page.lithuanianOnly")}</p>}
+      </nav>
+    </div>
+  </div>
+</Base>

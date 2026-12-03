@@ -2,6 +2,15 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Page templates: programme, news, institutional
+- **[impl]** Study programme page at `/studijos/nuolatines-bakalauro-studijos/` and `/en/studies/bachelor/`: facts, curriculum, career, how to apply, FAQ. Only the mode of study and the degree-plus-rank outcome are stated; duration, credits, language, subjects and career text are gap markers.
+- **[impl]** News list (`/naujienos/`, `/en/news/`) grouped by year, and article pages at `/naujienos/[year]/[slug]/` with NewsArticle JSON-LD. Content is **sample text** from `src/data/news.ts`; these pages carry a visible notice and `noindex` until real news is migrated. English shows only stories that have an English version; an article without one sends the language switcher to the English home page.
+- **[impl]** Institutional template: all 13 Resolution 480 sections are generated from the route table with their exact legal names, a compact hero, a side navigation of all sections, and an "updated" date. Bodies are gap markers until content is migrated. English exists for Services, Personal data protection and FAQ.
+- **[impl]** `Base.astro` accepts `paths` for content-generated pages, overriding the route table for canonical, hreflang and the language switcher. `routes.ts` has no runtime imports so tests and tools can use it.
+- **[impl]** `tests/e2e/all-pages.spec.ts` sweeps **every built page**: language, one h1, canonical, landmarks, axe (WCAG 2.2 AA), no overflow at 320 and 1440px. It also checks every internal link; pages in the route table that are not built yet sit in an explicit `NOT_BUILT_YET` list that the test forces us to shrink. It caught duplicate navigation landmark names on the institutional pages (fixed).
+- **[impl]** Lighthouse budgets cover every page type. The SEO score is not asserted on `/naujienos/` while those pages are `noindex` by design.
+- **[impl]** Still not built (17 routes): studies, research, about, contacts, events, search, parents, stories, soldiers, community, press, easy-to-read, sign language, site index, accessibility statement, cookies, RSS feed.
+
 ## 2026-12-03 — Route table, inner-page components, admissions page
 - **[impl]** `src/lib/routes.ts` maps every page to its Lithuanian path and, where a curated English page exists or is planned (D10), its English path with an English slug (`/stojantiesiems/` ↔ `/en/admissions/`). `href()` falls back to the Lithuanian page when there is no English one; the language switcher goes to the twin page, or to the other language's home page. `Base.astro` takes a `route` id and derives canonical and hreflang from it.
 - **[impl]** Inner-page components in `src/components/page/`: `PageHero`, `Breadcrumbs` (with BreadcrumbList JSON-LD), `DocSection`, `Accordion` (native `<details>`), `RegistrationForm`.

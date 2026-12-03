@@ -12,12 +12,14 @@ interface Props {
   lead?: string;
   trail?: { route: RouteId; label: string }[];
   tone?: Tone;
+  /** Shorter hero for reference pages (lists, legal information) where the content matters more than the photo. */
+  compact?: boolean;
 }
-const { locale, eyebrow, title, lead, trail = [], tone = "purple" } = Astro.props;
+const { locale, eyebrow, title, lead, trail = [], tone = "purple", compact = false } = Astro.props;
 // Inner-page hero: full-bleed photo with the page title. The slot takes chips or actions.
 ---
 
-<section class="k1-page-hero" aria-labelledby="page-h">
+<section class:list={["k1-page-hero", compact && "k1-page-hero--compact"]} aria-labelledby="page-h">
   <Media tone={tone} class="k1-hero-media" label={t(locale, "media.heroPlaceholder")} />
   <div class="wrap k1-page-hero-in">
     <Breadcrumbs locale={locale} trail={trail} current={title} />

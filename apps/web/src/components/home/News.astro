@@ -1,6 +1,6 @@
 ---
 import Media from "../Media.astro";
-import { sampleNews } from "../../data/home";
+import { enPath, ltPath, news } from "../../data/news";
 import { t, type Locale } from "../../lib/i18n";
 import { href } from "../../lib/routes";
 
@@ -8,6 +8,16 @@ interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
+// Latest three; English shows only stories that have an English version.
+const items = news
+  .filter((n) => locale === "lt" || n.en)
+  .slice(0, 3)
+  .map((n) => ({
+    date: n.date,
+    tone: n.tone,
+    title: locale === "lt" ? n.title : (n.en?.title ?? n.title),
+    url: locale === "lt" ? ltPath(n) : `/en${enPath(n)}`,
+  }));
 ---
 
 <section class="sec k1-news" aria-labelledby="news-h">
@@ -22,13 +32,13 @@ const { locale } = Astro.props;
       </a>
     </div>
     <ul class="news-list" role="list">
-      {sampleNews.map((n) => (
+      {items.map((n) => (
         <li>
           <article>
-            <a href={href("news", locale)} class="news-card">
+            <a href={n.url} class="news-card">
               <Media tone={n.tone} ratio="16/10" label={t(locale, "media.placeholder")} />
               <time datetime={n.date}>{n.date}</time>
-              <h3>{n.title[locale]}</h3>
+              <h3>{n.title}</h3>
             </a>
           </article>
         </li>

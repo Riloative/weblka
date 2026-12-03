@@ -1,0 +1,118 @@
+---
+import Base from "../../layouts/Base.astro";
+import Media from "../Media.astro";
+import PageHero from "../page/PageHero.astro";
+import { enPath, ltPath, news, sampleBody, type NewsItem } from "../../data/news";
+import { formatDate, t, type Locale } from "../../lib/i18n";
+import { href } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+  item: NewsItem;
+}
+const { locale, item } = Astro.props;
+const title = locale === "lt" ? item.title : (item.en?.title ?? item.title);
+const lead = locale === "lt" ? item.lead : (item.en?.lead ?? item.lead);
+const category = locale === "lt" ? item.category : (item.en?.category ?? item.category);
+const site = Astro.site ?? new URL("https://www.lka.lt");
+const selfPath = locale === "lt" ? ltPath(item) : `/en${enPath(item)}`;
+const selfUrl = new URL(selfPath, site).href;
+const others = news
+  .filter((n) => n.slug !== item.slug && (locale === "lt" || n.en))
+  .slice(0, 3)
+  .map((n) => ({
+    date: n.date,
+    tone: n.tone,
+    title: locale === "lt" ? n.title : (n.en?.title ?? n.title),
+    url: locale === "lt" ? ltPath(n) : `/en${enPath(n)}`,
+  }));
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  headline: title,
+  description: lead,
+  datePublished: item.date,
+  inLanguage: locale,
+  mainEntityOfPage: selfUrl,
+  publisher: { "@type": "CollegeOrUniversity", name: t(locale, "site.name"), url: site.href },
+};
+const share = encodeURIComponent(selfUrl);
+---
+
+<Base
+  locale={locale}
+  route="news"
+  paths={{ lt: ltPath(item), en: enPath(item) }}
+  title={title}
+  description={lead}
+  updated={new Date(item.date)}
+  noindex
+>
+  <PageHero
+    locale={locale}
+    eyebrow={t(locale, "news.eyebrow")}
+    title={title}
+    trail={[{ route: "news", label: t(locale, "nav.news") }]}
+    tone={item.tone}
+  >
+    <p class="lead">
+      <time datetime={item.date}>{formatDate(new Date(item.date), locale)}</time> ·{" "}
+      {t(locale, "news.category")} {category}
+    </p>
+  </PageHero>
+  <article class="sec k1-article" aria-labelledby="page-h">
+    <div class="wrap k1-article-in">
+      <p class="muted sample-note">{t(locale, "news.sampleNotice")}</p>
+      <div class="prose">
+        <p class="lead">{lead}</p>
+        {sampleBody[locale].map((p) => (
+          <p>{p}</p>
+        ))}
+      </div>
+      <figure class="media article-fig">
+        <Media tone="olive" ratio="16/9" label={t(locale, "media.placeholder")} />
+      </figure>
+      <div class="prose">
+        <p>{sampleBody[locale][0]}</p>
+      </div>
+      <p class="share">
+        <span class="muted">{t(locale, "news.share")}</span>
+        <a href={`https://www.facebook.com/sharer/sharer.php?u=${share}`} rel="noopener noreferrer">
+          Facebook
+        </a>
+        <a href={`https://www.linkedin.com/sharing/share-offsite/?url=${share}`} rel="noopener noreferrer">
+          LinkedIn
+        </a>
+      </p>
+    </div>
+  </article>
+  {others.length > 0 && (
+    <section class="sec related" aria-labelledby="rel-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="rel-h">{t(locale, "news.more")}</h2>
+          <a class="more" href={href("news", locale)}>
+            {t(locale, "news.all")}
+            <svg width="20" height="20" aria-hidden="true">
+              <use href="#i-arrow" />
+            </svg>
+          </a>
+        </div>
+        <ul class="news-list" role="list">
+          {others.map((o) => (
+            <li>
+              <article>
+                <a href={o.url} class="news-card">
+                  <Media tone={o.tone} ratio="16/10" label={t(locale, "media.placeholder")} />
+                  <time datetime={o.date}>{formatDate(new Date(o.date), locale)}</time>
+                  <h3>{o.title}</h3>
+                </a>
+              </article>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />
+</Base>

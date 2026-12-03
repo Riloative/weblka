@@ -1,0 +1,20 @@
+/* Page-level pieces added with the page templates: news by year, institutional navigation, notices. */
+.sample-note { margin-bottom: var(--space-xl); padding: var(--space-s) var(--space-m); border: 1px dashed var(--rule); max-width: var(--measure); font-size: var(--step--1); }
+.news-year + .news-year { margin-top: var(--space-3xl); }
+.news-year > h2 { margin-bottom: var(--space-xl); color: transparent; -webkit-text-stroke: 1.5px var(--lka-gold); }
+.news-card p { font-size: var(--step--1); }
+.chips a { color: inherit; text-decoration: none; }
+.chips li:has(a) { padding: 0; }
+.chips li a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1em; border-radius: 999px; }
+.chips li a:hover { background: var(--text); color: var(--bg); }
+.inst-grid { display: grid; gap: var(--space-2xl); }
+.inst-grid > * { min-width: 0; }
+.inst-nav ul { border-top: 1px solid var(--rule); }
+.inst-nav a { display: block; padding: var(--space-s) 0; border-bottom: 1px solid var(--rule); text-decoration: none; font-weight: 700; }
+.inst-nav a:hover { color: var(--lka-gold); }
+.inst-nav a[aria-current="page"] { color: var(--lka-gold); box-shadow: inset 3px 0 0 var(--lka-gold); padding-left: var(--space-s); }
+.inst-nav p { margin-top: var(--space-m); font-size: var(--step--1); }
+.updated { margin-top: var(--space-xl); font-size: var(--step--1); }
+@media (min-width: 64rem) { .inst-grid { grid-template-columns: 1fr 20rem; align-items: start; } .inst-nav { position: sticky; top: calc(var(--hdr-h) + var(--space-l)); } }
+.k1-page-hero--compact { min-height: min(46svh, 26rem); }
+.k1-page-hero--compact h1 { font-size: clamp(2.2rem, 1rem + 4.6vw, 5.6rem); }

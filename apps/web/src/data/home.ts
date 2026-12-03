@@ -52,28 +52,3 @@ export const stories: { tone: Tone }[] = [
   { tone: "olive" },
   { tone: "warm" },
 ];
-
-/** Sample entries so the layout can be judged; real news comes from the CMS. */
-export const sampleNews: { date: string; title: { lt: string; en: string }; tone: Tone }[] = [
-  {
-    date: "2026-12-02",
-    title: {
-      lt: "Pavyzdinė naujienos antraštė, kuri užima dvi eilutes ir nenukerpama",
-      en: "Sample news headline that runs to two lines and is never cut off",
-    },
-    tone: "warm",
-  },
-  {
-    date: "2026-12-01",
-    title: { lt: "Trumpa pavyzdinė antraštė", en: "A short sample headline" },
-    tone: "purple",
-  },
-  {
-    date: "2026-11-28",
-    title: {
-      lt: "Ilgesnė pavyzdinė antraštė, kad pamatytume, kaip tekstas laužomas",
-      en: "A longer sample headline to show how the text wraps",
-    },
-    tone: "olive",
-  },
-];
