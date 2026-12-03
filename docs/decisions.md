@@ -2,6 +2,13 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Website reads events, page texts, images and documents from the CMS
+- **[impl]** `apps/web/src/lib/cms.ts` now loads news, events and pages in one pass at build time. Without `CMS_URL` and `CMS_API_KEY` nothing changes: sample news, gap markers.
+- **[impl]** Images and PDFs are copied into the static site (`/cms-media/`, `/cms-docs/`), so the public site still has no runtime link to the CMS. File names must match a strict pattern, otherwise the build fails.
+- **[impl]** CMS page text replaces the placeholder body on institutional and legal pages and is added below the built-in parts on hubs and contacts. Page titles still come from the route table, so Resolution 480 names cannot be changed by an editor.
+- **[impl]** Events page lists upcoming events and the 20 most recent past ones. The split happens at build time, so a nightly rebuild is required (to be done in the deployment phase).
+- **[impl]** Verified against a live CMS with test content: drafts do not leak, published files carry no EXIF. Two layout faults found on screenshots (event list, image proportions) were fixed.
+
 ## 2026-12-03 — Phase 3b: CMS
 - **[impl]** `apps/cms` built: Payload 3.94 on PostgreSQL (schema `cms`), admin panel in Lithuanian with English as an option. Collections: news, events, pages, media, documents, users. Full description in `docs/cms.md`; first editor guide (Lithuanian, DRAFT) in `docs/editor-guide.md`.
 - **[impl]** Roles: author, translator, approver, admin, plus a non-human `builder` that reads published content with an API key. The `admissions` role from the stack proposal is dropped: registrations are no longer readable through any server (see the forms entry), so the CMS has nothing to show for it.

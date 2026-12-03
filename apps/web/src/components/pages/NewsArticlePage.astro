@@ -23,6 +23,7 @@ const others = news
   .map((n) => ({
     date: n.date,
     tone: n.tone,
+    image: n.image,
     title: locale === "lt" ? n.title : (n.en?.title ?? n.title),
     url: locale === "lt" ? ltPath(n) : `/en${enPath(n)}`,
   }));
@@ -35,6 +36,7 @@ const jsonLd = {
   inLanguage: locale,
   mainEntityOfPage: selfUrl,
   publisher: { "@type": "CollegeOrUniversity", name: t(locale, "site.name"), url: site.href },
+  ...(item.image && { image: new URL(item.image.src, site).href }),
 };
 const share = encodeURIComponent(selfUrl);
 const bodyHtml = locale === "lt" ? item.bodyHtml : item.en?.bodyHtml;
@@ -82,6 +84,18 @@ const bodyHtml = locale === "lt" ? item.bodyHtml : item.en?.bodyHtml;
       ) : (
         <div class="prose">
           <p class="lead">{lead}</p>
+          {item.image && (
+            <figure class="media article-fig">
+              <Media
+                tone={item.tone}
+                ratio="16/9"
+                image={item.image}
+                locale={locale}
+                sizes="(min-width: 72rem) 64rem, 100vw"
+                eager
+              />
+            </figure>
+          )}
           {/* Built by an allowlist serializer that escapes all text (src/lib/richtext.ts). */}
           <Fragment set:html={bodyHtml ?? ""} />
         </div>
@@ -114,7 +128,14 @@ const bodyHtml = locale === "lt" ? item.bodyHtml : item.en?.bodyHtml;
             <li>
               <article>
                 <a href={o.url} class="news-card">
-                  <Media tone={o.tone} ratio="16/10" label={t(locale, "media.placeholder")} />
+                  <Media
+                    tone={o.tone}
+                    ratio="16/10"
+                    label={t(locale, "media.placeholder")}
+                    image={o.image}
+                    sizes="(min-width: 64rem) 30vw, (min-width: 40rem) 46vw, 100vw"
+                    decorative
+                  />
                   <time datetime={o.date}>{formatDate(new Date(o.date), locale)}</time>
                   <h3>{o.title}</h3>
                 </a>

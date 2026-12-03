@@ -15,6 +15,7 @@ const items = news
   .map((n) => ({
     date: n.date,
     tone: n.tone,
+    image: n.image,
     title: locale === "lt" ? n.title : (n.en?.title ?? n.title),
     url: locale === "lt" ? ltPath(n) : `/en${enPath(n)}`,
   }));
@@ -36,7 +37,14 @@ const items = news
         <li>
           <article>
             <a href={n.url} class="news-card">
-              <Media tone={n.tone} ratio="16/10" label={t(locale, "media.placeholder")} />
+              <Media
+                tone={n.tone}
+                ratio="16/10"
+                label={t(locale, "media.placeholder")}
+                image={n.image}
+                sizes="(min-width: 64rem) 30vw, (min-width: 40rem) 46vw, 100vw"
+                decorative
+              />
               <time datetime={n.date}>{n.date}</time>
               <h3>{n.title}</h3>
             </a>

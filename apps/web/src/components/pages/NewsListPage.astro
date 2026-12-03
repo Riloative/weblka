@@ -16,6 +16,7 @@ const items = news
     date: n.date,
     year: yearOf(n),
     tone: n.tone,
+    image: n.image,
     title: locale === "lt" ? n.title : (n.en?.title ?? n.title),
     lead: locale === "lt" ? n.lead : (n.en?.lead ?? n.lead),
     url: locale === "lt" ? ltPath(n) : `/en${enPath(n)}`,
@@ -54,7 +55,14 @@ const years = [...new Set(items.map((i) => i.year))];
                 <li>
                   <article>
                     <a href={i.url} class="news-card">
-                      <Media tone={i.tone} ratio="16/10" label={t(locale, "media.placeholder")} />
+                      <Media
+                        tone={i.tone}
+                        ratio="16/10"
+                        label={t(locale, "media.placeholder")}
+                        image={i.image}
+                        sizes="(min-width: 64rem) 30vw, (min-width: 40rem) 46vw, 100vw"
+                        decorative
+                      />
                       <time datetime={i.date}>{formatDate(new Date(i.date), locale)}</time>
                       <h3>{i.title}</h3>
                       <p class="muted">{i.lead}</p>

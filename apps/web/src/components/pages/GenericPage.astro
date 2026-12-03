@@ -1,10 +1,13 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Gap from "../Gap.astro";
+import CmsBody from "../page/CmsBody.astro";
+import EventList from "../page/EventList.astro";
 import PageHero from "../page/PageHero.astro";
 import NewsletterConfirm from "../page/NewsletterConfirm.astro";
 import SearchBox from "../page/SearchBox.astro";
 import { admissions } from "../../data/admissions";
+import { events, fromCms, pageContent } from "../../data/cms-content";
 import { PAGES, SITE_INDEX, type PageDef } from "../../data/pages";
 import { isoDate, t, type Locale } from "../../lib/i18n";
 import { ROUTE_LABELS } from "../../lib/route-labels";
@@ -20,7 +23,13 @@ const title = label(page.route);
 const parentDef = page.parent ? PAGES.find((p) => p.route === page.parent) : undefined;
 const eyebrow = page.parent ? label(page.parent) : t(locale, "site.nameLine2");
 const trail = page.parent ? [{ route: page.parent, label: label(page.parent) }] : [];
-const updated = new Date();
+// Text written by editors in the CMS, when there is any for this page and language.
+const cms = pageContent(page.route, locale);
+// These pages have a built-in draft body, which the editors' text replaces. Elsewhere it is added below.
+const replaces = ["pending", "accessibility", "easyRead", "signLanguage", "cookies"].includes(page.kind);
+const builtIn = !(cms && replaces);
+const updated = cms ? new Date(cms.updated) : new Date();
+const hasEvents = (list: typeof events.upcoming) => list.some((e) => e.text[locale]);
 // On English pages, list only children that exist in English, plus Lithuanian-only ones marked as such.
 const children = (page.children ?? []).map((id) => ({ id, lt: !hasLocale(id, locale) }));
 void parentDef;
@@ -49,13 +58,15 @@ void parentDef;
               </ul>
             </nav>
           )}
-          <p>
-            <Gap>{t(locale, "hub.morePending")}</Gap>
-          </p>
+          {!cms && (
+            <p>
+              <Gap>{t(locale, "hub.morePending")}</Gap>
+            </p>
+          )}
         </>
       )}
 
-      {page.kind === "pending" && (
+      {page.kind === "pending" && builtIn && (
         <p>
           <Gap>{t(locale, "page.contentDraft")}</Gap>
         </p>
@@ -133,10 +144,25 @@ void parentDef;
 
       {page.kind === "events" && (
         <>
-          <p class="lead">{t(locale, "events.none")}</p>
-          <p>
-            <Gap>{t(locale, "events.sourcePending")}</Gap>
-          </p>
+          {hasEvents(events.upcoming) ? (
+            <section aria-labelledby="ev-up">
+              <h2 id="ev-up">{t(locale, "events.upcoming")}</h2>
+              <EventList locale={locale} events={events.upcoming} idPrefix="up" />
+            </section>
+          ) : (
+            <p class="lead">{t(locale, "events.none")}</p>
+          )}
+          {hasEvents(events.past) && (
+            <section aria-labelledby="ev-past">
+              <h2 id="ev-past">{t(locale, "events.past")}</h2>
+              <EventList locale={locale} events={events.past} idPrefix="past" />
+            </section>
+          )}
+          {!fromCms && (
+            <p>
+              <Gap>{t(locale, "events.sourcePending")}</Gap>
+            </p>
+          )}
         </>
       )}
 
@@ -164,7 +190,7 @@ void parentDef;
         </>
       )}
 
-      {page.kind === "accessibility" && (
+      {page.kind === "accessibility" && builtIn && (
         <div class="prose">
           <p class="lead">{t(locale, "a11y.statementIntro")}</p>
           <h2>{t(locale, "a11y.statusTitle")}</h2>
@@ -186,7 +212,7 @@ void parentDef;
         </div>
       )}
 
-      {page.kind === "easyRead" && (
+      {page.kind === "easyRead" && builtIn && (
         <div class="prose easy">
           <p class="lead">{t(locale, "easy.intro")}</p>
           <p>
@@ -205,7 +231,7 @@ void parentDef;
         </div>
       )}
 
-      {page.kind === "signLanguage" && (
+      {page.kind === "signLanguage" && builtIn && (
         <div class="prose">
           <p class="lead">{t(locale, "sign.intro")}</p>
           <p>
@@ -214,7 +240,7 @@ void parentDef;
         </div>
       )}
 
-      {page.kind === "cookies" && (
+      {page.kind === "cookies" && builtIn && (
         <div class="prose">
           <p class="lead">{t(locale, "cookies.intro")}</p>
           <p>
@@ -222,6 +248,8 @@ void parentDef;
           </p>
         </div>
       )}
+
+      {cms && <CmsBody locale={locale} content={cms} />}
 
       <p class="muted updated" data-pagefind-ignore>
         {t(locale, "page.updated")} <time datetime={isoDate(updated)}>{isoDate(updated)}</time>

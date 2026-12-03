@@ -232,5 +232,7 @@
   "confirm.success": "Your subscription is confirmed. Thank you!",
   "confirm.expired": "This link has expired or was already used. Please subscribe again on the home page.",
   "confirm.noToken": "Open this page by following the link in the confirmation email.",
-  "confirm.noJs": "Confirmation needs JavaScript."
+  "confirm.noJs": "Confirmation needs JavaScript.",
+  "events.upcoming": "Upcoming events",
+  "events.past": "Past events"
 }

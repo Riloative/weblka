@@ -232,5 +232,7 @@
   "confirm.success": "Prenumerata patvirtinta. Ačiū!",
   "confirm.expired": "Ši nuoroda nebegalioja arba jau panaudota. Užsiprenumeruokite iš naujo pradžios puslapyje.",
   "confirm.noToken": "Šį puslapį reikia atidaryti paspaudus nuorodą iš patvirtinimo laiško.",
-  "confirm.noJs": "Patvirtinimui reikalinga „JavaScript“."
+  "confirm.noJs": "Patvirtinimui reikalinga „JavaScript“.",
+  "events.upcoming": "Artimiausi renginiai",
+  "events.past": "Įvykę renginiai"
 }

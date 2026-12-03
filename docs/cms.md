@@ -52,7 +52,14 @@ Editors must tick a box confirming consent when identifiable people are shown.
 
 Without `CMS_URL` the site builds with sample news, marked as samples and `noindex`.
 
-**Connected so far:** news (list, articles, home page, RSS, search). **Not yet connected:** events, page texts, images, documents. The collections exist so migration can start; the website reads them in the next step.
+**Connected:** news (list, articles, home page, RSS, search, lead photo), events (`/renginiai/`, upcoming and the 20 most recent past ones), page texts (hubs, institutional sections and legal pages; a page without CMS text keeps its gap marker), images and PDF documents placed inside text.
+
+- Images and documents are downloaded at build time and published as plain files under `/cms-media/` and `/cms-docs/`; visitors never reach the CMS.
+- A page marked "not applicable" shows the standard sentence required for Resolution 480 sections.
+- English shows only content that has an English version (D10).
+- "Upcoming" is decided at build time, so the site must be rebuilt at least once a night (builder service, deployment phase).
+- Screenshots with test content: `docs/design/cms/`.
+- A build fed from the CMS has a different page count from the sample build; the e2e page-count check applies to the sample build that CI uses.
 
 ## Setting it up (operations)
 

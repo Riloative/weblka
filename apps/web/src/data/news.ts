@@ -1,5 +1,5 @@
 import type { Tone } from "./home";
-import { cmsEnabled, fetchNews } from "../lib/cms";
+import { cmsContent, cmsEnabled, type SiteImage } from "../lib/cms";
 
 /**
  * News for the site. When the build is connected to the CMS (CMS_URL and CMS_API_KEY), these are the published
@@ -13,6 +13,8 @@ export interface NewsItem {
   lead: string;
   category: string;
   tone: Tone;
+  /** Main photo from the CMS. Absent on sample entries, which show a placeholder. */
+  image?: SiteImage | null;
   /** Body as HTML made from the CMS rich text (src/lib/richtext.ts). Absent on sample entries. */
   bodyHtml?: string;
   /** The English version, when one exists (English news is a curated selection, D10). */
@@ -80,7 +82,7 @@ export const newsIsSample = !cmsEnabled;
 
 const TONES: Tone[] = ["warm", "purple", "olive", "ink"];
 export const news: NewsItem[] = cmsEnabled
-  ? (await fetchNews()).map((n, i) => ({ ...n, tone: TONES[i % TONES.length] ?? "ink" }))
+  ? ((await cmsContent())?.news ?? []).map((n, i) => ({ ...n, tone: TONES[i % TONES.length] ?? "ink" }))
   : sampleNews;
 
 export const yearOf = (item: NewsItem): string => item.date.slice(0, 4);

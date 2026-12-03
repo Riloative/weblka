@@ -3,7 +3,7 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Built so far** (`apps/web`, 55 pages): every route in the route table has a page in the K1 design: home, admissions, study programme, news (sample content, `noindex`), the 13 institutional (Resolution 480) sections, section hubs, contacts, site index, accessibility statement, easy-to-read, sign language, cookies, search (Pagefind) and RSS feeds. Most bodies are gap markers awaiting real content. `apps/forms` (forms API, `docs/forms.md`) and `apps/cms` (Payload CMS, `docs/cms.md`) are built and tested; the website reads published news from the CMS. Next: connect events, page texts and images to the CMS, then deployment (Caddy, compose, sign-in proxy, builder), then content migration.
+**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Built so far** (`apps/web`, 55 pages): every route in the route table has a page in the K1 design: home, admissions, study programme, news (sample content, `noindex`), the 13 institutional (Resolution 480) sections, section hubs, contacts, site index, accessibility statement, easy-to-read, sign language, cookies, search (Pagefind) and RSS feeds. Most bodies are gap markers awaiting real content. `apps/forms` (forms API, `docs/forms.md`) and `apps/cms` (Payload CMS, `docs/cms.md`) are built and tested; the website reads published news, events, page texts, images and documents from the CMS (`src/lib/cms.ts`, `src/data/cms-content.ts`). Next: deployment (Caddy, compose, sign-in proxy, builder), then content migration.
 Read first:
 - `docs/decisions.md`: decision log (newest first)
 - `docs/discovery.md`: facts, owner decisions, open items
@@ -28,6 +28,7 @@ Read first:
 - `apps/forms`: Hono service for registration and newsletter (`docs/forms.md`). `createApp(deps)` in `src/app.ts` is pure and tested with an in-memory store; `src/server.ts` wires PostgreSQL and SMTP. It must never log or email personal data, and its database role must keep zero table rights (`sql/001_init.sql`).
 - The website's forms are enhanced by `apps/web/src/scripts/forms.ts`; forms are marked with `data-form` and include `FormStatus.astro`.
 - `apps/cms`: Payload 3 + PostgreSQL (schema `cms`). Roles and access in `src/access/roles.ts`; the publish rule in `src/hooks/publishing.ts` (read its comment before touching it). After changing any collection: `pnpm --filter @weblka/cms generate`, then `payload migrate:create`, and commit both. `src/payload-types.ts`, `src/migrations/` and `src/app/(payload)/` are generated: do not edit by hand.
+- CMS files are downloaded into `apps/web/public/cms-media|cms-docs` (gitignored) and copied to `dist` by the `cmsFiles` integration in `astro.config.ts`.
 - The website reads the CMS only at build time, in `apps/web/src/lib/cms.ts`, and only when `CMS_URL` and `CMS_API_KEY` are set. CMS rich text must go through `src/lib/richtext.ts` (allowlist, escapes everything); never `set:html` anything else.
 - Planned, not built yet: deployment (Caddy, compose, sign-in proxy with MFA, builder service).
 

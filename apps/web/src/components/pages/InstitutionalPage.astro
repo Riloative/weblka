@@ -1,7 +1,9 @@
 ---
 import Base from "../../layouts/Base.astro";
 import Gap from "../Gap.astro";
+import CmsBody from "../page/CmsBody.astro";
 import PageHero from "../page/PageHero.astro";
+import { pageContent } from "../../data/cms-content";
 import { isoDate, t, type Locale, type MessageKey } from "../../lib/i18n";
 import { ROUTES, hasLocale, href, type RouteId } from "../../lib/routes";
 
@@ -14,7 +16,8 @@ const { locale, route } = Astro.props;
 const INST_ROUTES = (Object.keys(ROUTES) as RouteId[]).filter((id) => id.startsWith("inst"));
 const keyOf = (id: RouteId) => `inst.${id.charAt(4).toLowerCase()}${id.slice(5)}` as MessageKey;
 const title = t(locale, keyOf(route));
-const updated = new Date();
+const cms = pageContent(route, locale);
+const updated = cms ? new Date(cms.updated) : new Date();
 ---
 
 <Base locale={locale} route={route} title={title}>
@@ -29,11 +32,15 @@ const updated = new Date();
   <div class="sec">
     <div class="wrap inst-grid">
       <div class="k1-doc-in">
-        <div class="prose">
-          <p>
-            <Gap>{t(locale, "page.sectionPending")}</Gap>
-          </p>
-        </div>
+        {cms ? (
+          <CmsBody locale={locale} content={cms} />
+        ) : (
+          <div class="prose">
+            <p>
+              <Gap>{t(locale, "page.sectionPending")}</Gap>
+            </p>
+          </div>
+        )}
         <p class="muted updated" data-pagefind-ignore>
           {t(locale, "page.updated")} <time datetime={isoDate(updated)}>{isoDate(updated)}</time>
         </p>
