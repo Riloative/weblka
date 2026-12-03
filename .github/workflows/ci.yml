@@ -76,6 +76,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
-          cache: pnpm
+      # No package cache here: this job installs nothing, so a cache step would fail on save.
       - name: Audit dependencies (fail on high or critical)
         run: pnpm audit --audit-level high
