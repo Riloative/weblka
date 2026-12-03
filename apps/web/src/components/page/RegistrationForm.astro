@@ -1,0 +1,84 @@
+---
+import Gap from "../Gap.astro";
+import { t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+// Same fields as the form on the current lka.lt (docs/discovery.md §2.7). It collects personal data, some of it
+// from minors: the forms API (later phase) must validate server-side, rate-limit and store with a retention period,
+// and the privacy notice below must be filled in by the LKA data protection officer before launch (open item O3).
+---
+
+<form class="form" action="/api/forms/registration/" method="post">
+  <input type="hidden" name="locale" value={locale} />
+  <p class="muted">{t(locale, "form.required")}</p>
+  <div class="row">
+    <div class="field">
+      <label for="f-first">
+        {t(locale, "form.firstName")}{" "}
+        <span class="req" aria-hidden="true">
+          *
+        </span>
+      </label>
+      <input id="f-first" name="firstName" autocomplete="given-name" required />
+    </div>
+    <div class="field">
+      <label for="f-last">
+        {t(locale, "form.lastName")}{" "}
+        <span class="req" aria-hidden="true">
+          *
+        </span>
+      </label>
+      <input id="f-last" name="lastName" autocomplete="family-name" required />
+    </div>
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for="f-email">
+        {t(locale, "form.email")}{" "}
+        <span class="req" aria-hidden="true">
+          *
+        </span>
+      </label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required />
+    </div>
+    <div class="field">
+      <label for="f-phone">
+        {t(locale, "form.phone")}{" "}
+        <span class="req" aria-hidden="true">
+          *
+        </span>
+      </label>
+      <input id="f-phone" name="phone" type="tel" autocomplete="tel" required />
+    </div>
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for="f-town">{t(locale, "form.town")}</label>
+      <input id="f-town" name="town" autocomplete="address-level2" aria-describedby="f-town-h" />
+      <span class="hint" id="f-town-h">
+        {t(locale, "form.townHint")}
+      </span>
+    </div>
+    <div class="field">
+      <label for="f-school">{t(locale, "form.school")}</label>
+      <input id="f-school" name="school" aria-describedby="f-school-h" />
+      <span class="hint" id="f-school-h">
+        {t(locale, "form.schoolHint")}
+      </span>
+    </div>
+  </div>
+  <p class="notice">
+    {t(locale, "form.privacyTitle")} <Gap>{t(locale, "form.privacyPending")}</Gap>
+  </p>
+  <div>
+    <button class="btn btn-gold" type="submit">
+      {t(locale, "form.submit")}
+      <svg width="20" height="20" aria-hidden="true">
+        <use href="#i-arrow"></use>
+      </svg>
+    </button>
+  </div>
+</form>

@@ -2,6 +2,14 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Route table, inner-page components, admissions page
+- **[impl]** `src/lib/routes.ts` maps every page to its Lithuanian path and, where a curated English page exists or is planned (D10), its English path with an English slug (`/stojantiesiems/` ↔ `/en/admissions/`). `href()` falls back to the Lithuanian page when there is no English one; the language switcher goes to the twin page, or to the other language's home page. `Base.astro` takes a `route` id and derives canonical and hreflang from it.
+- **[impl]** Inner-page components in `src/components/page/`: `PageHero`, `Breadcrumbs` (with BreadcrumbList JSON-LD), `DocSection`, `Accordion` (native `<details>`), `RegistrationForm`.
+- **[impl]** Admissions page built at `/stojantiesiems/` and `/en/admissions/`: hero, pinned steps, requirements, registration form, FAQ, contacts. Content lives in `src/data/admissions.ts`; only text already on the current site is used, everything else is a gap marker.
+- **[impl]** The registration form has the same six fields as today's form and posts to `/api/forms/registration/`, which does not exist yet. **It must not go live** before the forms API exists and the privacy notice is supplied by the data protection officer (O3).
+- **[impl]** Many menu and footer links point to pages that are not built yet. A broken-link check will be added once the page templates exist.
+- **[impl]** 82 Playwright tests; Lighthouse budgets now cover the admissions pages too.
+
 ## 2026-12-03 — Phase 2: component library (home page complete)
 - **[impl]** `kinetika.css` split into 18 per-component files in `apps/web/src/styles/k1/`, same cascade order; rules used only by the rejected K2/K3 styles were dropped (39 KB → 31 KB). Verified pixel-identical on 8 before/after screenshots.
 - **[impl]** Home page completed in both languages from components in `src/components/home/`: `Audiences` (poster rail), `StepsPinned`, `Proof`, `Stories`, `News`, `Newsletter`; shared `Media` (photo frame) and `Gap` (missing-fact marker).

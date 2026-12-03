@@ -3,7 +3,7 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Foundations and the home page are built** (`apps/web`). Next: the remaining component-library pieces for inner pages (inner-page hero, breadcrumbs, facts, accordion, forms, side card, prose), then the **page templates** phase.
+**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Built so far** (`apps/web`): foundations, the home page, the route table, inner-page components and the admissions page (LT + EN). Next: study programme page, news list and article, institutional (Resolution 480) page template, then a broken-link check.
 Read first:
 - `docs/decisions.md`: decision log (newest first)
 - `docs/discovery.md`: facts, owner decisions, open items
@@ -17,6 +17,8 @@ Read first:
 - `apps/web/src/lib/i18n.ts`: locales, `t()`, plural/date/number formatting, `localizePath()`. UI strings live in `src/i18n/lt.json` and `en.json`; keys must match (unit-tested).
 - `apps/web/src/layouts/Base.astro`: head (canonical, hreflang), skip link, `Header` (menu button + full-screen menu), `Footer` (Resolution 480 links).
 - Styles: `tokens.css` (design tokens) → `global.css` (fonts, reset, a11y) → `styles/k1/*.css` (one file per component, imported in order in `Base.astro`).
+- `src/lib/routes.ts`: every page's LT and EN path. Always link with `href(routeId, locale)`; never hand-write paths. Add new pages here first.
+- `src/components/page/*`: inner-page building blocks. `src/components/pages/*`: whole pages shared by both languages; `src/pages/**` files are thin wrappers that pick the locale.
 - `src/components/home/*`: home page sections. `src/data/home.ts`: typed stand-in for CMS content; `null` = fact not supplied → render `Gap`.
 - CSS is minified with **esbuild**, not Lightning CSS (which breaks `animation-timeline`). Do not change this without re-running the pinned-steps test.
 - Planned, not built yet: `apps/cms` (Payload), `apps/forms` (forms API), containers.
