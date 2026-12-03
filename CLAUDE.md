@@ -3,7 +3,7 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Foundations phase is built** (`apps/web`); next is the **component library** phase (split `kinetika.css` into components; build the remaining K1 sections: posters, pinned steps, proof, stories, news, newsletter).
+**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Foundations and the home page are built** (`apps/web`). Next: the remaining component-library pieces for inner pages (inner-page hero, breadcrumbs, facts, accordion, forms, side card, prose), then the **page templates** phase.
 Read first:
 - `docs/decisions.md`: decision log (newest first)
 - `docs/discovery.md`: facts, owner decisions, open items
@@ -16,7 +16,9 @@ Read first:
 - pnpm workspace. `apps/web` is the public site: Astro, `output: "static"`, TypeScript strict (TS 6.0.x, because `astro check` lacks TS 7 support).
 - `apps/web/src/lib/i18n.ts`: locales, `t()`, plural/date/number formatting, `localizePath()`. UI strings live in `src/i18n/lt.json` and `en.json`; keys must match (unit-tested).
 - `apps/web/src/layouts/Base.astro`: head (canonical, hreflang), skip link, `Header` (menu button + full-screen menu), `Footer` (Resolution 480 links).
-- Styles: `tokens.css` (design tokens) → `global.css` (fonts, reset, a11y) → `kinetika.css` (K1).
+- Styles: `tokens.css` (design tokens) → `global.css` (fonts, reset, a11y) → `styles/k1/*.css` (one file per component, imported in order in `Base.astro`).
+- `src/components/home/*`: home page sections. `src/data/home.ts`: typed stand-in for CMS content; `null` = fact not supplied → render `Gap`.
+- CSS is minified with **esbuild**, not Lightning CSS (which breaks `animation-timeline`). Do not change this without re-running the pinned-steps test.
 - Planned, not built yet: `apps/cms` (Payload), `apps/forms` (forms API), containers.
 
 ## Ground rules

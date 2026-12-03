@@ -2,6 +2,15 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Phase 2: component library (home page complete)
+- **[impl]** `kinetika.css` split into 18 per-component files in `apps/web/src/styles/k1/`, same cascade order; rules used only by the rejected K2/K3 styles were dropped (39 KB → 31 KB). Verified pixel-identical on 8 before/after screenshots.
+- **[impl]** Home page completed in both languages from components in `src/components/home/`: `Audiences` (poster rail), `StepsPinned`, `Proof`, `Stories`, `News`, `Newsletter`; shared `Media` (photo frame) and `Gap` (missing-fact marker).
+- **[impl]** `src/data/home.ts` is the typed stand-in for CMS content. `null` means LKA has not supplied a fact; components then render a visible `Gap`, never an invented value. Registration dates, step dates and descriptions, proof facts and stories are all `null` today.
+- **[impl]** **CSS minifier switched to esbuild.** Astro's default (Lightning CSS) folds `animation-timeline` into the `animation` shorthand, which browsers do not support, and that silently disabled every scroll-driven animation in the built site (pinned steps, statement fill, reveals). The prototypes never went through a minifier, so this only appeared in the real build. A Playwright test now asserts that the steps pin and slide.
+- **[impl]** Poster corner numbers (01–06) removed, consistent with D20 (no numbers next to section names). Step numbers 01–04 stay: they are the order of the steps.
+- **[impl]** The newsletter form posts to `/api/forms/newsletter/`, which does not exist until the forms API phase.
+- **[impl]** Tests: 54 Playwright tests (heading outline, rail keyboard reach, steps as a plain list under reduced motion, steps pinned with motion, newsletter labelling, WCAG 2.2 target size) on desktop and phone in both languages.
+
 ## 2026-12-03 — K1 final; foundations phase
 - **[owner] D21** **K1 „Kino“ is the final design** (menu button only, menu links without numbers, photo-led pages). Design decision 1 is closed.
 - **[impl]** Foundations built in `apps/web`: Astro 7.4 static site in a pnpm workspace; design tokens (`src/styles/tokens.css`); K1 styles carried over from the approved prototype (`kinetika.css`, to be split per component in the next phase); Base layout with header, full-screen menu and footer; Lithuanian at `/` and English at `/en/` with canonical and hreflang links; home hero and statement in both languages; one static 404.

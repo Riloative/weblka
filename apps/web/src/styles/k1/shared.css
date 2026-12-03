@@ -1,0 +1,37 @@
+/* Small shared pieces: lead text, chips, lists, events, stories, modules, quotes, share links. */
+/* ---------- Shared components used by all variations ---------- */
+.btn-ink { background: var(--lka-ink); color: #fff; }
+.btn-ink:hover { background: var(--lka-purple); }
+.lead { font-size: var(--step-1); line-height: 1.45; max-width: 48ch; }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-s); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+.chips li { padding: 0.4em 0.9em; border: 1px solid currentColor; border-radius: 999px; font-size: var(--step--1); font-weight: 700; }
+.news-list { display: grid; gap: var(--space-xl); }
+@media (min-width: 48rem) { .news-list { grid-template-columns: repeat(3, 1fr); } }
+.events { display: grid; gap: var(--space-m); align-content: start; }
+.events h3 { font-size: var(--step-3); }
+.event-list li { display: grid; grid-template-columns: 5.5rem 1fr; gap: var(--space-m); align-items: baseline; padding-block: var(--space-m); border-bottom: 1px solid var(--rule); }
+.event-list time { font-size: var(--step--1); color: var(--muted); }
+.event-list time b { font-size: var(--step-2); color: var(--gold); letter-spacing: -0.03em; }
+.event-list a { font-weight: 700; text-decoration: none; }
+.event-list a:hover { text-decoration: underline; }
+.story { display: grid; gap: var(--space-s); text-decoration: none; }
+.story .ph { border-radius: var(--radius-media); }
+.story-q { font-size: var(--step-1); font-weight: 700; margin-top: var(--space-xs); }
+.stories { --rail-item: min(80%, 21rem); }
+.mods { display: grid; gap: var(--space-m); }
+.mod { padding: var(--space-l); border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); display: grid; gap: var(--space-xs); }
+.mod .n, .mini-steps .n { font-weight: 700; color: var(--gold); font-size: var(--step--1); letter-spacing: 0.1em; }
+.mod h3 { font-size: var(--step-1); }
+@media (min-width: 48rem) { .mods { grid-template-columns: 1fr 1fr; } }
+.mini-steps { display: grid; gap: var(--space-s); margin-bottom: var(--space-l); counter-reset: none; }
+.mini-steps li { display: flex; gap: var(--space-m); align-items: baseline; padding-block: var(--space-s); border-bottom: 1px solid var(--rule); font-size: var(--step-1); font-weight: 700; }
+.pull { margin-block: var(--space-2xl); padding-left: var(--space-l); border-left: 4px solid var(--lka-gold); max-width: 30ch; }
+.pull p { font-size: clamp(1.6rem, 1rem + 2vw, 2.6rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; }
+.pull footer { margin-top: var(--space-s); }
+.article-fig { margin-block: var(--space-2xl); }
+.share { display: flex; flex-wrap: wrap; gap: var(--space-m); margin-top: var(--space-2xl); padding-top: var(--space-l); border-top: 1px solid var(--rule); }
+.share a { font-weight: 700; color: var(--text); }
+.doc-sec + .doc-sec { margin-top: var(--space-3xl); }
+.doc-sec > h2 { font-size: clamp(1.9rem, 1rem + 3vw, 3.6rem); margin-bottom: var(--space-l); }
+.related { border-top: 1px solid var(--rule); }

@@ -1,0 +1,74 @@
+/* K1 „Kino“ page sections: hero, statement, posters, proof, inner-page hero and content. */
+.a11y-icon { display: none; }
+@media (min-width: 48rem) { .a11y-icon { display: grid; } }
+
+/* Hero: letterboxed full screen */
+.k1-hero, .k1-page-hero { position: relative; display: grid; isolation: isolate; overflow: clip; }
+.k1-hero { min-height: calc(100svh - var(--hdr-h)); }
+.k1-hero-media { position: absolute; inset: 0; z-index: -2; aspect-ratio: auto; place-items: start start; }
+.k1-hero-media > span { position: absolute; top: calc(5vh + var(--space-m)); left: var(--gutter); max-width: min(60%, 26rem); border-radius: 12px !important; z-index: 1; }
+.k1-hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(14 12 13 / 0.15) 0%, rgb(14 12 13 / 0.35) 45%, rgb(14 12 13 / 0.95) 100%); }
+.k1-hero::before, .k1-hero::after { content: ""; position: absolute; left: 0; right: 0; height: 5vh; background: #000; z-index: -1; }
+.k1-hero::before { top: 0; }
+.k1-hero::after { bottom: 0; }
+.k1-hero-in { align-self: end; display: grid; gap: var(--space-l); padding-block: var(--space-3xl) calc(5vh + var(--space-xl)); }
+.k1-hero h1 { font-size: clamp(3rem, 1rem + 8vw, 9.5rem); max-width: 11ch; letter-spacing: -0.05em; line-height: 0.88; }
+.k1-hero-row { display: grid; gap: var(--space-l); align-items: end; }
+.k1-hero .lead { color: #ece6e8; }
+@media (min-width: 64rem) { .k1-hero-row { grid-template-columns: 1fr auto; padding-right: 15rem; } }
+
+/* Statement that fills as you scroll */
+.k1-statement { padding-block: var(--space-3xl); }
+.k1-fill { font-size: clamp(1.7rem, 0.9rem + 3.4vw, 4.4rem); font-weight: 700; letter-spacing: -0.035em; line-height: 1.08; max-width: 24ch; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .k1-fill span { color: rgb(255 255 255 / 0.2); background-image: linear-gradient(#fff, #fff); background-repeat: no-repeat; background-size: 0% 100%; -webkit-background-clip: text; background-clip: text; animation: k1-fill linear both; animation-timeline: view(); animation-range: cover 15% cover 55%; }
+    @keyframes k1-fill { to { background-size: 100% 100%; } }
+  }
+}
+
+/* Poster rail (audiences) */
+.k1-posters { --rail-item: min(74%, 19rem); }
+.poster { position: relative; display: flex !important; flex-direction: column; justify-content: flex-end; gap: var(--space-xs); aspect-ratio: 2 / 3; padding: var(--space-l); text-decoration: none; color: #fff; place-items: initial; isolation: isolate; overflow: hidden; }
+.poster::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, transparent 35%, rgb(0 0 0 / 0.8)); }
+.poster .p-n { position: absolute; top: var(--space-l); left: var(--space-l); font-weight: 700; color: var(--lka-gold); letter-spacing: 0.1em; font-size: var(--step--1); background: none !important; padding: 0 !important; margin: 0 !important; backdrop-filter: none !important; }
+.poster strong { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); letter-spacing: -0.035em; line-height: 1; }
+.poster .p-d { font-size: var(--step--1); color: #e2dcdd; background: none !important; padding: 0 !important; margin: 0 !important; backdrop-filter: none !important; }
+.poster { transition: transform 0.4s; }
+.poster:hover { transform: scale(0.98); }
+.poster:hover strong { text-decoration: underline; text-decoration-color: var(--lka-gold); }
+
+/* Proof: full-bleed photo with giant words */
+.k1-proof { position: relative; display: grid; min-height: 100svh; isolation: isolate; overflow: clip; }
+.k1-proof-media { position: absolute; inset: 0; z-index: -1; aspect-ratio: auto; place-items: start end; }
+.k1-proof-media > span { position: absolute; top: var(--space-l); right: var(--gutter); }
+.k1-proof-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(14 12 13 / 0.2), rgb(14 12 13 / 0.92)); }
+.k1-proof-in { align-self: end; padding-block: var(--space-3xl); display: grid; gap: var(--space-2xl); }
+.k1-proof h2 { display: grid; font-size: clamp(2.4rem, 0.2rem + 11.5vw, 13rem); text-transform: uppercase; letter-spacing: -0.06em; line-height: 0.85; }
+.k1-proof h2 .plus { color: var(--lka-gold); font-size: 0.55em; line-height: 1; }
+.k1-proof h2 .outline { -webkit-text-stroke-width: 2px; }
+
+/* Inner page hero: full-bleed photo, giant title */
+.k1-page-hero { min-height: min(82svh, 52rem); }
+.k1-page-hero .k1-hero-media > span { top: var(--space-m); left: auto; right: var(--gutter); }
+.k1-page-hero-in { align-self: end; display: grid; gap: var(--space-l); padding-block: var(--space-2xl); }
+.k1-page-hero h1 { font-size: clamp(2.6rem, 0.6rem + 8vw, 9rem); letter-spacing: -0.05em; line-height: 0.9; max-width: 14ch; }
+.k1-page-hero .lead { color: #ece6e8; }
+.k1-page-hero .lead a { color: #fff; }
+
+/* Inner page content: centred cinematic column */
+.k1-doc-in, .k1-article-in { max-width: 48rem; }
+.k1-doc-in .doc-sec > h2 { font-size: clamp(2rem, 1rem + 4vw, 4.8rem); }
+.k1-side { margin-top: var(--space-3xl); }
+.k1-side .side-card { border-color: rgb(253 185 19 / 0.4); }
+@media (min-width: 72rem) { .k1-article .article-fig { margin-inline: -10rem; } .k1-article .pull { margin-left: -6rem; } }
+
+/* Programme modules as cinematic tiles */
+.mod { background: linear-gradient(160deg, #2a0a1a, #120a0e); border-color: rgb(253 185 19 / 0.2); }
+
+/* Photos: poster text sits above the photo and its gradient */
+.poster.has-photo::before { background: linear-gradient(180deg, rgb(0 0 0 / 0.05) 30%, rgb(0 0 0 / 0.85)); }
+.k1-hero-media.has-photo::after { background: linear-gradient(90deg, rgb(14 12 13 / 0.82) 0%, rgb(14 12 13 / 0.5) 38%, rgb(14 12 13 / 0) 72%), linear-gradient(180deg, rgb(14 12 13 / 0.3) 0%, rgb(14 12 13 / 0.2) 40%, rgb(14 12 13 / 0.94) 100%); }
+@media (max-width: 47.99rem) { .k1-hero-media.has-photo::after { background: linear-gradient(180deg, rgb(14 12 13 / 0.55) 0%, rgb(14 12 13 / 0.6) 45%, rgb(14 12 13 / 0.95) 100%); } }
+.k1-hero .eyebrow, .k1-page-hero .eyebrow { text-shadow: 0 1px 14px rgb(0 0 0 / 0.7); }
+.k1-proof-media.has-photo::after { background: linear-gradient(180deg, rgb(14 12 13 / 0.25), rgb(14 12 13 / 0.94)); }

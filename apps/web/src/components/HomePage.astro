@@ -1,5 +1,12 @@
 ---
 import Base from "../layouts/Base.astro";
+import Audiences from "./home/Audiences.astro";
+import Media from "./Media.astro";
+import News from "./home/News.astro";
+import Newsletter from "./home/Newsletter.astro";
+import Proof from "./home/Proof.astro";
+import StepsPinned from "./home/StepsPinned.astro";
+import Stories from "./home/Stories.astro";
 import { localizePath, t, type Locale } from "../lib/i18n";
 
 interface Props {
@@ -10,7 +17,7 @@ const { locale } = Astro.props;
 
 <Base locale={locale} path="/">
   <section class="k1-hero" aria-labelledby="hero-h">
-    <div class="k1-hero-media ph ph--purple"></div>
+    <Media tone="purple" class="k1-hero-media" label={t(locale, "media.heroPlaceholder")} />
     <div class="wrap k1-hero-in">
       <p class="eyebrow">{t(locale, "home.eyebrow")}</p>
       <h1 id="hero-h">{t(locale, "home.title")}</h1>
@@ -37,4 +44,10 @@ const { locale } = Astro.props;
       </p>
     </div>
   </section>
+  <Audiences locale={locale} />
+  <StepsPinned locale={locale} />
+  <Proof locale={locale} />
+  <Stories locale={locale} />
+  <News locale={locale} />
+  <Newsletter locale={locale} />
 </Base>

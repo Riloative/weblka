@@ -1,0 +1,40 @@
+---
+import Gap from "../Gap.astro";
+import Media from "../Media.astro";
+import { stories } from "../../data/home";
+import { localizePath, t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<section class="sec stories" aria-labelledby="stories-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="stories-h">{t(locale, "stories.title")}</h2>
+      <a class="more" href={localizePath("/stojantiesiems/istorijos/", locale)}>
+        {t(locale, "stories.all")}
+        <svg width="20" height="20" aria-hidden="true">
+          <use href="#i-arrow"></use>
+        </svg>
+      </a>
+    </div>
+    <ul class="rail" role="list" aria-label={t(locale, "stories.rail")}>
+      {stories.map((s) => (
+        <li>
+          <a class="story" href={localizePath("/stojantiesiems/istorijos/", locale)}>
+            <Media tone={s.tone} ratio="3/4" label={t(locale, "media.placeholder")} />
+            <span class="story-q">
+              <Gap>{t(locale, "stories.quotePending")}</Gap>
+            </span>
+            <span class="story-meta muted">
+              <Gap>{t(locale, "stories.namePending")}</Gap>
+            </span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,33 @@
+---
+import Gap from "../Gap.astro";
+import Media from "../Media.astro";
+import { proofFacts } from "../../data/home";
+import { t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<section class="k1-proof" aria-labelledby="proof-h">
+  <Media tone="ink" class="k1-proof-media" label={t(locale, "media.placeholder")} />
+  <div class="wrap k1-proof-in">
+    <h2 id="proof-h">
+      <span>{t(locale, "proof.bachelor")}</span>
+      <span class="plus" aria-hidden="true">
+        +
+      </span>
+      <span class="visually-hidden"> {t(locale, "proof.and")} </span>
+      <span class="outline">{t(locale, "proof.lieutenant")}</span>
+    </h2>
+    <dl class="facts-row">
+      {proofFacts.map((f) => (
+        <div>
+          <dt>{t(locale, f.label)}</dt>
+          <dd>{f.value ?? <Gap>{t(locale, "proof.pending")}</Gap>}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</section>

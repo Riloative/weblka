@@ -13,4 +13,9 @@ export default defineConfig({
   },
   integrations: [sitemap({ i18n: { defaultLocale: "lt", locales: { lt: "lt-LT", en: "en-GB" } } })],
   build: { inlineStylesheets: "auto" },
+  vite: {
+    // The default CSS minifier (Lightning CSS) folds `animation-timeline` into the `animation` shorthand,
+    // which browsers do not support, and that silently breaks every scroll-driven animation. esbuild leaves it alone.
+    build: { cssMinify: "esbuild" },
+  },
 });

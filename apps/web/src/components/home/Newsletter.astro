@@ -1,0 +1,53 @@
+---
+import { localizePath, t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+// The form posts to the forms API, which is built in a later phase (server-side validation, rate limiting,
+// double opt-in). Until then the endpoint does not exist.
+---
+
+<section class="sec nl" aria-labelledby="nl-h">
+  <div class="wrap nl-grid">
+    <h2 id="nl-h">{t(locale, "newsletter.title")}</h2>
+    <form class="nl-form" action="/api/forms/newsletter/" method="post">
+      <input type="hidden" name="locale" value={locale} />
+      <fieldset>
+        <legend>{t(locale, "newsletter.legend")}</legend>
+        <label>
+          <input type="checkbox" name="list" value="applicants" /> {t(locale, "newsletter.applicants")}
+        </label>
+        <label>
+          <input type="checkbox" name="list" value="readers" /> {t(locale, "newsletter.readers")}
+        </label>
+        <label>
+          <input type="checkbox" name="list" value="alumni" /> {t(locale, "newsletter.alumni")}
+        </label>
+      </fieldset>
+      <div class="nl-row">
+        <label for="nl-email" class="visually-hidden">
+          {t(locale, "newsletter.email")}
+        </label>
+        <input
+          id="nl-email"
+          type="email"
+          name="email"
+          autocomplete="email"
+          placeholder={t(locale, "newsletter.placeholder")}
+          required
+        />
+        <button class="btn btn-ink" type="submit">
+          {t(locale, "newsletter.subscribe")}
+          <svg width="20" height="20" aria-hidden="true">
+            <use href="#i-arrow"></use>
+          </svg>
+        </button>
+      </div>
+      <a class="rss" href={localizePath("/naujienos/rss.xml", locale)}>
+        {t(locale, "newsletter.rss")}
+      </a>
+    </form>
+  </div>
+</section>

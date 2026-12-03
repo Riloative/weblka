@@ -1,0 +1,18 @@
+---
+import type { Tone } from "../data/home";
+
+interface Props {
+  tone?: Tone;
+  /** CSS aspect ratio, e.g. "16/10". Omit when the parent sizes the frame. */
+  ratio?: string;
+  /** Placeholder label shown until a real photo is supplied. */
+  label?: string;
+  class?: string;
+}
+const { tone = "purple", ratio, label, class: className } = Astro.props;
+// Photo frame. Shows a tinted placeholder for now; real photos arrive with the CMS (and owner approval to publish).
+---
+
+<div class:list={["ph", `ph--${tone}`, className]} style={ratio ? `--ratio:${ratio}` : undefined}>
+  {label && <span>{label}</span>}
+</div>

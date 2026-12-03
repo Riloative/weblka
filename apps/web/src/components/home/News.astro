@@ -1,0 +1,37 @@
+---
+import Media from "../Media.astro";
+import { sampleNews } from "../../data/home";
+import { localizePath, t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<section class="sec k1-news" aria-labelledby="news-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="news-h">{t(locale, "news.title")}</h2>
+      <a class="more" href={localizePath("/naujienos/", locale)}>
+        {t(locale, "news.all")}
+        <svg width="20" height="20" aria-hidden="true">
+          <use href="#i-arrow"></use>
+        </svg>
+      </a>
+    </div>
+    <ul class="news-list" role="list">
+      {sampleNews.map((n) => (
+        <li>
+          <article>
+            <a href={localizePath("/naujienos/", locale)} class="news-card">
+              <Media tone={n.tone} ratio="16/10" label={t(locale, "media.placeholder")} />
+              <time datetime={n.date}>{n.date}</time>
+              <h3>{n.title[locale]}</h3>
+            </a>
+          </article>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
