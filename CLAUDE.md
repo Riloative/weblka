@@ -3,13 +3,21 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Stack (D13) and sitemap (D14) approved. Direction E „Kinetika“ chosen (D17). The owner wants whole-site style options (D18): K1 „Kino“, K2 „Tipografija“ and K3 „Kontrastas“ (round 4, four pages each, `prototypes/kinetika/`) await the owner's choice.** See `docs/design/README.md`. Prototypes (not production code) are in `prototypes/`.
-Also read `docs/stack-proposal.md` and `docs/sitemap.md`.
+**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Foundations phase is built** (`apps/web`); next is the **component library** phase (split `kinetika.css` into components; build the remaining K1 sections: posters, pinned steps, proof, stories, news, newsletter).
 Read first:
+- `docs/decisions.md`: decision log (newest first)
 - `docs/discovery.md`: facts, owner decisions, open items
-- `docs/decisions.md`: decision log
+- `docs/stack-proposal.md`, `docs/sitemap.md`
 - `docs/compliance-480.md`: the legal checklist for public-sector sites (Resolution 480)
+- `docs/design/README.md`: design rounds; the approved prototype is `prototypes/kinetika/k1-kino/`
 - `brand/reference/`: screenshots of the current site
+
+## Architecture
+- pnpm workspace. `apps/web` is the public site: Astro, `output: "static"`, TypeScript strict (TS 6.0.x, because `astro check` lacks TS 7 support).
+- `apps/web/src/lib/i18n.ts`: locales, `t()`, plural/date/number formatting, `localizePath()`. UI strings live in `src/i18n/lt.json` and `en.json`; keys must match (unit-tested).
+- `apps/web/src/layouts/Base.astro`: head (canonical, hreflang), skip link, `Header` (menu button + full-screen menu), `Footer` (Resolution 480 links).
+- Styles: `tokens.css` (design tokens) → `global.css` (fonts, reset, a11y) → `kinetika.css` (K1).
+- Planned, not built yet: `apps/cms` (Payload), `apps/forms` (forms API), containers.
 
 ## Ground rules
 - **The repository is public, by owner decision D15.** Never commit secrets, server hostnames/IPs, internal URLs, admin paths, personal data, or the style book PDF.
@@ -24,9 +32,13 @@ Read first:
 ## Workflow
 - Develop on the assigned feature branch; one PR per phase (foundations → components → templates → migration → hardening → launch).
 - The owner loves the pinned admission section (the page holds while the 4 steps are scrolled). Keep it, built in CSS (scroll-driven + sticky), with a reduced-motion fallback.
-- Design choices: the owner wants a clearly **modern** look, not an evolution of the current site (round 1 was rejected as "boring"). Build 2–3 coded options, take Playwright screenshots at phone, tablet and desktop widths, commit them to `docs/design/`, recommend one, and wait for the owner.
+- Design choices beyond K1: the owner wants a clearly **modern** look. For significant new choices build 2–3 coded options, take Playwright screenshots at phone, tablet and desktop widths, commit them to `docs/design/`, recommend one, and wait for the owner.
 
 ## Commands
-- View prototypes: `python3 -m http.server 8765 -d prototypes`, then open `http://127.0.0.1:8765/`. Fonts don't load over `file://`.
-- Rebuild the Kinetika style prototypes after editing content: `python3 prototypes/kinetika/build.py`.
-- Production commands will be added in the foundations phase.
+- `pnpm install`, then `pnpm dev` (site at http://localhost:4321)
+- `pnpm lint` (ESLint + Prettier), `pnpm format`, `pnpm check` (types), `pnpm test` (Vitest)
+- `pnpm build`, then `pnpm e2e` (Playwright + axe against the built site)
+- Lighthouse budgets: `pnpm build && npx @lhci/cli@0.16.1 autorun`
+- View prototypes: `python3 -m http.server 8765 -d prototypes`; rebuild Kinetika prototypes: `python3 prototypes/kinetika/build.py`
+- If `pnpm preview` says a server is already running: `pnpm --filter @weblka/web exec astro preview stop`
+- When scripting doc edits from the shell, never put backtick-quoted text in an unquoted heredoc: the shell runs it. Write a script file instead.

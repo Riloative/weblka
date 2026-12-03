@@ -1,0 +1,24 @@
+{
+  "name": "@weblka/web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1 --port 4321 --ignore-lock",
+    "check": "astro check",
+    "test": "vitest run",
+    "e2e": "playwright test --trace off"
+  },
+  "dependencies": {
+    "astro": "^7.4.14",
+    "@astrojs/sitemap": "^3.7.7"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

@@ -2,6 +2,18 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — K1 final; foundations phase
+- **[owner] D21** **K1 „Kino“ is the final design** (menu button only, menu links without numbers, photo-led pages). Design decision 1 is closed.
+- **[impl]** Foundations built in `apps/web`: Astro 7.4 static site in a pnpm workspace; design tokens (`src/styles/tokens.css`); K1 styles carried over from the approved prototype (`kinetika.css`, to be split per component in the next phase); Base layout with header, full-screen menu and footer; Lithuanian at `/` and English at `/en/` with canonical and hreflang links; home hero and statement in both languages; one static 404.
+- **[impl]** **TypeScript pinned to 6.0.x**: `astro check` does not support TypeScript 7 yet (it says so itself). Revisit when Astro's TS 7 support is stable.
+- **[impl]** i18n is a small in-house module (`src/lib/i18n.ts`) using `Intl.PluralRules`, `Intl.DateTimeFormat` and `Intl.NumberFormat`; no runtime library. Missing strings fall back to Lithuanian, then to the key, so gaps are visible.
+- **[impl]** Fonts: Arimo Latin (20 KB) plus a Lithuanian-only subset cut with `pyftsubset` (3 KB, was 97 KB).
+- **[impl]** The language switcher goes to the equivalent page, or to the other language's home page when none exists. Footer institutional links always point to the Lithuanian pages (English gets a curated subset, D10).
+- **[impl]** CI (GitHub Actions): lint, type check, unit tests, build, Playwright end-to-end with axe (desktop + phone, LT + EN), Lighthouse budgets (≥ 95 in all categories, LCP ≤ 2.5 s, CLS ≤ 0.1, TBT ≤ 200 ms, page ≤ 400 KB, zero third-party requests), gitleaks, `pnpm audit`, CodeQL, Dependabot. Actions are pinned by major version; pin to commit SHAs in the hardening phase.
+- **[impl]** Local Node is 22; CI uses Node 26 LTS (`.nvmrc`). `@playwright/test` is pinned to 1.63.0.
+- **[impl]** `astro preview` needs `--ignore-lock` under the Playwright web server, otherwise it exits when another preview is registered.
+- **[impl]** Not in this phase: CMS, forms API, containers, CSP and security headers, `security.txt` (needs a real security contact from LKA), real photos (awaiting approval to publish), the remaining home sections and page templates.
+
 ## 2026-12-02 — Menu links without numbers
 - **[owner] D20** No numbers (01–06) next to the main sections in the full-screen menu; text only. Applied to the full-screen menu in all K styles. K2/K3 top-bar numbers and the step numbers 01–04 are unchanged.
 

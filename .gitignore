@@ -1,71 +1,24 @@
-# Prerequisites
-*.d
+# Dependencies and build output
+node_modules/
+dist/
+.astro/
+.pnpm-store/
+coverage/
+playwright-report/
+test-results/
+.lighthouseci/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Environment and secrets (never commit)
+.env
+.env.*
+!.env.example
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# Build directories
-[Bb]uild/
-[Bb]uild-*/
-cmake-build-*/
-
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
-
-# Temporary files
-*.tmp
-*.log
-*.bak
+# Editors and OS
+.DS_Store
 *.swp
-
-# vcpkg
-vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+.idea/
+.vscode/*
+!.vscode/extensions.json
 
 # Owner-supplied photos of identifiable people: kept out of the public repo until approved
 prototypes/kinetika/_photos/

@@ -1,0 +1,10 @@
+node_modules
+dist
+.astro
+pnpm-lock.yaml
+prototypes
+docs
+brand
+apps/web/public
+apps/web/src/styles/kinetika.css
+*.md

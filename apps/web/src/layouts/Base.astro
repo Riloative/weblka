@@ -1,0 +1,75 @@
+---
+import "../styles/tokens.css";
+import "../styles/global.css";
+import "../styles/kinetika.css";
+import Icons from "../components/Icons.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { LOCALES, localizePath, t, type Locale } from "../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  /** Locale-neutral path of this page, e.g. "/" or "/stojantiesiems/". */
+  path: string;
+  title?: string;
+  description?: string;
+  /** Locales this page exists in. Drives hreflang and the language switcher. */
+  availableIn?: readonly Locale[];
+  /** Keep out of search engines (error pages, drafts). */
+  noindex?: boolean;
+  updated?: Date;
+}
+const {
+  locale,
+  path,
+  title,
+  description = t(locale, "site.description"),
+  availableIn = LOCALES,
+  noindex = false,
+  updated = new Date(),
+} = Astro.props;
+
+const site = Astro.site ?? new URL("https://www.lka.lt");
+const abs = (l: Locale) => new URL(localizePath(path, l), site).href;
+const fullTitle = title ? `${title} – ${t(locale, "site.name")}` : t(locale, "site.name");
+const other: Locale = locale === "lt" ? "en" : "lt";
+const alternatePath = availableIn.includes(other) ? path : null;
+---
+
+<!doctype html>
+<html lang={locale} class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={abs(locale)} />
+    {availableIn.map((l) => (
+      <link rel="alternate" hreflang={l} href={abs(l)} />
+    ))}
+    {availableIn.includes("lt") && <link rel="alternate" hreflang="x-default" href={abs("lt")} />}
+    <link rel="icon" href="/brand/lka-emblem.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/arimo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={abs(locale)} />
+    <meta property="og:locale" content={locale === "lt" ? "lt_LT" : "en_GB"} />
+    <meta name="theme-color" content="#0e0c0d" />
+    <script is:inline>
+      document.documentElement.classList.remove("no-js");
+    </script>
+  </head>
+  <body>
+    <Icons />
+    <a class="skip-link" href="#turinys">
+      {t(locale, "a11y.skip")}
+    </a>
+    <Header locale={locale} alternatePath={alternatePath} />
+    <main id="turinys">
+      <slot />
+    </main>
+    <Footer locale={locale} updated={updated} />
+  </body>
+</html>

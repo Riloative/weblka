@@ -1,0 +1,106 @@
+---
+import { isoDate, localizePath, t, type Locale, type MessageKey } from "../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  updated: Date;
+}
+const { locale, updated } = Astro.props;
+
+// Section names fixed by Government Resolution No. 480, p. 13 (docs/compliance-480.md). Never rename the Lithuanian ones.
+const institutional: { key: MessageKey; path: string }[] = [
+  { key: "inst.structure", path: "/struktura-ir-kontaktai/" },
+  { key: "inst.legal", path: "/teisine-informacija/" },
+  { key: "inst.activities", path: "/veiklos-sritys/" },
+  { key: "inst.whistleblowers", path: "/praneseju-apsauga/" },
+  { key: "inst.anticorruption", path: "/korupcijos-prevencija/" },
+  { key: "inst.administrative", path: "/administracine-informacija/" },
+  { key: "inst.services", path: "/paslaugos/" },
+  { key: "inst.openData", path: "/atviri-duomenys/" },
+  { key: "inst.dataProtection", path: "/asmens-duomenu-apsauga/" },
+  { key: "inst.links", path: "/nuorodos/" },
+  { key: "inst.faq", path: "/duk/" },
+  { key: "inst.consultation", path: "/konsultavimasis/" },
+  { key: "inst.careers", path: "/karjera/" },
+];
+// The institutional sections exist in Lithuanian; English gets only the curated subset later (D10).
+const instLocale: Locale = "lt";
+---
+
+<footer class="ftr">
+  <div class="wrap">
+    <p class="slogan" lang="lt">
+      {t(locale, "footer.slogan")}
+    </p>
+    <div class="ftr-grid">
+      <div class="identity">
+        <img src="/brand/lka-emblem.svg" alt="" width="48" height="55" loading="lazy" />
+        <p class="f-name">
+          {t(locale, "site.nameLine1")}
+          <br />
+          {t(locale, "site.nameLine2")}
+        </p>
+        <p>{t(locale, "footer.address")}</p>
+        <p>
+          {t(locale, "footer.phone")}
+          <a href="tel:+37052126313">+370 5 212 6313</a>
+          <br />
+          {t(locale, "footer.email")}
+          <a href="mailto:lka@mil.lt">lka@mil.lt</a>
+        </p>
+        <p>{t(locale, "footer.entityCode")}</p>
+      </div>
+      <nav aria-labelledby="f-inst">
+        <h2 id="f-inst" class="f-h">
+          {t(locale, "footer.institutional")}
+        </h2>
+        <ul role="list" class="two-col">
+          {institutional.map((item) => (
+            <li>
+              <a href={localizePath(item.path, instLocale)} hreflang="lt">
+                {t(locale, item.key)}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+      <div>
+        <h2 class="f-h">{t(locale, "footer.follow")}</h2>
+        <ul role="list">
+          <li>
+            <a href="https://www.facebook.com/" rel="noopener">
+              Facebook
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/" rel="noopener">
+              Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/" rel="noopener">
+              YouTube
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <p>{t(locale, "footer.rights", { year: updated.getFullYear() })}</p>
+      <ul role="list">
+        <li>
+          <a href={localizePath("/prieinamumas/", locale)}>{t(locale, "footer.accessibilityStatement")}</a>
+        </li>
+        <li>
+          <a href={localizePath("/informacijos-rodykle/", locale)}>{t(locale, "nav.siteIndex")}</a>
+        </li>
+        <li>
+          <a href={localizePath("/slapukai/", locale)}>{t(locale, "footer.cookies")}</a>
+        </li>
+      </ul>
+      <p>
+        {t(locale, "footer.updated")} <time datetime={isoDate(updated)}>{isoDate(updated)}</time>
+      </p>
+    </div>
+  </div>
+</footer>

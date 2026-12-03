@@ -1,0 +1,40 @@
+---
+import Base from "../layouts/Base.astro";
+import { localizePath, t, type Locale } from "../lib/i18n";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<Base locale={locale} path="/">
+  <section class="k1-hero" aria-labelledby="hero-h">
+    <div class="k1-hero-media ph ph--purple"></div>
+    <div class="wrap k1-hero-in">
+      <p class="eyebrow">{t(locale, "home.eyebrow")}</p>
+      <h1 id="hero-h">{t(locale, "home.title")}</h1>
+      <div class="k1-hero-row">
+        <p class="lead">{t(locale, "home.lead")}</p>
+        <div class="actions">
+          <a class="btn btn-gold" href={localizePath("/stojantiesiems/#registracija", locale)}>
+            {t(locale, "cta.register")}
+            <svg width="20" height="20" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+          <a class="btn btn-line" href={localizePath("/stojantiesiems/#kelias", locale)}>
+            {t(locale, "cta.howToApply")}
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec k1-statement" aria-label={t(locale, "nav.about")}>
+    <div class="wrap">
+      <p class="k1-fill">
+        <span>{t(locale, "home.statement")}</span>
+      </p>
+    </div>
+  </section>
+</Base>
