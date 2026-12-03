@@ -2,6 +2,14 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Hardening: full content security policy, security.txt, read-only containers
+- **[impl]** Full CSP on the public site: `default-src 'none'`, own scripts and styles only, no `unsafe-inline`. To get there the build stopped inlining scripts and styles, and the two uses of `style` attributes (menu stagger, photo frame proportions) moved into stylesheets. One fixed inline line remains, allowed by hash. Described in `docs/security.md`.
+- **[impl]** `tests/e2e/csp.spec.ts` loads every page under the policy read from the Caddyfile and fails on anything blocked; verified that it does fail under a broken policy.
+- **[impl]** `Media.astro` accepts a fixed set of proportions (each needs a CSS rule) instead of any string.
+- **[impl]** `security.txt` is generated at build time from `SECURITY_CONTACT` and not published without one.
+- **[impl]** Read-only root file systems for the web server, internal entrance and CMS (the forms API already had one). The forms API sends `default-src 'none'` with every answer.
+- **[impl]** HSTS without `includeSubDomains`/`preload`: that binds other lka.lt subdomains and is IT's decision.
+
 ## 2026-12-03 — Contact form and service rating
 - **[impl]** Contact form on the contacts page (LT + EN), linked from the accessibility statement as its feedback channel. Messages are encrypted with their **own key pair**, separate from registrations, because different people read them. Like the registration key, the server holds only the public half.
 - **[impl]** The contact form is **off by default**: the forms API answers "unavailable" and stores nothing until a public key and a retention period are configured (new open item O21). Starting the service with a key but no retention period is an error.

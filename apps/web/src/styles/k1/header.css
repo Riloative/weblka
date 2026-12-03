@@ -60,3 +60,14 @@ html:not(.no-js) .menu[data-open="false"] { display: none; }
   @keyframes k-menu-in { from { opacity: 0; } }
   @keyframes k-menu-item { from { opacity: 0; transform: translateY(28px); } }
 }
+/* Stagger for the menu items. Set here, not in a style attribute, so the content security policy needs no exception. */
+.menu-main li:nth-child(1) { --i: 1; }
+.menu-main li:nth-child(2) { --i: 2; }
+.menu-main li:nth-child(3) { --i: 3; }
+.menu-main li:nth-child(4) { --i: 4; }
+.menu-main li:nth-child(5) { --i: 5; }
+.menu-main li:nth-child(6) { --i: 6; }
+.menu-main li:nth-child(7) { --i: 7; }
+.menu-main li:nth-child(8) { --i: 8; }
+.menu-main li:nth-child(9) { --i: 9; }
+.menu-main li:nth-child(10) { --i: 10; }

@@ -99,6 +99,7 @@ describe("registration", () => {
     expect(res.status).toBe(200);
     expect(await res.json()).toEqual({ ok: true });
     expect(res.headers.get("cache-control")).toBe("no-store");
+    expect(res.headers.get("content-security-policy")).toBe("default-src 'none'; frame-ancestors 'none'");
     expect(t.store.registrations).toHaveLength(1);
     const row = t.store.registrations[0]!;
     expect(row.sealed.toString("utf8")).not.toContain("Pavardenis");

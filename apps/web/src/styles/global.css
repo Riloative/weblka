@@ -183,3 +183,19 @@ select {
 [hidden] {
   display: none !important;
 }
+/* Frame proportions (Media.astro). Classes of a fixed set instead of a style attribute: see docs/security.md. */
+.ph[data-ratio="16/9"] {
+  --ratio: 16 / 9;
+}
+.ph[data-ratio="16/10"] {
+  --ratio: 16 / 10;
+}
+.ph[data-ratio="3/4"] {
+  --ratio: 3 / 4;
+}
+.ph[data-ratio="4/3"] {
+  --ratio: 4 / 3;
+}
+.ph[data-ratio="1/1"] {
+  --ratio: 1;
+}

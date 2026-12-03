@@ -77,8 +77,8 @@ const sections = [
 <div class="menu" id="meniu" data-open="false">
   <nav class="menu-grid" aria-label={t(locale, "nav.fullMenu")}>
     <ul class="menu-main" role="list">
-      {sections.map((s, i) => (
-        <li style={`--i:${i + 1}`}>
+      {sections.map((s) => (
+        <li>
           <a href={href(s.route, locale)}>{t(locale, s.key)}</a>
         </li>
       ))}

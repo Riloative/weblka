@@ -36,6 +36,7 @@ PAYLOAD_SECRET=$(rand)
 BUILDER_HOOK_SECRET=$(rand)
 CMS_API_KEY=
 BUILDER_REQUIRE_CMS=0
+SECURITY_CONTACT=security@example.test
 FORMS_ALTCHA_HMAC_KEY=$(rand)
 FORMS_REGISTRATION_PUBLIC_KEY=$(head -c 32 /dev/urandom | base64 | tr '+/' '-_' | tr -d '=\n')
 FORMS_REGISTRATION_RETENTION_DAYS=1
@@ -86,7 +87,11 @@ done
 echo "$headers" | grep -qi '^server:' && fail "the Server header should be removed"
 asset=$(echo "$page" | grep -o '/_astro/[^"]*\.css' | head -1)
 curl -sI "http://$WEB$asset" | grep -qi 'cache-control: .*immutable' || fail "fingerprinted files should be cached for good"
-ok "security and cache headers"
+echo "$headers" | grep -i '^content-security-policy:' | grep -q "default-src 'none'; script-src 'self'" || fail "full content security policy"
+echo "$headers" | grep -i '^content-security-policy:' | grep -q "unsafe-inline" && fail "the policy must not allow inline code"
+curl -s --noproxy '*' "http://$WEB/.well-known/security.txt" | grep -q '^Contact: mailto:security@example.test' || fail "security.txt"
+curl -s --noproxy '*' -D - -o /dev/null "http://$WEB/api/forms/challenge" | grep -qi "^content-security-policy: default-src 'none'" || fail "forms API policy"
+ok "security and cache headers, content security policy, security.txt"
 
 [ "$(status "http://$WEB/api/forms/health")" = 404 ] || fail "forms health check must not be public"
 [ "$(status "http://$WEB/api/forms/challenge")" = 200 ] || fail "forms API through the web server"
@@ -99,6 +104,7 @@ for path in /admin /api/users /admin/login; do
   code=$(status -k --resolve "$ADMIN_HOST:18443:127.0.0.1" "https://$ADMIN_HOST:18443$path")
   case "$code" in 302 | 401) ;; *) fail "CMS $path answered $code without sign-in" ;; esac
 done
+admin -I "https://$ADMIN_HOST:18443/admin" | grep -qi "^content-security-policy: frame-ancestors 'none'" || fail "editors' entrance headers"
 admin -I "https://$ADMIN_HOST:18443/admin" | grep -i '^location:' | grep -q '/authelia/' ||
   fail "the CMS should send visitors to the sign-in page"
 [ "$(admin -o /dev/null -w '%{http_code}' "https://$ADMIN_HOST:18443/authelia/")" = 200 ] || fail "sign-in page"

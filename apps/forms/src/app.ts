@@ -51,6 +51,8 @@ export function createApp(deps: Deps): Hono {
     c.header("Cache-Control", "no-store");
     c.header("X-Content-Type-Options", "nosniff");
     c.header("Referrer-Policy", "no-referrer");
+    // Answers are JSON. If a browser were ever tricked into showing one as a page, nothing in it may run.
+    c.header("Content-Security-Policy", "default-src 'none'; frame-ancestors 'none'");
   });
   app.onError((err, c) => {
     // The message of an unexpected error may quote input, so only its class is logged.

@@ -99,12 +99,13 @@ Checked by hand once (not automated): password alone does not open the CMS; pass
 
 ## Not done yet
 
-- **Full content security policy.** A first part is set (no framing, no plug-ins, forms post only to the site itself). The script and style rules come in the hardening phase.
 - **Redirects** from old lka.lt addresses, and the bare-domain to `www` redirect (needs the migration inventory).
 - **Analytics** (self-hosted, D9) is not in the stack yet.
 - **Image delivery.** The server builds images from a checkout. Whether CI should publish images for the server to pull depends on O10.
 - **Monitoring and alerts** (site down, build failed, backup missing, certificate expiring).
-- **`security.txt`** needs a contact from LKA.
+- **`security.txt`** is published once `SECURITY_CONTACT` is set; LKA has not named a contact yet.
+
+Security measures as a whole are described in `docs/security.md`.
 
 ## Needed from LKA IT (O10)
 

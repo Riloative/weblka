@@ -14,6 +14,9 @@
 		X-Content-Type-Options "nosniff"
 		Referrer-Policy "same-origin"
 		X-Robots-Tag "noindex, nofollow"
+		# The CMS and sign-in pages manage their own scripts; here we only forbid framing and plug-ins.
+		Content-Security-Policy "frame-ancestors 'none'; object-src 'none'; base-uri 'self'"
+		Cross-Origin-Opener-Policy "same-origin"
 		-Server
 	}
 
