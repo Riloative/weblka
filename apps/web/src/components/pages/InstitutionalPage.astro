@@ -34,7 +34,7 @@ const updated = new Date();
             <Gap>{t(locale, "page.sectionPending")}</Gap>
           </p>
         </div>
-        <p class="muted updated">
+        <p class="muted updated" data-pagefind-ignore>
           {t(locale, "page.updated")} <time datetime={isoDate(updated)}>{isoDate(updated)}</time>
         </p>
       </div>

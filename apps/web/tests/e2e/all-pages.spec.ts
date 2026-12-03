@@ -2,7 +2,7 @@ import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { ROUTES } from "../../src/lib/routes";
+import { ROUTES, type RouteId } from "../../src/lib/routes";
 
 // Every page in the built site gets the same baseline checks, so a new page cannot ship without them.
 const DIST = join(import.meta.dirname, "../../dist");
@@ -20,25 +20,7 @@ const pages = listPages(DIST).sort();
  * Pages in the route table that are not built yet. Links to them are expected to be dead for now.
  * Remove a route from this list when its page is built; the test fails if a listed page already exists.
  */
-const NOT_BUILT_YET = [
-  "parents",
-  "stories",
-  "studies",
-  "soldiers",
-  "community",
-  "research",
-  "about",
-  "press",
-  "events",
-  "contacts",
-  "search",
-  "easyRead",
-  "signLanguage",
-  "siteIndex",
-  "accessibility",
-  "cookies",
-  "newsFeed",
-] as const;
+const NOT_BUILT_YET: RouteId[] = [];
 const expectedDead = new Set<string>(
   NOT_BUILT_YET.flatMap((id) => {
     const r = ROUTES[id];
@@ -49,7 +31,7 @@ const expectedDead = new Set<string>(
 const FUTURE_ENDPOINTS = ["/api/forms/newsletter/", "/api/forms/registration/"];
 
 test("the site has the expected number of pages", () => {
-  expect(pages.length).toBeGreaterThanOrEqual(29);
+  expect(pages.length).toBeGreaterThanOrEqual(55);
 });
 
 for (const url of pages) {

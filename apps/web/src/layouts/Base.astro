@@ -95,7 +95,7 @@ const fullTitle = title ? `${title} – ${t(locale, "site.name")}` : t(locale, "
       {t(locale, "a11y.skip")}
     </a>
     <Header locale={locale} switchTo={switchTo} />
-    <main id="turinys">
+    <main id="turinys" data-pagefind-body>
       <slot />
     </main>
     <Footer locale={locale} updated={updated} />

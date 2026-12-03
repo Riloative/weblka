@@ -2,6 +2,14 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Remaining pages: hubs, legal pages, search, feeds
+- **[impl]** The 17 remaining routes are built; every route in the route table now has a page (55 pages). They come from one registry, `src/data/pages.ts`, rendered by `GenericPage.astro` through catch-all routes (`src/pages/[...slug].astro`, `src/pages/en/[...slug].astro`). Kinds: hub (studies, research, about), contacts, community, events, site index, accessibility statement, easy-to-read, sign language, search, cookies, and "pending" pages (parents, stories, soldiers, press).
+- **[impl]** Nothing is invented: hubs list their child pages, contacts repeat only what the current site publishes, everything else is a gap marker. The accessibility statement has the legally required structure, but its compliance status, responsible contact and dates are gap markers until an assessment is done. Easy-to-read text and the sign-language video must be produced by specialists (owner action).
+- **[impl]** Search uses **Pagefind**: the index is built from the static pages after `astro build` (`pnpm build` runs both) and served as static files, so there is no search server and no third party. Results are announced in a live region; without JavaScript the page points to the site index. Only `<main>` is indexed.
+- **[impl]** RSS 2.0 news feeds at `/naujienos/rss.xml` and `/en/news/rss.xml` (Resolution 480 news-following requirement). They carry sample news until migration.
+- **[impl]** `NOT_BUILT_YET` in the page sweep is now empty: any dead internal link fails the build. 424 Playwright tests.
+- **[open]** Before launch the search page and feeds need real content; the cookies page must be reviewed once analytics and video embedding are decided.
+
 ## 2026-12-03 — Page templates: programme, news, institutional
 - **[impl]** Study programme page at `/studijos/nuolatines-bakalauro-studijos/` and `/en/studies/bachelor/`: facts, curriculum, career, how to apply, FAQ. Only the mode of study and the degree-plus-rank outcome are stated; duration, credits, language, subjects and career text are gap markers.
 - **[impl]** News list (`/naujienos/`, `/en/news/`) grouped by year, and article pages at `/naujienos/[year]/[slug]/` with NewsArticle JSON-LD. Content is **sample text** from `src/data/news.ts`; these pages carry a visible notice and `noindex` until real news is migrated. English shows only stories that have an English version; an article without one sends the language switcher to the English home page.

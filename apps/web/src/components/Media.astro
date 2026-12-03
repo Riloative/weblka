@@ -14,5 +14,5 @@ const { tone = "purple", ratio, label, class: className } = Astro.props;
 ---
 
 <div class:list={["ph", `ph--${tone}`, className]} style={ratio ? `--ratio:${ratio}` : undefined}>
-  {label && <span>{label}</span>}
+  {label && <span data-pagefind-ignore>{label}</span>}
 </div>
