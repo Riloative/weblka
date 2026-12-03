@@ -63,6 +63,8 @@ Without `CMS_URL` the site builds with sample news, marked as samples and `noind
 
 ## Setting it up (operations)
 
+The whole stack, including the sign-in gate and the builder, is described in `docs/deployment.md`; the steps below are what that setup does for the CMS.
+
 1. **Database.** Create a database user for the CMS that owns the `cms` schema. Run migrations: `pnpm --filter @weblka/cms payload migrate`.
 2. **Settings.** Copy `apps/cms/.env.example` and fill it in. `PAYLOAD_SECRET` needs at least 32 random characters.
 3. **Run.** `docker build -f apps/cms/Dockerfile -t weblka-cms .`, with a volume mounted at `/data` for uploads.
@@ -83,7 +85,6 @@ CMS_TEST_DATABASE_URL=postgres://... pnpm --filter @weblka/cms test
 
 ## Not done yet
 
-- Sign-in proxy with MFA, and the builder service that receives the build hook (deployment phase).
-- Website reading events, page texts, images and documents from the CMS.
+- Installing on an LKA server (`docs/deployment.md`); one sign-in instead of two if LKA has an identity provider (O10).
 - Reminders to review institutional pages every 3 months (the "last reviewed" date field exists).
 - Password-reset email (no mail server configured: an administrator resets passwords).

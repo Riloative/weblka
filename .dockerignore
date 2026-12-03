@@ -12,3 +12,9 @@ prototypes
 **/.next
 apps/cms/media
 apps/cms/documents
+**/.release-work
+apps/web/public/cms-media
+apps/web/public/cms-docs
+deploy/.env
+deploy/certs
+deploy/authelia/users.yml

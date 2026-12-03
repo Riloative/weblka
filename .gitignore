@@ -31,3 +31,7 @@ docs/design/_private/
 # CMS uploads (content, not code)
 apps/cms/media/
 apps/cms/documents/
+
+# Deployment: real settings, the sign-in user list and certificates stay on the server
+deploy/authelia/users.yml
+deploy/certs/

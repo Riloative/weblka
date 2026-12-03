@@ -1,0 +1,39 @@
+# Editors' entrance. Reachable only from the internal network or VPN (the port is bound there in compose.yml).
+# Every request must first pass the sign-in service, which demands a password and a second factor.
+{
+	admin off
+}
+
+{$ADMIN_HOST} {
+	# "internal": a certificate from this server's own authority (editors' computers must trust it),
+	# or the paths of a certificate and key supplied by IT: "/certs/cms.crt /certs/cms.key".
+	tls {$ADMIN_TLS}
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options "nosniff"
+		Referrer-Policy "same-origin"
+		X-Robots-Tag "noindex, nofollow"
+		-Server
+	}
+
+	# The sign-in pages themselves.
+	handle /authelia* {
+		reverse_proxy auth:9091
+	}
+
+	handle {
+		forward_auth auth:9091 {
+			uri /authelia/api/authz/forward-auth
+		}
+		request_body {
+			max_size 60MB
+		}
+		reverse_proxy cms:3100
+	}
+
+	log {
+		output stdout
+		format json
+	}
+}

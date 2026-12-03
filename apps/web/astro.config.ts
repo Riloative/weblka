@@ -24,7 +24,8 @@ const cmsFiles: AstroIntegration = {
 
 // Static-first: the public site is pre-rendered files only (docs/stack-proposal.md).
 export default defineConfig({
-  site: "https://www.lka.lt",
+  // A staging copy sets SITE_URL so canonical links, the sitemap and feeds point at itself.
+  site: process.env.SITE_URL || "https://www.lka.lt",
   output: "static",
   trailingSlash: "always",
   i18n: {

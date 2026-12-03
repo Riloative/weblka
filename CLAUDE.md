@@ -3,7 +3,7 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Built so far** (`apps/web`, 55 pages): every route in the route table has a page in the K1 design: home, admissions, study programme, news (sample content, `noindex`), the 13 institutional (Resolution 480) sections, section hubs, contacts, site index, accessibility statement, easy-to-read, sign language, cookies, search (Pagefind) and RSS feeds. Most bodies are gap markers awaiting real content. `apps/forms` (forms API, `docs/forms.md`) and `apps/cms` (Payload CMS, `docs/cms.md`) are built and tested; the website reads published news, events, page texts, images and documents from the CMS (`src/lib/cms.ts`, `src/data/cms-content.ts`). Next: deployment (Caddy, compose, sign-in proxy, builder), then content migration.
+**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Built so far** (`apps/web`, 55 pages): every route in the route table has a page in the K1 design: home, admissions, study programme, news (sample content, `noindex`), the 13 institutional (Resolution 480) sections, section hubs, contacts, site index, accessibility statement, easy-to-read, sign language, cookies, search (Pagefind) and RSS feeds. Most bodies are gap markers awaiting real content. `apps/forms` (forms API, `docs/forms.md`) and `apps/cms` (Payload CMS, `docs/cms.md`) are built and tested; the website reads published news, events, page texts, images and documents from the CMS (`src/lib/cms.ts`, `src/data/cms-content.ts`). `apps/builder` and `deploy/` (compose stack, Caddy, Authelia sign-in gate; `docs/deployment.md`) are built and tested on a throwaway stack, not installed anywhere. Next: contact form and service rating, hardening (full CSP, security.txt), then content migration.
 Read first:
 - `docs/decisions.md`: decision log (newest first)
 - `docs/discovery.md`: facts, owner decisions, open items
@@ -30,7 +30,8 @@ Read first:
 - `apps/cms`: Payload 3 + PostgreSQL (schema `cms`). Roles and access in `src/access/roles.ts`; the publish rule in `src/hooks/publishing.ts` (read its comment before touching it). After changing any collection: `pnpm --filter @weblka/cms generate`, then `payload migrate:create`, and commit both. `src/payload-types.ts`, `src/migrations/` and `src/app/(payload)/` are generated: do not edit by hand.
 - CMS files are downloaded into `apps/web/public/cms-media|cms-docs` (gitignored) and copied to `dist` by the `cmsFiles` integration in `astro.config.ts`.
 - The website reads the CMS only at build time, in `apps/web/src/lib/cms.ts`, and only when `CMS_URL` and `CMS_API_KEY` are set. CMS rich text must go through `src/lib/richtext.ts` (allowlist, escapes everything); never `set:html` anything else.
-- Planned, not built yet: deployment (Caddy, compose, sign-in proxy with MFA, builder service).
+- `apps/builder`: receives the CMS publish hook, builds into `/srv/site/releases/<id>`, checks, switches the `current` link. The site is generated in `apps/web/.release-work` first because Astro cannot move files across disks.
+- `deploy/`: `compose.yml`, Caddyfiles, Authelia config, `db/init.sh`. After changing anything there or in a Dockerfile run `deploy/scripts/smoke.sh` (needs Docker). Real settings live in `deploy/.env` on the server, never in Git.
 
 ## Ground rules
 - **The repository is public, by owner decision D15.** Never commit secrets, server hostnames/IPs, internal URLs, admin paths, personal data, or the style book PDF.
@@ -53,6 +54,7 @@ Read first:
 - CMS tests need one too: `CMS_TEST_DATABASE_URL=postgres://... pnpm test`. CMS dev server: `pnpm --filter @weblka/cms dev` (port 3100) with `PAYLOAD_SECRET` and `CMS_DATABASE_URL` set
 - Forms database tests need a throwaway PostgreSQL: `FORMS_TEST_DATABASE_URL=postgres://... pnpm test` (skipped without it; CI provides one)
 - `pnpm build`, then `pnpm e2e` (Playwright + axe against the built site)
+- Deployment check: `deploy/scripts/smoke.sh` (builds the images, starts the stack, checks it, removes it)
 - Lighthouse budgets: `pnpm build && npx @lhci/cli@0.16.1 autorun`
 - View prototypes: `python3 -m http.server 8765 -d prototypes`; rebuild Kinetika prototypes: `python3 prototypes/kinetika/build.py`
 - If `pnpm preview` says a server is already running: `pnpm --filter @weblka/web exec astro preview stop`

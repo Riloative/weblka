@@ -72,16 +72,14 @@ jobs:
           path: apps/web/dist
       - run: npx --yes @lhci/cli@0.16.1 autorun
 
-  containers:
-    name: Container images build
+  deployment:
+    name: Deployment stack (build images, start, check)
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Build the forms API image
-        run: docker build -f apps/forms/Dockerfile -t weblka-forms:ci .
-      - name: Build the CMS image
-        run: docker build -f apps/cms/Dockerfile -t weblka-cms:ci .
+      # Builds the forms, CMS and builder images, starts everything with throwaway secrets and checks it from outside.
+      - run: deploy/scripts/smoke.sh
 
   security:
     name: Secrets and dependency scan

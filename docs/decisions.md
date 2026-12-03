@@ -2,6 +2,15 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Deployment: compose stack, sign-in gate, builder
+- **[impl]** `deploy/compose.yml` runs seven services: public web server (Caddy), forms API, PostgreSQL, CMS, builder, sign-in service and the editors' entrance (a second Caddy). Internal services sit on networks with no route to the internet. Described in `docs/deployment.md`.
+- **[impl]** Sign-in gate: **Authelia** (password + TOTP or security key) instead of Keycloak/Authentik named in the stack proposal: one small container, file-based user list, fits a handful of editors. Editors sign in twice (gate, then CMS). If LKA has an identity provider with MFA (O10), it replaces Authelia.
+- **[impl]** `apps/builder`: receives the CMS's publish notice (shared secret, constant-time comparison), merges bursts of edits, builds into a new release, checks it, switches atomically, keeps five releases, rebuilds nightly at 00:05 Vilnius time. It refuses to publish sample content when the CMS is not configured.
+- **[impl]** The CMS applies its own database migrations at start (`prodMigrations`); its database role gets `CREATE` on the database for that.
+- **[impl]** `deploy/scripts/smoke.sh` starts the stack with throwaway secrets and checks it from outside; CI runs it instead of only building the images. Its first runs found four real faults (build output across disks, sign-in service storage rights, health check exposed through the proxy, CMS unable to migrate), all fixed.
+- **[impl]** Public headers: HSTS, nosniff, referrer and permissions policies, a first part of the CSP, `X-Robots-Tag: noindex` until `SITE_ROBOTS=all` is set at launch. Full CSP stays in the hardening phase.
+- **[impl]** `SITE_URL` lets a staging copy build with its own address.
+
 ## 2026-12-03 — Website reads events, page texts, images and documents from the CMS
 - **[impl]** `apps/web/src/lib/cms.ts` now loads news, events and pages in one pass at build time. Without `CMS_URL` and `CMS_API_KEY` nothing changes: sample news, gap markers.
 - **[impl]** Images and PDFs are copied into the static site (`/cms-media/`, `/cms-docs/`), so the public site still has no runtime link to the CMS. File names must match a strict pattern, otherwise the build fails.

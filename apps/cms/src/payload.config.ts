@@ -5,6 +5,7 @@ import { lt } from "@payloadcms/translations/languages/lt";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildConfig } from "payload";
+import { migrations } from "./migrations";
 import sharp from "sharp";
 import { canPublish } from "./access/roles";
 import { Documents } from "./collections/Documents";
@@ -54,6 +55,8 @@ export default buildConfig({
     pool: { connectionString: required("CMS_DATABASE_URL") },
     schemaName: "cms",
     migrationDir: path.resolve(dirname, "migrations"),
+    // In production the server applies pending migrations itself when it starts (the container has no CLI).
+    prodMigrations: migrations,
   }),
   // The CMS is internal and has one front end: its own admin panel. No cross-origin access, no GraphQL.
   cors: [],
