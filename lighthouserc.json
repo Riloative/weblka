@@ -12,7 +12,7 @@
         "http://localhost/naujienos/2026/pavyzdine-naujiena-1/index.html",
         "http://localhost/administracine-informacija/index.html"
       ],
-      "numberOfRuns": 1,
+      "numberOfRuns": 3,
       "settings": {
         "chromeFlags": "--headless=new --no-sandbox"
       }
