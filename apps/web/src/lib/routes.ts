@@ -29,6 +29,7 @@ export const ROUTES = {
   siteIndex: { lt: "/informacijos-rodykle/", en: "/site-index/" },
   accessibility: { lt: "/prieinamumas/", en: "/accessibility/" },
   cookies: { lt: "/slapukai/", en: "/cookies/" },
+  newsletterConfirm: { lt: "/naujienlaiskis/patvirtinimas/", en: "/newsletter/confirm/" },
   // Resolution 480, p. 13: Lithuanian names are fixed by law (docs/compliance-480.md).
   instStructure: { lt: "/struktura-ir-kontaktai/", en: null },
   instLegal: { lt: "/teisine-informacija/", en: null },

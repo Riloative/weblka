@@ -24,6 +24,7 @@ export const ROUTE_LABELS: Record<RouteId, MessageKey> = {
   siteIndex: "nav.siteIndex",
   accessibility: "footer.accessibilityStatement",
   cookies: "route.cookies",
+  newsletterConfirm: "route.newsletterConfirm",
   instStructure: "inst.structure",
   instLegal: "inst.legal",
   instActivities: "inst.activities",

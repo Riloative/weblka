@@ -1,0 +1,38 @@
+---
+import { t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+// Reached from the link in the confirmation email. The token is in the URL fragment, so it never reaches server
+// logs. Confirming needs a button press: mail scanners that open links cannot confirm on someone's behalf.
+---
+
+<div class="prose" data-confirm>
+  <p class="lead">{t(locale, "confirm.intro")}</p>
+  <p>
+    <button class="btn btn-gold" type="button" data-confirm-button hidden>
+      {t(locale, "confirm.button")}
+    </button>
+  </p>
+  <p
+    class="form-status"
+    role="status"
+    data-confirm-status
+    data-sending={t(locale, "form.sending")}
+    data-ok={t(locale, "confirm.success")}
+    data-expired={t(locale, "confirm.expired")}
+    data-missing={t(locale, "confirm.noToken")}
+    data-error={t(locale, "form.errorGeneric")}
+    data-rate={t(locale, "form.errorRate")}
+  ></p>
+  <noscript>
+    <p>{t(locale, "confirm.noJs")}</p>
+  </noscript>
+</div>
+
+<script>
+  import { confirmNewsletter } from "../../scripts/forms";
+  confirmNewsletter();
+</script>

@@ -178,3 +178,8 @@ select {
     scroll-behavior: auto !important;
   }
 }
+
+/* The hidden attribute must win over component display rules (e.g. .btn). */
+[hidden] {
+  display: none !important;
+}

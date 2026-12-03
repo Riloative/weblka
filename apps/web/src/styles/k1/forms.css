@@ -10,3 +10,11 @@
 .field .hint { font-size: var(--step--1); color: var(--muted); }
 .form .notice { font-size: var(--step--1); color: var(--muted); max-width: var(--measure); }
 @media (min-width: 48rem) { .form .row { grid-template-columns: 1fr 1fr; } }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.form-status:empty { display: none; }
+.form-status { font-weight: 700; padding: var(--space-s) var(--space-m); border-left: 4px solid currentColor; max-width: var(--measure); }
+.form-status[data-state="ok"] { border-color: var(--lka-gold); }
+.field-error { font-size: var(--step--1); font-weight: 700; }
+.field-error::before { content: "! "; }
+.field input[aria-invalid="true"] { border-color: currentColor; border-width: 2px; }
+.nl-privacy { font-size: var(--step--1); margin-block: var(--space-s); }

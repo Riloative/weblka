@@ -3,7 +3,7 @@
 New public website for Generolo Jono Žemaičio Lietuvos karo akademija (LKA), replacing https://www.lka.lt/.
 
 ## Current phase
-**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Built so far** (`apps/web`, 55 pages): every route in the route table has a page in the K1 design: home, admissions, study programme, news (sample content, `noindex`), the 13 institutional (Resolution 480) sections, section hubs, contacts, site index, accessibility statement, easy-to-read, sign language, cookies, search (Pagefind) and RSS feeds. Most bodies are gap markers awaiting real content. Next: phase 3, `apps/cms` (Payload) and `apps/forms`, then content migration.
+**Design is final: K1 „Kino“ (D21).** Stack (D13) and sitemap (D14) approved. **Built so far** (`apps/web`, 55 pages): every route in the route table has a page in the K1 design: home, admissions, study programme, news (sample content, `noindex`), the 13 institutional (Resolution 480) sections, section hubs, contacts, site index, accessibility statement, easy-to-read, sign language, cookies, search (Pagefind) and RSS feeds. Most bodies are gap markers awaiting real content. `apps/forms` (forms API) is built and tested; see `docs/forms.md`. Next: `apps/cms` (Payload), then content migration.
 Read first:
 - `docs/decisions.md`: decision log (newest first)
 - `docs/discovery.md`: facts, owner decisions, open items
@@ -25,7 +25,9 @@ Read first:
 - Every new page is checked automatically by `tests/e2e/all-pages.spec.ts`. Its `NOT_BUILT_YET` list is empty: every internal link must resolve.
 - `src/components/home/*`: home page sections. `src/data/home.ts`: typed stand-in for CMS content; `null` = fact not supplied → render `Gap`.
 - CSS is minified with **esbuild**, not Lightning CSS (which breaks `animation-timeline`). Do not change this without re-running the pinned-steps test.
-- Planned, not built yet: `apps/cms` (Payload), `apps/forms` (forms API), containers.
+- `apps/forms`: Hono service for registration and newsletter (`docs/forms.md`). `createApp(deps)` in `src/app.ts` is pure and tested with an in-memory store; `src/server.ts` wires PostgreSQL and SMTP. It must never log or email personal data, and its database role must keep zero table rights (`sql/001_init.sql`).
+- The website's forms are enhanced by `apps/web/src/scripts/forms.ts`; forms are marked with `data-form` and include `FormStatus.astro`.
+- Planned, not built yet: `apps/cms` (Payload), deployment (Caddy, compose).
 
 ## Ground rules
 - **The repository is public, by owner decision D15.** Never commit secrets, server hostnames/IPs, internal URLs, admin paths, personal data, or the style book PDF.
@@ -45,6 +47,7 @@ Read first:
 ## Commands
 - `pnpm install`, then `pnpm dev` (site at http://localhost:4321)
 - `pnpm lint` (ESLint + Prettier), `pnpm format`, `pnpm check` (types), `pnpm test` (Vitest)
+- Forms database tests need a throwaway PostgreSQL: `FORMS_TEST_DATABASE_URL=postgres://... pnpm test` (skipped without it; CI provides one)
 - `pnpm build`, then `pnpm e2e` (Playwright + axe against the built site)
 - Lighthouse budgets: `pnpm build && npx @lhci/cli@0.16.1 autorun`
 - View prototypes: `python3 -m http.server 8765 -d prototypes`; rebuild Kinetika prototypes: `python3 prototypes/kinetika/build.py`

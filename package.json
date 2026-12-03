@@ -10,10 +10,10 @@
     "dev": "pnpm --filter @weblka/web dev",
     "build": "pnpm --filter @weblka/web build",
     "preview": "pnpm --filter @weblka/web preview",
-    "check": "pnpm --filter @weblka/web check",
+    "check": "pnpm -r check",
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write .",
-    "test": "pnpm --filter @weblka/web test",
+    "test": "pnpm -r test",
     "e2e": "pnpm --filter @weblka/web e2e"
   },
   "devDependencies": {

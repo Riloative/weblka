@@ -16,7 +16,8 @@ export type PageKind =
   | "easyRead"
   | "signLanguage"
   | "search"
-  | "cookies";
+  | "cookies"
+  | "newsletterConfirm";
 
 export interface PageDef {
   route: RouteId;
@@ -26,6 +27,8 @@ export interface PageDef {
   /** Child pages listed on a hub. */
   children?: RouteId[];
   tone?: Tone;
+  /** Utility pages reached only from a link (for example in an email) stay out of search engines. */
+  noindex?: boolean;
 }
 
 const INST: RouteId[] = [
@@ -66,6 +69,7 @@ export const PAGES: PageDef[] = [
   { route: "easyRead", kind: "easyRead", tone: "ink" },
   { route: "signLanguage", kind: "signLanguage", tone: "ink" },
   { route: "cookies", kind: "cookies", tone: "ink" },
+  { route: "newsletterConfirm", kind: "newsletterConfirm", tone: "ink", noindex: true },
 ];
 
 export const SITE_INDEX: {

@@ -2,6 +2,17 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Phase 3a: forms API
+- **[impl]** `apps/forms` built: a small Hono service for the registration and newsletter forms. Full description in `docs/forms.md`.
+- **[impl]** Spam protection is self-hosted ALTCHA proof of work (D8), plus a honeypot, a minimum fill time, Origin and Fetch-Metadata checks, per-client rate limits and replay protection. No cookies and no session, so there is no CSRF token to steal: cross-site posts are refused by origin.
+- **[impl]** Registrations are **encrypted to a public key**; the server holds no key that can read them. This goes further than the "column-level encryption" in the stack proposal: a compromise of the public service does not expose stored registrations. Cost: the private key must be kept safe by LKA; if it is lost, stored registrations are unrecoverable (new open item O20).
+- **[impl]** The API's database role has no table rights; it can only call four `SECURITY DEFINER` functions (add, add, confirm, purge). Verified by integration tests against PostgreSQL.
+- **[impl]** The retention period has no default. The service refuses to start without it, because it is the data controller's decision (O3).
+- **[impl]** Newsletter is double opt-in. The emailed link carries the token in the URL fragment and confirmation needs a button press, so mail scanners cannot confirm for someone. Without SMTP the form answers "unavailable" and stores nothing.
+- **[impl]** Both forms need JavaScript (the proof of work runs in the browser). Without it the registration form shows the admissions phone and email, and the newsletter form points to RSS.
+- **[impl]** Found by the browser tests and fixed: the `hidden` attribute was overridden by the `.btn` display rule (now `[hidden] { display: none !important }`).
+- **[open]** Contact form and service rating (Resolution 480) are not built yet. Email texts and form messages are DRAFT.
+
 ## 2026-12-03 — Remaining pages: hubs, legal pages, search, feeds
 - **[impl]** The 17 remaining routes are built; every route in the route table now has a page (55 pages). They come from one registry, `src/data/pages.ts`, rendered by `GenericPage.astro` through catch-all routes (`src/pages/[...slug].astro`, `src/pages/en/[...slug].astro`). Kinds: hub (studies, research, about), contacts, community, events, site index, accessibility statement, easy-to-read, sign language, search, cookies, and "pending" pages (parents, stories, soldiers, press).
 - **[impl]** Nothing is invented: hubs list their child pages, contacts repeat only what the current site publishes, everything else is a gap marker. The accessibility statement has the legally required structure, but its compliance status, responsible contact and dates are gap markers until an assessment is done. Easy-to-read text and the sign-language video must be produced by specialists (owner action).

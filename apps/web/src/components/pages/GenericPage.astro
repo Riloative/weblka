@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Gap from "../Gap.astro";
 import PageHero from "../page/PageHero.astro";
+import NewsletterConfirm from "../page/NewsletterConfirm.astro";
 import SearchBox from "../page/SearchBox.astro";
 import { admissions } from "../../data/admissions";
 import { PAGES, SITE_INDEX, type PageDef } from "../../data/pages";
@@ -25,7 +26,7 @@ const children = (page.children ?? []).map((id) => ({ id, lt: !hasLocale(id, loc
 void parentDef;
 ---
 
-<Base locale={locale} route={page.route} title={title}>
+<Base locale={locale} route={page.route} title={title} noindex={page.noindex ?? false}>
   <PageHero locale={locale} eyebrow={eyebrow} title={title} trail={trail} tone={page.tone ?? "ink"} compact />
   <div class="sec">
     <div class="wrap k1-doc-in generic">
@@ -140,6 +141,8 @@ void parentDef;
       )}
 
       {page.kind === "search" && <SearchBox locale={locale} />}
+
+      {page.kind === "newsletterConfirm" && <NewsletterConfirm locale={locale} />}
 
       {page.kind === "siteIndex" && (
         <>

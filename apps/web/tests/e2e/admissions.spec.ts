@@ -56,7 +56,7 @@ for (const p of pages) {
     }) => {
       await page.goto(p.url);
       const form = page.locator("#registracija form");
-      const inputs = form.locator('input:not([type="hidden"])');
+      const inputs = form.locator(".field input");
       await expect(inputs).toHaveCount(6);
       for (const input of await inputs.all()) await expect(input).toHaveAccessibleName(/.+/);
       await expect(form.locator("input[required]")).toHaveCount(4);
