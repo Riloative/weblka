@@ -55,6 +55,11 @@ jobs:
           name: site
           path: apps/web/dist
           retention-days: 7
+      # After the ordinary build has been saved: the same site with visitor statistics switched on.
+      - name: Build with statistics on and test what is sent
+        run: pnpm build && pnpm e2e analytics csp
+        env:
+          ANALYTICS_WEBSITE_ID: 00000000-0000-4000-8000-000000000001
 
   lighthouse:
     name: Performance budgets (Lighthouse)

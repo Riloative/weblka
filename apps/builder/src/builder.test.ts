@@ -10,6 +10,7 @@ import { loadConfig, type Config } from "./config.js";
 import { BuildQueue, type BuildResult } from "./queue.js";
 import { activate, currentRelease, listReleases, prepare, prune, smokeCheck } from "./releases.js";
 import { msUntil } from "./schedule.js";
+import { assess, releaseTime } from "./status.js";
 
 const SECRET = "s".repeat(40);
 let root: string;
@@ -204,5 +205,49 @@ describe("settings", () => {
     expect(msUntil("00:05", "Europe/Vilnius", new Date("2026-12-03T21:00:00Z"))).toBe(65 * 60_000);
     // Exactly at the time: the next run is tomorrow, not now.
     expect(msUntil("00:05", "Europe/Vilnius", new Date("2026-12-03T22:05:00Z"))).toBe(24 * 3600_000);
+  });
+});
+
+describe("status for monitoring", () => {
+  const now = new Date("2026-12-03T12:00:00Z");
+  const result = { reason: "nightly", startedAt: "", finishedAt: "2026-12-03T00:06:00Z", problems: [] };
+
+  it("is fine with a fresh release and a published last build", () => {
+    const s = assess(
+      { live: "20261203T000500Z", busy: false, last: { ...result, ok: true, release: "20261203T000500Z" } },
+      now,
+      26,
+    );
+    expect(s.ok).toBe(true);
+    expect(s.lines[0]).toBe("ok: live release 20261203T000500Z");
+  });
+
+  it("is fine right after a restart, when no build has run yet", () => {
+    expect(assess({ live: "20261203T000500Z", busy: false, last: null }, now, 26).ok).toBe(true);
+  });
+
+  it("reports a missing release, a stale release and a failed build", () => {
+    expect(assess({ live: null, busy: true, last: null }, now, 26).lines).toEqual([
+      "PROBLEM: no release is live",
+    ]);
+    const stale = assess({ live: "20261201T000500Z", busy: false, last: null }, now, 26);
+    expect(stale.ok).toBe(false);
+    expect(stale.lines[0]).toContain("59 hours old");
+    const failed = assess(
+      {
+        live: "20261203T000500Z",
+        busy: false,
+        last: { ...result, ok: false, release: null, problems: ["only 3 pages were built"] },
+      },
+      now,
+      26,
+    );
+    expect(failed.ok).toBe(false);
+    expect(failed.lines).toContain("  only 3 pages were built");
+  });
+
+  it("reads the build time from a release name", () => {
+    expect(releaseTime("20261203T101500Z")?.toISOString()).toBe("2026-12-03T10:15:00.000Z");
+    expect(releaseTime("nonsense")).toBeNull();
   });
 });

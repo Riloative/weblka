@@ -255,5 +255,6 @@
   "rating.yes": "Taip",
   "rating.no": "Ne",
   "rating.thanks": "Ačiū už įvertinimą.",
-  "rating.note": "Vertinimas anoniminis: išsaugomas tik atsakymas „taip“ arba „ne“."
+  "rating.note": "Vertinimas anoniminis: išsaugomas tik atsakymas „taip“ arba „ne“.",
+  "cookies.stats": "Lankomumo statistiką renkame patys, savo serveryje, be slapukų: fiksuojamas atvertas puslapis, svetainė, iš kurios atėjote, naršyklės kalba, įrenginio tipas ir apytikslė vieta (šalis ar miestas). Jūsų IP adreso nesaugome ir šių duomenų niekam neperduodame. Jei naršyklėje įjungta „Do Not Track“ arba „Global Privacy Control“, nieko nefiksuojame."
 }

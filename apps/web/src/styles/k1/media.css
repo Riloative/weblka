@@ -5,21 +5,73 @@
   background-color: var(--ph-a, #6d6668);
   background-image:
     var(--grain),
-    radial-gradient(120% 90% at var(--ph-x, 30%) var(--ph-y, 25%), var(--ph-b, rgb(255 255 255 / 0.28)), transparent 60%),
+    radial-gradient(
+      120% 90% at var(--ph-x, 30%) var(--ph-y, 25%),
+      var(--ph-b, rgb(255 255 255 / 0.28)),
+      transparent 60%
+    ),
     linear-gradient(160deg, var(--ph-a, #6d6668), var(--ph-c, #2a2526));
   background-blend-mode: soft-light, normal, normal;
 }
 .ph > span {
-  background: #1a1617; color: #fff; border-radius: 999px;
-  padding: 0.3em 0.8em; font-size: 0.78rem; letter-spacing: 0.02em;
+  background: #1a1617;
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.3em 0.8em;
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
 }
-.ph--purple { --ph-a: #5a0a30; --ph-b: rgb(253 185 19 / 0.18); --ph-c: #1f000f; }
-.ph--ink { --ph-a: #4a4345; --ph-b: rgb(255 255 255 / 0.22); --ph-c: #151213; }
-.ph--warm { --ph-a: #8f8582; --ph-b: rgb(255 240 220 / 0.45); --ph-c: #3c3536; }
-.ph--olive { --ph-a: #6f7743; --ph-b: rgb(255 255 255 / 0.25); --ph-c: #2c301a; }
-.ph--grey { --ph-a: #8a8a8a; --ph-b: rgb(255 255 255 / 0.35); --ph-c: #2b2b2b; }
+.ph--purple {
+  --ph-a: #5a0a30;
+  --ph-b: rgb(253 185 19 / 0.18);
+  --ph-c: #1f000f;
+}
+.ph--ink {
+  --ph-a: #4a4345;
+  --ph-b: rgb(255 255 255 / 0.22);
+  --ph-c: #151213;
+}
+.ph--warm {
+  --ph-a: #8f8582;
+  --ph-b: rgb(255 240 220 / 0.45);
+  --ph-c: #3c3536;
+}
+.ph--olive {
+  --ph-a: #6f7743;
+  --ph-b: rgb(255 255 255 / 0.25);
+  --ph-c: #2c301a;
+}
+.ph--grey {
+  --ph-a: #8a8a8a;
+  --ph-b: rgb(255 255 255 / 0.35);
+  --ph-c: #2b2b2b;
+}
 
 /* ---------- Real photos inside placeholder frames ---------- */
-.ph.has-photo { isolation: isolate; background-image: none; }
-.ph.has-photo > img.photo { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
-.ph > .credit { position: absolute; top: auto !important; left: auto !important; max-width: none !important; margin: 0 !important; right: var(--space-s); bottom: var(--space-s); z-index: 1; padding: 0.2em 0.6em; border-radius: 999px; background: rgb(0 0 0 / 0.6); color: #fff; font-size: 0.7rem; }
+.ph.has-photo {
+  isolation: isolate;
+  background-image: none;
+}
+.ph.has-photo > img.photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ph > .credit {
+  position: absolute;
+  top: auto !important;
+  left: auto !important;
+  max-width: none !important;
+  margin: 0 !important;
+  right: var(--space-s);
+  bottom: var(--space-s);
+  z-index: 1;
+  padding: 0.2em 0.6em;
+  border-radius: 999px;
+  background: rgb(0 0 0 / 0.6);
+  color: #fff;
+  font-size: 0.7rem;
+}

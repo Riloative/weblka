@@ -25,6 +25,7 @@ WEB_HTTPS_BIND=127.0.0.1:18444
 ADMIN_HOST=$ADMIN_HOST
 ADMIN_URL=https://$ADMIN_HOST:18443
 ADMIN_BIND=$ADMIN
+STATS_BIND=127.0.0.1:18445
 ADMIN_TLS=internal
 AUTH_USERS_FILE=$WORK/users.yml
 AUTH_SESSION_SECRET=$(rand)
@@ -34,6 +35,8 @@ DB_SUPERUSER_PASSWORD=$(rand)
 CMS_DB_PASSWORD=$(rand)
 FORMS_API_DB_PASSWORD=$(rand)
 FORMS_READER_DB_PASSWORD=$(rand)
+ANALYTICS_DB_PASSWORD=$(rand)
+ANALYTICS_APP_SECRET=$(rand)
 PAYLOAD_SECRET=$(rand)
 BUILDER_HOOK_SECRET=$(rand)
 CMS_API_KEY=
@@ -57,6 +60,12 @@ chmod 644 "$WORK/users.yml"
 cleanup() {
   code=$?
   if [ $code -ne 0 ]; then compose logs --no-color --tail 40 || true; fi
+  docker rm -f weblka-smoke-trim >/dev/null 2>&1 || true
+  # SMOKE_KEEP=1 leaves the stack running for a closer look. Remove it with the command printed here.
+  if [ "${SMOKE_KEEP:-0}" = 1 ]; then
+    echo "Stack kept. Remove with: COMPOSE_PROJECT_NAME=$COMPOSE_PROJECT_NAME docker compose --env-file $ENV -f $PWD/compose.yml down --volumes"
+    exit $code
+  fi
   compose down --volumes --remove-orphans >/dev/null 2>&1 || true
   rm -rf "$WORK"
   exit $code
@@ -158,5 +167,69 @@ compose exec -T builder node dist/cli.js rollback >/dev/null
 [ "$(compose exec -T builder node dist/cli.js list | grep live)" = "$before" ] || fail "rollback"
 [ "$(status "http://$WEB/")" = 200 ] || fail "site after rollback"
 ok "rebuild on request, then rollback"
+
+# Visitor statistics: a page view sent through the public web server is counted; nothing else of the service is public.
+node_in() { compose exec -T "$1" node --input-type=module -e "$2"; }
+for i in $(seq 1 45); do
+  node_in analytics "process.exit((await fetch('http://127.0.0.1:3000/api/heartbeat').catch(() => ({}))).ok ? 0 : 1)" && break
+  [ "$i" = 45 ] && fail "the statistics service did not come up"
+  sleep 4
+done
+site_id=$(node_in analytics "
+  const api = 'http://127.0.0.1:3000/api';
+  const json = { 'Content-Type': 'application/json' };
+  const login = await (await fetch(api + '/auth/login', { method: 'POST', headers: json,
+    body: JSON.stringify({ username: 'admin', password: 'umami' }) })).json();
+  const site = await (await fetch(api + '/websites', { method: 'POST',
+    headers: { ...json, Authorization: 'Bearer ' + login.token },
+    body: JSON.stringify({ name: 'smoke', domain: 'weblka.test' }) })).json();
+  console.log(site.id);
+" | tr -d '\r\n') || fail "could not sign in to the statistics service"
+[ ${#site_id} = 36 ] || fail "could not add a test website to the statistics service"
+views() { compose exec -T db psql -U postgres -d weblka -Atc "select count(*) from analytics.website_event" | tr -d '\r\n'; }
+view='{"type":"event","payload":{"website":"'$site_id'","hostname":"weblka.test","language":"lt","screen":"390x844","title":"Smoke","url":"/stojantiesiems/","referrer":""}}'
+agent='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36'
+code=$(status -X POST -H 'Content-Type: application/json' -A "$agent" -d "$view" "http://$WEB/api/stats")
+[ "$code" = 200 ] || fail "a page view should be accepted (got $code)"
+[ "$(views)" = 1 ] || fail "the page view was not counted"
+[ "$(status "http://$WEB/api/stats")" = 404 ] || fail "the statistics address must accept page views only"
+for path in /api/stats/ /api/stats/auth/login /api/stats/../auth/login /api/auth/login /api/send /script.js; do
+  code=$(status --path-as-is -X POST -H 'Content-Type: application/json' -d '{}' "http://$WEB$path")
+  case "$code" in 404 | 405) ;; *) fail "the statistics service answered $code at $path on the public site" ;; esac
+done
+stored=$(compose exec -T db psql -U postgres -d weblka -Atc "select count(*) from information_schema.columns where table_schema = 'analytics' and column_name ~* '(^|_)ip(_|$)|address'" | tr -d '\r\n')
+[ "$stored" = 0 ] || fail "the statistics tables have a column for visitors' addresses"
+code=$(status -k --resolve "$ADMIN_HOST:18445:127.0.0.1" "https://$ADMIN_HOST:18445/")
+case "$code" in 302 | 401) ;; *) fail "the statistics pages answered $code without sign-in" ;; esac
+# The rule that cuts off the end of a visitor's address, taken from the real configuration and tried on its own.
+{
+  printf '{\n\tadmin off\n\tservers {\n\t\ttrusted_proxies static private_ranges\n\t}\n}\n:80 {\n'
+  sed -n '/map {client_ip} {stats_ip} {/,/^\t}/p' caddy/web.Caddyfile
+  printf '\trespond "{stats_ip}"\n}\n'
+} >"$WORK/trim.Caddyfile"
+chmod 644 "$WORK/trim.Caddyfile"
+docker rm -f weblka-smoke-trim >/dev/null 2>&1 || true
+docker run -d --name weblka-smoke-trim -p 127.0.0.1:18446:80 \
+  -v "$WORK/trim.Caddyfile:/etc/caddy/Caddyfile:ro" caddy:2.11-alpine >/dev/null
+trimmed() { curl -s --noproxy '*' --retry 8 --retry-all-errors --retry-delay 1 -H "X-Forwarded-For: $1" http://127.0.0.1:18446/ || true; }
+v4=$(trimmed 203.0.113.77)
+v6=$(trimmed 2001:db8:abcd:12:34:56:78:9a)
+docker rm -f weblka-smoke-trim >/dev/null
+[ "$v4" = 203.0.113.0 ] || fail "IPv4 addresses should lose their last part before reaching statistics (got $v4)"
+[ "$v6" = 2001:db8:abcd:: ] || fail "IPv6 addresses should be cut to their first three groups (got $v6)"
+ok "visitor statistics: page view counted, service not public, pages behind the sign-in gate"
+
+# Monitoring: the check script is content with this stack and with a fresh backup, and notices a missing one.
+ENV_FILE="$ENV" bash scripts/backup.sh "$WORK/backups" >/dev/null || fail "backup"
+ENV_FILE="$ENV" MONITOR_BACKUP_DIR="$WORK/backups" bash scripts/check.sh || fail "the health check found problems in a healthy stack"
+mkdir "$WORK/none"
+if ENV_FILE="$ENV" MONITOR_BACKUP_DIR="$WORK/none" bash scripts/check.sh --quiet >"$WORK/check.out"; then
+  fail "the health check did not notice a missing backup"
+fi
+grep -q '^PROBLEM: no backup' "$WORK/check.out" || fail "the health check should name the missing backup"
+compose stop forms >/dev/null 2>&1
+if ENV_FILE="$ENV" bash scripts/check.sh --quiet >"$WORK/check.out"; then fail "the health check did not notice a stopped service"; fi
+grep -q '^PROBLEM: forms is not running' "$WORK/check.out" || fail "the health check should name the stopped service"
+ok "monitoring: healthy stack passes; missing backup and stopped service are reported"
 
 echo "All deployment checks passed."

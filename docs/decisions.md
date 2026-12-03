@@ -2,6 +2,18 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Visitor statistics and monitoring
+- **[impl]** Statistics use Umami 3.5.1 as approved (D9, D13), in its own container, with schema `analytics` and a role that owns nothing else. Details: `docs/analytics.md`.
+- **[impl]** The site does **not** load Umami's tracker script. That script now includes error reporting and a session recorder; the site sends page views with about 20 lines of its own, so what leaves the browser is exactly what `apps/web/src/lib/analytics.ts` says: path without query string, title, referring site's name, language, screen size.
+- **[impl]** The public web server shortens the visitor's address before the statistics service sees it, and exposes only `POST /api/stats`. Do Not Track and Global Privacy Control are honoured.
+- **[impl]** Statistics are **off** until `ANALYTICS_WEBSITE_ID` is set; pages then contain no statistics script. The cookies page gains a DRAFT paragraph when they are on.
+- **[impl]** The statistics pages sit behind the existing sign-in gate on a second port, because the Umami image cannot be served under a sub-path.
+- **[open]** For the data protection officer: consent question, city-level location, retention period (no automatic deletion yet). Umami's default administrator password must be changed at first sign-in.
+- **[impl]** Monitoring: health checks for every service of ours, `cli.js status` in the builder, and `deploy/scripts/check.sh` (services, site, forms, publishing, certificate, backup age, disk, failed sign-ins). Details: `docs/monitoring.md`.
+- **[open]** Nobody is alerted yet: where alerts go, and a check from outside the server, are for LKA IT (O10).
+- **[impl]** The new health checks showed their worth at once: the first version of the forms check asked the wrong address and reported "unhealthy". Fixed.
+- **[impl]** `SMOKE_KEEP=1 deploy/scripts/smoke.sh` leaves the test stack running for a closer look.
+
 ## 2026-12-03 — Redirects, launch checklist, CMS profile pictures
 - **[impl]** Redirects from old addresses are a checked list (`deploy/redirects.tsv`) turned into a web-server table (`deploy/caddy/redirects.caddy`) by `pnpm redirects`; details in `docs/redirects.md`. The check refuses anything that would hide a new page, lead off the site, lead nowhere, or chain.
 - **[impl]** **The list is empty.** Old addresses come from the old site's export (O6); the live site refuses automated readers, and none were guessed. Old addresses with query strings are not supported yet; whether they are needed is unknown until the export arrives.

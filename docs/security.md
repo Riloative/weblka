@@ -67,10 +67,12 @@ Secret scanning over the full history (gitleaks), dependency audit (fails on hig
 - **Editors sign in twice** and the sign-in service keeps its own user list (see `docs/deployment.md`).
 - **One person can rate a service more than once.** The rating is a signal, not a poll.
 - **Rate limits are per server process** and reset on restart.
+- **The statistics address (`/api/stats`) has no rate limit**; false page views can be sent (`docs/analytics.md`).
+- **The public web server can now reach one internal service**, statistics, and passes it page-view messages only.
 
 ## Not done
 
-- Monitoring and alerting (site down, failed builds, failed sign-ins, certificate expiry, missing backups).
+- Alert delivery and a check from outside the server (`docs/monitoring.md`): the checks exist, nobody is alerted yet.
 - A penetration test and an independent accessibility audit before launch.
 - Web-server access-log retention (personal data) and backup retention: decisions for LKA IT and the data protection officer (O10).
 - Container images are referenced by version tag, not pinned by digest.

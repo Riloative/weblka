@@ -3,7 +3,7 @@
 set -eu
 
 psql -v ON_ERROR_STOP=1 -U postgres -d weblka \
-  -v cms_pw="$CMS_DB_PASSWORD" <<'SQL'
+  -v cms_pw="$CMS_DB_PASSWORD" -v analytics_pw="$ANALYTICS_DB_PASSWORD" <<'SQL'
 -- Nobody but the named roles below may connect or create anything.
 REVOKE ALL ON DATABASE weblka FROM PUBLIC;
 REVOKE ALL ON SCHEMA public FROM PUBLIC;
@@ -13,6 +13,13 @@ CREATE ROLE cms LOGIN PASSWORD :'cms_pw';
 -- CREATE lets its migrations make sure the schema exists; it gives no access to other schemas' contents.
 GRANT CONNECT, CREATE ON DATABASE weblka TO cms;
 CREATE SCHEMA cms AUTHORIZATION cms;
+
+-- Visitor statistics: the same arrangement. The service asks for this extension when it first starts and
+-- may not create it itself, so it is prepared here.
+CREATE ROLE analytics LOGIN PASSWORD :'analytics_pw';
+GRANT CONNECT ON DATABASE weblka TO analytics;
+CREATE SCHEMA analytics AUTHORIZATION analytics;
+CREATE EXTENSION IF NOT EXISTS pgcrypto SCHEMA analytics;
 SQL
 
 # Forms: tables, functions and the two roles with their narrow rights (apps/forms/sql/001_init.sql).

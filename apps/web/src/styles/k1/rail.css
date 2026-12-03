@@ -1,9 +1,18 @@
 /* Horizontal snap rail (posters, stories). */
 /* Horizontal snap rail (stories, audiences on phones) */
 .rail {
-  display: flex; gap: var(--rail-gap, 1rem); overflow-x: auto; overscroll-behavior-x: contain;
-  scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter);
-  padding-inline: var(--gutter); margin-inline: calc(-1 * var(--gutter)); padding-bottom: 0.75rem;
+  display: flex;
+  gap: var(--rail-gap, 1rem);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: var(--gutter);
+  padding-inline: var(--gutter);
+  margin-inline: calc(-1 * var(--gutter));
+  padding-bottom: 0.75rem;
   scrollbar-width: thin;
 }
-.rail > * { scroll-snap-align: start; flex: 0 0 var(--rail-item, min(78%, 22rem)); }
+.rail > * {
+  scroll-snap-align: start;
+  flex: 0 0 var(--rail-item, min(78%, 22rem));
+}

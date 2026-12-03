@@ -33,8 +33,9 @@ services:
       - site:/srv/site:ro
       - web-data:/data
       - web-config:/config
-    networks: [edge]
-    depends_on: [forms]
+    # "stats" only to pass page-view messages to the statistics service.
+    networks: [edge, stats]
+    depends_on: [forms, analytics]
 
   forms:
     <<: *defaults
@@ -62,6 +63,18 @@ services:
     networks: [edge, data]
     depends_on:
       db: { condition: service_healthy }
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:8787/api/forms/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
 
   # ---------- internal ----------
   db:
@@ -75,6 +88,7 @@ services:
       CMS_DB_PASSWORD: ${CMS_DB_PASSWORD:?}
       FORMS_API_DB_PASSWORD: ${FORMS_API_DB_PASSWORD:?}
       FORMS_READER_DB_PASSWORD: ${FORMS_READER_DB_PASSWORD:?}
+      ANALYTICS_DB_PASSWORD: ${ANALYTICS_DB_PASSWORD:?}
     volumes:
       - db:/var/lib/postgresql
       - ./db/init.sh:/docker-entrypoint-initdb.d/10-init.sh:ro
@@ -104,6 +118,19 @@ services:
     networks: [admin, build, data]
     depends_on:
       db: { condition: service_healthy }
+    # Any answer below 500 means it is up; anonymous readers are refused with 403 by design.
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3100/api/news?limit=1').then(r=>process.exit(r.status<500?0:1),()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 90s
 
   builder:
     <<: *defaults
@@ -117,11 +144,55 @@ services:
       # Where security problems are reported; published as /.well-known/security.txt when set.
       SECURITY_CONTACT: ${SECURITY_CONTACT:-}
       CMS_URL: http://cms:3100
+      # Visitor statistics are on once this is set (docs/analytics.md).
+      ANALYTICS_WEBSITE_ID: ${ANALYTICS_WEBSITE_ID:-}
       # Created in the CMS after the first sign-in (docs/deployment.md, step 6).
       CMS_API_KEY: ${CMS_API_KEY:-}
     volumes:
       - site:/srv/site
     networks: [build]
+    # Healthy once a release is live; the first build takes a few minutes.
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:8788/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10m
+
+  # Visitor statistics (Umami). The public web server passes it page-view messages only; its pages are behind the sign-in gate.
+  analytics:
+    <<: *defaults
+    image: ghcr.io/umami-software/umami:3.5.1
+    read_only: true
+    tmpfs: [/tmp]
+    environment:
+      DATABASE_URL: postgresql://analytics:${ANALYTICS_DB_PASSWORD}@db:5432/weblka?schema=analytics
+      APP_SECRET: ${ANALYTICS_APP_SECRET:?}
+      CLIENT_IP_HEADER: x-forwarded-for
+      # It has no route to the internet anyway; these stop it trying.
+      DISABLE_TELEMETRY: "1"
+      DISABLE_UPDATES: "1"
+    networks: [stats, admin, data]
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/api/heartbeat').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
 
   # ---------- editors' entrance: sign-in with a second factor, then the CMS ----------
   gate:
@@ -133,6 +204,8 @@ services:
     ports:
       # Bind to an internal or VPN address only. The default is this machine alone.
       - "${ADMIN_BIND:-127.0.0.1:8443}:443"
+      # Statistics pages: same sign-in, its own port.
+      - "${STATS_BIND:-127.0.0.1:8444}:8444"
     environment:
       ADMIN_HOST: ${ADMIN_HOST:?set ADMIN_HOST}
       ADMIN_TLS: ${ADMIN_TLS:-internal}
@@ -142,7 +215,7 @@ services:
       - gate-data:/data
       - gate-config:/config
     networks: [gate-edge, admin]
-    depends_on: [auth, cms]
+    depends_on: [auth, cms, analytics]
 
   auth:
     <<: *defaults
@@ -174,6 +247,7 @@ networks:
   gate-edge:
   # No way out and no way in.
   admin: { internal: true }
+  stats: { internal: true }
   build: { internal: true }
   data: { internal: true }
 

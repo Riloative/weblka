@@ -1,11 +1,54 @@
 /* Buttons and text links. */
 /* ---------- Buttons and links ---------- */
-.btn { display: inline-flex; align-items: center; gap: 0.6em; min-height: 52px; padding: 0 1.5em; border-radius: 999px; font-weight: 700; text-decoration: none; border: 2px solid transparent; transition: gap 0.2s, background 0.2s, color 0.2s; cursor: pointer; font-size: var(--step-0); }
-.btn:hover { gap: 1em; }
-.btn-gold { background: var(--lka-gold); color: var(--lka-ink); }
-.btn-gold:hover { background: #ffcd4a; }
-.btn-line { border-color: currentColor; color: inherit; background: transparent; }
-.btn-line:hover { background: var(--text); color: var(--bg); }
-.btn-sm { min-height: 44px; padding-inline: 1.1em; font-size: var(--step--1); }
-.more { display: inline-flex; align-items: center; gap: 0.5em; font-weight: 700; text-decoration: none; color: var(--gold); }
-.more:hover { text-decoration: underline; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  min-height: 52px;
+  padding: 0 1.5em;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition:
+    gap 0.2s,
+    background 0.2s,
+    color 0.2s;
+  cursor: pointer;
+  font-size: var(--step-0);
+}
+.btn:hover {
+  gap: 1em;
+}
+.btn-gold {
+  background: var(--lka-gold);
+  color: var(--lka-ink);
+}
+.btn-gold:hover {
+  background: #ffcd4a;
+}
+.btn-line {
+  border-color: currentColor;
+  color: inherit;
+  background: transparent;
+}
+.btn-line:hover {
+  background: var(--text);
+  color: var(--bg);
+}
+.btn-sm {
+  min-height: 44px;
+  padding-inline: 1.1em;
+  font-size: var(--step--1);
+}
+.more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--gold);
+}
+.more:hover {
+  text-decoration: underline;
+}

@@ -1,7 +1,25 @@
 /* News cards. */
 /* ---------- News cards ---------- */
-.news-card { display: grid; gap: var(--space-s); text-decoration: none; }
-.news-card .ph { border-radius: var(--radius-media); }
-.news-card time { color: var(--gold); font-size: var(--step--1); font-weight: 700; letter-spacing: 0.06em; }
-.news-card h3 { font-size: var(--step-1); letter-spacing: -0.02em; line-height: 1.2; }
-.news-card:hover h3 { text-decoration: underline; text-decoration-color: var(--gold); }
+.news-card {
+  display: grid;
+  gap: var(--space-s);
+  text-decoration: none;
+}
+.news-card .ph {
+  border-radius: var(--radius-media);
+}
+.news-card time {
+  color: var(--gold);
+  font-size: var(--step--1);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.news-card h3 {
+  font-size: var(--step-1);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+.news-card:hover h3 {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+}

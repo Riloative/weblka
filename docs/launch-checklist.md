@@ -60,11 +60,11 @@ Status on 2026-12-03: the site, CMS, forms and deployment are built and tested o
 - [ ] The CMS user "Svetainės generatorius" exists and its key is in `deploy/.env`.
 - [ ] Backups: scheduled (`deploy/scripts/backup.sh`), encrypted, a copy off the server, retention decided. **A restore has been tried.**
 - [ ] Access-log retention decided (the logs hold visitors' addresses).
-- [ ] Monitoring and alerts: site down, build failed, certificate expiring, backup missing, disk filling. **Not built yet.**
+- [ ] Monitoring (`docs/monitoring.md`): `check.sh --quiet` runs every few minutes and its output reaches a person; a check from outside the server watches the home page. (The script is built; alert delivery is not set up.)
 - [ ] `SECURITY_CONTACT` set; `/.well-known/security.txt` is served.
 - [ ] `deploy/scripts/smoke.sh` passes on the final versions.
 - [ ] Penetration test done; findings fixed.
-- [ ] Analytics: self-hosted and added to the stack, or decided against (D9). **Not built yet.** The cookies page matches what is actually used.
+- [ ] Visitor statistics (`docs/analytics.md`): the data protection officer has answered the open questions there; Umami's default administrator password is changed; `ANALYTICS_WEBSITE_ID` set, or statistics deliberately left off. The cookies and privacy pages match what is actually used.
 
 ## F. Redirects (docs/redirects.md)
 

@@ -1,4 +1,5 @@
 ---
+import { statsSiteId } from "../../lib/analytics";
 import Base from "../../layouts/Base.astro";
 import Gap from "../Gap.astro";
 import CmsBody from "../page/CmsBody.astro";
@@ -27,6 +28,8 @@ const trail = page.parent ? [{ route: page.parent, label: label(page.parent) }] 
 // Text written by editors in the CMS, when there is any for this page and language.
 const cms = pageContent(page.route, locale);
 // These pages have a built-in draft body, which the editors' text replaces. Elsewhere it is added below.
+// DRAFT copy, shown only when statistics are switched on; the data protection officer must approve it.
+const statsOn = statsSiteId(process.env.ANALYTICS_WEBSITE_ID) !== null;
 const replaces = ["pending", "accessibility", "easyRead", "signLanguage", "cookies"].includes(page.kind);
 const builtIn = !(cms && replaces);
 const updated = cms ? new Date(cms.updated) : new Date();
@@ -254,6 +257,7 @@ void parentDef;
       {page.kind === "cookies" && builtIn && (
         <div class="prose">
           <p class="lead">{t(locale, "cookies.intro")}</p>
+          {statsOn && <p>{t(locale, "cookies.stats")}</p>}
           <p>
             <Gap>{t(locale, "cookies.reviewPending")}</Gap>
           </p>

@@ -4,11 +4,7 @@
 	admin off
 }
 
-{$ADMIN_HOST} {
-	# "internal": a certificate from this server's own authority (editors' computers must trust it),
-	# or the paths of a certificate and key supplied by IT: "/certs/cms.crt /certs/cms.key".
-	tls {$ADMIN_TLS}
-
+(common) {
 	header {
 		Strict-Transport-Security "max-age=31536000"
 		X-Content-Type-Options "nosniff"
@@ -19,6 +15,14 @@
 		Cross-Origin-Opener-Policy "same-origin"
 		-Server
 	}
+}
+
+{$ADMIN_HOST} {
+	# "internal": a certificate from this server's own authority (editors' computers must trust it),
+	# or the paths of a certificate and key supplied by IT: "/certs/cms.crt /certs/cms.key".
+	tls {$ADMIN_TLS}
+
+	import common
 
 	# The sign-in pages themselves.
 	handle /authelia* {
@@ -34,6 +38,22 @@
 		}
 		reverse_proxy cms:3100
 	}
+
+	log {
+		output stdout
+		format json
+	}
+}
+
+# Visitor statistics (docs/analytics.md): the same sign-in, a different port.
+https://{$ADMIN_HOST}:8444 {
+	tls {$ADMIN_TLS}
+	import common
+
+	forward_auth auth:9091 {
+		uri /authelia/api/authz/forward-auth
+	}
+	reverse_proxy analytics:3000
 
 	log {
 		output stdout

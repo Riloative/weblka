@@ -25,6 +25,7 @@ import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import { LOCALES, t, type Locale } from "../lib/i18n";
 import { hasLocale, href, type RouteId } from "../lib/routes";
+import { statsSiteId } from "../lib/analytics";
 
 interface Props {
   locale: Locale;
@@ -61,11 +62,13 @@ const availableIn = LOCALES.filter((l) => pathIn(l) !== null);
 const abs = (l: Locale) => new URL(pathIn(l) ?? href("home", l), site).href;
 // Language switcher: the twin page, or the other language's home page when there is none.
 const switchTo = { lt: pathIn("lt") ?? href("home", "lt"), en: pathIn("en") ?? href("home", "en") };
+// Visitor statistics are on only when the build is given the site's identifier (docs/analytics.md).
+const statsSite = statsSiteId(process.env.ANALYTICS_WEBSITE_ID);
 const fullTitle = title ? `${title} – ${t(locale, "site.name")}` : t(locale, "site.name");
 ---
 
 <!doctype html>
-<html lang={locale} class="no-js">
+<html lang={locale} class="no-js" data-stats-site={statsSite}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -99,5 +102,8 @@ const fullTitle = title ? `${title} – ${t(locale, "site.name")}` : t(locale, "
       <slot />
     </main>
     <Footer locale={locale} updated={updated} />
+    {statsSite && <script>
+      import "../scripts/analytics";
+    </script>}
   </body>
 </html>

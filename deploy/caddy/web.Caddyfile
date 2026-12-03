@@ -48,6 +48,43 @@
 		error 404
 	}
 
+	# Visitor statistics (docs/analytics.md): page-view messages only, nothing else of that service is public.
+	# The service never sees a visitor's full address: the last part is cut off here.
+	map {client_ip} {stats_ip} {
+		~^(\d+\.\d+\.\d+)\.\d+$ "${1}.0"
+		~^([0-9a-fA-F]+:[0-9a-fA-F]+:[0-9a-fA-F]+):.*$ "${1}::"
+		default "0.0.0.0"
+	}
+	@stats {
+		path /api/stats
+		method POST
+	}
+	handle @stats {
+		request_body {
+			max_size 4KB
+		}
+		rewrite * /api/send
+		reverse_proxy analytics:3000 {
+			header_up X-Forwarded-For {stats_ip}
+			# Other ways of naming the visitor's address, and anything that identifies the browser beyond its type.
+			header_up -X-Real-IP
+			header_up -X-Client-IP
+			header_up -CF-Connecting-IP
+			header_up -True-Client-IP
+			header_up -Forwarded
+			header_up -Cookie
+			header_down Cache-Control "no-store"
+			header_down -Access-Control-Allow-Origin
+			header_down -Access-Control-Allow-Headers
+			header_down -Access-Control-Allow-Methods
+			header_down -Access-Control-Max-Age
+			header_down Content-Security-Policy "default-src 'none'; frame-ancestors 'none'"
+		}
+	}
+	handle /api/stats* {
+		error 404
+	}
+
 	handle /api/forms/* {
 		request_body {
 			max_size 32KB

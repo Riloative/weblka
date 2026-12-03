@@ -255,5 +255,6 @@
   "rating.yes": "Yes",
   "rating.no": "No",
   "rating.thanks": "Thank you for your rating.",
-  "rating.note": "The rating is anonymous: only the answer “yes” or “no” is stored."
+  "rating.note": "The rating is anonymous: only the answer “yes” or “no” is stored.",
+  "cookies.stats": "We collect visit statistics ourselves, on our own server, without cookies: the page opened, the website you came from, your browser language, device type and approximate location (country or city). We do not store your IP address and do not pass this data to anyone. If Do Not Track or Global Privacy Control is on in your browser, nothing is recorded."
 }

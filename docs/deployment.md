@@ -101,9 +101,9 @@ Checked by hand once (not automated): password alone does not open the CMS; pass
 ## Not done yet
 
 - **The redirect list is empty.** The mechanism is built and tested (`docs/redirects.md`); the old addresses come with the old site's export (O6).
-- **Analytics** (self-hosted, D9) is not in the stack yet.
+- **Visitor statistics** are in the stack but switched off, with questions open for the data protection officer (`docs/analytics.md`).
 - **Image delivery.** The server builds images from a checkout. Whether CI should publish images for the server to pull depends on O10.
-- **Monitoring and alerts** (site down, build failed, backup missing, certificate expiring).
+- **Alerts.** The checks exist (`docs/monitoring.md`); where alerts go and a check from outside the server are for LKA IT.
 - **`security.txt`** is published once `SECURITY_CONTACT` is set; LKA has not named a contact yet.
 
 Security measures as a whole are described in `docs/security.md`.
