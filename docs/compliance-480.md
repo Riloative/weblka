@@ -35,10 +35,10 @@ Applicability questions are open items O15–O19 in `docs/discovery.md`.
 | 20¹ | Pranešėjų apsauga: who, how (Res. 1133 form), channels, rights, legal links | Content | Page type | Planned |
 | 21 | Korupcijos prevencija content | Content | Page type + documents | Planned |
 | 22.1–22.10 | Nuostatai, planning documents, salaries (quarterly, within 10 working days), awards (quarterly), procurement, budget and financial reports, business supervision, official cars, publicity spending (by 15 Aug / 15 Feb) | Content | Page types + documents; **CMS deadline reminders** | Planned |
-| 23 | Services list with e-government links; **user rating by vote/comment**; easy-to-read/sign-language service information | Build + Content | Services page type; anonymous rate-limited rating via the forms API (O19) | Planned |
+| 23 | Services list with e-government links; **user rating by vote/comment**; easy-to-read/sign-language service information | Build + Content | Services page type; anonymous rate-limited rating via the forms API (O19) | Built: one rating for the services page; per-service ratings once O19 is answered |
 | 24 | Atviri duomenys (data.gov.lt links, re-use terms, fees) | Content | Page type | Planned |
 | 25 | Personal-data rules, video-surveillance rules, rights procedure, request forms, DPO contacts | Content | Page type; site privacy policy and cookie notice live here too | Planned |
-| 26 | Online requests and complaints (optional) | Build | Contact form | Planned |
+| 26 | Online requests and complaints (optional) | Build | Contact form | Built: contact form, switched off until O21 is answered |
 | 27 | Nuorodos (related institutions, KAM) | Content | Page type | Planned |
 | 27¹ | DUK | Content | FAQ page type (LT + EN), structured data | Planned |
 | 27² | Konsultavimasis su visuomene (links to Mano vyriausybė consultations) | Content | Page type | Planned |

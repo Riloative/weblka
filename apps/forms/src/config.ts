@@ -27,6 +27,16 @@ const envSchema = z.object({
   /** Without SMTP the newsletter form answers "unavailable": we never collect addresses we cannot confirm. */
   FORMS_SMTP_URL: z.string().optional(),
   FORMS_MAIL_FROM: z.string().optional(),
+  /**
+   * Contact form. Messages are encrypted to this public key, whose private half is held by the people who answer
+   * them. Without it the contact form answers "unavailable". The retention period has no default (data controller).
+   */
+  FORMS_CONTACT_PUBLIC_KEY: z.string().optional(),
+  FORMS_CONTACT_RETENTION_DAYS: z.union([z.literal(""), int(1, 3650)]).optional(),
+  /** Receives "a new message arrived" notices. They never contain personal data. */
+  FORMS_CONTACT_NOTIFY_TO: z.string().optional(),
+  /** Identifiers of the service descriptions that can be rated, comma-separated. */
+  FORMS_RATING_SERVICES: z.string().default("services"),
   /** Receives "a new registration arrived" notices. They never contain personal data. */
   FORMS_NOTIFY_TO: z.string().optional(),
 });
@@ -49,6 +59,9 @@ export interface Config {
   smtpUrl: string | undefined;
   mailFrom: string | undefined;
   notifyTo: string | undefined;
+  /** `null`: the contact form is switched off. */
+  contact: { key: KeyObject; retentionDays: number; notifyTo: string | undefined } | null;
+  ratingServices: Set<string>;
 }
 
 export function loadConfig(env: Record<string, string | undefined>): Config {
@@ -61,6 +74,9 @@ export function loadConfig(env: Record<string, string | undefined>): Config {
   const e = parsed.data;
   if (e.FORMS_SMTP_URL && !e.FORMS_MAIL_FROM)
     throw new Error("FORMS_MAIL_FROM is required when FORMS_SMTP_URL is set");
+  const contactDays = e.FORMS_CONTACT_RETENTION_DAYS === "" ? undefined : e.FORMS_CONTACT_RETENTION_DAYS;
+  if (e.FORMS_CONTACT_PUBLIC_KEY && contactDays === undefined)
+    throw new Error("FORMS_CONTACT_RETENTION_DAYS is required when FORMS_CONTACT_PUBLIC_KEY is set");
   return {
     host: e.FORMS_HOST,
     port: e.FORMS_PORT,
@@ -78,5 +94,18 @@ export function loadConfig(env: Record<string, string | undefined>): Config {
     smtpUrl: e.FORMS_SMTP_URL,
     mailFrom: e.FORMS_MAIL_FROM,
     notifyTo: e.FORMS_NOTIFY_TO,
+    contact:
+      e.FORMS_CONTACT_PUBLIC_KEY && contactDays !== undefined
+        ? {
+            key: parsePublicKey(e.FORMS_CONTACT_PUBLIC_KEY),
+            retentionDays: contactDays,
+            notifyTo: e.FORMS_CONTACT_NOTIFY_TO || undefined,
+          }
+        : null,
+    ratingServices: new Set(
+      e.FORMS_RATING_SERVICES.split(",")
+        .map((s) => s.trim())
+        .filter(Boolean),
+    ),
   };
 }

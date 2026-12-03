@@ -309,3 +309,156 @@ describe("service", () => {
     ).not.toThrow(/short/);
   });
 });
+
+describe("contact form", () => {
+  const contactKeys = generateKeys();
+  const message = {
+    locale: "lt",
+    name: "Vardenis Pavardenis",
+    email: "vardenis@example.test",
+    topic: "accessibility",
+    message: "Pirma eilutė.\r\n\r\n\r\n\r\nAntra   eilutė <b>su</b> ženklais.",
+  };
+  function contactSetup(extra: Record<string, string> = {}) {
+    let clock = Date.now();
+    const store = new MemoryStore(() => clock);
+    const sent: Mail[] = [];
+    const events: Record<string, unknown>[] = [];
+    const app = createApp({
+      config: loadConfig({
+        FORMS_ALLOWED_ORIGINS: ORIGIN,
+        FORMS_SITE_ORIGIN: ORIGIN,
+        FORMS_DATABASE_URL: "unused",
+        FORMS_ALTCHA_HMAC_KEY: "test-key-test-key-test-key-test-key",
+        FORMS_REGISTRATION_PUBLIC_KEY: keys.publicKey,
+        FORMS_REGISTRATION_RETENTION_DAYS: "30",
+        FORMS_POW_MAX_NUMBER: "1000",
+        FORMS_CONTACT_PUBLIC_KEY: contactKeys.publicKey,
+        FORMS_CONTACT_RETENTION_DAYS: "90",
+        FORMS_CONTACT_NOTIFY_TO: "info@example.test",
+        ...extra,
+      }),
+      store,
+      mailer: { send: (m) => (sent.push(m), Promise.resolve()) },
+      clientIp: () => "192.0.2.9",
+      log: (e) => events.push(e),
+      now: () => clock,
+    });
+    const solved = async () => {
+      const ch = (await (await app.request("/api/forms/challenge")).json()) as {
+        algorithm: string;
+        challenge: string;
+        salt: string;
+        signature: string;
+        maxnumber: number;
+      };
+      const solution = await solveChallenge(ch.challenge, ch.salt, ch.algorithm, ch.maxnumber).promise;
+      clock += 5000;
+      return btoa(JSON.stringify({ ...ch, number: solution?.number, maxnumber: undefined }));
+    };
+    const post = (path: string, body: unknown) =>
+      app.request(`/api/forms/${path}`, {
+        method: "POST",
+        headers: { Origin: ORIGIN, "Content-Type": "application/json" },
+        body: JSON.stringify(body),
+      });
+    return { store, sent, events, solved, post };
+  }
+
+  it("stores the message encrypted; only the contact key opens it, the registrations key does not", async () => {
+    const t = contactSetup();
+    const res = await t.post("contact/", { ...message, altcha: await t.solved() });
+    expect(res.status).toBe(200);
+    const row = t.store.messages[0]!;
+    expect(row.topic).toBe("accessibility");
+    expect(row.sealed.toString("utf8")).not.toContain("Pavardenis");
+    const opened = JSON.parse(open(parsePrivateKey(contactKeys.privateKey), row.sealed)) as Record<
+      string,
+      string
+    >;
+    // Line breaks survive, runs of blank lines and spaces are tidied, markup is kept as plain text.
+    expect(opened.message).toBe("Pirma eilutė.\n\nAntra eilutė <b>su</b> ženklais.");
+    expect(opened.email).toBe("vardenis@example.test");
+    expect(() => open(parsePrivateKey(keys.privateKey), row.sealed)).toThrow();
+  });
+
+  it("sends a notice with the topic only, and logs nothing personal", async () => {
+    const t = contactSetup();
+    await t.post("contact/", { ...message, altcha: await t.solved() });
+    expect(t.sent).toHaveLength(1);
+    const all = JSON.stringify([t.sent, t.events]);
+    expect(t.sent[0]!.to).toBe("info@example.test");
+    for (const secret of ["Vardenis", "vardenis@example.test", "Pirma"]) expect(all).not.toContain(secret);
+  });
+
+  it("rejects an empty or oversized message and an unknown topic", async () => {
+    const t = contactSetup();
+    const altcha = await t.solved();
+    const empty = await t.post("contact/", { ...message, message: "  \n ", altcha });
+    expect(((await empty.json()) as { fields: unknown }).fields).toEqual({ message: "required" });
+    const long = await t.post("contact/", { ...message, message: "a".repeat(4001), altcha });
+    expect(((await long.json()) as { fields: unknown }).fields).toEqual({ message: "too_long" });
+    const topic = await t.post("contact/", { ...message, topic: "sales", altcha });
+    expect(topic.status).toBe(422);
+    expect(t.store.messages).toHaveLength(0);
+  });
+
+  it("is switched off, and stores nothing, until a key and a retention period are set", async () => {
+    const t = setup();
+    const res = await t.post("contact/", { ...message, altcha: await t.solved() });
+    expect(res.status).toBe(503);
+    expect(t.store.messages).toHaveLength(0);
+    expect(() =>
+      loadConfig({
+        FORMS_ALLOWED_ORIGINS: ORIGIN,
+        FORMS_SITE_ORIGIN: ORIGIN,
+        FORMS_DATABASE_URL: "unused",
+        FORMS_ALTCHA_HMAC_KEY: "test-key-test-key-test-key-test-key",
+        FORMS_REGISTRATION_PUBLIC_KEY: keys.publicKey,
+        FORMS_REGISTRATION_RETENTION_DAYS: "30",
+        FORMS_CONTACT_PUBLIC_KEY: contactKeys.publicKey,
+      }),
+    ).toThrow(/FORMS_CONTACT_RETENTION_DAYS/);
+  });
+});
+
+describe("service rating", () => {
+  it("counts a vote and keeps nothing else", async () => {
+    const t = setup();
+    const yes = await t.post("rating/", { service: "services", helpful: "yes", altcha: await t.solved() });
+    expect(yes.status).toBe(200);
+    await t.post("rating/", { service: "services", helpful: "no", altcha: await t.solved() });
+    await t.post("rating/", { service: "services", helpful: "yes", altcha: await t.solved() });
+    expect([...t.store.ratings]).toEqual([
+      ["services:yes", 2],
+      ["services:no", 1],
+    ]);
+  });
+
+  it("refuses services the site does not describe, free text and a reused solution", async () => {
+    const t = setup();
+    const altcha = await t.solved();
+    expect((await t.post("rating/", { service: "invented", helpful: "yes", altcha })).status).toBe(422);
+    expect((await t.post("rating/", { service: "services", helpful: "maybe", altcha })).status).toBe(422);
+    const withText = await t.post("rating/", {
+      service: "services",
+      helpful: "yes",
+      comment: "hello",
+      altcha,
+    });
+    expect(withText.status).toBe(422);
+    expect((await t.post("rating/", { service: "services", helpful: "yes", altcha })).status).toBe(200);
+    expect((await t.post("rating/", { service: "services", helpful: "yes", altcha })).status).toBe(400);
+    expect(t.store.ratings.get("services:yes")).toBe(1);
+  });
+
+  it("limits how often one address can vote", async () => {
+    const t = setup();
+    const codes: number[] = [];
+    for (let i = 0; i < 6; i++)
+      codes.push(
+        (await t.post("rating/", { service: "services", helpful: "yes", altcha: await t.solved() })).status,
+      );
+    expect(codes).toEqual([200, 200, 200, 200, 200, 429]);
+  });
+});

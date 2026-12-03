@@ -44,3 +44,12 @@ export function registrationNotice(to: string): Mail {
     text: "Svetainėje gauta nauja registracija atrankai. Duomenis rasite registracijų eksporte.\n",
   };
 }
+
+/** Notice to whoever answers contact messages. Only the topic: the message and its sender never go into email. */
+export function contactNotice(to: string, topic: string): Mail {
+  return {
+    to,
+    subject: "Nauja žinutė iš svetainės",
+    text: `Svetainės kontaktų formoje gauta nauja žinutė (tema: ${topic}). Žinutę rasite žinučių eksporte.\n`,
+  };
+}

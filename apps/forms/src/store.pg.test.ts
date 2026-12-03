@@ -122,4 +122,40 @@ describe.skipIf(!url)("PostgreSQL store and privileges", () => {
     const left = await owner.query("SELECT email FROM forms.newsletter_subscription");
     expect(left.rows).toEqual([{ email: "A@example.test" }]);
   });
+
+  it("contact messages: the API role can add but not read; the reader can read; expired ones are purged", async () => {
+    await store.addContactMessage({
+      locale: "lt",
+      topic: "general",
+      sealed: Buffer.from("x"),
+      retentionDays: 30,
+    });
+    await expect(api.query("SELECT * FROM forms.contact_message")).rejects.toThrow(/permission denied/);
+    await expect(api.query("DELETE FROM forms.contact_message")).rejects.toThrow(/permission denied/);
+    expect((await reader.query("SELECT topic FROM forms.contact_message")).rows).toEqual([
+      { topic: "general" },
+    ]);
+    await expect(
+      store.addContactMessage({ locale: "lt", topic: "sales", sealed: Buffer.from("x"), retentionDays: 30 }),
+    ).rejects.toThrow();
+    await owner.query("UPDATE forms.contact_message SET delete_after = now() - interval '1 minute'");
+    expect(await store.purgeExpired()).toBe(1);
+    expect((await reader.query("SELECT 1 FROM forms.contact_message")).rowCount).toBe(0);
+  });
+
+  it("ratings are counted per day, and the API role cannot read or change the counts", async () => {
+    await store.addRating({ service: "services", helpful: true });
+    await store.addRating({ service: "services", helpful: true });
+    await store.addRating({ service: "services", helpful: false });
+    await expect(api.query("SELECT * FROM forms.service_rating")).rejects.toThrow(/permission denied/);
+    await expect(api.query("UPDATE forms.service_rating SET votes = 1000")).rejects.toThrow(
+      /permission denied/,
+    );
+    const { rows } = await reader.query("SELECT helpful, votes FROM forms.service_rating ORDER BY helpful");
+    expect(rows).toEqual([
+      { helpful: false, votes: 1 },
+      { helpful: true, votes: 2 },
+    ]);
+    await expect(store.addRating({ service: "Not A Slug", helpful: true })).rejects.toThrow();
+  });
 });

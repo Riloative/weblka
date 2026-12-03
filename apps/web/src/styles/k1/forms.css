@@ -18,3 +18,17 @@
 .field-error::before { content: "! "; }
 .field input[aria-invalid="true"] { border-color: currentColor; border-width: 2px; }
 .nl-privacy { font-size: var(--step--1); margin-block: var(--space-s); }
+/* Contact form and service rating */
+.field textarea, .field select { padding: 0.8em 1em; border: 1px solid var(--rule); border-radius: calc(var(--radius) + 2px); background: var(--surface); color: var(--text); font: inherit; width: 100%; }
+.field select { min-height: 52px; }
+.field textarea { resize: vertical; min-height: 10em; line-height: 1.5; }
+.field textarea:focus-visible, .field select:focus-visible { outline: 3px solid var(--focus-color); outline-offset: 1px; border-color: transparent; }
+.field textarea[aria-invalid="true"], .field select[aria-invalid="true"] { border-color: currentColor; border-width: 2px; }
+.contact-form { margin-top: var(--space-xl); max-width: 52rem; }
+.contact-form > h2 { margin-bottom: var(--space-s); }
+.contact-form > p { margin-bottom: var(--space-m); max-width: var(--measure); }
+.rating { margin-top: var(--space-xl); padding-top: var(--space-l); border-top: 1px solid var(--rule); }
+.rating h2 { font-size: var(--step-1); margin-bottom: var(--space-s); }
+.rating fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: var(--space-s); }
+.rating legend { padding: 0; font-weight: 700; margin-bottom: var(--space-s); }
+.rating-buttons { display: flex; gap: var(--space-s); flex-wrap: wrap; }

@@ -72,7 +72,9 @@ function clearFieldErrors(form: HTMLFormElement): void {
 function showFieldErrors(form: HTMLFormElement, status: HTMLElement, fields: Record<string, string>): void {
   let first: HTMLElement | null = null;
   for (const [name, code] of Object.entries(fields)) {
-    const input = form.querySelector<HTMLInputElement>(`[name="${CSS.escape(name)}"]:not([type=hidden])`);
+    const input = form.querySelector<HTMLInputElement>(
+      `:is(input, select, textarea)[name="${CSS.escape(name)}"]:not([type=hidden])`,
+    );
     if (!input || input.type === "checkbox") continue;
     const msg = document.createElement("span");
     msg.className = "field-error";
@@ -97,9 +99,12 @@ function showFieldErrors(form: HTMLFormElement, status: HTMLElement, fields: Rec
 
 function enhance(form: HTMLFormElement): void {
   const status = form.querySelector<HTMLElement>("[data-status]");
-  const button = form.querySelector<HTMLButtonElement>("button[type=submit]");
+  const buttons = [...form.querySelectorAll<HTMLButtonElement>("button[type=submit]")];
   const name = form.dataset.form;
-  if (!status || !button || !name) return;
+  if (!status || buttons.length === 0 || !name) return;
+  const lock = (on: boolean) => {
+    for (const b of buttons) b.disabled = on;
+  };
 
   // Start the proof of work as soon as the visitor touches the form, so it is ready by the time they submit.
   let solution: Promise<string | null> | null = null;
@@ -108,16 +113,20 @@ function enhance(form: HTMLFormElement): void {
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
-    if (button.disabled) return;
+    if (buttons.some((b) => b.disabled)) return;
+    // A form with several buttons (the yes/no rating) sends the one that was pressed.
+    const pressed = event.submitter instanceof HTMLButtonElement ? event.submitter : null;
     void (async () => {
       clearFieldErrors(form);
       const data = new FormData(form);
       const body: Record<string, unknown> = Object.fromEntries(data);
+      if (pressed?.name) body[pressed.name] = pressed.value;
       if (form.querySelector("[name=list]")) body.list = data.getAll("list");
       if (Array.isArray(body.list) && body.list.length === 0)
         return showFieldErrors(form, status, { list: "required" });
 
-      button.disabled = true;
+      let done = false;
+      lock(true);
       show(status, "sending", "busy");
       try {
         const altcha = (await prepare()) ?? (await (solution = freshSolution()));
@@ -134,6 +143,11 @@ function enhance(form: HTMLFormElement): void {
           form.reset();
           solution = null;
           show(status, "ok", "ok");
+          // A one-time form (rating) puts its buttons away once the answer is in.
+          if ("once" in form.dataset) {
+            done = true;
+            form.querySelector<HTMLElement>("[data-buttons]")?.setAttribute("hidden", "");
+          }
         } else if (answer.error === "validation" && answer.fields) {
           // The same solution stays valid until a post is accepted, so the visitor can correct and resend.
           showFieldErrors(form, status, answer.fields);
@@ -149,7 +163,7 @@ function enhance(form: HTMLFormElement): void {
         solution = null;
         show(status, "error", "error");
       } finally {
-        button.disabled = false;
+        if (!done) lock(false);
       }
     })();
   });

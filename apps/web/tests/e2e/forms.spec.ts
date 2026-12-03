@@ -152,3 +152,77 @@ test("newsletter confirmation: explains a missing or expired link", async ({ pag
   await page.getByRole("button", { name: "Confirm subscription" }).click();
   await expect(page.locator("[data-confirm-status]")).toContainText("expired");
 });
+
+test("contact form: sends the message and clears the fields", async ({ page }) => {
+  const posts: Record<string, unknown>[] = [];
+  await mockApi(page, () => ({ status: 200, json: { ok: true } }));
+  await page.route(/\/api\/forms\/contact\/$/, async (route: Route) => {
+    posts.push(route.request().postDataJSON() as Record<string, unknown>);
+    await route.fulfill({ json: { ok: true } });
+  });
+  await page.goto("/kontaktai/#rasykite");
+  const form = page.locator("form[data-form=contact]");
+  await form.getByLabel("Vardas ir pavardė").fill("Vardenis Pavardenis");
+  await form.getByLabel("El. paštas").fill("vardenis@example.test");
+  await form.getByLabel("Tema").selectOption("accessibility");
+  await form.getByLabel("Žinutė").fill("Pirma eilutė.\nAntra eilutė.");
+  await form.getByRole("button", { name: "Siųsti žinutę" }).click();
+  await expect(form.locator("[data-status]")).toContainText("Jūsų žinutė gauta");
+  expect(posts[0]).toMatchObject({
+    locale: "lt",
+    name: "Vardenis Pavardenis",
+    topic: "accessibility",
+    message: "Pirma eilutė.\nAntra eilutė.",
+    website: "",
+  });
+  await expect(form.getByLabel("Žinutė")).toHaveValue("");
+});
+
+test("contact form: says so plainly while the form is switched off, and marks a rejected field", async ({
+  page,
+}) => {
+  let answer: { status: number; json: unknown } = { status: 503, json: { ok: false, error: "unavailable" } };
+  await mockApi(page, () => ({ status: 200, json: { ok: true } }));
+  await page.route(/\/api\/forms\/contact\/$/, (route: Route) => route.fulfill(answer));
+  await page.goto("/en/contacts/#rasykite");
+  const form = page.locator("form[data-form=contact]");
+  await form.getByLabel("Full name").fill("A Person");
+  await form.getByLabel("Email").fill("person@example.test");
+  await form.getByLabel("Message").fill("Hello");
+  await form.getByRole("button", { name: "Send message" }).click();
+  await expect(form.locator("[data-status]")).toContainText("not working at the moment");
+  // Nothing is lost when sending fails.
+  await expect(form.getByLabel("Message")).toHaveValue("Hello");
+
+  answer = { status: 422, json: { ok: false, error: "validation", fields: { message: "too_long" } } };
+  await form.getByRole("button", { name: "Send message" }).click();
+  const message = form.getByLabel("Message");
+  await expect(message).toHaveAttribute("aria-invalid", "true");
+  await expect(message).toBeFocused();
+  await expect(form.locator(".field-error")).toHaveText("This text is too long.");
+});
+
+test("service rating: one press sends the vote, thanks the visitor and puts the buttons away", async ({
+  page,
+}) => {
+  const posts: Record<string, unknown>[] = [];
+  await mockApi(page, () => ({ status: 200, json: { ok: true } }));
+  await page.route(/\/api\/forms\/rating\/$/, async (route: Route) => {
+    posts.push(route.request().postDataJSON() as Record<string, unknown>);
+    await route.fulfill({ json: { ok: true } });
+  });
+  await page.goto("/paslaugos/");
+  const form = page.locator("form[data-form=rating]");
+  await expect(form.getByRole("group", { name: "Ar šio puslapio informacija buvo naudinga?" })).toBeVisible();
+  await form.getByRole("button", { name: "Ne", exact: true }).click();
+  await expect(form.locator("[data-status]")).toHaveText("Ačiū už įvertinimą.");
+  expect(posts).toHaveLength(1);
+  expect(posts[0]).toMatchObject({ service: "services", helpful: "no", locale: "lt" });
+  expect(Object.keys(posts[0] ?? {}).sort()).toEqual(["altcha", "helpful", "locale", "service", "website"]);
+  await expect(form.getByRole("button", { name: "Taip" })).toBeHidden();
+});
+
+test("service rating is on the English services page too", async ({ page }) => {
+  await page.goto("/en/services/");
+  await expect(page.getByRole("button", { name: "Yes", exact: true })).toBeVisible();
+});

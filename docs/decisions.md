@@ -2,6 +2,13 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-03 — Contact form and service rating
+- **[impl]** Contact form on the contacts page (LT + EN), linked from the accessibility statement as its feedback channel. Messages are encrypted with their **own key pair**, separate from registrations, because different people read them. Like the registration key, the server holds only the public half.
+- **[impl]** The contact form is **off by default**: the forms API answers "unavailable" and stores nothing until a public key and a retention period are configured (new open item O21). Starting the service with a key but no retention period is an error.
+- **[impl]** Service rating on the services page: "useful / not useful", no comment field. Discovery had suggested an optional comment; it is left out because free text can carry personal data and nobody is yet named to read it (O19). Resolution 480 asks for voting and/or commenting, so voting alone meets it.
+- **[impl]** Ratings are stored as counts per service per day. There is no row per vote, so there is nothing to link to a visitor and no retention question.
+- **[impl]** Both reuse the existing checks (origin, rate limit, honeypot, proof of work, strict validation). The forms database role still has no table rights: two more functions, six in all.
+
 ## 2026-12-03 — Deployment: compose stack, sign-in gate, builder
 - **[impl]** `deploy/compose.yml` runs seven services: public web server (Caddy), forms API, PostgreSQL, CMS, builder, sign-in service and the editors' entrance (a second Caddy). Internal services sit on networks with no route to the internet. Described in `docs/deployment.md`.
 - **[impl]** Sign-in gate: **Authelia** (password + TOTP or security key) instead of Keycloak/Authentik named in the stack proposal: one small container, file-based user list, fits a handful of editors. Editors sign in twice (gate, then CMS). If LKA has an identity provider with MFA (O10), it replaces Authelia.

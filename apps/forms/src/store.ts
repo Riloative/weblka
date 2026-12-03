@@ -9,11 +9,22 @@ export interface NewsletterRequest {
   pendingDays: number;
 }
 
+export interface ContactMessage {
+  locale: string;
+  /** Not personal data; kept readable so messages can be counted and routed without the private key. */
+  topic: string;
+  sealed: Buffer;
+  retentionDays: number;
+}
+
 /** Everything the forms API may do to the database. Deliberately tiny: it can add, confirm and purge, never read. */
 export interface Store {
   addRegistration(input: { locale: string; sealed: Buffer; retentionDays: number }): Promise<void>;
   addNewsletterRequest(input: NewsletterRequest): Promise<void>;
   confirmNewsletter(tokenHash: Buffer): Promise<boolean>;
+  addContactMessage(input: ContactMessage): Promise<void>;
+  /** Adds one vote to the day's count. Nothing about the voter is kept. */
+  addRating(input: { service: string; helpful: boolean }): Promise<void>;
   purgeExpired(): Promise<number>;
   ping(): Promise<void>;
 }
@@ -22,7 +33,19 @@ export interface Store {
 export class MemoryStore implements Store {
   registrations: { locale: string; sealed: Buffer; deleteAfter: number }[] = [];
   newsletter = new Map<string, NewsletterRequest & { confirmed: boolean; deleteAfter: number }>();
+  messages: (ContactMessage & { deleteAfter: number })[] = [];
+  ratings = new Map<string, number>();
   constructor(private now: () => number = Date.now) {}
+
+  addContactMessage(input: ContactMessage): Promise<void> {
+    this.messages.push({ ...input, deleteAfter: this.now() + input.retentionDays * 86_400_000 });
+    return Promise.resolve();
+  }
+  addRating(input: { service: string; helpful: boolean }): Promise<void> {
+    const key = `${input.service}:${input.helpful ? "yes" : "no"}`;
+    this.ratings.set(key, (this.ratings.get(key) ?? 0) + 1);
+    return Promise.resolve();
+  }
 
   addRegistration(input: { locale: string; sealed: Buffer; retentionDays: number }): Promise<void> {
     this.registrations.push({ ...input, deleteAfter: this.now() + input.retentionDays * 86_400_000 });
@@ -49,11 +72,12 @@ export class MemoryStore implements Store {
     return Promise.resolve(false);
   }
   purgeExpired(): Promise<number> {
-    const before = this.registrations.length + this.newsletter.size;
+    const before = this.registrations.length + this.newsletter.size + this.messages.length;
     this.registrations = this.registrations.filter((r) => r.deleteAfter > this.now());
+    this.messages = this.messages.filter((r) => r.deleteAfter > this.now());
     for (const [k, v] of this.newsletter)
       if (!v.confirmed && v.deleteAfter <= this.now()) this.newsletter.delete(k);
-    return Promise.resolve(before - this.registrations.length - this.newsletter.size);
+    return Promise.resolve(before - this.registrations.length - this.newsletter.size - this.messages.length);
   }
   ping(): Promise<void> {
     return Promise.resolve();
@@ -88,6 +112,17 @@ export class PgStore implements Store {
       tokenHash,
     ]);
     return res.rows[0]?.ok === true;
+  }
+  async addContactMessage(input: ContactMessage): Promise<void> {
+    await this.pool.query("SELECT forms.add_contact_message($1, $2, $3, $4)", [
+      input.locale,
+      input.topic,
+      input.sealed,
+      input.retentionDays,
+    ]);
+  }
+  async addRating(input: { service: string; helpful: boolean }): Promise<void> {
+    await this.pool.query("SELECT forms.add_rating($1, $2)", [input.service, input.helpful]);
   }
   async purgeExpired(): Promise<number> {
     const res = await this.pool.query<{ n: number }>("SELECT forms.purge_expired() AS n");

@@ -45,6 +45,11 @@ services:
       # No default on purpose: decided by the data controller (open item O3).
       FORMS_REGISTRATION_RETENTION_DAYS: ${FORMS_REGISTRATION_RETENTION_DAYS:?}
       FORMS_TRUST_PROXY: "1"
+      # Contact form: off until both are set (docs/forms.md).
+      FORMS_CONTACT_PUBLIC_KEY: ${FORMS_CONTACT_PUBLIC_KEY:-}
+      FORMS_CONTACT_RETENTION_DAYS: ${FORMS_CONTACT_RETENTION_DAYS:-}
+      FORMS_CONTACT_NOTIFY_TO: ${FORMS_CONTACT_NOTIFY_TO:-}
+      FORMS_RATING_SERVICES: ${FORMS_RATING_SERVICES:-services}
       FORMS_SMTP_URL: ${FORMS_SMTP_URL:-}
       FORMS_MAIL_FROM: ${FORMS_MAIL_FROM:-}
       FORMS_NOTIFY_TO: ${FORMS_NOTIFY_TO:-}

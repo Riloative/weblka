@@ -1,7 +1,7 @@
 # Forms API (`apps/forms`)
 
-The only part of the public site that accepts input. It receives the **registration for selection** form and the
-**newsletter** subscription. Everything else on the site is static files.
+The only part of the public site that accepts input. It receives the **registration for selection** form, the
+**newsletter** subscription, the **contact form** and the **service rating**. Everything else on the site is static files.
 
 ## What it does with a submission
 
@@ -18,6 +18,9 @@ Then:
 
 - **Registration** is encrypted and stored with a deletion date. A notice may be emailed to the admissions team; it says only that a registration arrived and contains **no personal data**.
 - **Newsletter** stores a *pending* request and emails a confirmation link (double opt-in). Nothing is subscribed until the person presses the button on the confirmation page. Unconfirmed requests are deleted after 7 days. Without SMTP settings the form answers "unavailable" and stores nothing.
+
+- **Contact form** (contacts page; also the feedback channel named in the accessibility statement): the name, address and message are encrypted with a **separate key pair**, held by the people who answer messages, and stored with a deletion date. The topic is kept readable so messages can be counted. A notice may be emailed; it names the topic only. **The form is switched off** (answers "unavailable", stores nothing) until `FORMS_CONTACT_PUBLIC_KEY` and `FORMS_CONTACT_RETENTION_DAYS` are set. It is for general questions; it is not a channel for formal requests or complaints that need a signature.
+- **Service rating** (services page; Resolution 480, p. 23): one press, "useful" or "not useful". The database keeps a **count per service per day** and nothing else: no row per vote, no text, no address. One person can vote more than once; the rate limit and proof of work only make mass voting expensive. Only services listed in `FORMS_RATING_SERVICES` can be rated.
 
 Logs contain event names only (`accepted`, `rejected` with the reason): no names, addresses or field values.
 
@@ -37,6 +40,15 @@ FORMS_READER_DATABASE_URL=... pnpm --filter @weblka/forms export-registrations p
 
 This uses the read-only `forms_reader` role. The CSV is personal data. Cells that start with `+`, `-`, `=` or `@`
 (phone numbers, for example) get a leading apostrophe so a spreadsheet does not run them as formulas.
+
+### Reading contact messages and ratings
+
+```bash
+FORMS_READER_DATABASE_URL=... pnpm --filter @weblka/forms export-messages path/to/contact-private-key.json > messages.csv
+FORMS_READER_DATABASE_URL=... pnpm --filter @weblka/forms rating-report > ratings.csv
+```
+
+The messages file is personal data. The ratings report is counts by service and month.
 
 ## Setting it up (operations)
 
@@ -66,6 +78,8 @@ The website's side is `apps/web/src/scripts/forms.ts`; its browser tests (`tests
 | Who holds the registrations private key | Admissions | new: O20 |
 | SMTP server and sender address for confirmation and notice emails | LKA IT | O10 |
 | Which tool sends the newsletter and how confirmed subscribers reach it | Owner / IT | O5 |
+| Contact form: who answers messages and holds its private key; retention period; where notices go | Owner + DPO | new: O21 |
+| Which services are rated separately, and who looks at the results | LKA | O19 |
 | Review of the email and form message texts (marked DRAFT) | Owner | — |
 
-Not built yet: contact form and service rating (Resolution 480). They will reuse the same checks.
+After updating the code, run `apps/forms/sql/001_init.sql` again as the database owner: it adds the contact and rating tables and is safe to repeat.

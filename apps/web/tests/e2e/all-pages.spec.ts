@@ -28,7 +28,12 @@ const expectedDead = new Set<string>(
   }),
 );
 // Posted to by forms; built in the forms API phase.
-const FUTURE_ENDPOINTS = ["/api/forms/newsletter/", "/api/forms/registration/"];
+const FUTURE_ENDPOINTS = [
+  "/api/forms/newsletter/",
+  "/api/forms/registration/",
+  "/api/forms/contact/",
+  "/api/forms/rating/",
+];
 
 test("the site has the expected number of pages", () => {
   expect(pages.length).toBeGreaterThanOrEqual(55);

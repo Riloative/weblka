@@ -1,0 +1,87 @@
+---
+import Gap from "../Gap.astro";
+import FormStatus from "./FormStatus.astro";
+import { t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const TOPICS = ["general", "admissions", "accessibility", "other"] as const;
+// Posts to the forms API (apps/forms), which stores the message encrypted for the people who answer it.
+// The API keeps this form switched off until a key holder and a retention period are set (docs/forms.md).
+// Copy is DRAFT; the privacy notice must come from the LKA data protection officer before launch (O3).
+---
+
+<form class="form" action="/api/forms/contact/" method="post" data-form="contact">
+  <input type="hidden" name="locale" value={locale} />
+  <p class="muted">{t(locale, "form.required")}</p>
+  <div class="row">
+    <div class="field">
+      <label for="c-name">
+        {t(locale, "contact.name")}{" "}
+        <span class="req" aria-hidden="true">
+          *
+        </span>
+      </label>
+      <input id="c-name" name="name" autocomplete="name" required />
+    </div>
+    <div class="field">
+      <label for="c-email">
+        {t(locale, "form.email")}{" "}
+        <span class="req" aria-hidden="true">
+          *
+        </span>
+      </label>
+      <input id="c-email" name="email" type="email" autocomplete="email" required />
+    </div>
+  </div>
+  <div class="field">
+    <label for="c-topic">{t(locale, "contact.topic")}</label>
+    <select id="c-topic" name="topic">
+      {TOPICS.map((topic) => (
+        <option value={topic}>{t(locale, `contact.topic.${topic}`)}</option>
+      ))}
+    </select>
+  </div>
+  <div class="field">
+    <label for="c-message">
+      {t(locale, "contact.message")}{" "}
+      <span class="req" aria-hidden="true">
+        *
+      </span>
+    </label>
+    <textarea
+      id="c-message"
+      name="message"
+      rows="7"
+      maxlength="4000"
+      required
+      aria-describedby="c-message-h"
+    ></textarea>
+    <span class="hint" id="c-message-h">
+      {t(locale, "contact.messageHint")}
+    </span>
+  </div>
+  <p class="notice">
+    {t(locale, "form.privacyTitle")} <Gap>{t(locale, "form.privacyPending")}</Gap>
+  </p>
+  <FormStatus
+    locale={locale}
+    success={t(locale, "contact.success")}
+    unavailable={t(locale, "contact.unavailable")}
+  />
+  <noscript>
+    <p class="notice">
+      {t(locale, "contact.noJs")} <a href="mailto:lka@mil.lt">lka@mil.lt</a>
+    </p>
+  </noscript>
+  <div>
+    <button class="btn btn-gold" type="submit">
+      {t(locale, "contact.submit")}
+      <svg width="20" height="20" aria-hidden="true">
+        <use href="#i-arrow"></use>
+      </svg>
+    </button>
+  </div>
+</form>

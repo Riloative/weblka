@@ -40,6 +40,44 @@ export const newsletterSchema = z.strictObject({
 });
 export type Newsletter = z.infer<typeof newsletterSchema>;
 
+/** Like `line`, but keeps line breaks: for the message of the contact form. */
+const text = (max: number) =>
+  z
+    .string()
+    .transform((s) =>
+      s
+        .normalize("NFC")
+        .replace(/\r\n?/g, "\n")
+        .replace(/[^\S\n]+/g, " ")
+        .replace(/ ?\n ?/g, "\n")
+        .replace(/\n{3,}/g, "\n\n")
+        .trim(),
+    )
+    .pipe(
+      z
+        .string()
+        .min(1, "required")
+        .max(max, "too_long")
+        .regex(/^[^\u0000-\u0009\u000b-\u001f\u007f]*$/, "invalid"),
+    );
+
+export const CONTACT_TOPICS = ["general", "admissions", "accessibility", "other"] as const;
+export const contactSchema = z.strictObject({
+  locale,
+  name: requiredLine(150),
+  email,
+  topic: z.enum(CONTACT_TOPICS).default("general"),
+  message: text(4000),
+});
+export type Contact = z.infer<typeof contactSchema>;
+
+/** "Was this useful?" on a service description (Resolution 480, p. 23). No text, nothing about the visitor. */
+export const ratingSchema = z.strictObject({
+  locale,
+  service: z.string().regex(/^[a-z0-9-]{1,60}$/, "invalid"),
+  helpful: z.enum(["yes", "no"]),
+});
+
 /** Field name → first error code. Codes are translated by the website, never shown raw. */
 export function fieldErrors(error: z.ZodError): Record<string, string> {
   const out: Record<string, string> = {};

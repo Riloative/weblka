@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Gap from "../Gap.astro";
 import CmsBody from "../page/CmsBody.astro";
+import ContactForm from "../page/ContactForm.astro";
 import EventList from "../page/EventList.astro";
 import PageHero from "../page/PageHero.astro";
 import NewsletterConfirm from "../page/NewsletterConfirm.astro";
@@ -128,6 +129,13 @@ void parentDef;
           </p>
         </div>
       )}
+      {page.kind === "contacts" && (
+        <section class="contact-form" id="rasykite" aria-labelledby="c-form">
+          <h2 id="c-form">{t(locale, "contact.formTitle")}</h2>
+          <p>{t(locale, "contact.formIntro")}</p>
+          <ContactForm locale={locale} />
+        </section>
+      )}
 
       {page.kind === "community" && (
         <>
@@ -202,6 +210,9 @@ void parentDef;
           <p>{t(locale, "a11y.feedback")}</p>
           <p>
             <Gap>{t(locale, "a11y.feedbackContactPending")}</Gap>
+          </p>
+          <p>
+            <a href={href("contacts", locale, "#rasykite")}>{t(locale, "contact.a11yLink")}</a>
           </p>
           <h2>{t(locale, "a11y.enforcementTitle")}</h2>
           <p>{t(locale, "a11y.enforcement")}</p>

@@ -295,6 +295,7 @@ Also required:
 | O17 | The p. 17 list of positions whose contacts and functions are **not published** for national-security reasons. This drives what the staff directory shows. | LKA commandant's office / G2 |
 | O18 | Is the LKA logo registered as a trademark with the State Patent Bureau (p. 9)? If not, the state coat of arms may be needed in the header. | G9 / legal |
 | O19 | Which of LKA's activities count as "paslaugos" (p. 23)? Probably studies, admissions, courses, library and document requests. Who answers service ratings? | LKA |
+| O21 | Contact form: who answers messages and holds the private key that decrypts them; how long messages are kept; which address gets the "new message" notice. The form stays switched off until this is known. | Owner + DPO |
 | O20 | Who holds the **private key** that decrypts registrations (`docs/forms.md`), and where its backup is kept. If it is lost, stored registrations cannot be read. | Admissions + IT |
 
 ---

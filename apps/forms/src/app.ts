@@ -5,8 +5,8 @@ import { createHash, randomBytes } from "node:crypto";
 import type { z } from "zod";
 import type { Config } from "./config.js";
 import { RateLimiter, ReplayCache, originAllowed } from "./guards.js";
-import { confirmationMail, registrationNotice, type Mailer } from "./mailer.js";
-import { fieldErrors, newsletterSchema, registrationSchema } from "./schemas.js";
+import { confirmationMail, contactNotice, registrationNotice, type Mailer } from "./mailer.js";
+import { contactSchema, fieldErrors, newsletterSchema, ratingSchema, registrationSchema } from "./schemas.js";
 import { seal } from "./seal.js";
 import type { Store } from "./store.js";
 
@@ -220,6 +220,39 @@ export function createApp(deps: Deps): Hono {
     const ok = await store.confirmNewsletter(sha256(token));
     log({ event: ok ? "accepted" : "rejected", form });
     return ok ? c.json({ ok: true }) : c.json({ ok: false, error: "expired" }, 410);
+  });
+
+  app.post("/contact", limit(24 * 1024), async (c) => {
+    // Switched off until a key holder and a retention period exist: we do not collect what nobody can read.
+    const contact = config.contact;
+    if (!contact) return fail(c, "contact", "unavailable");
+    const got = await receive(c, "contact", contactSchema);
+    if ("response" in got) return got.response;
+    if (!got.spend()) return fail(c, "contact", "unavailable");
+    const { locale, topic, ...message } = got.data;
+    await store.addContactMessage({
+      locale,
+      topic,
+      sealed: seal(contact.key, JSON.stringify({ ...message, submittedAt: new Date(now()).toISOString() })),
+      retentionDays: contact.retentionDays,
+    });
+    log({ event: "accepted", form: "contact", topic });
+    if (mailer && contact.notifyTo) {
+      await mailer.send(contactNotice(contact.notifyTo, topic)).catch(() => log({ event: "notice_failed" }));
+    }
+    return c.json({ ok: true });
+  });
+
+  app.post("/rating", limit(2 * 1024), async (c) => {
+    const got = await receive(c, "rating", ratingSchema);
+    if ("response" in got) return got.response;
+    // Only services the site actually describes can be rated, so the table cannot be filled with invented names.
+    if (!config.ratingServices.has(got.data.service))
+      return fail(c, "rating", "validation", { fields: { service: "invalid" } });
+    if (!got.spend()) return fail(c, "rating", "unavailable");
+    await store.addRating({ service: got.data.service, helpful: got.data.helpful === "yes" });
+    log({ event: "accepted", form: "rating" });
+    return c.json({ ok: true });
   });
 
   return app;

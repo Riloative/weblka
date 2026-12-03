@@ -3,6 +3,7 @@ import Base from "../../layouts/Base.astro";
 import Gap from "../Gap.astro";
 import CmsBody from "../page/CmsBody.astro";
 import PageHero from "../page/PageHero.astro";
+import ServiceRating from "../page/ServiceRating.astro";
 import { pageContent } from "../../data/cms-content";
 import { isoDate, t, type Locale, type MessageKey } from "../../lib/i18n";
 import { ROUTES, hasLocale, href, type RouteId } from "../../lib/routes";
@@ -41,6 +42,7 @@ const updated = cms ? new Date(cms.updated) : new Date();
             </p>
           </div>
         )}
+        {route === "instServices" && <ServiceRating locale={locale} service="services" />}
         <p class="muted updated" data-pagefind-ignore>
           {t(locale, "page.updated")} <time datetime={isoDate(updated)}>{isoDate(updated)}</time>
         </p>
