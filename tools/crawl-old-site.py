@@ -163,6 +163,11 @@ def main() -> int:
     ap.add_argument("--max-pages", type=int, default=20000, help="stop after this many pages (default: %(default)s)")
     ap.add_argument("--files", action="store_true", help="download the documents and images the pages link to")
     ap.add_argument("--max-file-mb", type=int, default=100, help="skip files larger than this (default: %(default)s)")
+    ap.add_argument(
+        "--ignore-robots",
+        action="store_true",
+        help="visit addresses that robots.txt asks crawlers to stay away from (only for the site's own owner)",
+    )
     ap.add_argument("--timeout", type=int, default=30)
     args = ap.parse_args()
     if args.delay < 0.5:
@@ -231,6 +236,8 @@ def main() -> int:
         root = "{0.scheme}://{0.netloc}".format(urllib.parse.urlsplit(start))
         status, _h, body = get(f"{root}/robots.txt", 500_000)
         robots.parse(body.decode("utf-8", "replace").splitlines() if status == 200 else [])
+        allowed = (lambda _u: True) if args.ignore_robots else (lambda u: robots.can_fetch(AGENT, u))
+        skipped: Counter[str] = Counter()
         sitemaps = list(robots.site_maps() or []) or [f"{root}/sitemap.xml"]
         seen_maps: set[str] = set()
         read_maps = 0
@@ -267,19 +274,26 @@ def main() -> int:
 
             while queue and len(done) < args.max_pages:
                 url = queue.popleft()
-                if url in done or not inside(url) or SKIP_PATH.search(url):
+                if url in done:
+                    continue
+                if not inside(url) or SKIP_PATH.search(url):
+                    skipped["another site, or a sign-in or print address"] += 1
                     continue
                 end = ending(url)
                 if end in FILE_ENDINGS:
                     note_file(url, "")
                     continue
-                if end in SKIP_ENDINGS or not robots.can_fetch(AGENT, url):
+                if end in SKIP_ENDINGS:
+                    continue
+                if not allowed(url):
+                    skipped["robots.txt asks crawlers not to visit"] += 1
                     continue
                 # A calendar or filter can produce endless addresses for one page: follow at most 60 per path.
                 path = urllib.parse.urlsplit(url).path
                 if urllib.parse.urlsplit(url).query:
                     variants[path] += 1
                     if variants[path] > 60:
+                        skipped["more than 60 variants of one page"] += 1
                         continue
                 done.add(url)
                 status, headers, body = get(url)
@@ -319,6 +333,14 @@ def main() -> int:
                     print(f"  {len(done)} addresses visited, {len(queue)} waiting, {len(known_files)} files listed", flush=True)
 
         print(f"Pages: {len(done)} addresses visited, {saved} new pages saved this run. Files listed: {len(known_files)}.")
+        for why, n in skipped.most_common():
+            print(f"  skipped: {n} addresses ({why})")
+        if skipped["robots.txt asks crawlers not to visit"] and not args.ignore_robots:
+            print(
+                "  The site's robots.txt keeps this tool out of those addresses. It is a request to crawlers, not a lock.\n"
+                "  If you are entitled to copy this site, run again with --ignore-robots. To see the rules:\n"
+                f"    curl -s -A '{AGENT}' {root}/robots.txt"
+            )
         if queue and len(done) >= args.max_pages:
             print("Stopped at --max-pages; run again with a higher number to continue.")
 
@@ -329,7 +351,7 @@ def main() -> int:
             cap = args.max_file_mb * 1_000_000
             with state.open("a", encoding="utf-8") as log:
                 for n, url in enumerate(sorted(known_files), 1):
-                    if url in have or not robots.can_fetch(AGENT, url):
+                    if url in have or not allowed(url):
                         continue
                     status, headers, body = get(url, cap)
                     row = {"url": url, "status": status, "type": headers.get("content-type", "").split(";")[0]}

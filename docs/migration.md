@@ -15,6 +15,7 @@ python3 tools/crawl-old-site.py --files    # afterwards: documents and images to
 ```
 
 - One request a second, one at a time, `robots.txt` obeyed, an honest name in each request. A few thousand pages take about an hour per 3,600.
+- At the end it says how many addresses it skipped and why. If `robots.txt` keeps it out, the site's owner may decide to run it with `--ignore-robots`; that file is a request to crawlers, not an access control.
 - Can be stopped with Ctrl+C and run again; it carries on.
 - Needs only Python 3; nothing is installed.
 
