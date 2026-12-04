@@ -2,6 +2,10 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-04 — Migration: adapt the old content, do not mirror it
+- **[owner]** Content taken from the old site is to be **fitted to the new site**, which is the final product. The developer may restructure, rename, merge, shorten, re-order and re-present it to match the new design and current good practice, without asking about each change.
+- **[impl]** What that freedom does not cover, because other rules still stand: facts are never invented or altered (dates, requirements, numbers, names); Resolution 480 section names stay as the law words them; people's details and photos wait for O17 and O8; rewritten wording goes in as a CMS draft for LKA to approve.
+
 ## 2026-12-04 — Same behaviour in every major browser; hero without the top bar
 - **[owner]** The site must work and look the same in Chrome, Edge, Safari and Firefox.
 - **[impl]** Cause of the difference the owner saw on staging: the scroll effects (pinned admission steps, statement that fills) use CSS scroll-driven animations, which Firefox does not have. Firefox got the plain fallback. Now a small script (`src/scripts/scroll-effects.ts`) gives Firefox the same effects by measuring scroll position and handing it to CSS (`styles/k1/scroll-fallback.css`). Browsers with native support still run pure CSS; reduced motion still switches everything off.

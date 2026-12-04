@@ -32,6 +32,8 @@ What it writes (in `~/lka-crawl`, readable by its owner only):
 
 ## What happens with the content afterwards
 
+Owner's instruction (2026-12-04): the new site is the final product. Old content is **adapted** to it, not copied across: structure, headings, order, length and presentation may change to fit the new design and good practice. Facts may not change.
+
 - Each old page is mapped to its place in the new sitemap (`docs/sitemap.md`); the old site is not mirrored.
 - Content is imported into the CMS **as drafts**. Someone at LKA approves each piece before it is published.
 - Staff details and photos of identifiable people wait for the non-publication list (O17) and photo approvals (O8).
