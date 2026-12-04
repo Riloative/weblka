@@ -55,9 +55,59 @@ python3 tools/extract-old-site.py          # reads ~/lka-crawl, fetches nothing
 
 It writes `~/lka-crawl/extracted/content.jsonl` (one line per page with content) and `report.txt` (counts; what was left out and why; the same text found at two addresses). For each page: address, language, kind (home, news, event, news-list, page, gallery, publications, archive), title, date, breadcrumb, section menu, and the text as plain blocks (headings, paragraphs, lists, tables, images, videos) with the old layout, styling and navigation removed. Full-size pictures are listed instead of thumbnails. E-mail addresses that the old site scrambles against harvesting are restored to what a visitor's browser shows.
 
+It also writes two lists of file addresses: `files-needed.txt` (documents, and the pictures used in news, events and pages) and `files-galleries.txt` (pictures that appear only in photo galleries). To download the first:
+
+```bash
+python3 tools/crawl-old-site.py --ignore-robots --files-list ~/lka-crawl/extracted/files-needed.txt
+```
+
+Files land in `~/lka-crawl/files/`, with `files-done.jsonl` saying which address became which file. It can be stopped and run again.
+
 The format is described at the top of the tool. Tests: `python3 -m unittest discover -s tools -p 'test_*.py'` (they use made-up pages only).
 
 `extracted/` holds names and contact details, like the rest of the crawl folder: never commit it.
+
+## What the extraction found (2026-12-04)
+
+1,072 pages with content, 1.85 million characters of text.
+
+| Kind | Pages | Where it goes in the new site |
+|---|---|---|
+| News stories (LT 339, EN 20), all dated | 359 | News, imported as they are; category assigned by rule, then checked |
+| Events, all dated | 76 | Events |
+| Standalone pages, Lithuanian | 227 | Mapped one by one to the approved sitemap (below) |
+| Standalone pages, English | 71 | The curated English subset (D10) |
+| Photo galleries (LT 118, EN 99; mostly the same pictures twice) | 217, with 7,842 pictures | Owner to decide: see open question |
+| Old static archives (statutes 1919 to 1940, officer portraits) | 106 | Kept as an archive; not rebuilt page by page |
+| List pages, journal lists, the two home pages | 16 | Not imported: the new site generates its own |
+
+Files the content uses, without galleries: 4,351 pictures and 835 documents.
+
+How the old sections fall into the new sitemap (`docs/sitemap.md`):
+
+| Old section | New place |
+|---|---|
+| Stojantiesiems: Kodėl LKA, Kaip įstoti, Pasiruošk atrankai, Ką studijuosi and its sub-pages, Kuo būsi | Stojantiesiems and its sub-pages |
+| Tarnyba LK | Stojantiesiems → Tarnyba Lietuvos kariuomenėje |
+| Nuolatinės, ištęstinės bakalauro studijos; magistrantūra (2 programmes); doktorantūra | Studijos → studijų programos, doktorantūra |
+| Kariniai kursai (6), užsienio kalbų kursai | Studijos → karininkų kursai, kalbų kursai |
+| Erasmus+, tarptautiškumas, dvišalis bendradarbiavimas | Studijos → tarptautinės studijos; Apie → bendradarbiavimas |
+| Mokslinė/ekspertinė veikla, 5 mokslo grupės, projektai ir tyrimai, podoktorantūra, konferencijos | Mokslas and its sub-pages |
+| Skaitantiems: leidiniai, „Kariūnas“, „Mūsų žinynas“, mokslo žurnalai, talpykla, biblioteka (12 pages) | Mokslas → leidiniai, žurnalai, talpykla, biblioteka |
+| Strategija, istorija, bendradarbiavimas, akreditacija, studijų ir veiklos kokybė, akademinė etika, lygios galimybės, alumnams | Apie LKA and its sub-pages |
+| Struktūra, kontaktai, about 40 short pages of one unit or one person each | Struktūra ir kontaktinė informacija (13.1), as one structured list; waits for O17 |
+| Korupcijos prevencija (14 sub-pages) | Korupcijos prevencija (13.4); Pranešėjų apsauga becomes its own section (13.3¹) |
+| Teisinė bazė | Teisinė informacija (13.2) |
+| Finansinės ataskaitos (152 documents), viešieji pirkimai | Administracinė informacija (13.5) |
+| Duomenų apsauga, privatumo ir slapukų politika | Asmens duomenų apsauga (13.8) |
+| D.U.K., nuorodos, karjera (3 pages) | DUK (13.10), Nuorodos (13.9), Karjera |
+| Videoteka (3 years, 64 videos) | Naujienos → videoteka, click-to-load |
+
+Most of these new sub-pages do not exist yet: the site has the section hubs only. Building them is the next piece of work, followed by the import.
+
+Rich text in the CMS has no tables, and the old pages use them (admission scores, course plans). Either the editor gains a table block or each table is turned into a list by hand; to be decided when the pages are built.
+
+Open question for the owner: **photo galleries**. 7,842 pictures of events since 2020, nearly all showing identifiable people, with no captions or descriptions. Options: bring none (news stories already carry their own pictures); bring a selection; bring all. They also fall under the photo approval (O8).
 
 ## What happens with the content afterwards
 

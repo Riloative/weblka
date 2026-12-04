@@ -604,6 +604,8 @@ def main() -> int:
     totals: collections.Counter[str] = collections.Counter()
     seen_text: dict[str, str] = {}
     duplicates: list[tuple[str, str]] = []
+    needed: set[str] = set()
+    gallery_files: set[str] = set()
 
     with (out_dir / "content.jsonl").open("w", encoding="utf-8") as out:
         for url, row in rows.items():
@@ -643,6 +645,16 @@ def main() -> int:
             totals["document links"] += len(record["documents"])
             totals["videos"] += len(record["videos"])
             out.write(json.dumps(record, ensure_ascii=False) + "\n")
+            if "duplicate_of" not in record:
+                # Lists and the home page only repeat thumbnails of pictures that the stories have in full.
+                if record["kind"] == "gallery":
+                    gallery_files.update(i["src"] for i in record["images"])
+                elif record["kind"] not in ("news-list", "home"):
+                    needed.update(i["src"] for i in record["images"])
+                needed.update(d["url"] for d in record["documents"])
+
+    for name, urls in (("files-needed.txt", needed), ("files-galleries.txt", gallery_files - needed)):
+        (out_dir / name).write_text("".join(u + "\n" for u in sorted(urls)), encoding="utf-8")
 
     lines = [f"Pages with content: {sum(kinds.values())}", "", "By kind:"]
     lines += [f"  {n:5}  {k}" for k, n in kinds.most_common()]
@@ -659,6 +671,7 @@ def main() -> int:
     print(report[:cut] if cut > 0 else report)
     print(f"Same text at two addresses: {len(duplicates)}. Pages with no content: {len(empty)}. Could not be read: {len(failed)}.")
     print(f"\nWritten: {out_dir / 'content.jsonl'} and report.txt next to it.")
+    print(f"Files the content uses: {len(needed)} (files-needed.txt); photo galleries: {len(gallery_files - needed)} more (files-galleries.txt).")
     print("To hand it over:")
     print(f"  tar czf ~/lka-extracted.tar.gz -C {crawl} extracted")
     return 0

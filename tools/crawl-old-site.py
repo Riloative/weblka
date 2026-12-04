@@ -162,6 +162,11 @@ def main() -> int:
     ap.add_argument("--delay", type=float, default=1.0, help="seconds between requests (default: %(default)s)")
     ap.add_argument("--max-pages", type=int, default=20000, help="stop after this many pages (default: %(default)s)")
     ap.add_argument("--files", action="store_true", help="download the documents and images the pages link to")
+    ap.add_argument(
+        "--files-list",
+        metavar="FILE",
+        help="download only the addresses in this file, one per line (as written by extract-old-site.py); implies --files",
+    )
     ap.add_argument("--max-file-mb", type=int, default=100, help="skip files larger than this (default: %(default)s)")
     ap.add_argument(
         "--ignore-robots",
@@ -370,7 +375,13 @@ def main() -> int:
         if queue and len(done) >= args.max_pages:
             print("Stopped at --max-pages; run again with a higher number to continue.")
 
-        if args.files:
+        if args.files_list:
+            wanted = [u.strip() for u in Path(args.files_list).expanduser().read_text("utf-8").splitlines() if u.strip()]
+            host = lambda u: urllib.parse.urlsplit(u).netloc.lower().removeprefix("www.")  # noqa: E731
+            known_files = {u: {"url": u} for u in wanted if host(u) == host(start)}
+            print(f"Files to fetch from {args.files_list}: {len(known_files)}")
+        if args.files or args.files_list:
+            (out / "files").mkdir(exist_ok=True)
             got = skipped = 0
             state = out / "files-done.jsonl"
             have = {json.loads(line)["url"] for line in state.read_text("utf-8").splitlines()} if state.exists() else set()
