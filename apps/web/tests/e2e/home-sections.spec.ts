@@ -38,8 +38,7 @@ for (const url of ["/", "/en/"]) {
       }
     });
 
-    test("admission steps pin and slide when motion is allowed", async ({ page, browserName }) => {
-      test.skip(browserName !== "chromium", "scroll-driven animations are checked in Chromium");
+    test("admission steps pin and slide when motion is allowed", async ({ page }) => {
       await page.emulateMedia({ reducedMotion: "no-preference" });
       await page.goto(url);
       const section = page.locator("#kelias");

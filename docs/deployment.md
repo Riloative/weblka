@@ -69,7 +69,9 @@ On the server, in a checkout of this repository:
 
 The database is prepared on first start by `deploy/db/init.sh`. CMS database changes are applied by the CMS itself when it starts.
 
-Updating: `git pull`, `docker compose build`, `docker compose up -d`.
+Updating: `git pull`, `docker compose build`, `docker compose up -d`, then `./scripts/rebuild-site.sh` (the site itself is rebuilt only on request, on publish, or at night).
+
+**If the first build never goes live** and the builder log ends with the search indexer killed by "SIGILL": the virtual machine's CPU type is too generic for the indexer's binary. Set the VM's CPU type to "host" (seen on Proxmox with `x86-64-v2-AES`), restart the VM, and check with `docker compose exec builder /repo/apps/web/node_modules/.bin/pagefind --version`.
 
 ## Certificates
 

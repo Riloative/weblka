@@ -6,11 +6,9 @@
 .k1-hero, .k1-page-hero { position: relative; display: grid; isolation: isolate; overflow: clip; }
 .k1-hero { min-height: calc(100svh - var(--hdr-h)); }
 .k1-hero-media { position: absolute; inset: 0; z-index: -2; aspect-ratio: auto; place-items: start start; }
-.k1-hero-media > span { position: absolute; top: calc(5vh + var(--space-m)); left: var(--gutter); max-width: min(60%, 26rem); border-radius: 12px !important; z-index: 1; }
+.k1-hero-media > span { position: absolute; top: var(--space-m); left: var(--gutter); max-width: min(60%, 26rem); border-radius: 12px !important; z-index: 1; }
 .k1-hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(14 12 13 / 0.15) 0%, rgb(14 12 13 / 0.35) 45%, rgb(14 12 13 / 0.95) 100%); }
-.k1-hero::before, .k1-hero::after { content: ""; position: absolute; left: 0; right: 0; height: 5vh; background: #000; z-index: -1; }
-.k1-hero::before { top: 0; }
-.k1-hero::after { bottom: 0; }
+.k1-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 5vh; background: #000; z-index: -1; }
 .k1-hero-in { align-self: end; display: grid; gap: var(--space-l); padding-block: var(--space-3xl) calc(5vh + var(--space-xl)); }
 .k1-hero h1 { font-size: clamp(3rem, 1rem + 8vw, 9.5rem); max-width: 11ch; letter-spacing: -0.05em; line-height: 0.88; }
 .k1-hero-row { display: grid; gap: var(--space-l); align-items: end; }

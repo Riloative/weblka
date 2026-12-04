@@ -41,6 +41,7 @@ Read first:
 - **Brand authority:** style book SVP-602D (summarised in `docs/discovery.md` §2). Font: Arial, self-hosted as Arimo. Colours: purple `#760038`, gold `#FDB913`, silver `#C0C0C0`, ink `#231F20`, olive `#889152`. Never use purple on dark or gold on white for text or essential UI.
 - **Never invent facts** (admission requirements, dates, numbers, names). Mark copy we write as `DRAFT` for owner review.
 - Resolution 480 section names (`docs/compliance-480.md`) are fixed by law: never rename them.
+- **The site must work and look the same in Chrome, Edge, Safari and Firefox** (owner). `pnpm e2e` runs in five browser profiles. A CSS feature that one of them lacks needs an equivalent (see `src/scripts/scroll-effects.ts` and `styles/k1/scroll-fallback.css`, which must be kept in step with `steps.css` and `k1.css`), not a plainer fallback.
 - Lithuanian is the default at `/`; English lives under `/en/` (a curated subset).
 - Nothing third-party loads before consent. Self-host fonts, assets and analytics.
 - **The content security policy allows no inline code.** Never add a `style` attribute, a `<style>` block, an inline `<script>` or an `on…` handler; put styles in `src/styles/` and scripts in `src/scripts/`. `tests/e2e/csp.spec.ts` enforces this. Do not loosen the policy in `deploy/caddy/web.Caddyfile` without asking the owner.
@@ -57,7 +58,7 @@ Read first:
 - `pnpm lint` (ESLint + Prettier), `pnpm format`, `pnpm check` (types), `pnpm test` (Vitest)
 - CMS tests need one too: `CMS_TEST_DATABASE_URL=postgres://... pnpm test`. CMS dev server: `pnpm --filter @weblka/cms dev` (port 3100) with `PAYLOAD_SECRET` and `CMS_DATABASE_URL` set
 - Forms database tests need a throwaway PostgreSQL: `FORMS_TEST_DATABASE_URL=postgres://... pnpm test` (skipped without it; CI provides one)
-- `pnpm build`, then `pnpm e2e` (Playwright + axe against the built site)
+- `pnpm build`, then `pnpm e2e` (Playwright + axe against the built site, in Chrome, Firefox and WebKit; one browser: `pnpm e2e --project firefox`)
 - Deployment check: `deploy/scripts/smoke.sh` (builds the images, starts the stack, checks it, removes it)
 - Lighthouse budgets: `pnpm build && npx @lhci/cli@0.16.1 autorun`
 - View prototypes: `python3 -m http.server 8765 -d prototypes`; rebuild Kinetika prototypes: `python3 prototypes/kinetika/build.py`

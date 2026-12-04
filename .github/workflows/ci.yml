@@ -16,7 +16,7 @@ jobs:
   quality:
     name: Types, lint, unit tests, build, end-to-end
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     services:
       # Throwaway database for the forms API's and the CMS's integration tests. Not a secret: it exists only for this job.
       postgres:
@@ -41,8 +41,8 @@ jobs:
       - run: pnpm check
       - run: pnpm test
       - run: pnpm build
-      - name: Install browser for end-to-end tests
-        run: pnpm --filter @weblka/web exec playwright install --with-deps chromium
+      - name: Install browsers for end-to-end tests (Chrome, Firefox, Safari's engine)
+        run: pnpm --filter @weblka/web exec playwright install --with-deps chromium firefox webkit
       - run: pnpm e2e
       - uses: actions/upload-artifact@v4
         if: failure()

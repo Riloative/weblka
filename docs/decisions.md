@@ -2,6 +2,15 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-04 — Same behaviour in every major browser; hero without the top bar
+- **[owner]** The site must work and look the same in Chrome, Edge, Safari and Firefox.
+- **[impl]** Cause of the difference the owner saw on staging: the scroll effects (pinned admission steps, statement that fills) use CSS scroll-driven animations, which Firefox does not have. Firefox got the plain fallback. Now a small script (`src/scripts/scroll-effects.ts`) gives Firefox the same effects by measuring scroll position and handing it to CSS (`styles/k1/scroll-fallback.css`). Browsers with native support still run pure CSS; reduced motion still switches everything off.
+- **[impl]** Browser tests now run in five profiles: Chrome desktop and phone, Firefox, Safari's engine desktop and iPhone. `tests/e2e/scroll-effects.spec.ts` measures the effects in each. Edge shares Chrome's engine and is covered by it.
+- **[impl]** Limit: this tests Safari's engine (WebKit) on Linux, not Safari on a real Mac or iPhone. A check on real devices stays on the launch checklist.
+- **[impl]** The black band between the header and the home hero was the top "cinema" bar of the K1 design. Removed at the owner's request; the bottom bar stays.
+- **[impl]** `deploy/scripts/rebuild-site.sh` asks for a fresh build and waits for it, for use after a code update.
+- **[impl]** From the first staging install (owner's report): the search indexer (Pagefind) crashed with "illegal instruction" on a virtual machine whose CPU type was a generic one; switching the VM's CPU type to "host" fixed it. Recorded in `docs/deployment.md`.
+
 ## 2026-12-03 — Visitor statistics and monitoring
 - **[impl]** Statistics use Umami 3.5.1 as approved (D9, D13), in its own container, with schema `analytics` and a role that owns nothing else. Details: `docs/analytics.md`.
 - **[impl]** The site does **not** load Umami's tracker script. That script now includes error reporting and a session recorder; the site sends page views with about 20 lines of its own, so what leaves the browser is exactly what `apps/web/src/lib/analytics.ts` says: path without query string, title, referring site's name, language, screen size.

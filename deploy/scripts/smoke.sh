@@ -166,7 +166,8 @@ done
 compose exec -T builder node dist/cli.js rollback >/dev/null
 [ "$(compose exec -T builder node dist/cli.js list | grep live)" = "$before" ] || fail "rollback"
 [ "$(status "http://$WEB/")" = 200 ] || fail "site after rollback"
-ok "rebuild on request, then rollback"
+ENV_FILE="$ENV" bash scripts/rebuild-site.sh >/dev/null || fail "rebuild-site.sh"
+ok "rebuild on request, then rollback; rebuild-site.sh"
 
 # Visitor statistics: a page view sent through the public web server is counted; nothing else of the service is public.
 node_in() { compose exec -T "$1" node --input-type=module -e "$2"; }
