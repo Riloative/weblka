@@ -228,11 +228,12 @@ def main() -> int:
     try:
         # robots.txt is obeyed, and may name a sitemap.
         robots = urllib.robotparser.RobotFileParser()
-        scheme = urllib.parse.urlsplit(start).scheme
-        status, _h, body = get(f"{scheme}://{host}/robots.txt", 500_000)
+        root = "{0.scheme}://{0.netloc}".format(urllib.parse.urlsplit(start))
+        status, _h, body = get(f"{root}/robots.txt", 500_000)
         robots.parse(body.decode("utf-8", "replace").splitlines() if status == 200 else [])
-        sitemaps = list(robots.site_maps() or []) or [f"{scheme}://{host}/sitemap.xml"]
+        sitemaps = list(robots.site_maps() or []) or [f"{root}/sitemap.xml"]
         seen_maps: set[str] = set()
+        read_maps = 0
         while sitemaps and len(seen_maps) < 50:
             sm = sitemaps.pop()
             if sm in seen_maps or not inside(sm):
@@ -241,6 +242,7 @@ def main() -> int:
             status, _h, body = get(sm)
             if status != 200:
                 continue
+            read_maps += 1
             try:
                 for el in ET.fromstring(body).iter():
                     if el.tag.endswith("}loc") or el.tag == "loc":
@@ -251,8 +253,8 @@ def main() -> int:
                             queue.append(loc)
             except ET.ParseError:
                 pass
-        if seen_maps:
-            print(f"Sitemaps read: {len(seen_maps)}; addresses queued: {len(queue)}")
+        if read_maps:
+            print(f"Sitemaps read: {read_maps}; addresses queued: {len(queue)}")
 
         variants: Counter[str] = Counter()
         saved = 0
