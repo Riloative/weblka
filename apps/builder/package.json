@@ -1,0 +1,16 @@
+{
+  "name": "@weblka/builder",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/server.js",
+    "check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

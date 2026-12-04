@@ -1,0 +1,143 @@
+{
+  "route": "cadetLife",
+  "sources": [
+    "/pasirenkamoji-veikla/",
+    "/sportas/",
+    "/chorai-kariunas-ir-carmina-bellum/",
+    "/kariunu-vokaline-muzikos-grupe-vetra/",
+    "/sokiu-burelis-sokte-mars/",
+    "/dronu-burelis/",
+    "/neformalus-svietimas/",
+    "/neformalus-ugdymas/",
+    "/visuomenine-veikla/"
+  ],
+  "lt": {
+    "intro": "Studijos ir karinis rengimas – ne viskas. Kariūnai sportuoja, dainuoja, groja, šoka, konstruoja dronus ir dalyvauja visuomeninėje veikloje.",
+    "blocks": [
+      {
+        "t": "gap",
+        "c": "skyrius „Kariūnų savivalda“ ir kasdienio gyvenimo aprašymas (diena, apgyvendinimas, aprūpinimas) bus pridėti"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Sportas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariūnams sudarytos išskirtinės sąlygos sportuoti: galima tęsti savo pasirinktą sporto šaką arba prisijungti prie kitų šakų treniruočių ir komandų. Kariūnai skatinami kelti meistriškumą, kad galėtų dalyvauti Lietuvos kariuomenės, miesto ir šalies varžybose ir varžytis tarptautiniu lygiu."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Chorai „Kariūnas“ ir „Carmina Bellum“"
+      },
+      {
+        "t": "p",
+        "c": [
+          "„Kariūnas“ – vienintelis kariškas vyrų choras Lietuvoje. Kolektyvas yra konkursų ir festivalių („Dainuokime, kariai“, „Sidabriniai balsai“ ir kt.) laureatas. 2001 m. choras ir jo vokalinė grupė tapo geriausiu metų debiutantu ir pelnė „Aukso paukštės“ apdovanojimą, 2002 m. Lietuvos chorų konkurse iškovojo pirmąją vietą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Choras koncertavo Latvijoje, Jungtinėse Amerikos Valstijose, Austrijoje, surengė koncertinį turą Italijoje (2016 m.), dalyvavo Baltijos valstybių studentų chorų festivalyje „Gaudeamus“ Estijoje (2018 m.), o 2024 m. – Lietuvos kultūros sezono Prancūzijoje atidarymo renginiuose Paryžiuje. Jis nuolat dalyvauja televizijos projektuose, studentų chorų festivaliuose, Dainų šventėse ir krašto apsaugos sistemos renginiuose."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Merginų choras „Carmina Bellum“ įkurtas 2021 m. Kolektyvas dalyvauja respublikinėse šventėse, televizijos projektuose, Dainų šventėse ir krašto apsaugos sistemos renginiuose, o 2024 m. taip pat pasirodė Lietuvos kultūros sezono Prancūzijoje atidaryme Paryžiuje."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Muzikos grupė „Vėtra“"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariūnų muzikos grupė susikūrė 2013 m. rudenį, tuomet pavadinta „Vytis“. 2014 m. sausį ji surengė pirmą viešą pasirodymą Vilniaus karininkų ramovėje. Nuo 2021 mokslo metų, atėjus naujam kariūnų kursui, pasikeitė grupės sudėtis, repertuaras ir pavadinimas – dabar tai „Vėtra“."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Grupė koncertuoja kariuomenės daliniuose, prie Nepriklausomybės laužo ant Stalo kalno, LKA šventėse ir kultūros renginiuose."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Repeticijos vyksta 2 kartus per savaitę."],
+          ["Stilius: rokas, metalas, instrumentinė muzika."],
+          ["Repertuaras: dainų perkūriniai ir sava kūryba."],
+          ["Instrumentai: būgnai, vokalas, bosas, ritmo ir solinė gitaros."],
+          ["Nauji atlikėjai priimami pagal grupės poreikį, vykdoma atranka."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Šokių būrelis „Šokte marš“"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariūnai mokosi ne tik dainuoti, bet ir šokti: nuo lėto valso ir tango iki lotyniškojo ča ča ča. Žiūrovus dažnai užburia rokenrolo ritmu atliekami sportiniai šokiai. Kariūnų partnerės – Vilniaus aukštųjų mokyklų studentės."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Užsiėmimai vyksta 2 kartus per savaitę."],
+          ["Stilius: klasikiniai pramoginiai ir sportiniai šokiai."],
+          ["Kolektyvas dalyvauja sporto mėgėjų festivalyje „Sportas visiems“."],
+          ["Atrenkama ne daugiau kaip 20 porų."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Dronų būrelis"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Antro kurso kariūnai kartą per savaitę (3 val.) neformaliojo švietimo būdu gilina žinias ir įgūdžius konstruodami ir valdydami nuotoliu valdomus bepiločius orlaivius. Patalpomis ir įranga kariūnai gali naudotis ir laisvu laiku."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Estetinis lavinimas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Neformalusis kariūnų ugdymas – kryptinga papildoma veikla, tenkinanti būsimojo karininko pažinimo, lavinimosi ir saviraiškos poreikius. Jo tikslas – formuoti papildomas karininko kompetencijas, skiepyti Lietuvos kariuomenės vertybes ir ugdyti plataus akiračio karininką lyderį."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Antro ir trečio kurso kariūnai privalomai lanko šešis estetinio lavinimo fakultatyvus: dailės, teatro, kino, muzikos, literatūros ir architektūros. Kiekvienam skiriama 10 akademinių valandų; trys veiklos vyksta III–IV, kitos trys – V–VI semestrais. Fakultatyvus veda kviestiniai dėstytojai iš Vilniaus universiteto, Lietuvos muzikos ir teatro akademijos ir Vilniaus dailės akademijos."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Visuomeninė veikla"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Būsimi karininkai aktyviai dalyvauja visuomeninėje veikloje ir socialinėse akcijose, o meno būreliuose gali atskleisti savo kūrybinius gebėjimus."
+        ]
+      }
+    ]
+  }
+}

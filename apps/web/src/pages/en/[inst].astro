@@ -1,0 +1,19 @@
+---
+import InstitutionalPage from "../../components/pages/InstitutionalPage.astro";
+import { ROUTES, type RouteId } from "../../lib/routes";
+
+export function getStaticPaths() {
+  return (Object.keys(ROUTES) as RouteId[]).flatMap((id) => {
+    const en = ROUTES[id].en;
+    return id.startsWith("inst") && en
+      ? [{ params: { inst: en.replaceAll("/", "") }, props: { route: id } }]
+      : [];
+  });
+}
+interface Props {
+  route: RouteId;
+}
+const { route } = Astro.props;
+---
+
+<InstitutionalPage locale="en" route={route} />

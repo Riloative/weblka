@@ -1,68 +1,41 @@
-# Prerequisites
-*.d
+# Dependencies and build output
+node_modules/
+dist/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.astro/
+.pnpm-store/
+coverage/
+playwright-report/
+test-results/
+.lighthouseci/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+# Environment and secrets (never commit)
+.env
+.env.*
+!.env.example
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-*.so.*
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# Build directories
-[Bb]uild/
-[Bb]uild-*/
-cmake-build-*/
-
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-Makefile
-install_manifest.txt
-compile_commands.json
-
-# Temporary files
-*.tmp
-*.log
-*.bak
+# Editors and OS
+.DS_Store
 *.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
 
-# vcpkg
-vcpkg_installed/
+# Owner-supplied photos of identifiable people: kept out of the public repo until approved
+prototypes/kinetika/_photos/
+prototypes/kinetika/k1-kino-foto/
+docs/design/_private/
 
-# debug information files
-*.dwo
+# CMS uploads (content, not code)
+apps/cms/media/
+apps/cms/documents/
 
-# test output & cache
-Testing/
-.cache/
+# Deployment: real settings, the sign-in user list and certificates stay on the server
+deploy/authelia/users.yml
+deploy/certs/
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,79 @@
+import type { Locale } from "./i18n";
+
+// Kept local (not imported from i18n.ts) so this file has no runtime imports and can be used by tests and tools.
+const DEFAULT_LOCALE: Locale = "lt";
+
+/**
+ * One entry per page: its Lithuanian path and, where a curated English page exists or is planned (D10), its English path.
+ * Lithuanian is served at the root; English lives under /en/ with English slugs (docs/sitemap.md).
+ */
+export const ROUTES = {
+  home: { lt: "/", en: "/" },
+  admissions: { lt: "/stojantiesiems/", en: "/admissions/" },
+  parents: { lt: "/stojantiesiems/tevams/", en: null },
+  stories: { lt: "/stojantiesiems/istorijos/", en: null },
+  whyLka: { lt: "/stojantiesiems/kodel-lka/", en: null },
+  prepare: { lt: "/stojantiesiems/pasiruosimas/", en: null },
+  cadetLife: { lt: "/stojantiesiems/kariuno-gyvenimas/", en: null },
+  serviceLk: { lt: "/stojantiesiems/tarnyba-lietuvos-kariuomeneje/", en: null },
+  studies: { lt: "/studijos/", en: "/studies/" },
+  bachelor: { lt: "/studijos/nuolatines-bakalauro-studijos/", en: "/studies/bachelor/" },
+  soldiers: { lt: "/studijos/kariams/", en: null },
+  community: { lt: "/studijos/bendruomenei/", en: null },
+  research: { lt: "/mokslas/", en: "/research/" },
+  about: { lt: "/apie/", en: "/about/" },
+  news: { lt: "/naujienos/", en: "/news/" },
+  newsFeed: { lt: "/naujienos/rss.xml", en: "/news/rss.xml" },
+  press: { lt: "/naujienos/spaudai/", en: "/press/" },
+  events: { lt: "/renginiai/", en: "/events/" },
+  contacts: { lt: "/kontaktai/", en: "/contacts/" },
+  search: { lt: "/paieska/", en: "/search/" },
+  easyRead: { lt: "/lengvai-suprantama-kalba/", en: null },
+  signLanguage: { lt: "/gestu-kalba/", en: null },
+  siteIndex: { lt: "/informacijos-rodykle/", en: "/site-index/" },
+  accessibility: { lt: "/prieinamumas/", en: "/accessibility/" },
+  cookies: { lt: "/slapukai/", en: "/cookies/" },
+  newsletterConfirm: { lt: "/naujienlaiskis/patvirtinimas/", en: "/newsletter/confirm/" },
+  // Resolution 480, p. 13: Lithuanian names are fixed by law (docs/compliance-480.md).
+  instStructure: { lt: "/struktura-ir-kontaktai/", en: null },
+  instLegal: { lt: "/teisine-informacija/", en: null },
+  instActivities: { lt: "/veiklos-sritys/", en: null },
+  instWhistleblowers: { lt: "/praneseju-apsauga/", en: null },
+  instAnticorruption: { lt: "/korupcijos-prevencija/", en: null },
+  instAdministrative: { lt: "/administracine-informacija/", en: null },
+  instServices: { lt: "/paslaugos/", en: "/services/" },
+  instOpenData: { lt: "/atviri-duomenys/", en: null },
+  instDataProtection: { lt: "/asmens-duomenu-apsauga/", en: "/privacy/" },
+  instLinks: { lt: "/nuorodos/", en: null },
+  instFaq: { lt: "/duk/", en: "/faq/" },
+  instConsultation: { lt: "/konsultavimasis/", en: null },
+  instCareers: { lt: "/karjera/", en: null },
+  notFound: { lt: "/404/", en: null },
+} as const satisfies Record<string, { lt: string; en: string | null }>;
+
+export type RouteId = keyof typeof ROUTES;
+
+/** True when the page has a version in this language. */
+export function hasLocale(id: RouteId, locale: Locale): boolean {
+  return ROUTES[id][locale] !== null;
+}
+
+/** The locale a link will actually land on: the requested one, or Lithuanian when there is no English page. */
+export function linkLocale(id: RouteId, locale: Locale): Locale {
+  return hasLocale(id, locale) ? locale : DEFAULT_LOCALE;
+}
+
+/** URL path for a page in a language, with graceful fallback to the Lithuanian page. Optional `#fragment`. */
+export function href(id: RouteId, locale: Locale, fragment = ""): string {
+  const target = linkLocale(id, locale);
+  const path = ROUTES[id][target] ?? ROUTES[id].lt;
+  return (target === DEFAULT_LOCALE ? path : `/en${path}`) + fragment;
+}
+
+/**
+ * Where the language switcher goes from this page: the equivalent page when one exists,
+ * otherwise the other language's home page.
+ */
+export function switchHref(id: RouteId, to: Locale): string {
+  return hasLocale(id, to) ? href(id, to) : href("home", to);
+}

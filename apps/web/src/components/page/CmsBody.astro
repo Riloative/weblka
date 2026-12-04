@@ -1,0 +1,17 @@
+---
+import type { PageContent } from "../../data/cms-content";
+import { t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  content: PageContent;
+}
+const { locale, content } = Astro.props;
+// Page text written by editors in the CMS. The HTML comes from our allowlist serializer (src/lib/richtext.ts).
+---
+
+<div class="prose cms-body">
+  {content.notApplicable && <p class="lead">{t(locale, "page.notApplicable")}</p>}
+  {content.intro && <p class="lead">{content.intro}</p>}
+  <Fragment set:html={content.bodyHtml} />
+</div>

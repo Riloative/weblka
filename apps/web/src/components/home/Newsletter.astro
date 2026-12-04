@@ -1,0 +1,67 @@
+---
+import Gap from "../Gap.astro";
+import FormStatus from "../page/FormStatus.astro";
+import { t, type Locale } from "../../lib/i18n";
+import { href } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+// Posts to the forms API (apps/forms): double opt-in, so nothing is subscribed until the emailed link is confirmed.
+---
+
+<section class="sec nl" aria-labelledby="nl-h">
+  <div class="wrap nl-grid">
+    <h2 id="nl-h">{t(locale, "newsletter.title")}</h2>
+    <form class="nl-form" action="/api/forms/newsletter/" method="post" data-form="newsletter">
+      <input type="hidden" name="locale" value={locale} />
+      <fieldset>
+        <legend>{t(locale, "newsletter.legend")}</legend>
+        <label>
+          <input type="checkbox" name="list" value="applicants" /> {t(locale, "newsletter.applicants")}
+        </label>
+        <label>
+          <input type="checkbox" name="list" value="readers" /> {t(locale, "newsletter.readers")}
+        </label>
+        <label>
+          <input type="checkbox" name="list" value="alumni" /> {t(locale, "newsletter.alumni")}
+        </label>
+      </fieldset>
+      <div class="nl-row">
+        <label for="nl-email" class="visually-hidden">
+          {t(locale, "newsletter.email")}
+        </label>
+        <input
+          id="nl-email"
+          type="email"
+          name="email"
+          autocomplete="email"
+          placeholder={t(locale, "newsletter.placeholder")}
+          required
+        />
+        <button class="btn btn-ink" type="submit">
+          {t(locale, "newsletter.subscribe")}
+          <svg width="20" height="20" aria-hidden="true">
+            <use href="#i-arrow"></use>
+          </svg>
+        </button>
+      </div>
+      <FormStatus
+        locale={locale}
+        success={t(locale, "newsletter.success")}
+        unavailable={t(locale, "newsletter.unavailable")}
+        list={t(locale, "newsletter.chooseList")}
+      />
+      <noscript>
+        <p>{t(locale, "newsletter.noJs")}</p>
+      </noscript>
+      <p class="nl-privacy">
+        {t(locale, "form.privacyTitle")} <Gap>{t(locale, "newsletter.privacyPending")}</Gap>
+      </p>
+      <a class="rss" href={href("newsFeed", locale)}>
+        {t(locale, "newsletter.rss")}
+      </a>
+    </form>
+  </div>
+</section>

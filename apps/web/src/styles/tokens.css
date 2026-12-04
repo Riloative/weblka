@@ -1,0 +1,64 @@
+/* Design tokens. Source of truth for colour, type and spacing.
+   Brand primitives come from the style book SVP-602D (docs/discovery.md §2).
+   Contrast-checked pairings are documented in docs/design/README.md. */
+:root {
+  /* Brand primitives: style book SVP-602D p. 7 (RGB column); olive and ink sampled from pp. 15, 42 */
+  --lka-purple: #760038;
+  --lka-gold: #fdb913;
+  --lka-silver: #c0c0c0;
+  --lka-ink: #231f20;
+  --lka-olive: #889152;
+  --lka-white: #ffffff;
+
+  /* Derived tints/shades (same hue family, for surfaces only) */
+  --lka-purple-950: #1f000f;
+  --lka-purple-900: #3a001c;
+  --lka-purple-800: #55002a;
+  --lka-purple-100: #f6e8ee;
+  --lka-ink-950: #151213;
+  --lka-ink-800: #2e2a2b;
+  --lka-ink-700: #4a4546;
+  --lka-ink-500: #6b6566; /* 5.6:1 on white */
+  --lka-paper: #f6f4f1;
+
+  --font-sans: "Arimo", Arial, "Liberation Sans", Helvetica, sans-serif;
+
+  --step--1: clamp(0.83rem, 0.8rem + 0.15vw, 0.9rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem);
+  --step-2: clamp(1.45rem, 1.25rem + 0.9vw, 1.95rem);
+  --step-3: clamp(1.75rem, 1.4rem + 1.6vw, 2.75rem);
+  --step-4: clamp(2.1rem, 1.5rem + 2.8vw, 4rem);
+  --step-5: clamp(2.5rem, 1.6rem + 4.4vw, 5.6rem);
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-s: 0.75rem;
+  --space-m: 1rem;
+  --space-l: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: clamp(2.5rem, 2rem + 2.5vw, 4rem);
+  --space-3xl: clamp(3.5rem, 2.5rem + 5vw, 7rem);
+
+  --container: 76rem;
+  --gutter: clamp(1rem, 0.6rem + 2vw, 2.5rem);
+  --radius: 2px;
+  --focus: 3px solid var(--focus-color, var(--lka-gold));
+}
+
+/* Kinetika (K1 „Kino“) semantic tokens */
+:root {
+  --bg: #0e0c0d;
+  --bg-2: #1b1718;
+  --surface: rgb(255 255 255 / 0.04);
+  --text: #ffffff;
+  --muted: #bdb5b7; /* 9.4:1 on --bg */
+  --rule: rgb(255 255 255 / 0.14);
+  --gold: var(--lka-gold);
+  --radius: 0px;
+  --radius-media: 0px;
+  --hdr-h: 64px;
+  --focus-color: var(--lka-gold);
+  --container: 86rem;
+  --measure: 66ch;
+}

@@ -1,0 +1,13 @@
+/* Page base, headings, light sections. */
+body { background: var(--bg); color: var(--text); }
+a { text-underline-offset: 0.2em; }
+h1, h2, h3 { font-weight: 700; letter-spacing: -0.035em; line-height: 0.95; }
+h2 { font-size: clamp(2.2rem, 1rem + 5vw, 6rem); }
+h3 { line-height: 1.1; }
+.eyebrow { font-size: var(--step--1); font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); }
+.muted { color: var(--muted); }
+.outline { color: transparent; -webkit-text-stroke: 1.5px var(--text); }
+
+/* ---------- Light (reading) sections ---------- */
+.light { --bg: var(--lka-paper); --text: var(--lka-ink); --muted: #5a5455; --rule: rgb(35 31 32 / 0.14); --surface: #fff; --gold: var(--lka-purple); --focus-color: var(--lka-purple); background: var(--bg); color: var(--text); }
+.light .btn-gold { background: var(--lka-gold); color: var(--lka-ink); }

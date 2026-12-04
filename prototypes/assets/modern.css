@@ -1,0 +1,46 @@
+/* Shared helpers for the round-2 ("modern") prototypes. Not production code. */
+
+/* Tinted, grained photo placeholders: read as photography in the layout, clearly labelled. */
+.ph {
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-color: var(--ph-a, #6d6668);
+  background-image:
+    var(--grain),
+    radial-gradient(120% 90% at var(--ph-x, 30%) var(--ph-y, 25%), var(--ph-b, rgb(255 255 255 / 0.28)), transparent 60%),
+    linear-gradient(160deg, var(--ph-a, #6d6668), var(--ph-c, #2a2526));
+  background-blend-mode: soft-light, normal, normal;
+}
+.ph > span {
+  background: #1a1617; color: #fff; border-radius: 999px;
+  padding: 0.3em 0.8em; font-size: 0.78rem; letter-spacing: 0.02em;
+}
+.ph--purple { --ph-a: #5a0a30; --ph-b: rgb(253 185 19 / 0.18); --ph-c: #1f000f; }
+.ph--ink { --ph-a: #4a4345; --ph-b: rgb(255 255 255 / 0.22); --ph-c: #151213; }
+.ph--warm { --ph-a: #8f8582; --ph-b: rgb(255 240 220 / 0.45); --ph-c: #3c3536; }
+.ph--olive { --ph-a: #6f7743; --ph-b: rgb(255 255 255 / 0.25); --ph-c: #2c301a; }
+.ph--grey { --ph-a: #8a8a8a; --ph-b: rgb(255 255 255 / 0.35); --ph-c: #2b2b2b; }
+
+/* Horizontal snap rail (stories, audiences on phones) */
+.rail {
+  display: flex; gap: var(--rail-gap, 1rem); overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter);
+  padding-inline: var(--gutter); margin-inline: calc(-1 * var(--gutter)); padding-bottom: 0.75rem;
+  scrollbar-width: thin;
+}
+.rail > * { scroll-snap-align: start; flex: 0 0 var(--rail-item, min(78%, 22rem)); }
+
+/* Scroll-linked reveal: progressive enhancement only. Content is never hidden without support or with reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal { animation: reveal-up linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+    @keyframes reveal-up { from { opacity: 0; transform: translateY(32px) scale(0.985); } to { opacity: 1; transform: none; } }
+  }
+}
+
+/* Pause control for any moving element (WCAG 2.2.2) */
+.pause-btn {
+  display: inline-flex; align-items: center; gap: 0.5em; min-height: 44px; padding: 0 1em;
+  border-radius: 999px; border: 1px solid rgb(255 255 255 / 0.5); background: rgb(0 0 0 / 0.35);
+  color: #fff; font-weight: 700; font-size: 0.85rem; cursor: pointer; backdrop-filter: blur(8px);
+}
+.pause-btn:hover { background: rgb(0 0 0 / 0.55); }

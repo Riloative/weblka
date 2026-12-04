@@ -1,0 +1,6 @@
+/* Facts row. */
+/* ---------- Facts row ---------- */
+.facts-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); border-top: 1px solid var(--rule); }
+.facts-row div { padding: var(--space-m) var(--space-m) var(--space-m) 0; border-bottom: 1px solid var(--rule); }
+.facts-row dt { font-size: var(--step--1); color: var(--muted); }
+.facts-row dd { margin: 0.25em 0 0; font-size: var(--step-1); font-weight: 700; letter-spacing: -0.015em; }

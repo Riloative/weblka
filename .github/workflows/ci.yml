@@ -1,0 +1,109 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Types, lint, unit tests, build, end-to-end
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    services:
+      # Throwaway database for the forms API's and the CMS's integration tests. Not a secret: it exists only for this job.
+      postgres:
+        image: postgres:18
+        env:
+          POSTGRES_PASSWORD: ci-only
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U postgres" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      FORMS_TEST_DATABASE_URL: postgres://postgres:ci-only@localhost:5432/postgres
+      CMS_TEST_DATABASE_URL: postgres://postgres:ci-only@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm check
+      - run: pnpm test
+      - name: Test the migration tools
+        run: python3 -m unittest discover -s tools -p 'test_*.py'
+      - run: pnpm build
+      - name: Install browsers for end-to-end tests (Chrome, Firefox, Safari's engine)
+        run: pnpm --filter @weblka/web exec playwright install --with-deps chromium firefox webkit
+      - run: pnpm e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: apps/web/playwright-report
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: site
+          path: apps/web/dist
+          retention-days: 7
+      # After the ordinary build has been saved: the same site with visitor statistics switched on.
+      - name: Build with statistics on and test what is sent
+        run: pnpm build && pnpm e2e analytics csp
+        env:
+          ANALYTICS_WEBSITE_ID: 00000000-0000-4000-8000-000000000001
+
+  lighthouse:
+    name: Performance budgets (Lighthouse)
+    needs: quality
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: apps/web/dist
+      - run: npx --yes @lhci/cli@0.16.1 autorun
+
+  deployment:
+    name: Deployment stack (build images, start, check)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      # Builds the forms, CMS and builder images, starts everything with throwaway secrets and checks it from outside.
+      - run: deploy/scripts/smoke.sh
+
+  security:
+    name: Secrets and dependency scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Scan the full history for secrets
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      # No package cache here: this job installs nothing, so a cache step would fail on save.
+      - name: Audit dependencies (fail on high or critical)
+        run: pnpm audit --audit-level high

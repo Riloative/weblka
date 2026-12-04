@@ -1,0 +1,16 @@
+/* Newsletter band. */
+/* Newsletter band (gold) */
+.nl { background: var(--lka-gold); color: var(--lka-ink); --focus-color: var(--lka-purple); --rule: rgb(35 31 32 / 0.3); }
+.nl-grid { display: grid; gap: var(--space-xl); align-items: end; }
+.nl-grid > * { min-width: 0; }
+.nl h2 { font-size: clamp(2.2rem, 1rem + 4.4vw, 5rem); max-width: 14ch; }
+.nl-form fieldset { border: 0; padding: 0; margin: 0 0 var(--space-m); display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-l); }
+.nl-form legend { font-weight: 700; padding: 0; margin-bottom: var(--space-xs); }
+.nl-form label { display: inline-flex; align-items: center; gap: 0.5em; min-height: 44px; }
+.nl-form input[type="checkbox"] { width: 22px; height: 22px; accent-color: var(--lka-ink); }
+.nl-row { display: flex; flex-wrap: wrap; gap: var(--space-s); align-items: center; border-bottom: 3px solid var(--lka-ink); padding-bottom: var(--space-s); }
+.nl-row input { flex: 1 1 10rem; min-width: 0; min-height: 56px; border: 0; background: transparent; font-size: var(--step-2); font-weight: 700; color: var(--lka-ink); }
+.nl-row input::placeholder { color: #4d4425; }
+.nl-row input:focus-visible { outline: 3px solid var(--lka-purple); }
+.rss { display: inline-flex; align-items: center; gap: 0.4em; margin-top: var(--space-m); font-weight: 700; color: var(--lka-ink); }
+@media (min-width: 64rem) { .nl-grid { grid-template-columns: 1fr 1fr; } }

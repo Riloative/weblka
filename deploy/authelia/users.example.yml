@@ -1,0 +1,11 @@
+# Copy to users.yml on the server (it is not kept in Git) and list the people who may reach the CMS.
+# Create each password hash with:
+#   docker compose run --rm auth authelia crypto hash generate argon2
+# Each person then enrols their own second factor at first sign-in.
+users:
+  vardenis.pavardenis:
+    disabled: false
+    displayname: "Vardenis Pavardenis"
+    password: "$argon2id$v=19$m=65536,t=3,p=4$REPLACE$REPLACE"
+    email: vardenis.pavardenis@example.lt
+    groups: [editors]

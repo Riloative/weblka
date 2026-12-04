@@ -1,0 +1,53 @@
+---
+import Media from "../Media.astro";
+import type { SiteEvent } from "../../lib/cms";
+import { type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  events: SiteEvent[];
+  /** Prefix for heading ids, unique per list on the page. */
+  idPrefix: string;
+}
+const { locale, events, idPrefix } = Astro.props;
+const tag = locale === "lt" ? "lt-LT" : "en-GB";
+const day = new Intl.DateTimeFormat(tag, { dateStyle: "long", timeZone: "Europe/Vilnius" });
+const time = new Intl.DateTimeFormat(tag, { timeStyle: "short", timeZone: "Europe/Vilnius" });
+/** "3 December 2026, 10:00–12:00" on one day; both dates when the event spans several. */
+function when(e: SiteEvent): string {
+  const start = new Date(e.startsAt);
+  if (!e.endsAt) return `${day.format(start)}, ${time.format(start)}`;
+  const end = new Date(e.endsAt);
+  return day.format(start) === day.format(end)
+    ? `${day.format(start)}, ${time.format(start)}–${time.format(end)}`
+    : `${day.format(start)} – ${day.format(end)}`;
+}
+// English lists only events that have an English version (D10).
+const items = events.flatMap((e) => {
+  const text = e.text[locale];
+  return text ? [{ e, text }] : [];
+});
+---
+
+<ul class="events-full" role="list">
+  {items.map(({ e, text }) => (
+    <li>
+      <article aria-labelledby={`${idPrefix}-${e.id}`}>
+        <p class="event-when">
+          <time datetime={e.startsAt}>{when(e)}</time>
+          {text.location && <span> · {text.location}</span>}
+        </p>
+        <h3 id={`${idPrefix}-${e.id}`}>{text.title}</h3>
+        {text.summary && <p>{text.summary}</p>}
+        {e.image && (
+          <Media ratio="16/9" image={e.image} locale={locale} sizes="(min-width: 48rem) 44rem, 100vw" />
+        )}
+        {text.bodyHtml && (
+          <div class="prose">
+            <Fragment set:html={text.bodyHtml} />
+          </div>
+        )}
+      </article>
+    </li>
+  ))}
+</ul>

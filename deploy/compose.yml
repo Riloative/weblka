@@ -1,0 +1,262 @@
+# The whole website on one server. See docs/deployment.md.
+# Settings and secrets come from deploy/.env on the server (never in Git); deploy/.env.example lists them.
+name: weblka
+
+x-defaults: &defaults
+  restart: unless-stopped
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: [ALL]
+  logging:
+    driver: json-file
+    options: { max-size: "10m", max-file: "5" }
+
+services:
+  # ---------- public ----------
+  web:
+    <<: *defaults
+    image: caddy:2.11-alpine
+    cap_add: [NET_BIND_SERVICE]
+    read_only: true
+    tmpfs: [/tmp]
+    ports:
+      - "${WEB_HTTP_BIND:-80}:80"
+      - "${WEB_HTTPS_BIND:-443}:443"
+      - "${WEB_HTTPS_BIND:-443}:443/udp"
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:?set SITE_ADDRESS}
+      SITE_ROBOTS: ${SITE_ROBOTS:-noindex, nofollow}
+      SITE_URL: ${SITE_URL}
+      SITE_ALIASES: ${SITE_ALIASES:-http://alias.invalid}
+    volumes:
+      - ./caddy/web.Caddyfile:/etc/caddy/Caddyfile:ro
+      - ${REDIRECTS_FILE:-./caddy/redirects.caddy}:/etc/caddy/redirects.caddy:ro
+      - site:/srv/site:ro
+      - web-data:/data
+      - web-config:/config
+    # "stats" only to pass page-view messages to the statistics service.
+    networks: [edge, stats]
+    depends_on: [forms, analytics]
+
+  forms:
+    <<: *defaults
+    image: ${FORMS_IMAGE:-weblka-forms}
+    build: { context: .., dockerfile: apps/forms/Dockerfile }
+    read_only: true
+    environment:
+      FORMS_ALLOWED_ORIGINS: ${SITE_URL:?set SITE_URL}
+      FORMS_SITE_ORIGIN: ${SITE_URL}
+      FORMS_DATABASE_URL: postgres://forms_api:${FORMS_API_DB_PASSWORD:?}@db:5432/weblka
+      FORMS_ALTCHA_HMAC_KEY: ${FORMS_ALTCHA_HMAC_KEY:?}
+      FORMS_REGISTRATION_PUBLIC_KEY: ${FORMS_REGISTRATION_PUBLIC_KEY:?}
+      # No default on purpose: decided by the data controller (open item O3).
+      FORMS_REGISTRATION_RETENTION_DAYS: ${FORMS_REGISTRATION_RETENTION_DAYS:?}
+      FORMS_TRUST_PROXY: "1"
+      # Contact form: off until both are set (docs/forms.md).
+      FORMS_CONTACT_PUBLIC_KEY: ${FORMS_CONTACT_PUBLIC_KEY:-}
+      FORMS_CONTACT_RETENTION_DAYS: ${FORMS_CONTACT_RETENTION_DAYS:-}
+      FORMS_CONTACT_NOTIFY_TO: ${FORMS_CONTACT_NOTIFY_TO:-}
+      FORMS_RATING_SERVICES: ${FORMS_RATING_SERVICES:-services}
+      FORMS_SMTP_URL: ${FORMS_SMTP_URL:-}
+      FORMS_MAIL_FROM: ${FORMS_MAIL_FROM:-}
+      FORMS_NOTIFY_TO: ${FORMS_NOTIFY_TO:-}
+    # "edge" to be reached by the web server and to reach the mail server; "data" to reach the database.
+    networks: [edge, data]
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:8787/api/forms/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  # ---------- internal ----------
+  db:
+    <<: *defaults
+    image: postgres:18-alpine
+    # The database starts as root to fix volume ownership, then drops to the postgres user.
+    cap_add: [CHOWN, DAC_OVERRIDE, FOWNER, SETGID, SETUID]
+    environment:
+      POSTGRES_DB: weblka
+      POSTGRES_PASSWORD: ${DB_SUPERUSER_PASSWORD:?}
+      CMS_DB_PASSWORD: ${CMS_DB_PASSWORD:?}
+      FORMS_API_DB_PASSWORD: ${FORMS_API_DB_PASSWORD:?}
+      FORMS_READER_DB_PASSWORD: ${FORMS_READER_DB_PASSWORD:?}
+      ANALYTICS_DB_PASSWORD: ${ANALYTICS_DB_PASSWORD:?}
+    volumes:
+      - db:/var/lib/postgresql
+      - ./db/init.sh:/docker-entrypoint-initdb.d/10-init.sh:ro
+      - ../apps/forms/sql:/sql/forms:ro
+    networks: [data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d weblka"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  cms:
+    <<: *defaults
+    image: ${CMS_IMAGE:-weblka-cms}
+    build: { context: .., dockerfile: apps/cms/Dockerfile }
+    environment:
+      PAYLOAD_SECRET: ${PAYLOAD_SECRET:?}
+      CMS_DATABASE_URL: postgres://cms:${CMS_DB_PASSWORD}@db:5432/weblka
+      CMS_SERVER_URL: ${ADMIN_URL:?set ADMIN_URL}
+      CMS_BUILD_HOOK_URL: http://builder:8788/hook
+      CMS_BUILD_HOOK_SECRET: ${BUILDER_HOOK_SECRET:?}
+    read_only: true
+    tmpfs: [/tmp]
+    volumes:
+      - cms-data:/data
+    # No route to the internet and none from it: only the sign-in gate, the builder and the database are neighbours.
+    networks: [admin, build, data]
+    depends_on:
+      db: { condition: service_healthy }
+    # Any answer below 500 means it is up; anonymous readers are refused with 403 by design.
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3100/api/news?limit=1').then(r=>process.exit(r.status<500?0:1),()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 90s
+
+  builder:
+    <<: *defaults
+    image: ${BUILDER_IMAGE:-weblka-builder}
+    build: { context: .., dockerfile: apps/builder/Dockerfile }
+    environment:
+      BUILDER_HOOK_SECRET: ${BUILDER_HOOK_SECRET}
+      BUILDER_REQUIRE_CMS: ${BUILDER_REQUIRE_CMS:-1}
+      BUILDER_MIN_PAGES: ${BUILDER_MIN_PAGES:-40}
+      SITE_URL: ${SITE_URL}
+      # Where security problems are reported; published as /.well-known/security.txt when set.
+      SECURITY_CONTACT: ${SECURITY_CONTACT:-}
+      CMS_URL: http://cms:3100
+      # Visitor statistics are on once this is set (docs/analytics.md).
+      ANALYTICS_WEBSITE_ID: ${ANALYTICS_WEBSITE_ID:-}
+      # Created in the CMS after the first sign-in (docs/deployment.md, step 6).
+      CMS_API_KEY: ${CMS_API_KEY:-}
+    volumes:
+      - site:/srv/site
+    networks: [build]
+    # Healthy once a release is live; the first build takes a few minutes.
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:8788/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10m
+
+  # Visitor statistics (Umami). The public web server passes it page-view messages only; its pages are behind the sign-in gate.
+  analytics:
+    <<: *defaults
+    image: ghcr.io/umami-software/umami:3.5.1
+    read_only: true
+    tmpfs: [/tmp]
+    environment:
+      DATABASE_URL: postgresql://analytics:${ANALYTICS_DB_PASSWORD}@db:5432/weblka?schema=analytics
+      APP_SECRET: ${ANALYTICS_APP_SECRET:?}
+      CLIENT_IP_HEADER: x-forwarded-for
+      # It has no route to the internet anyway; these stop it trying.
+      DISABLE_TELEMETRY: "1"
+      DISABLE_UPDATES: "1"
+    networks: [stats, admin, data]
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/api/heartbeat').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 60s
+
+  # ---------- editors' entrance: sign-in with a second factor, then the CMS ----------
+  gate:
+    <<: *defaults
+    image: caddy:2.11-alpine
+    cap_add: [NET_BIND_SERVICE]
+    read_only: true
+    tmpfs: [/tmp]
+    ports:
+      # Bind to an internal or VPN address only. The default is this machine alone.
+      - "${ADMIN_BIND:-127.0.0.1:8443}:443"
+      # Statistics pages: same sign-in, its own port.
+      - "${STATS_BIND:-127.0.0.1:8444}:8444"
+    environment:
+      ADMIN_HOST: ${ADMIN_HOST:?set ADMIN_HOST}
+      ADMIN_TLS: ${ADMIN_TLS:-internal}
+    volumes:
+      - ./caddy/gate.Caddyfile:/etc/caddy/Caddyfile:ro
+      - ${ADMIN_CERTS_DIR:-./certs}:/certs:ro
+      - gate-data:/data
+      - gate-config:/config
+    networks: [gate-edge, admin]
+    depends_on: [auth, cms, analytics]
+
+  auth:
+    <<: *defaults
+    image: authelia/authelia:4.39
+    # Starts as root only to take ownership of its data volume, then runs as user 1000.
+    cap_add: [CHOWN, SETGID, SETUID]
+    command: ["authelia", "--config", "/etc/authelia/configuration.yml"]
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      X_AUTHELIA_CONFIG_FILTERS: template
+      ADMIN_HOST: ${ADMIN_HOST}
+      ADMIN_URL: ${ADMIN_URL}
+      AUTHELIA_SESSION_SECRET: ${AUTH_SESSION_SECRET:?}
+      AUTHELIA_STORAGE_ENCRYPTION_KEY: ${AUTH_STORAGE_KEY:?}
+      AUTHELIA_IDENTITY_VALIDATION_RESET_PASSWORD_JWT_SECRET: ${AUTH_JWT_SECRET:?}
+      TZ: Europe/Vilnius
+    volumes:
+      - ./authelia/configuration.yml:/etc/authelia/configuration.yml:ro
+      - ${AUTH_USERS_FILE:-./authelia/users.yml}:/etc/authelia/users.yml:ro
+      # Its own data: enrolled second factors and sign-in history.
+      - auth-data:/config
+    networks: [admin]
+
+networks:
+  # Reaches the internet: the public web server and the forms API (which must reach the mail server).
+  edge:
+  # Only carries the published admin port.
+  gate-edge:
+  # No way out and no way in.
+  admin: { internal: true }
+  stats: { internal: true }
+  build: { internal: true }
+  data: { internal: true }
+
+volumes:
+  site:
+  db:
+  cms-data:
+  auth-data:
+  web-data:
+  web-config:
+  gate-data:
+  gate-config:

@@ -1,0 +1,170 @@
+---
+import { t, type Locale } from "../lib/i18n";
+import { href } from "../lib/routes";
+
+interface Props {
+  locale: Locale;
+  /** Where the language switcher goes for each language (twin page, or that language's home page). */
+  switchTo: Record<Locale, string>;
+}
+const { locale, switchTo } = Astro.props;
+const other: Locale = locale === "lt" ? "en" : "lt";
+// Graceful fallback: when there is no equivalent page, the switcher goes to the other language's home page.
+const otherHref = switchTo[other];
+
+const sections = [
+  { key: "nav.admissions", route: "admissions" },
+  { key: "nav.studies", route: "studies" },
+  { key: "nav.research", route: "research" },
+  { key: "nav.about", route: "about" },
+  { key: "nav.news", route: "news" },
+  { key: "nav.contacts", route: "contacts" },
+] as const;
+---
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href={href("home", locale)}>
+      <img src="/brand/lka-emblem.svg" alt="" width="34" height="39" />
+      <span class="brand-name">
+        {t(locale, "site.nameLine1")}
+        <br />
+        {t(locale, "site.nameLine2")}
+      </span>
+    </a>
+    <div class="hdr-tools">
+      <span class="lang">
+        <a href={switchTo.lt} lang="lt" hreflang="lt" aria-current={locale === "lt" ? "true" : undefined}>
+          LT<span class="visually-hidden"> – Lietuvių</span>
+        </a>
+        <a href={switchTo.en} lang="en" hreflang="en" aria-current={locale === "en" ? "true" : undefined}>
+          EN<span class="visually-hidden"> – English</span>
+        </a>
+      </span>
+      <a class="icon-btn a11y-icon" href={href("easyRead", locale)} aria-label={t(locale, "a11y.easyRead")}>
+        <svg width="20" height="20" aria-hidden="true">
+          <use href="#i-easy"></use>
+        </svg>
+      </a>
+      <a
+        class="icon-btn a11y-icon"
+        href={href("signLanguage", locale)}
+        aria-label={t(locale, "a11y.signLanguage")}
+      >
+        <svg width="20" height="20" aria-hidden="true">
+          <use href="#i-sign"></use>
+        </svg>
+      </a>
+      <a class="icon-btn" href={href("search", locale)} aria-label={t(locale, "a11y.search")}>
+        <svg width="20" height="20" aria-hidden="true">
+          <use href="#i-search"></use>
+        </svg>
+      </a>
+      <a class="btn btn-gold btn-sm" href={href("admissions", locale, "#registracija")}>
+        {t(locale, "cta.registerShort")}
+      </a>
+      <button class="menu-btn" type="button" data-nav-toggle aria-expanded="false" aria-controls="meniu">
+        <span class="bars" aria-hidden="true">
+          <i></i>
+          <i></i>
+        </span>
+        {t(locale, "nav.menu")}
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="meniu" data-open="false">
+  <nav class="menu-grid" aria-label={t(locale, "nav.fullMenu")}>
+    <ul class="menu-main" role="list">
+      {sections.map((s) => (
+        <li>
+          <a href={href(s.route, locale)}>{t(locale, s.key)}</a>
+        </li>
+      ))}
+    </ul>
+    <div class="menu-side">
+      <div>
+        <h2>{t(locale, "nav.quick")}</h2>
+        <ul role="list">
+          <li>
+            <a href={href("admissions", locale, "#registracija")}>{t(locale, "nav.register")}</a>
+          </li>
+          <li>
+            <a href={href("admissions", locale, "#kelias")}>{t(locale, "nav.howToApply")}</a>
+          </li>
+          <li>
+            <a href={href("studies", locale)}>{t(locale, "nav.programmes")}</a>
+          </li>
+          <li>
+            <a href={href("events", locale)}>{t(locale, "nav.events")}</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h2>{t(locale, "nav.accessibility")}</h2>
+        <ul role="list">
+          <li>
+            <a href={href("easyRead", locale)}>{t(locale, "a11y.easyRead")}</a>
+          </li>
+          <li>
+            <a href={href("signLanguage", locale)}>{t(locale, "a11y.signLanguage")}</a>
+          </li>
+          <li>
+            <a href={href("siteIndex", locale)}>{t(locale, "nav.siteIndex")}</a>
+          </li>
+          <li>
+            <a href={href("search", locale)}>{t(locale, "a11y.search")}</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h2>{t(locale, "nav.other")}</h2>
+        <ul role="list">
+          <li>
+            <a href="https://mano.lka.lt/" rel="noopener">
+              {t(locale, "nav.login")}
+            </a>
+          </li>
+          <li>
+            <a href={otherHref} lang={other} hreflang={other}>
+              {t(locale, "lang.switchTo")}
+            </a>
+          </li>
+          <li>
+            <a href={href("about", locale)}>{t(locale, "nav.institutional")}</a>
+          </li>
+        </ul>
+      </div>
+      <a class="menu-feature ph ph--purple" href={href("admissions", locale, "#registracija")}>
+        <span class="mf-k">{t(locale, "menu.featureKicker")}</span>
+        <strong>{t(locale, "home.title")}</strong>
+        <span class="mf-go">
+          {t(locale, "cta.registerShort")}
+          <svg width="20" height="20" aria-hidden="true">
+            <use href="#i-arrow"></use>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </nav>
+</div>
+
+<script>
+  // Menu toggle. Without JavaScript the full menu is simply shown (see `.no-js` in the layout).
+  const btn = document.querySelector<HTMLButtonElement>("[data-nav-toggle]");
+  const menu = btn ? document.getElementById(btn.getAttribute("aria-controls") ?? "") : null;
+  if (btn && menu) {
+    const setOpen = (open: boolean) => {
+      btn.setAttribute("aria-expanded", String(open));
+      menu.dataset.open = String(open);
+    };
+    btn.addEventListener("click", () => setOpen(btn.getAttribute("aria-expanded") !== "true"));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") {
+        setOpen(false);
+        btn.focus();
+      }
+    });
+  }
+</script>

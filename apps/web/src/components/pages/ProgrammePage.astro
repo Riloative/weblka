@@ -1,0 +1,116 @@
+---
+import Base from "../../layouts/Base.astro";
+import Gap from "../Gap.astro";
+import Accordion from "../page/Accordion.astro";
+import DocSection from "../page/DocSection.astro";
+import PageHero from "../page/PageHero.astro";
+import { steps } from "../../data/home";
+import { bachelor as c } from "../../data/programme";
+import { t, type Locale } from "../../lib/i18n";
+import { href } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const pending = t(locale, "proof.pending");
+const two = (n: number) => String(n).padStart(2, "0");
+const faq = c.faq.map((i) => ({ title: i.title[locale], body: i.body ? i.body[locale] : null }));
+---
+
+<Base locale={locale} route="bachelor" title={c.title[locale]} description={c.lead[locale]}>
+  <PageHero
+    locale={locale}
+    eyebrow={t(locale, "programme.eyebrow")}
+    title={c.title[locale]}
+    lead={c.lead[locale]}
+    trail={[{ route: "studies", label: t(locale, "nav.studies") }]}
+    tone="olive"
+  >
+    <ul class="chips" role="list">
+      <li>{t(locale, "programme.fullTime")}</li>
+      <li>{t(locale, "proof.bachelor")}</li>
+      <li>{t(locale, "proof.lieutenant")}</li>
+    </ul>
+  </PageHero>
+
+  <div class="sec k1-doc">
+    <div class="wrap k1-doc-in">
+      <DocSection id="apie" title={t(locale, "programme.about")}>
+        <div class="prose">
+          <p class="lead">{c.about[locale]}</p>
+          <p>
+            <Gap>{t(locale, "page.sectionPending")}</Gap>
+          </p>
+        </div>
+      </DocSection>
+      <DocSection id="faktai" title={t(locale, "programme.facts")}>
+        <dl class="facts-row">
+          <div>
+            <dt>{t(locale, "programme.form")}</dt>
+            <dd>{t(locale, "programme.fullTime")}</dd>
+          </div>
+          <div>
+            <dt>{t(locale, "programme.award")}</dt>
+            <dd>{t(locale, "programme.awardValue")}</dd>
+          </div>
+          <div>
+            <dt>{t(locale, "proof.duration")}</dt>
+            <dd>{c.duration ? c.duration[locale] : <Gap>{pending}</Gap>}</dd>
+          </div>
+          <div>
+            <dt>{t(locale, "programme.credits")}</dt>
+            <dd>{c.credits ? c.credits[locale] : <Gap>{pending}</Gap>}</dd>
+          </div>
+          <div>
+            <dt>{t(locale, "programme.language")}</dt>
+            <dd>{c.language ? c.language[locale] : <Gap>{pending}</Gap>}</dd>
+          </div>
+        </dl>
+      </DocSection>
+      <DocSection id="ka-studijuosi" title={t(locale, "programme.curriculum")}>
+        <ul class="mods" role="list">
+          {c.modules.map((m, i) => (
+            <li class="mod">
+              <span class="n" aria-hidden="true">
+                {two(i + 1)}
+              </span>
+              <h3>{m ? m[locale] : <Gap>{t(locale, "programme.modulePending")}</Gap>}</h3>
+            </li>
+          ))}
+        </ul>
+      </DocSection>
+      <DocSection id="karjera" title={t(locale, "programme.career")}>
+        <div class="prose">
+          <p>{c.career ? c.career[locale] : <Gap>{t(locale, "page.sectionPending")}</Gap>}</p>
+        </div>
+      </DocSection>
+      <DocSection id="kaip-stoti" title={t(locale, "programme.howToApply")}>
+        <ol class="mini-steps" role="list">
+          {steps.map((s, i) => (
+            <li>
+              <span class="n" aria-hidden="true">
+                {two(i + 1)}
+              </span>
+              {t(locale, s.title)}
+            </li>
+          ))}
+        </ol>
+        <p class="actions">
+          <a class="btn btn-gold" href={href("admissions", locale, "#registracija")}>
+            {t(locale, "cta.register")}
+            <svg width="20" height="20" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+          <a class="btn btn-line" href={href("admissions", locale, "#kelias")}>
+            {t(locale, "programme.allAdmissions")}
+          </a>
+        </p>
+      </DocSection>
+      <DocSection id="duk" title={t(locale, "programme.faq")}>
+        <Accordion items={faq} pendingLabel={t(locale, "page.answerPending")} />
+      </DocSection>
+    </div>
+  </div>
+</Base>

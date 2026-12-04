@@ -1,0 +1,67 @@
+# Turinio redaktoriaus vadovas
+
+> **DRAFT** – pirmoji versija. Bus papildyta ekrano nuotraukomis, kai TVS bus įdiegta LKA serveryje.
+
+Svetainės turinys tvarkomas turinio valdymo sistemoje (TVS). Ji pasiekiama tik iš LKA vidinio tinklo.
+
+## Kas ką gali
+
+| Vaidmuo | Ką gali |
+|---|---|
+| **Autorius** | kurti ir redaguoti juodraščius abiem kalbomis; siūlyti paskelbtų įrašų pakeitimus |
+| **Vertėjas** | redaguoti tik anglišką versiją |
+| **Tvirtintojas** | peržiūrėti, skelbti, planuoti paskelbimą, atšaukti paskelbimą, trinti |
+| **Administratorius** | viskas, taip pat naudotojų valdymas |
+
+Niekas nepatenka į viešą svetainę, kol tvirtintojas nepaspaudžia **Paskelbti**.
+
+## Naujienos rašymas
+
+1. Meniu pasirinkite **Naujienos → Sukurti naują**.
+2. Užpildykite **antraštę**, **įvadą** (1–2 sakiniai), pasirinkite **datą** ir **kategoriją**.
+3. Parašykite **tekstą**. Antraštėms tekste naudokite antraštės stilių, ne paryškinimą.
+4. Įkelkite **pagrindinę nuotrauką** (žr. toliau).
+5. Juodraštis išsaugomas automatiškai. Kai baigsite, praneškite tvirtintojui.
+
+**Adreso dalis (slug)** sukuriama iš antraštės. Paskelbus jos nekeiskite: nutrūks nuorodos.
+
+### Angliška versija
+
+Viršuje dešinėje perjunkite **Lokalė: English** ir užpildykite antraštę, įvadą ir tekstą angliškai.
+Naujiena angliškoje svetainėje rodoma **tik tada**, kai užpildyta angliška antraštė ir įvadas.
+Jei angliškos versijos nereikia, laukus palikite tuščius.
+
+## Nuotraukos
+
+- Tinka JPEG, PNG, WebP, AVIF. Sistema pati sumažina nuotrauką ir pašalina fotoaparato duomenis (vietą, datą, įrenginį).
+- **Alternatyvus tekstas privalomas.** Trumpai aprašykite, kas matoma, neregintiems lankytojams. Nerašykite „nuotrauka“. Pavyzdys: „Kariūnai rikiuotėje akademijos kieme“.
+- Jei nuotraukoje **atpažįstami žmonės**, pažymėkite, kad jų sutikimas viešinti gautas. Be sutikimo nuotraukos nekelkite.
+- Nekelkite nuotraukų, kuriose matoma neviešinama informacija (ekranai, dokumentai, žemėlapiai, technikos detalės). Kilus abejonių, klauskite atsakingo padalinio.
+
+## Dokumentai
+
+Tik PDF. Dokumentas turi būti **prieinamas**: tekstas turi būti tekstas, ne nuskenuotas paveikslėlis.
+
+## Skelbimas (tvirtintojams)
+
+- **Paskelbti** – įrašas iškart patenka į svetainę (svetainė atsinaujina per kelias minutes).
+- **Suplanuoti paskelbimą** – rodyklė šalia mygtuko „Paskelbti“: pasirinkite datą ir laiką.
+- **Atšaukti paskelbimą** – įrašas dingsta iš svetainės, bet lieka sistemoje kaip juodraštis.
+- **Versijos** – kiekvienas išsaugojimas saugomas; ankstesnę versiją galima atkurti.
+
+Jei autorius pakeičia jau paskelbtą įrašą, pakeitimas lieka juodraščiu, o svetainėje rodoma senoji versija, kol tvirtintojas paskelbia naująją.
+
+## Puslapiai
+
+Puslapių sąrašas, adresai ir pavadinimai yra nustatyti. Privalomų institucinių skyrių pavadinimus nustato
+Vyriausybės nutarimas Nr. 480, todėl jų keisti negalima. Redaguojate tik puslapio turinį.
+
+- Jei privalomas skyrius LKA netaikomas, pažymėkite **„Ši informacija LKA netaikoma“**: skyrius lieka, rodoma pastaba.
+- Institucinę informaciją reikia peržiūrėti **ne rečiau kaip kas 3 mėnesius**. Peržiūrėję įrašykite datą lauke **„Paskutinį kartą peržiūrėta“**, net jei nieko nekeitėte.
+
+## Kaip rašyti
+
+- Trumpi sakiniai, aiškūs žodžiai. Svarbiausia – pirmoje pastraipoje.
+- Nuorodos tekstas turi pasakyti, kur ji veda: „Priėmimo taisyklės (PDF)“, ne „spauskite čia“.
+- Nerašykite visko DIDŽIOSIOMIS raidėmis.
+- Neskelbkite asmens duomenų daugiau, nei būtina.

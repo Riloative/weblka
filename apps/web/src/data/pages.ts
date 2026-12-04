@@ -1,0 +1,117 @@
+import type { Tone } from "./home";
+import type { RouteId } from "../lib/routes";
+
+/**
+ * Pages rendered by the generic page component. Each has a `kind` that selects its body.
+ * Hubs list their child pages; the rest are small, mostly legally required pages.
+ */
+export type PageKind =
+  | "hub"
+  | "pending"
+  /** Text kept in `src/content/pages/<route>.json`; a gap marker until that file exists. */
+  | "article"
+  | "contacts"
+  | "community"
+  | "events"
+  | "siteIndex"
+  | "accessibility"
+  | "easyRead"
+  | "signLanguage"
+  | "search"
+  | "cookies"
+  | "newsletterConfirm";
+
+export interface PageDef {
+  route: RouteId;
+  kind: PageKind;
+  /** Parent page for the breadcrumb trail and eyebrow. */
+  parent?: RouteId;
+  /** Child pages listed on a hub. */
+  children?: RouteId[];
+  tone?: Tone;
+  /** Utility pages reached only from a link (for example in an email) stay out of search engines. */
+  noindex?: boolean;
+}
+
+const INST: RouteId[] = [
+  "instStructure",
+  "instLegal",
+  "instActivities",
+  "instWhistleblowers",
+  "instAnticorruption",
+  "instAdministrative",
+  "instServices",
+  "instOpenData",
+  "instDataProtection",
+  "instLinks",
+  "instFaq",
+  "instConsultation",
+  "instCareers",
+];
+
+export const PAGES: PageDef[] = [
+  {
+    route: "studies",
+    kind: "hub",
+    children: ["bachelor", "soldiers", "community", "admissions"],
+    tone: "olive",
+  },
+  { route: "research", kind: "hub", children: [], tone: "ink" },
+  { route: "about", kind: "hub", children: ["contacts", "press", ...INST], tone: "purple" },
+  { route: "contacts", kind: "contacts", tone: "ink" },
+  { route: "parents", kind: "pending", parent: "admissions", tone: "warm" },
+  { route: "stories", kind: "pending", parent: "admissions", tone: "purple" },
+  { route: "whyLka", kind: "article", parent: "admissions", tone: "purple" },
+  { route: "prepare", kind: "article", parent: "admissions", tone: "olive" },
+  { route: "cadetLife", kind: "article", parent: "admissions", tone: "warm" },
+  { route: "serviceLk", kind: "article", parent: "admissions", tone: "ink" },
+  { route: "soldiers", kind: "pending", parent: "studies", tone: "olive" },
+  { route: "community", kind: "community", parent: "studies", tone: "ink" },
+  { route: "press", kind: "pending", parent: "news", tone: "grey" },
+  { route: "events", kind: "events", parent: "news", tone: "ink" },
+  { route: "search", kind: "search", tone: "ink" },
+  { route: "siteIndex", kind: "siteIndex", tone: "ink" },
+  { route: "accessibility", kind: "accessibility", tone: "ink" },
+  { route: "easyRead", kind: "easyRead", tone: "ink" },
+  { route: "signLanguage", kind: "signLanguage", tone: "ink" },
+  { route: "cookies", kind: "cookies", tone: "ink" },
+  { route: "newsletterConfirm", kind: "newsletterConfirm", tone: "ink", noindex: true },
+];
+
+/** The pages under a section, in menu order: used for the "more in this section" list. */
+export const childrenOf = (parent: RouteId): RouteId[] =>
+  PAGES.filter((p) => p.parent === parent).map((p) => p.route);
+
+export const SITE_INDEX: {
+  heading: "siteIndex.main" | "siteIndex.institutional" | "siteIndex.help";
+  routes: RouteId[];
+}[] = [
+  {
+    heading: "siteIndex.main",
+    routes: [
+      "home",
+      "admissions",
+      "whyLka",
+      "prepare",
+      "cadetLife",
+      "serviceLk",
+      "parents",
+      "stories",
+      "studies",
+      "bachelor",
+      "soldiers",
+      "community",
+      "research",
+      "about",
+      "news",
+      "press",
+      "events",
+      "contacts",
+    ],
+  },
+  { heading: "siteIndex.institutional", routes: INST },
+  {
+    heading: "siteIndex.help",
+    routes: ["search", "easyRead", "signLanguage", "accessibility", "cookies", "newsFeed", "siteIndex"],
+  },
+];

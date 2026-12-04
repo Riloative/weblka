@@ -1,0 +1,5 @@
+# Generated from deploy/redirects.tsv by `pnpm redirects`. Do not edit by hand.
+# 0 old addresses.
+map {path} {moved_to} {
+	default ""
+}
