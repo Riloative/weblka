@@ -256,5 +256,11 @@
   "rating.no": "Ne",
   "rating.thanks": "Ačiū už įvertinimą.",
   "rating.note": "Vertinimas anoniminis: išsaugomas tik atsakymas „taip“ arba „ne“.",
-  "cookies.stats": "Lankomumo statistiką renkame patys, savo serveryje, be slapukų: fiksuojamas atvertas puslapis, svetainė, iš kurios atėjote, naršyklės kalba, įrenginio tipas ir apytikslė vieta (šalis ar miestas). Jūsų IP adreso nesaugome ir šių duomenų niekam neperduodame. Jei naršyklėje įjungta „Do Not Track“ arba „Global Privacy Control“, nieko nefiksuojame."
+  "cookies.stats": "Lankomumo statistiką renkame patys, savo serveryje, be slapukų: fiksuojamas atvertas puslapis, svetainė, iš kurios atėjote, naršyklės kalba, įrenginio tipas ir apytikslė vieta (šalis ar miestas). Jūsų IP adreso nesaugome ir šių duomenų niekam neperduodame. Jei naršyklėje įjungta „Do Not Track“ arba „Global Privacy Control“, nieko nefiksuojame.",
+  "route.whyLka": "Kodėl LKA",
+  "route.prepare": "Pasiruošk atrankai ir studijoms",
+  "route.cadetLife": "Kariūno gyvenimas",
+  "route.serviceLk": "Tarnyba Lietuvos kariuomenėje",
+  "page.fromOldSite": "tekstas perkeltas iš ankstesnės svetainės ir pritaikytas; faktus dar turi patvirtinti LKA",
+  "page.moreInSection": "Daugiau šiame skyriuje"
 }

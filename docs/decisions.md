@@ -2,6 +2,13 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-04 — Text pages from the old site live in the repository for now
+- **[owner]** Leave pictures and documents for later; keep building the site with the text already taken from the old site.
+- **[impl]** New page kind "article": one JSON file per page in `apps/web/src/content/pages/`, named after its route, holding headings, paragraphs, lists, tables, fold-out sections and gap markers (`src/data/content.ts`, rendered by `components/page/ContentBlocks.astro`). A unit test refuses unknown routes, unsafe links and any link to the old site. Text an editor writes in the CMS for the same page replaces the file's text.
+- **[impl]** Why files and not the CMS: the staging site builds without the CMS, pages need tables (the CMS editor has none), and each change is reviewable in Git. News and events still belong in the CMS.
+- **[impl]** What goes in: institutional text, adapted (restructured, shortened, de-duplicated), facts unchanged. What stays out: named people and their contacts (O17), pictures, documents. Each page shows a marker that LKA has yet to confirm its facts; where the old site contradicts itself or is plainly out of date, the page says so instead of choosing.
+- **[impl]** First pages, under Stojantiesiems: Pasiruošk atrankai ir studijoms, Kariūno gyvenimas, Tarnyba Lietuvos kariuomenėje (was a top-level item; D14). Kodėl LKA has its address and waits for its text.
+
 ## 2026-12-04 — Migration: the old site is crawled; extraction tool
 - **[owner]** The owner ran the crawl from the staging server with `--ignore-robots` (the old site's `robots.txt` shuts out all crawlers; LKA owns the site). Result: 1,213 pages; figures in `docs/migration.md`.
 - **[impl]** `tools/extract-old-site.py` turns the saved pages into structured content (title, date, kind, text as plain blocks, pictures, documents). It fetches nothing. Only the address list and 24 sample pages were looked at outside the staging server, to learn the layout; none of it is in Git.

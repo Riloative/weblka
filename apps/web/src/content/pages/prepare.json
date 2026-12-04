@@ -1,0 +1,112 @@
+{
+  "route": "prepare",
+  "sources": [
+    "/pasiruosk-pazintiniam-pokalbiui/",
+    "/pasiruosk-motyvaciniam-pokalbiui/",
+    "/pasiruosk-studiju-pradziai/"
+  ],
+  "lt": {
+    "intro": "Priėmimas į Lietuvos karo akademiją prasideda nuo atrankos, o pirmosiomis studijų savaitėmis tikrinamas fizinis pasirengimas ir anglų kalbos lygis. Štai kam verta ruoštis iš anksto.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Atranka"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Stojimas į Lietuvos karo akademiją (LKA) prasideda nuo atrankos. Joje gali dalyvauti ir vienuoliktokai."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Visi stojimo žingsniai ir registracija aprašyti puslapyje ",
+          {
+            "s": "Stojantiesiems",
+            "r": "admissions"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Jeigu užsiregistravai, bet per dvi dienas nesulaukei mūsų žinutės arba turi klausimų, būtinai kreipkis tel. ",
+          {
+            "s": "+370 682 31 072",
+            "a": "tel:+37068231072"
+          },
+          " arba el. paštu ",
+          {
+            "s": "lka.atranka@mil.lt",
+            "a": "mailto:lka.atranka@mil.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Fizinio parengtumo testas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pirmosiomis studijų savaitėmis tikrinamas pirmojo kurso kariūnų fizinis pasirengimas. Jis išbandomas jau pirmomis studijų dienomis, išvykstant į Kariūno bazinį kario kursą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Norėdamas pasirengti karių fizinio parengtumo testui, pradėk treniruotis jau dabar."]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Vaizdo įrašas apie fizinio parengtumo testą („YouTube“)",
+            "a": "https://www.youtube.com/watch?v=_nfusttdro4"
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Anglų kalbos testas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Anglų kalbos valstybinis egzaminas stojant į LKA nėra privalomas. Tačiau anglų kalbos žinios būtinos kiekvienam kariūnui visų studijų metu. Stojančiajam pageidautina būti įgijus B2 lygį."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Studijų pradžioje testuojami pirmojo kurso kariūnai, kurie:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["nelaikė arba neišlaikė anglų kalbos valstybinio brandos egzamino;"],
+          ["vidurinį išsilavinimą įgijo anksčiau nei per pastaruosius kelerius metus."]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "tikslūs metai, nuo kurių išlaikytas valstybinis anglų kalbos egzaminas įskaitomas be testo: ankstesnėje svetainėje nurodyti 2020–2022 m., tikslina LKA"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Savo anglų kalbos žinias gali preliminariai įsivertinti atlikęs bendro pobūdžio testą: ",
+          {
+            "s": "kalbos lygio testas (anglų k.)",
+            "a": "https://www.europa-school.co.uk/language-level-test/"
+          },
+          "."
+        ]
+      }
+    ]
+  }
+}

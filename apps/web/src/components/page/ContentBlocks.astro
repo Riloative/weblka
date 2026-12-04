@@ -1,0 +1,91 @@
+---
+import Gap from "../Gap.astro";
+import type { Block, Inline } from "../../data/content";
+import type { Locale } from "../../lib/i18n";
+import { href, linkLocale } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+  blocks: Block[];
+}
+const { locale, blocks } = Astro.props;
+
+// One piece of running text: plain, emphasised, or a link to a page of this site or to an outside address.
+const parts = (inline: Inline) =>
+  typeof inline === "string"
+    ? { s: inline, b: false, i: false, to: null, lang: undefined, out: false }
+    : {
+        s: inline.s,
+        b: inline.b === true,
+        i: inline.i === true,
+        to: inline.r ? href(inline.r, locale) : (inline.a ?? null),
+        lang: inline.r ? linkLocale(inline.r, locale) : undefined,
+        out: Boolean(inline.a?.startsWith("https://")),
+      };
+---
+
+{blocks.map((block) => {
+  const run = (inlines: Inline[]) =>
+    inlines.map(parts).map((p) => {
+      const text = p.b ? <strong>{p.s}</strong> : p.i ? <em>{p.s}</em> : p.s;
+      return p.to ? (
+        <a href={p.to} hreflang={p.lang} rel={p.out ? "noopener noreferrer" : undefined}>
+          {text}
+        </a>
+      ) : (
+        text
+      );
+    });
+  if (block.t === "h") return block.level === 2 ? <h2>{block.c}</h2> : <h3>{block.c}</h3>;
+  if (block.t === "p") return <p>{run(block.c)}</p>;
+  if (block.t === "gap")
+    return (
+      <p>
+        <Gap>{block.c}</Gap>
+      </p>
+    );
+  if (block.t === "list") {
+    const items = block.items.map((item) => <li>{run(item)}</li>);
+    return block.ordered ? <ol>{items}</ol> : <ul>{items}</ul>;
+  }
+  if (block.t === "table") {
+    const body = block.head ? block.rows.slice(1) : block.rows;
+    return (
+      <div class="table-wrap" role="region" aria-label={block.caption} tabindex="0">
+        <table>
+          <caption>{block.caption}</caption>
+          {block.head && (
+            <thead>
+              <tr>
+                {(block.rows[0] ?? []).map((cell) => (
+                  <th scope="col">{run(cell)}</th>
+                ))}
+              </tr>
+            </thead>
+          )}
+          <tbody>
+            {body.map((row) => (
+              <tr>
+                {row.map((cell) => (
+                  <td>{run(cell)}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    );
+  }
+  return (
+    <div class="acc">
+      {block.items.map((item) => (
+        <details>
+          <summary>{item.q}</summary>
+          <div class="acc-body prose">
+            <Astro.self locale={locale} blocks={item.a} />
+          </div>
+        </details>
+      ))}
+    </div>
+  );
+})}

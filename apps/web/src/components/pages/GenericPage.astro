@@ -3,6 +3,7 @@ import { statsSiteId } from "../../lib/analytics";
 import Base from "../../layouts/Base.astro";
 import Gap from "../Gap.astro";
 import CmsBody from "../page/CmsBody.astro";
+import ContentBlocks from "../page/ContentBlocks.astro";
 import ContactForm from "../page/ContactForm.astro";
 import EventList from "../page/EventList.astro";
 import PageHero from "../page/PageHero.astro";
@@ -10,7 +11,8 @@ import NewsletterConfirm from "../page/NewsletterConfirm.astro";
 import SearchBox from "../page/SearchBox.astro";
 import { admissions } from "../../data/admissions";
 import { events, fromCms, pageContent } from "../../data/cms-content";
-import { PAGES, SITE_INDEX, type PageDef } from "../../data/pages";
+import { contentFor } from "../../data/content";
+import { PAGES, SITE_INDEX, childrenOf, type PageDef } from "../../data/pages";
 import { isoDate, t, type Locale } from "../../lib/i18n";
 import { ROUTE_LABELS } from "../../lib/route-labels";
 import { hasLocale, href, linkLocale, type RouteId } from "../../lib/routes";
@@ -30,7 +32,16 @@ const cms = pageContent(page.route, locale);
 // These pages have a built-in draft body, which the editors' text replaces. Elsewhere it is added below.
 // DRAFT copy, shown only when statistics are switched on; the data protection officer must approve it.
 const statsOn = statsSiteId(process.env.ANALYTICS_WEBSITE_ID) !== null;
-const replaces = ["pending", "accessibility", "easyRead", "signLanguage", "cookies"].includes(page.kind);
+const replaces = ["pending", "article", "accessibility", "easyRead", "signLanguage", "cookies"].includes(
+  page.kind,
+);
+// Text kept in the repository (src/content/pages), for pages of kind "article".
+const article = page.kind === "article" ? contentFor(page.route, locale) : null;
+// Other pages of the same section, for moving sideways without going back to the hub.
+const siblings =
+  page.kind === "article" && page.parent
+    ? childrenOf(page.parent).filter((id) => id !== page.route && (locale === "lt" || hasLocale(id, locale)))
+    : [];
 const builtIn = !(cms && replaces);
 const updated = cms ? new Date(cms.updated) : new Date();
 const hasEvents = (list: typeof events.upcoming) => list.some((e) => e.text[locale]);
@@ -70,10 +81,20 @@ void parentDef;
         </>
       )}
 
-      {page.kind === "pending" && builtIn && (
+      {(page.kind === "pending" || (page.kind === "article" && !article)) && builtIn && (
         <p>
           <Gap>{t(locale, "page.contentDraft")}</Gap>
         </p>
+      )}
+
+      {article && builtIn && (
+        <div class="prose article">
+          {article.intro && <p class="lead">{article.intro}</p>}
+          <ContentBlocks locale={locale} blocks={article.blocks} />
+          <p class="muted" data-pagefind-ignore>
+            <Gap>{t(locale, "page.fromOldSite")}</Gap>
+          </p>
+        </div>
       )}
 
       {page.kind === "contacts" && (
@@ -265,6 +286,24 @@ void parentDef;
       )}
 
       {cms && <CmsBody locale={locale} content={cms} />}
+
+      {siblings.length > 0 && (
+        <nav class="more-in-section" aria-labelledby="more-h">
+          <h2 id="more-h">{t(locale, "page.moreInSection")}</h2>
+          <ul class="hub-list" role="list">
+            {siblings.map((id) => (
+              <li>
+                <a href={href(id, locale)}>
+                  <span>{label(id)}</span>
+                  <svg width="24" height="24" aria-hidden="true">
+                    <use href="#i-arrow" />
+                  </svg>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
 
       <p class="muted updated" data-pagefind-ignore>
         {t(locale, "page.updated")} <time datetime={isoDate(updated)}>{isoDate(updated)}</time>

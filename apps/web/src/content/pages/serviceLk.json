@@ -1,0 +1,320 @@
+{
+  "route": "serviceLk",
+  "sources": ["/tarnyba-lk/"],
+  "lt": {
+    "intro": "Karininko kelią galima pasirinkti ne vienu būdu. Čia trumpai apie tarnybos Lietuvos kariuomenėje būdus; išsamią ir naujausią informaciją skelbia karys.lt.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Į privalomąją pradinę karo tarnybą šaukiami 18–23 metų vaikinai, tačiau ji gali būti įskaityta ir tarnaujant kitais būdais."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "išmokų dydžiai ir amžiaus ribos perkelti iš ankstesnės svetainės; prieš skelbiant juos turi patikrinti LKA"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Privalomoji pradinė karo tarnyba",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Į privalomąją pradinę karo tarnybą (PPKT) šaukiami 18–23 metų (įskaitytinai) vaikinai. Savanoriškai ją atlikti gali 18–38 metų vaikinai ir merginos."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "PPKT kariams suteikiama bazinių karinių žinių ir įgūdžių: karinės taktikos, inžinerijos, topografijos, rikiuotės, ryšių ir pirmosios pagalbos; jie supažindinami su ginklais ir ryšio priemonėmis. Tarnyba atliekama kariuomenės padaliniuose skirtingose savivaldybėse."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Atlikusiems PPKT, stojant į Lietuvos aukštąsias mokyklas, prie konkursinio balo gali būti pridėta papildomų balų."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Socialinės garantijos:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["apgyvendinimas, maitinimas, apranga;"],
+                  ["socialinis ir gyvybės draudimai;"],
+                  ["kiekvieną mėnesį mokama 253 Eur išmoka;"],
+                  [
+                    "kiekvieną mėnesį kaupiama speciali išmoka, kuri išmokama atlikus tarnybą. Jos dydis priklauso nuo tarnybos vertinimo ir siekia 1 260–2 520 Eur. Savo noru tarnybą atliekančiam kariui kaupiamoji išmoka didėja 30 proc., o pašauktiems ir išreiškusiems norą tarnauti pirmumo tvarka – 15 proc."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Atlikę PPKT kariai gali pretenduoti į profesinę karo tarnybą, savanorišką nenuolatinę karo tarnybą arba priskiriami Lietuvos kariuomenės aktyviajam rezervui."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Daugiau: privalomoji karo tarnyba (karys.lt)",
+                    "a": "https://www.karys.lt/tarnybos-budai/nuolatine-privalomoji-pradine-karo-tarnyba/29"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Jaunesniųjų karininkų vadų mokymai",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Jaunesniųjų karininkų vadų mokymai (JKVM) skirti 18–32 metų aukštųjų mokyklų studentams ir absolventams. Po mokymų įgyjama karininko profesija ir suteikiamas atsargos leitenanto laipsnis, atsiranda galimybė tarnauti Lietuvos kariuomenėje ir siekti karininko karjeros. Kartu įskaitoma nuolatinė privalomoji pradinė karo tarnyba."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Mokymai trunka 3 metus, vidutiniškai 2 savaitgalius per mėnesį. Praktinė mokomoji veikla ir lauko pratybos vyksta kariniuose poligonuose ir kariuomenės padaliniuose mokslo metų pabaigoje."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Studijuojantieji pagal krašto apsaugos sistemai reikalingų specialybių programas mokydamiesi gali gauti finansinę paramą studijoms."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Socialinės garantijos:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["mokymų metu dalyviai aprūpinami karine apranga ir reikalinga amunicija;"],
+                  [
+                    "dalyviai maitinami arba jiems mokama maitinimosi išlaidų kompensacija (12,5 Eur per dieną);"
+                  ],
+                  ["numatytos išmokos buitinėms išlaidoms (apie 8,5 Eur per dieną)."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Daugiau: jaunesniųjų karininkų vadų mokymai (karys.lt)",
+                    "a": "https://www.karys.lt/tarnybos-budai/jaunesniuju-karininku-vadu-mokymai/42"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Aktyvusis rezervas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Aktyvusis kariuomenės personalo rezervas – tai karo prievolininkai, įgiję pagrindinį karinį parengtumą ir periodiškai atnaujinantys karinius įgūdžius mokymuose bei pratybose. Į aktyvųjį rezervą skiriami ir į atsargą išleidžiami tikrosios karo tarnybos kariai. Tarnyba aktyviajame rezerve trunka iki 15 metų."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Aktyviojo rezervo kariai per šį laikotarpį dalyvauja pratybose ar mokymuose 20–60 dienų. Jie gali būti pašaukti atlikti taikos meto užduočių arba paskelbus karo padėtį ar mobilizaciją."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Daugiau: aktyvusis rezervas (karys.lt)",
+                    "a": "https://www.karys.lt/tarnybos-budai/aktyvusis-rezervas/44"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Krašto apsaugos savanorių pajėgos",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Krašto apsaugos savanorių pajėgos (KASP) – Lietuvos kariuomenės dalis, kurios užduotis – pasiruošti teritorinei krašto gynybai. Kariai savanoriai per pratybas mokosi kovoti mažais koviniais vienetais gerai pažįstamoje aplinkoje."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Karys savanoris gyvena įprastą civilinį gyvenimą, o tarnybą dažniausiai atlieka savaitgaliais – vidutiniškai 20–50 parų per metus."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Į savanorišką nenuolatinę karo tarnybą priimami 18–65 metų Lietuvos Respublikos piliečiai. Sutartis sudaroma ne ilgesniam kaip 4 metų laikotarpiui ir gali būti pratęsta; ją sudaręs asmuo prisiekia Lietuvos valstybei. Kariui savanoriui, ištarnavusiam KASP ne mažiau kaip 3 metus ir įgijusiam pagrindinį karinį parengtumą, įskaitoma nuolatinė privalomoji pradinė karo tarnyba."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Socialinės garantijos:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "už tarnybos dienas kario pasirinkimu mokamas atlyginimas, atitinkantis jo civilinį atlyginimą, arba atlyginimas pagal turimą laipsnį; tarnybos metu taikomos visos kariams numatytos socialinės garantijos;"
+                  ],
+                  [
+                    "kariams savanoriams, pirmą kartą studijuojantiems valstybės nefinansuojamose pirmosios pakopos arba vientisųjų studijų vietose, gali būti teikiama parama visai studijų kainai ar jos daliai padengti;"
+                  ],
+                  [
+                    "kariai savanoriai gali rinktis nemokamas ištęstines bakalauro ir magistro studijas Lietuvos karo akademijoje;"
+                  ],
+                  ["suteikiama apranga ir ekipuotė."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Pasiekę aukščiausią parengties lygį kariai savanoriai gali pretenduoti į profesinę karo tarnybą arba dalyvauti tarptautinėse operacijose."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Daugiau: krašto apsaugos savanoriai (karys.lt)",
+                    "a": "https://www.karys.lt/tarnybos-budai/savanoriska-nenuolatine-karo-tarnyba/40"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Profesinė karo tarnyba",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Į profesinę karo tarnybą, vadovaujantis savanoriškumo ir atrankos principais, priimami pilnamečiai Lietuvos Respublikos piliečiai, pagal išsilavinimą, fizinį pasirengimą, sveikatos būklę ir moralines savybes tinkantys šiai tarnybai."
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Galimybė tarnauti savo šaliai ir prisidėti prie jos saugumo."],
+                  ["Individualus karjeros planavimas pagal kiekvieno gebėjimus."],
+                  [
+                    "Daugelis karinių specialybių atitinka civilines: informacinių sistemų specialistai, medikai, teisininkai, mechanikai, laivavedžiai, vairuotojai."
+                  ],
+                  [
+                    "Mokymasis ir profesinis tobulinimasis Lietuvos ir kitų NATO šalių kariuomenių mokyklose."
+                  ],
+                  [
+                    "Atlyginimas, priklausantis nuo kario laipsnio ir ištarnautų metų, priedai ir su tarnyba susijusių išlaidų kompensavimas."
+                  ],
+                  ["Galimybė dalyvauti tarptautinėse operacijose kartu su užsienio partneriais."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Socialinės garantijos:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "valstybinis socialinis pensijų draudimas; ištarnavusieji įstatymo nustatytą laiką ir išleistieji į atsargą įgyja teisę gauti valstybinę kario pensiją;"
+                  ],
+                  [
+                    "ne mažiau kaip 30 kalendorinių dienų kasmetinių atostogų; atsižvelgiant į ištarnautą laiką jos ilginamos iki 45 kalendorinių dienų;"
+                  ],
+                  ["gyvybė ir sveikata valstybės lėšomis draudžiama nuo nelaimingų atsitikimų tarnyboje;"],
+                  ["tarnybos laikotarpiu kariai aprūpinami maistu arba jiems mokama piniginė kompensacija;"],
+                  ["baigus tarnybą – profesinio orientavimo programos ir pagalba įsidarbinant."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Daugiau apie tarnybos būdus (karys.lt)",
+                    "a": "https://www.karys.lt/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Komendantūros",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Komendantūros – Lietuvos kariuomenės kariniai vienetai, skirti ginkluotųjų pajėgų ir savivaldos sąveikai karo metu užtikrinti. Taikos metu jos suteikia piliečiams dar vieną galimybę rasti savo vietą valstybės gynyboje."
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    {
+                      "s": "Taikos metu",
+                      "b": true
+                    },
+                    " komendantinius vienetus sudaro profesinės karo tarnybos kariai, parengtojo rezervo karo prievolininkai, Lietuvos šaulių sąjungos komendantiniai šauliai ir pilietiški asmenys. Jų karinį rengimą užtikrina Krašto apsaugos savanorių pajėgos."
+                  ],
+                  [
+                    {
+                      "s": "Karo metu",
+                      "b": true
+                    },
+                    " komendantūros yra Lietuvos kariuomenės užnugario sistema: piliečiai joje pritaiko savo įgūdžius, padeda užtikrinti valstybei gyvybiškai svarbias funkcijas ir telkia regiono gyventojus gintis."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Daugiau: karo komendantūros (karys.lt)",
+                    "a": "https://www.karys.lt/tarnybos-budai/anketa-susidomejusiems-tarnyba-komendanturose/641"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

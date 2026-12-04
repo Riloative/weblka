@@ -103,7 +103,9 @@ How the old sections fall into the new sitemap (`docs/sitemap.md`):
 | D.U.K., nuorodos, karjera (3 pages) | DUK (13.10), Nuorodos (13.9), Karjera |
 | Videoteka (3 years, 64 videos) | Naujienos → videoteka, click-to-load |
 
-Most of these new sub-pages do not exist yet: the site has the section hubs only. Building them is the next piece of work, followed by the import.
+Most of these new sub-pages do not exist yet. They are being built section by section as text pages in the repository (`apps/web/src/content/pages/`, decision of 2026-12-04), without pictures and documents for now. Each file lists the old addresses it replaces in `sources`; the redirect list will be made from those.
+
+Done so far: Stojantiesiems → Pasiruošk atrankai ir studijoms, Kariūno gyvenimas, Tarnyba Lietuvos kariuomenėje.
 
 Rich text in the CMS has no tables, and the old pages use them (admission scores, course plans). Either the editor gains a table block or each table is turned into a list by hand; to be decided when the pages are built.
 

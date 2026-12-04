@@ -8,6 +8,8 @@ import type { RouteId } from "../lib/routes";
 export type PageKind =
   | "hub"
   | "pending"
+  /** Text kept in `src/content/pages/<route>.json`; a gap marker until that file exists. */
+  | "article"
   | "contacts"
   | "community"
   | "events"
@@ -59,6 +61,10 @@ export const PAGES: PageDef[] = [
   { route: "contacts", kind: "contacts", tone: "ink" },
   { route: "parents", kind: "pending", parent: "admissions", tone: "warm" },
   { route: "stories", kind: "pending", parent: "admissions", tone: "purple" },
+  { route: "whyLka", kind: "article", parent: "admissions", tone: "purple" },
+  { route: "prepare", kind: "article", parent: "admissions", tone: "olive" },
+  { route: "cadetLife", kind: "article", parent: "admissions", tone: "warm" },
+  { route: "serviceLk", kind: "article", parent: "admissions", tone: "ink" },
   { route: "soldiers", kind: "pending", parent: "studies", tone: "olive" },
   { route: "community", kind: "community", parent: "studies", tone: "ink" },
   { route: "press", kind: "pending", parent: "news", tone: "grey" },
@@ -72,6 +78,10 @@ export const PAGES: PageDef[] = [
   { route: "newsletterConfirm", kind: "newsletterConfirm", tone: "ink", noindex: true },
 ];
 
+/** The pages under a section, in menu order: used for the "more in this section" list. */
+export const childrenOf = (parent: RouteId): RouteId[] =>
+  PAGES.filter((p) => p.parent === parent).map((p) => p.route);
+
 export const SITE_INDEX: {
   heading: "siteIndex.main" | "siteIndex.institutional" | "siteIndex.help";
   routes: RouteId[];
@@ -81,6 +91,10 @@ export const SITE_INDEX: {
     routes: [
       "home",
       "admissions",
+      "whyLka",
+      "prepare",
+      "cadetLife",
+      "serviceLk",
       "parents",
       "stories",
       "studies",

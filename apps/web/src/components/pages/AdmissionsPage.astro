@@ -8,13 +8,18 @@ import PageHero from "../page/PageHero.astro";
 import RegistrationForm from "../page/RegistrationForm.astro";
 import { admissions as c } from "../../data/admissions";
 import { registration, steps } from "../../data/home";
+import { childrenOf } from "../../data/pages";
 import { formatDate, isoDate, t, type Locale } from "../../lib/i18n";
+import { ROUTE_LABELS } from "../../lib/route-labels";
+import { hasLocale, href } from "../../lib/routes";
 
 interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
 const updated = new Date();
+// The section's other pages; on the English site only those that exist in English.
+const more = childrenOf("admissions").filter((id) => locale === "lt" || hasLocale(id, locale));
 const loc = (items: typeof c.faq) =>
   items.map((i) => ({ title: i.title[locale], body: i.body ? i.body[locale] : null }));
 ---
@@ -57,6 +62,22 @@ const loc = (items: typeof c.faq) =>
       <DocSection id="duk" title={c.sections.faq[locale]}>
         <Accordion items={loc(c.faq)} pendingLabel={t(locale, "page.answerPending")} />
       </DocSection>
+      {more.length > 0 && (
+        <DocSection id="daugiau" title={t(locale, "page.moreInSection")}>
+          <ul class="hub-list" role="list">
+            {more.map((id) => (
+              <li>
+                <a href={href(id, locale)}>
+                  <span>{t(locale, ROUTE_LABELS[id])}</span>
+                  <svg width="24" height="24" aria-hidden="true">
+                    <use href="#i-arrow" />
+                  </svg>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </DocSection>
+      )}
       <DocSection id="kontaktai" title={c.sections.contacts[locale]}>
         <p class="lead">
           {t(locale, "steps.help")}
