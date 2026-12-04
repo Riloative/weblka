@@ -190,7 +190,30 @@ def main() -> int:
     # What is already done, from an earlier run.
     done: set[str] = set()
     known_files: dict[str, dict] = {}
-    queue: deque[str] = deque()
+
+    class Queue:
+        """Addresses still to visit, each held once."""
+
+        def __init__(self) -> None:
+            self.items: deque[str] = deque()
+            self.seen: set[str] = set()
+
+        def append(self, url: str) -> None:
+            if url not in self.seen:
+                self.seen.add(url)
+                self.items.append(url)
+
+        def extend(self, urls: list[str]) -> None:
+            for u in urls:
+                self.append(u)
+
+        def popleft(self) -> str:
+            return self.items.popleft()
+
+        def __len__(self) -> int:
+            return len(self.items)
+
+    queue = Queue()
     if index_path.exists():
         for line in index_path.read_text("utf-8").splitlines():
             row = json.loads(line)
@@ -202,7 +225,9 @@ def main() -> int:
         for line in files_path.read_text("utf-8").splitlines():
             row = json.loads(line)
             known_files[row["url"]] = row
-    queue.appendleft(start)
+    queue.seen.discard(start)
+    queue.items.appendleft(start)
+    queue.seen.add(start)
     print(f"Result folder: {out}   already saved: {len(done)} pages")
 
     last = 0.0
@@ -330,7 +355,8 @@ def main() -> int:
                 index.flush()
                 files_log.flush()
                 if len(done) % 25 == 0:
-                    print(f"  {len(done)} addresses visited, {len(queue)} waiting, {len(known_files)} files listed", flush=True)
+                    waiting = sum(1 for u in queue.items if u not in done)
+                    print(f"  {len(done)} addresses visited, at most {waiting} waiting, {len(known_files)} files listed", flush=True)
 
         print(f"Pages: {len(done)} addresses visited, {saved} new pages saved this run. Files listed: {len(known_files)}.")
         for why, n in skipped.most_common():
