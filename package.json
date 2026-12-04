@@ -27,7 +27,8 @@
   },
   "pnpm": {
     "overrides": {
-      "happy-dom": ">=21.0.4"
+      "happy-dom": ">=21.0.4",
+      "dompurify": ">=3.5.0"
     },
     "onlyBuiltDependencies": [
       "sharp",
