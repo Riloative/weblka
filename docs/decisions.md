@@ -2,6 +2,11 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-04 — Migration: the old site is crawled; extraction tool
+- **[owner]** The owner ran the crawl from the staging server with `--ignore-robots` (the old site's `robots.txt` shuts out all crawlers; LKA owns the site). Result: 1,213 pages; figures in `docs/migration.md`.
+- **[impl]** `tools/extract-old-site.py` turns the saved pages into structured content (title, date, kind, text as plain blocks, pictures, documents). It fetches nothing. Only the address list and 24 sample pages were looked at outside the staging server, to learn the layout; none of it is in Git.
+- **[impl]** The old site scrambles e-mail addresses against harvesting. The tool restores them, as every visitor's browser does, because the new site needs the real contact addresses. This is not the bot challenge, which the crawler still refuses to get around.
+
 ## 2026-12-04 — Migration: adapt the old content, do not mirror it
 - **[owner]** Content taken from the old site is to be **fitted to the new site**, which is the final product. The developer may restructure, rename, merge, shorten, re-order and re-present it to match the new design and current good practice, without asking about each change.
 - **[impl]** What that freedom does not cover, because other rules still stand: facts are never invented or altered (dates, requirements, numbers, names); Resolution 480 section names stay as the law words them; people's details and photos wait for O17 and O8; rewritten wording goes in as a CMS draft for LKA to approve.

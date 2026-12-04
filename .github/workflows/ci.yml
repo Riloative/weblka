@@ -40,6 +40,8 @@ jobs:
       - run: pnpm lint
       - run: pnpm check
       - run: pnpm test
+      - name: Test the migration tools
+        run: python3 -m unittest discover -s tools -p 'test_*.py'
       - run: pnpm build
       - name: Install browsers for end-to-end tests (Chrome, Firefox, Safari's engine)
         run: pnpm --filter @weblka/web exec playwright install --with-deps chromium firefox webkit
