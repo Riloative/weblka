@@ -118,6 +118,16 @@ class ExtractTest(unittest.TestCase):
         self.assertEqual(record["kind"], "page")
         self.assertNotIn("date", record)
 
+    def test_fold_out_sections_keep_their_headings(self) -> None:
+        record = x.extract(
+            "https://old.example/faq/",
+            page(
+                """<div class="accorditions-block"><div><button class="accord-toggler">Who can apply?</button>
+                <div class="accord"><div><div>Citizens.</div></div></div></div></div><button class="other">Send</button>"""
+            ),
+        )
+        self.assertEqual([(b["t"], text_of(b)) for b in record["blocks"]], [("h", "Who can apply?"), ("p", "Citizens.")])
+
     def test_kinds(self) -> None:
         gallery = "".join(f'<a href="/uploads/g/{n}.jpg"><img src="/Image.php?p=/{n}.jpg"></a>' for n in range(5))
         cases = {

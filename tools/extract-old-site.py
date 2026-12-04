@@ -296,7 +296,9 @@ class Blocks:
                 self._add(re.sub(r"\s+", " ", child.replace(" ", " ")), bold, italic, href)
                 continue
             tag = child.tag
-            if tag in DROP or is_hidden(child) or child.classes() & DROP_CLASSES:
+            # The old theme's fold-out sections keep their headings in buttons.
+            toggler = tag == "button" and any("toggler" in c for c in child.classes() - {"mobile-menu-toggler"})
+            if (tag in DROP and not toggler) or is_hidden(child) or child.classes() & DROP_CLASSES:
                 continue
             if tag == "br":
                 self._add("\n", bold, italic, href)
@@ -309,7 +311,7 @@ class Blocks:
                     url = absolute(self.base, src)
                     self.videos.append(url)
                     self.blocks.append({"t": "video", "src": url})
-            elif tag in HEADINGS or self._is_title(child):
+            elif tag in HEADINGS or toggler or self._is_title(child):
                 self.flush()
                 self.walk(child, False, False, href)
                 runs = self._take_runs()
