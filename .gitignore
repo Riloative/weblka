@@ -35,3 +35,7 @@ apps/cms/documents/
 # Deployment: real settings, the sign-in user list and certificates stay on the server
 deploy/authelia/users.yml
 deploy/certs/
+
+# Python
+__pycache__/
+*.pyc
