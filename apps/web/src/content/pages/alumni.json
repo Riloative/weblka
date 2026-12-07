@@ -1,0 +1,63 @@
+{
+  "route": "alumni",
+  "sources": ["/alumni/"],
+  "lt": {
+    "intro": "Nuo 1992 m. LKA baigė daugiau kaip 2 400 karininkų. Akademija kviečia juos tapti jos ambasadoriais.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "LKA alumnai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Per šį laiką LKA subrendo kaip visavertė aukštoji mokykla. Ji kviečia savo absolventus dalytis patirtimi ir sėkmės istorijomis, tapti savanoriškais kariūnų globėjais, kai šiems prireikia pagalbos ar žinių naujoje aplinkoje."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["LKA alumnai – nuo leitenantų iki pulkininkų – siekia:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["prisidėti prie tolesnio LKA veiklos tobulinimo ir aukšto studijų lygio, ypač karybos srityje;"],
+          ["palaikyti tvirtus tarpusavio ryšius ir ryšius su akademija;"],
+          ["padėti kurti sąlygas kariūnams tinkamai pasirengti tarnybai Lietuvos kariuomenėje;"],
+          ["stiprinti Lietuvos karininkiją ir puoselėti karininkų vertybes."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Absolventų galerija"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Minėdama 100-ąsias Karo mokyklos įkūrimo metines, LKA svarbiausius įvykius, dokumentus ir asmenis įamžino Absolventų galerijoje mokomajame korpuse. Ji pasakoja, kaip augo ir keitėsi akademija."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Garbės alėja"
+      },
+      {
+        "t": "p",
+        "c": [
+          "2024 m. įkurta LKA alumnų Garbės alėja, kurioje įamžinami iškiliausi, daug pasiekę akademijos absolventai. 2024 m. kovo 25 d. joje įamžinti pirmieji du absolventai."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "Garbės alėjoje įamžintų absolventų vardai bus pridėti gavus LKA sutikimą skelbti"
+      },
+      {
+        "t": "gap",
+        "c": "kaip alumnams įsitraukti (kontaktai, renginiai) – pateiks LKA"
+      }
+    ]
+  }
+}

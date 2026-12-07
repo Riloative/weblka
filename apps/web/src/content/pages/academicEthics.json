@@ -1,0 +1,136 @@
+{
+  "route": "academicEthics",
+  "sources": ["/akademine-etika/"],
+  "lt": {
+    "intro": "Akademinis sąžiningumas, teisingumas, pasitikėjimas, pagarba, atsakomybė ir lygiateisiškumas – principai, kuriais grindžiamos LKA studijos ir mokslas.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "LKA įsipareigojimai"
+      },
+      {
+        "t": "p",
+        "c": ["Siekdama puoselėti tvirtą, atvirą, dorą ir atsakingą bendruomenę, LKA įsipareigoja:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "šviesti bendruomenę akademinės etikos srityje, aiškiai informuoti apie akademinio sąžiningumo reikalavimus ir užtikrinti, kad visi jos nariai jų laikytųsi;"
+          ],
+          [
+            "skatinti akademinį sąžiningumą kaip vertybę, o ne vien sankcijomis užtikrinamą taisyklę; taikyti auklėjamąsias priemones, ypač kai pažeidimas netyčinis arba padarytas pirmą kartą;"
+          ],
+          [
+            "siekti, kad kiekvienas bendruomenės narys suvoktų savo atsakomybę, laikytųsi akademinio sąžiningumo principų ir atsakingai atliktų pareigas;"
+          ],
+          [
+            "užtikrinti ir nuolat gerinti studijų ir mokslinės veiklos skaidrumą, vadovaujantis Mokslo ir studijų įstatymu, LKA statutu, LKA akademinės etikos kodeksu ir kitais teisės aktais bei gairėmis."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Dėstytojo nešališkumas vertinant darbus, pagarba kariūnų privatumui ir nuomonių raiškai yra esminiai tinkamo dėstymo reikalavimai. Kariūnai, studentai ir klausytojai privalo vengti plagijavimo, nusirašinėjimo ir svetimo darbo pateikimo kaip savo. Akademinio sąžiningumo ypač svarbu laikytis ir mokslo tiriamojoje veikloje."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Akademinės etikos kodekso pažeidimų nagrinėjimo tvarką nustato LKA akademinės etikos komiteto reglamentas."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip kreiptis į Akademinės etikos komitetą"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kas gali kreiptis?",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Kiekvienas LKA bendruomenės narys."]
+              }
+            ]
+          },
+          {
+            "q": "Dėl ko galiu kreiptis?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Svarbiausi netinkamo akademinio elgesio atvejai įvardyti LKA akademinės etikos kodekse. Komitetas nagrinėja LKA dirbančių ar studijuojančių akademinės bendruomenės narių – kariūnų, dėstytojų, administracijos darbuotojų – pranešimus."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Kada galiu kreiptis?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Sužinojus apie galimą akademinės etikos pažeidimą, komitetui reikia pranešti nedelsiant. Senaties terminas akademinės etikos pažeidimams netaikomas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Ką turiu padaryti?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Užpildyk nustatytos formos pranešimą apie galimą akademinės etikos pažeidimą, patvirtink jį elektroniniu arba paprastu parašu ir išsiųsk el. paštu ",
+                  {
+                    "s": "etika@lka.lt",
+                    "a": "mailto:etika@lka.lt"
+                  },
+                  "."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Pranešime turi būti:"]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "pranešėjo pareigybė, vardas ir pavardė, telefono numeris ir LKA suteiktas el. pašto adresas;"
+                  ],
+                  [
+                    "pažeidimo apibūdinimas ir jį patvirtinančios aplinkybės (arba pridėta informacija apie jas);"
+                  ],
+                  ["konkretus prašymas;"],
+                  ["parašas."]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Ar galiu kreiptis anonimiškai?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Taip, anoniminiai pranešimai nagrinėjami. Juos reikia pateikti popieriuje į LKA pranešimų dėžutę."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "LKA akademinės etikos kodeksas, komiteto reglamentas, mokslinių tyrimų etikos vertinimo gairės ir pranešimo forma bus pridėti vėliau"
+      }
+    ]
+  }
+}

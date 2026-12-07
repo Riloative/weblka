@@ -1,0 +1,177 @@
+{
+  "route": "history",
+  "sources": ["/istorija/"],
+  "lt": {
+    "intro": "Nuo 1919 m. įkurtos Karo mokyklos iki šiandienos universiteto: svarbiausios datos.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Karo mokykla, 1919–1940 m."
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "1919 m. sausio 25 d.",
+              "b": true
+            },
+            " pirmuoju Karo mokyklos viršininku paskirtas karininkas Jonas Galvydis-Bykauskas. Ši data laikoma Karo mokyklos įkūrimo diena."
+          ],
+          [
+            {
+              "s": "1929 m.",
+              "b": true
+            },
+            ", minint 10-ąsias įkūrimo metines, Respublikos Prezidentas Antanas Smetona sutiko tapti mokyklos šefu. Mokyklai įteikta kovinė vėliava, ir nuo tada ji vadinta Pirmojo Lietuvos Prezidento karo mokykla."
+          ],
+          [
+            {
+              "s": "1932 m. spalio 25 d.",
+              "b": true
+            },
+            " išleistas pirmasis žurnalo „Kariūnas“ numeris. Dabar žurnalas išeina 4 kartus per metus 1 000 egz. tiražu."
+          ],
+          [
+            {
+              "s": "Iki 1940 m.",
+              "b": true
+            },
+            " mokykla išleido 20 kadrinių karininkų ir 14 aspirantų laidų. Prasidėjus okupacijai, 1940 m. išleistos XXI ir XXII kadrinių karininkų laidos ir XV aspirantų laida."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Atkurta akademija, nuo 1992 m."
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "1992 m. birželio 16 d.",
+              "b": true
+            },
+            " Lietuvos Vyriausybė priėmė nutarimą „Dėl Krašto apsaugos akademijos steigimo“, pagal kurį įsteigta Krašto apsaugos mokykla. Ši data laikoma oficialia Lietuvos karo akademijos įkūrimo diena."
+          ],
+          [
+            {
+              "s": "1992 m. rugpjūčio 30 d.",
+              "b": true
+            },
+            " mokyklai įteikta kovinė vėliava. Joje aukso raidėmis išsiuvinėtas šūkis „Mūsų ginklas, mūsų mokslas – Lietuvai Tėvynei“."
+          ],
+          [
+            {
+              "s": "1994 m. sausio 18 d.",
+              "b": true
+            },
+            " Seimo sprendimu Krašto apsaugos mokykla reorganizuota į Lietuvos karo akademiją, gegužės 26 d. patvirtintas jos statutas."
+          ],
+          [
+            {
+              "s": "1994 m. liepos 20 d.",
+              "b": true
+            },
+            " išleista pirmoji karininkų laida: 111 absolventų suteiktas leitenanto laipsnis."
+          ],
+          [
+            {
+              "s": "1995 m.",
+              "b": true
+            },
+            " atgaivinta prieškario tradicija: suteikiant pirmąjį karininko laipsnį, kardu paliečiamas absolvento petys ir ištariami žodžiai „Be reikalo nepakelk, be garbės nenuleisk“. Nuo 2009 m. šis priesakas yra LKA moto."
+          ],
+          [
+            {
+              "s": "1998 m. sausio 21 d.",
+              "b": true
+            },
+            " pirmajai LKA absolventų laidai (18 karininkų) suteikti karybos bakalauro kvalifikaciniai laipsniai ir įteikti aukštojo mokslo diplomai."
+          ],
+          [
+            {
+              "s": "1998 m. lapkričio 20 d.",
+              "b": true
+            },
+            " akademijai suteiktas partizanų generolo Jono Žemaičio vardas."
+          ],
+          [
+            {
+              "s": "Nuo 2000 m. rugsėjo 1 d.",
+              "b": true
+            },
+            " į LKA priimamos ir merginos."
+          ],
+          [
+            {
+              "s": "Nuo 2002 m.",
+              "b": true
+            },
+            " organizuojamos dieninės magistro studijos."
+          ],
+          [
+            {
+              "s": "2003 m.",
+              "b": true
+            },
+            " pagal LKA plėtros programą atskirti karinis rengimas ir akademinės studijos, įvesta Karininko (lyderio) ugdymo programa."
+          ],
+          [
+            {
+              "s": "Nuo 2007–2008 mokslo metų",
+              "b": true
+            },
+            " LKA kartu su VGTU Antano Gustaičio aviacijos institutu rengia aviacijos specialistus – Karinių oro pajėgų karininkus."
+          ],
+          [
+            {
+              "s": "Nuo 2011–2012 mokslo metų",
+              "b": true
+            },
+            " LKA su Vytauto Didžiojo, Kauno technologijos ir Klaipėdos universitetais organizuoja politikos mokslų doktorantūros studijas. 2017 m. LKA pirmą kartą apginta daktaro disertacija."
+          ],
+          [
+            {
+              "s": "Nuo 2012–2013 mokslo metų",
+              "b": true
+            },
+            " LKA kartu su Lietuvos aukštąja jūreivystės mokykla ir Karinėmis jūrų pajėgomis vykdo bazinį jūrų pajėgų karininkų rengimą."
+          ],
+          [
+            {
+              "s": "2015 m. birželį",
+              "b": true
+            },
+            " bakalauro studijas baigė pirmoji puskarininkių laida."
+          ],
+          [
+            {
+              "s": "2019 m. sausio 25 d.",
+              "b": true
+            },
+            " LKA minėjo 100-ąsias įkūrimo metines."
+          ],
+          [
+            {
+              "s": "2022 m. birželio 16 d.",
+              "b": true
+            },
+            " minėtas Krašto apsaugos mokyklos įkūrimo 30-metis."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "Karo mokyklos ir LKA viršininkų sąrašas bus pridėtas LKA patvirtinus, kaip jį skelbti"
+      },
+      {
+        "t": "gap",
+        "c": "LKA vėliavos, generolo Jono Žemaičio ir absolvento ženklo aprašymai ankstesnėje svetainėje pateikti tik paveikslėliais; tekstą pateiks LKA"
+      }
+    ]
+  }
+}

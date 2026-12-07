@@ -274,5 +274,12 @@
   "route.doctorate": "Doktorantūra",
   "route.officerCourses": "Karininkų kursai",
   "route.languageCourses": "Užsienio kalbų kursai",
-  "route.international": "Tarptautinės studijos ir „Erasmus+“"
+  "route.international": "Tarptautinės studijos ir „Erasmus+“",
+  "route.strategy": "Strategija",
+  "route.history": "Istorija",
+  "route.accreditation": "Akreditacija",
+  "route.quality": "Studijų ir veiklos kokybė",
+  "route.academicEthics": "Akademinė etika",
+  "route.equalOpportunities": "Lygios galimybės",
+  "route.alumni": "Alumnams"
 }

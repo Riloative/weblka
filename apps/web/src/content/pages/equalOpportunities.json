@@ -1,0 +1,69 @@
+{
+  "route": "equalOpportunities",
+  "sources": ["/lygios-galimybes/"],
+  "lt": {
+    "intro": "LKA kuria tarnybos, studijų ir darbo aplinką, kurioje gerbiamas kiekvieno žmogaus orumas ir visiems užtikrinamos lygios galimybės.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Nuostatos"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA vadovaujasi Lygių galimybių užtikrinimo ir diskriminacijos prevencijos nuostatais. Jų tikslas – aplinka, kurioje pripažįstami ir vertinami bendruomenės narių individualūs skirtumai, skatinama pagarba kiekvieno žmogaus orumui ir užtikrinamos bendruomenės narių bei suinteresuotųjų šalių atstovų lygios galimybės. Akademija siekia organizacinės kultūros, kurioje visi jaustųsi saugūs, galėtų puoselėti savo individualumą ir realizuoti potencialą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA rūpinasi bendruomenės narių fiziniu, psichologiniu ir seksualiniu saugumu ir vienoda padėtimi nepaisant lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės ar šeiminės padėties, ketinimo turėti vaiką (vaikų), tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos ir kitų tapatybės bruožų."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Bendruomenės nariai vadovaujasi lyčių lygybės, nediskriminavimo ir smurto bei priekabiavimo draudimo principais, nustatytais Darbo kodekse, Lygių galimybių įstatyme, Moterų ir vyrų lygių galimybių įstatyme, Mokslo ir studijų įstatyme, Administracinių nusižengimų kodekse ir kituose teisės aktuose."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas atsako"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Už lygių galimybių politikos priemones atsako LKA Lygių galimybių ir diskriminacijos prevencijos komitetas."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip pranešti apie pažeidimą"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Patyrus galimą diskriminaciją, smurtą, priekabiavimą ar kitą lygių galimybių pažeidimą, taip pat sužinojus ar įtarus tokį pažeidimą, reikia nedelsiant pranešti komitetui el. paštu ",
+          {
+            "s": "lygiosgalimybes@lka.lt",
+            "a": "mailto:lygiosgalimybes@lka.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Viskas, kas nurodoma pranešime, yra konfidencialu ir neatskleidžiama asmenims, nesusijusiems su galimo pažeidimo tyrimu."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "nuostatų dokumentas ir pranešimo forma bus pridėti vėliau"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "route": "accreditation",
+  "sources": ["/akademijos-akreditacija/", "/akredituotu-studiju-krypciu-studiju-programos/"],
+  "lt": {
+    "intro": "2023 m. LKA akredituota septyneriems metams – tai ilgiausias galimas terminas.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Institucinis vertinimas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Aukštosios mokyklos veikla išoriškai vertinama ne rečiau kaip kartą per 7 metus. Vertinimą inicijuoja švietimo, mokslo ir sporto ministras, organizuoja Studijų kokybės vertinimo centras (SKVC). Vertinimo tikslas – sudaryti prielaidas aukštosios mokyklos veiklai gerinti, skatinti jos kokybės kultūrą ir informuoti steigėjus, akademinę bendruomenę ir visuomenę apie veiklos kokybę."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Vertinimo etapai:"]
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          ["Savianalizės suvestinės parengimas."],
+          ["Ekspertų grupės sudarymas ir savianalizės suvestinės nagrinėjimas."],
+          ["Ekspertų grupės vizitas į aukštąją mokyklą."],
+          ["Vertinimo išvadų parengimas ir paskelbimas."],
+          ["Paskesnė veikla."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "2023 m. spalio 6 d. SKVC priėmė sprendimą teigiamai įvertinti LKA veiklą; akademija akredituota 7 metams 2023 m. spalio 26 d. įsakymu Nr. SV6-60, akreditavimo data – 2023 m. spalio 28 d. LKA veiklą vertino tarptautinė ekspertų grupė. Ji išskyrė gerosios patirties pavyzdžius ir pateikė rekomendacijų veiklai tobulinti."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "2023 m. institucinio vertinimo rezultatai pagal sritis",
+        "head": true,
+        "rows": [
+          [["Vertinamoji sritis"], ["Balas"], ["Rekomendacijos"], ["Gerosios praktikos pavyzdžiai"]],
+          [
+            ["Valdymas"],
+            ["4 – plėtojama labai gerai nacionaliniame kontekste ir tarptautinėje erdvėje, be jokių trūkumų"],
+            ["4"],
+            ["3"]
+          ],
+          [["Kokybės užtikrinimas"], ["3 – plėtojama sistemiškai, be esminių trūkumų"], ["8"], ["3"]],
+          [["Studijos ir mokslo veikla"], ["3 – plėtojama sistemiškai, be esminių trūkumų"], ["5"], ["3"]],
+          [
+            ["Poveikis regiono ir visos šalies raidai"],
+            ["4 – plėtojama labai gerai nacionaliniame kontekste ir tarptautinėje erdvėje, be jokių trūkumų"],
+            ["3"],
+            ["4"]
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Akredituotos studijų kryptys"
+      },
+      {
+        "t": "p",
+        "c": ["LKA vykdo tik akredituotų studijų krypčių programas."]
+      },
+      {
+        "t": "table",
+        "caption": "Akredituotos studijų kryptys ir jų programos",
+        "head": true,
+        "rows": [
+          [["Studijų kryptis"], ["Programos (valstybinis kodas)"], ["Akredituota"], ["SKVC įsakymas"]],
+          [
+            ["Gynybos studijos (S01)"],
+            [
+              "Nacionalinis saugumas ir gynyba (6121SX001); Gynybos studijos (6121SX003); Gynybos technologijos (6121SX004); Gynybos institucijos (6121SX002); Gynybos studijos, magistrantūra (6211SX001)"
+            ],
+            ["Iki 2030 m. sausio 17 d."],
+            ["2023-01-17, Nr. SV6-2"]
+          ],
+          [
+            ["Vadyba (L02)"],
+            ["Gynybos technologijų vadyba (6121LX004); Gynybos išteklių vadyba (6211LX098)"],
+            ["Iki 2031 m. sausio 22 d."],
+            ["2024-01-22, Nr. SV6-2"]
+          ],
+          [
+            ["Viešasis administravimas (L07)"],
+            ["Gynyba ir viešoji vadyba (6121LX001)"],
+            ["Iki 2030 m. kovo 1 d."],
+            ["2023-03-01, Nr. SV6-10"]
+          ],
+          [
+            ["Politikos mokslai (J02)"],
+            ["Tarptautiniai santykiai (6121JX001); Karinė diplomatija (6211JX001)"],
+            ["Iki 2032 m. rugsėjo 1 d."],
+            ["2025-09-01, Nr. SV6-31"]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kaip akademija užtikrina kokybę, skaityk puslapyje ",
+          {
+            "s": "Studijų ir veiklos kokybė",
+            "r": "quality"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "vertinimo sprendimas, išvados, rekomendacijų įgyvendinimo planas, krypčių vertinimo išvados ir pažangos ataskaitos bus pridėti vėliau"
+      }
+    ]
+  }
+}

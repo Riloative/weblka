@@ -1,0 +1,80 @@
+{
+  "route": "strategy",
+  "sources": ["/akademijos-strategija/"],
+  "lt": {
+    "intro": "Mūsų ginklas, mūsų mokslas – Lietuvai Tėvynei.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Misija"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Generolo Jono Žemaičio Lietuvos karo akademija yra išskirtinis Lietuvos universitetas, kuriame harmoningai derinamos universitetinės studijos ir karinis rengimas, kokybiškai rengiami ir ugdomi visapusiškai išsilavinę ir atsakingi karininkai lyderiai, vykdomi moksliniai tyrimai ir užtikrinamas mokymosi visą gyvenimą principų įgyvendinimas pagal Lietuvos Respublikos krašto apsaugos sistemos poreikius."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Vizija"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA – inovatyvus, tarptautiniu lygiu pripažintas, karininkus lyderius rengiantis nacionalinio saugumo, gynybos, karinių studijų universitetas ir kompetencijų centras, kuriame vykdomos aktualios ir patrauklios universitetinių studijų programos, aukšto lygio moksliniai tyrimai ir sukurtas veiksmingas bendradarbiavimo su socialiniais ir akademiniais partneriais tinklas."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Uždavinys"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Rengti, ugdyti ir įkvėpti kompetentingus, motyvuotus ir išsilavinusius Lietuvos karininkus lyderius vadovauti šiandienos ir ateities mūšio lauke."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Rengimo ir ugdymo pagrindas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kario priesaika, Lietuvos kariuomenės vertybės, kariūno credo, generolo Jono Žemaičio tarnyba ir edukacinė filosofija."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kariūno credo"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Aš esu Generolo Jono Žemaičio Lietuvos karo akademijos kariūnas – karys, tarnaujantis Lietuvos Respublikai."
+          ],
+          [
+            "Aš rengiuosi tapti karininku, sugebančiu vadovauti šiandienos ir rytojaus mūšio lauke, ginančiu Lietuvos valstybę, jos laisvę ir nepriklausomybę."
+          ],
+          ["Mane įkvepia priesaika Tėvynei, Lietuvos kariuomenės vertybės ir garbinga Lietuvos istorija."],
+          [
+            "Tarnybinei užduočiai atlikti skiriu visas jėgas, nes mano prioritetai – užduotis, mano kariai ir aš."
+          ],
+          ["Siekiu tapti profesionaliu, drausmingu ir iniciatyviu, plataus akiračio lyderiu."],
+          ["Siekiu nuolat tobulinti karininkui reikalingas žinias, kompetencijas ir įgūdžius."],
+          ["Mano šūkis – „Mūsų ginklas, mūsų mokslas – Lietuvai Tėvynei“."]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "dokumentai „LKA strategija 2030“ ir 2021–2025 m. veiklos ataskaitos bus pridėti vėliau"
+      }
+    ]
+  }
+}

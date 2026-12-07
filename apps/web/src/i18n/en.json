@@ -274,5 +274,12 @@
   "route.doctorate": "Doctoral studies",
   "route.officerCourses": "Officer courses",
   "route.languageCourses": "Foreign language courses",
-  "route.international": "International studies and Erasmus+"
+  "route.international": "International studies and Erasmus+",
+  "route.strategy": "Strategy",
+  "route.history": "History",
+  "route.accreditation": "Accreditation",
+  "route.quality": "Quality of studies and operations",
+  "route.academicEthics": "Academic ethics",
+  "route.equalOpportunities": "Equal opportunities",
+  "route.alumni": "Alumni"
 }

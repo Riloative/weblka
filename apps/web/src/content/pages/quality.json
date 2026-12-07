@@ -1,0 +1,149 @@
+{
+  "route": "quality",
+  "sources": ["/studiju-kokybe/", "/veiklos-kokybe/"],
+  "lt": {
+    "intro": "Kaip LKA užtikrina studijų, karinio rengimo ir visos veiklos kokybę.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Studijų kokybė"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA, remdamasi savo vizija, misija, vertybėmis ir strateginiais tikslais, atsako už studijų kokybės užtikrinimą ir gerinimą. Siekiama, kad kokybės užtikrinimo principai atitiktų nacionalinius ir tarptautinius reikalavimus ir tenkintų studentų, dėstytojų, administracijos ir socialinių partnerių poreikius."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Kas už ką atsako:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "studijų įgyvendinimą koordinuoja prorektorius studijoms ir mokslui, prižiūri Mokslo ir studijų kolegija;"
+          ],
+          [
+            "programos vykdymo kokybę užtikrina studijų programos vadovas, prižiūri atitinkamos krypties studijų programos komitetas;"
+          ],
+          ["studijų procesą organizuoja ir administruoja Studijų skyrius."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studentų atstovai ir socialiniai partneriai dalyvauja pagrindiniuose LKA valdymo organuose – Taryboje, Senate, studijų programų komitetuose ir darbo grupėse."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijų kokybė vertinama periodiškai – išoriškai ir viduje. Renkami statistiniai duomenys, vykdomos apklausos, rengiami susitikimai su studentais ir akademiniu personalu. Surinkta informacija analizuojama, pagal ją priimami sprendimai, o išvados skelbiamos bendruomenei. Išorinio vertinimo rezultatai – puslapyje ",
+          {
+            "s": "Akreditacija",
+            "r": "accreditation"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Veiklos kokybė"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kokybės užtikrinimas apima visas LKA strategines kryptis: vertybėmis grįstą karinę lyderystę ir patriotiškumo ugdymą, karinio rengimo ir universitetinių studijų kokybę, kitų paslaugų ir viso LKA valdymo kokybę. Svarbiausia užtikrinant kokybę – edukacinės filosofijos įgyvendinimas ir veiklos valdymo kokybė."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA nuolat tobulina veiklos valdymo kokybės sistemą: procesais grįstą ir standartinėmis veiklos procedūromis įgyvendinamą valdymą, kuris nukreipia personalą į tikslingą darbą siekiant strateginių tikslų."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Edukacinės filosofijos principai"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Individualus požiūris į kiekvieną kariūną, studentą ir klausytoją.",
+              "b": true
+            },
+            " Žinių ir gebėjimų lygis studijų pradžioje skiriasi, todėl kiekvienam skiriama individualaus dėmesio, nuolat stebima pažanga ir laiku teikiama parama. Visose programose taikomi metodai, skatinantys skaityti, apmąstyti, kritiškai vertinti, aptarti ir rašyti."
+          ],
+          [
+            {
+              "s": "Pagrindinis ugdymo veikėjas – dėstytojas ir instruktorius.",
+              "b": true
+            },
+            " LKA investuoja į jų kompetencijas, pasitiki jais ir palieka laisvę pasirinkti tinkamiausius metodus, skatina dalytis gerąja dėstymo patirtimi."
+          ],
+          [
+            {
+              "s": "Žinios nėra suteikiamos – žinios yra įgyjamos.",
+              "b": true
+            },
+            " Studijų sėkmę lemia smalsumas ir motyvacija mokytis."
+          ]
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kaip įgyvendinama edukacinė filosofija",
+            "a": [
+              {
+                "t": "list",
+                "ordered": true,
+                "items": [
+                  [
+                    "Studijos tobulinamos vadovaujantis NATO sisteminiu požiūriu į mokymą (angl. ",
+                    {
+                      "s": "Systems Approach to Training",
+                      "i": true
+                    },
+                    ")."
+                  ],
+                  [
+                    "Dėstytojai ir instruktoriai analizuoja kariūnų, studentų ir klausytojų pasiekimus ir prireikus atlieka arba inicijuoja pokyčius."
+                  ],
+                  [
+                    "Studijų programų direktoriai ir kursų viršininkai koordinuoja programos vientisumą ir modulių nuoseklumą, laiku inicijuoja programos pokyčius ir teikia išteklių poreikį."
+                  ],
+                  [
+                    "Studijų skyrius konsultuoja dėstytojus ir instruktorius ir teikia administracinę paramą programų direktoriams ir kursų viršininkams."
+                  ],
+                  [
+                    "Senatas svarsto universitetinių studijų programų tikslus, rezultatus ir krypties dalykų pakeitimus, teikia juos tvirtinti LKA viršininkui ir užtikrina programų atitiktį LKA uždaviniui, strategijai, teisės aktų ir akreditacijos reikalavimams."
+                  ],
+                  [
+                    "LKA taryba LKA viršininko pavedimu tvirtina studijų ir kursų programų tikslų, rezultatų ir krypties dalykų pakeitimus ir skiria išteklių veiklai tobulinti."
+                  ],
+                  [
+                    "Veiklos paramos padaliniai užtikrina tinkamą aplinką lyderystės ugdymui, kariniam rengimui, universitetinėms studijoms ir paramai krašto apsaugos sistemai bei visuomenei."
+                  ],
+                  [
+                    "Visose studijose taikomas sektorinis karininko profesijos kvalifikacijų aprašas (SQF-MILOF)."
+                  ],
+                  [
+                    "Universitetinės studijos vykdomos laikantis Europos aukštojo mokslo erdvės kokybės užtikrinimo nuostatų ir gairių (ESG), Europos kreditų perkėlimo sistemos (ECTS), Europos kvalifikacijų sandaros (EQF), Europos tyrėjų chartijos, nacionalinių studijų krypčių aprašų ir kitų reikalavimų."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
