@@ -221,5 +221,215 @@
         "c": "tarptautiškumo nuostatos ankstesnėje svetainėje siejamos su LKA strategija 2018–2024 m.; ar jos tebegalioja, patikslins LKA"
       }
     ]
+  },
+  "en": {
+    "intro": "Every year more than half of the third-year cadets go to study or on short exchanges at military academies in other countries.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "LKA is the only military higher education institution in Lithuania, so it gives priority to cooperation with military higher education institutions of other European Union and NATO countries. The academy takes an active part in the European Initiative for the Exchange of Military Young Officers, ",
+          {
+            "s": "EMILYO",
+            "a": "https://www.emilyo.eu/"
+          },
+          ", which brings together 65 EU military higher education institutions."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Cadet exchanges"
+      },
+      {
+        "t": "p",
+        "c": ["Each academic year LKA sends out more than 50 per cent of its third-year cadets:"]
+      },
+      {
+        "t": "list",
+        "items": [["for a semester of studies;"], ["on short exchanges."]]
+      },
+      {
+        "t": "p",
+        "c": ["Fourth-year cadets may go abroad to write their final thesis."]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA is one of the few European military higher education institutions that run international autumn and spring semesters: third-year cadets study modules in English together with cadets from abroad who come for one or two semesters."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Erasmus+ activities"
+      },
+      {
+        "t": "p",
+        "c": ["Under the Erasmus+ programme LKA carries out:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["cadet mobility for semester studies;"],
+          ["cadet mobility for traineeships;"],
+          ["short-term cadet mobility;"],
+          ["staff mobility for teaching;"],
+          ["staff mobility for training."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The Erasmus+ code of LKA is LT VILNIUS16. The academy holds the Erasmus Charter for Higher Education for the 2021–2027 programme period (No. 101012604 – MAL ECHE 2021). This is an accreditation by the European Commission that allows participation in the programme."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "More about the programme: ",
+          {
+            "s": "the European Commission's Erasmus+ website",
+            "a": "https://ec.europa.eu/programmes/erasmus-plus/"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Staff exchanges"
+      },
+      {
+        "t": "p",
+        "c": ["Under Erasmus+ LKA staff may go abroad to teach or to train."]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Teaching exchanges are an activity the academy encourages. Lectures by LKA teaching staff abroad and training given to cadets by visiting lecturers are agreed in advance with the heads of the research groups and recognised as part of the studies."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Mobility for training is meant to improve professional, subject and personal competences and to strengthen ties between institutions. Priority is given to EMILYO activities and to the institutions of LKA's strategic partners."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Bilateral cooperation"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Under bilateral agreements LKA works closely with military higher education institutions: it exchanges cadets, military personnel and academic staff and prepares research publications."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Baltic region:",
+              "b": true
+            },
+            " Estonian Military Academy, National Defence Academy of Latvia, Baltic Defence College, General Tadeusz Kościuszko Military University of Land Forces."
+          ],
+          [
+            {
+              "s": "United States",
+              "b": true
+            },
+            " (cadet studies and exercises): United States Military Academy (West Point), University of North Georgia, Virginia Military Institute."
+          ],
+          [
+            {
+              "s": "Support for Ukraine",
+              "b": true
+            },
+            " (admission of partner cadets to international semesters and LKA international events, English language teaching): Odesa Military Academy, Ukrainian Military Academy, Zhytomyr S. P. Korolev Military Institute."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Internationalisation principles"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "We create value where we can achieve the most",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "We give priority to cooperation with military higher education institutions of other EU and NATO allies and with their networks. In this way we draw on the experience of European military universities with long traditions and contribute to the security of Lithuania and the EU: we help to form a community of European officers that values the international interoperability of armed forces and seeks to increase it."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Cadets come first",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Cadets are also soldiers, so it is often harder for them to join international activities than for other students. International mobility develops the academic and intercultural competences they will need when serving in international operations and continuing their studies. We encourage cadets to study part of their programme abroad, invite visiting lecturers and create favourable conditions for cadets coming from military universities abroad."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "We go abroad to teach and invite others to teach here",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "We pay great attention to the mobility of teaching and research staff at other military universities and at institutions that carry out security and defence research at the highest level. Networks of researchers built on personal trust and exchanges of teaching staff strengthen the competence of cadets, students and staff."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "We reduce administrative obstacles",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "We want the team that administers studies to have the highest competences and to be able to advise other institutions of the national defence system. We reduce administrative obstacles to internationalisation by looking for ways to handle all documents electronically."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Internationalisation is the university's third mission",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "To create innovations that matter for national security and defence, we must work closely with partners in other European countries. We aim to take part in the networks of European universities, security institutions and industry."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the list of partner institutions abroad and the Erasmus+ student charter will be added later"
+      },
+      {
+        "t": "gap",
+        "c": "contacts of the Erasmus+ coordinators will be added once LKA agrees to publish them"
+      },
+      {
+        "t": "gap",
+        "c": "on the previous website these principles were tied to the LKA strategy for 2018–2024; LKA will confirm whether they still apply"
+      }
+    ]
   }
 }

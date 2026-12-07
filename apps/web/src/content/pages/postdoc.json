@@ -73,5 +73,75 @@
         "c": "tvarkos aprašas, temos aprašo ir paraiškos formos, pareigybės aprašymas bus pridėti vėliau"
       }
     ]
+  },
+  "en": {
+    "intro": "Postdoctoral fellowships bring early-career researchers into the research and experimental development work of LKA.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "What a postdoctoral fellowship is"
+      },
+      {
+        "t": "p",
+        "c": [
+          "It is research work carried out by a researcher who has won a public competition announced by LKA and holds the position of postdoctoral fellow. The fellow works full time under a fixed-term employment contract funded by LKA."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "Conditions of the postdoctoral fellowship",
+        "rows": [
+          [
+            ["Who can be a fellow"],
+            [
+              "A researcher who defended a doctoral dissertation at another Lithuanian or foreign research and higher education institution no more than 7 years before the appointment"
+            ]
+          ],
+          [
+            ["Target group"],
+            [
+              "Early-career researchers from Lithuania, NATO and European Union countries who are able to carry out high-level research on topics relevant to the national defence system"
+            ]
+          ],
+          [["Duration"], ["Up to 2 years; may be extended, but to no more than 3 years"]],
+          [["Fellowship supervisor"], ["An LKA researcher who was not the fellow's doctoral supervisor"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Fellowship topics"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Topics are proposed by prospective supervisors. Each topic comes with a description: title, aims and objectives, expected result indicators and a short description of the research. Descriptions are sent by e-mail to ",
+          {
+            "s": "doktorantura@lka.lt",
+            "a": "mailto:doktorantura@lka.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Fellowships are governed by the Description of the Procedure for Organising and Carrying Out Postdoctoral Fellowships, approved by order No. V-212 of the Chief of LKA of 9 March 2026."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the dates of the next call for topics and of the fellowship competition will be supplied by LKA; in 2026 topic descriptions were accepted from 22 September to 6 October"
+      },
+      {
+        "t": "gap",
+        "c": "the previous website gave the duration in two ways, \"from one to three years\" and \"up to 2 years, extendable to 3\"; LKA will confirm"
+      },
+      {
+        "t": "gap",
+        "c": "the procedure, the topic description and application forms and the job description will be added later"
+      }
+    ]
   }
 }

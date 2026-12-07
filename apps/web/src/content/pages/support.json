@@ -1,0 +1,223 @@
+{
+  "route": "support",
+  "sources": ["/parama-kas/", "/parama-visuomenei/"],
+  "lt": {
+    "intro": "LKA ne tik rengia karininkus: ji rengia kursus krašto apsaugos sistemai ir dalijasi nacionalinio saugumo ir gynybos žiniomis su visuomene.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kursai"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Nacionalinio saugumo ir gynybos kursas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Strateginio lygmens kursas, skirtas plėtoti valstybės pareigūnų ir visuomenės atstovų kompetenciją nacionalinio saugumo ir gynybos klausimais, tobulinti vadovavimo įgūdžius ir bendradarbiavimą vykdant nacionalinio saugumo ir gynybos užduotis."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kursas skirtas ne tik kariams, bet ir civiliams, norintiems geriau suprasti Lietuvos gynybos sistemos veikimą, geopolitines grėsmes ir valstybės atsparumo stiprinimą."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Uždaviniai:"]
+              },
+              {
+                "t": "list",
+                "ordered": true,
+                "items": [
+                  [
+                    "Suteikti dalyviams išsamią ir koncentruotą informaciją apie Lietuvos nacionalinio saugumo ir gynybos sistemą: svarbiausias grėsmes, pagrindinius sistemos komponentus (institucijas, teisės aktus ir kt.), jos privalumus ir trūkumus."
+                  ],
+                  [
+                    "Sudaryti galimybę klausytojams ir pranešėjams diskutuoti ir dalytis nuomonėmis nacionalinio saugumo ir gynybos klausimais."
+                  ],
+                  [
+                    "Sudaryti galimybę klausytojams stiprinti tarpusavio ryšius ir taip skatinti institucijų bendradarbiavimą užtikrinant Lietuvos nacionalinį saugumą."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Atsparumo hibridinėms grėsmėms kursas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Strateginio lygmens kursas. Jo tikslas – suteikti klausytojams bazinių žinių ir įgūdžių, padedančių atpažinti hibridines grėsmes ir savo veikloje taikyti jų atgrasymo ir valdymo metodikas. Dalyviai supažindinami su įvairių grėsmių (informacinių, kibernetinių, ekonominių ir kt.) dinamika."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Kurso siekiniai:"]
+              },
+              {
+                "t": "list",
+                "ordered": true,
+                "items": [
+                  [
+                    "Paaiškinti hibridinių grėsmių sampratą, pobūdį, atsiradimo aplinkybes ir žalą Lietuvos Respublikos nacionaliniam saugumui."
+                  ],
+                  ["Paaiškinti hibridinių grėsmių identifikavimo ir užkardymo būdus ir priemones."],
+                  [
+                    "Taikyti hibridinių grėsmių prevencijos priemones sprendžiant hibridinių grėsmių atgrasymo ir valdymo scenarijus."
+                  ]
+                ]
+              },
+              {
+                "t": "gap",
+                "c": "senojoje svetainėje viename puslapyje rašoma, kad šis kursas visuomenės atstovams nerengiamas, kitame – kad jis skirtas visuomenei: kam kursas skirtas, patikslins LKA"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Civilinės paskirties bepiločių orlaivių valdymo kursas visuomenei",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Kursą rengia Bepiločių orlaivių kompetencijų centras (žr. toliau)."]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Artėjantys renginiai skelbiami ",
+          {
+            "s": "renginių kalendoriuje",
+            "r": "events"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "kursų datos ir registracijos tvarka senojoje svetainėje nenurodytos: pateiks LKA"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Bepiločių orlaivių kompetencijų centras"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Centras (BOKC) LKA atidarytas 2024 m. rugsėjo 3 d., atsižvelgiant į bepiločių orlaivių svarbą kare Ukrainoje. Jis skirtas bepiločių orlaivių valdymo įgūdžiams tobulinti: rengia praktinius ir teorinius mokymus, rengia specialistus ir teikia visuomenei informaciją apie bepiločių technologijų taikymą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Rengdamas mokymus centras prisideda prie nacionalinio saugumo stiprinimo ir ugdo Lietuvos Respublikos piliečių gebėjimus, reikalingus pilietiniam pasipriešinimui."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Karinės minties centras"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Centras (KMC) LKA įsteigtas 2023 m. Jis teikia paramą LKA ir krašto apsaugos sistemos (KAS) personalui karinėje srityje, rengia karybos renginius ir veiklas. Pagrindinis tikslas – padėti plėtoti karinę mintį, stiprinti karo mokslą, karių, puskarininkių, karininkų ir kariūnų rengimą LKA ir KAS. Centro viršininkas tiesiogiai pavaldus LKA viršininko pavaduotojui bendradarbiavimui."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Centras:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "leidžia periodinį profesinį žurnalą „Mūsų žinynas“ (žr. ",
+            {
+              "s": "„Žurnalai“",
+              "r": "journals"
+            },
+            ");"
+          ],
+          [
+            "nagrinėja karybos naujoves ir teikia rekomendacijas, kaip jas taikyti LKA rengiamuose kariniuose kursuose;"
+          ],
+          ["analizuoja ir vertina karybos tendencijas, konsultuoja karybos klausimais;"],
+          ["rengia diskusijas, seminarus, konferencijas ir kitus renginius;"],
+          [
+            "palaiko ryšius su karybos mokslo institucijomis Lietuvoje ir užsienyje, kuria tarpinstitucinį ir tarptautinį partnerių tinklą."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Gynybos analizės centras"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Centras (GAC) – LKA padalinys, teikiantis paramą krašto apsaugos sistemai ir visuomenei. Jo uždaviniai:"
+        ]
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "Teikti ekspertinę paramą KAS.",
+              "b": true
+            },
+            " Centras analizuoja ir vertina gynybos ir saugumo tendencijas, rengia analizes ir apžvalgas, rengia strateginio lygmens kvalifikacijos kėlimo kursus, konferencijas, ekspertinius seminarus ir diskusijas nacionalinio saugumo ir gynybos politikos temomis."
+          ],
+          [
+            {
+              "s": "Šviesti visuomenę nacionalinio saugumo ir gynybos srityse.",
+              "b": true
+            },
+            " Centras vykdo veiklas, didinančias visuomenės supratimą apie nacionalinį saugumą ir gynybą ir skatinančias viešas diskusijas, palaiko ryšius su Lietuvos ir užsienio institucijomis, kuria partnerių tinklą bendriems projektams, renginiams ir analitinei veiklai."
+          ],
+          [
+            {
+              "s": "Prisidėti prie LKA ir KAS paramos Ukrainai.",
+              "b": true
+            },
+            " Centras pagal kompetenciją remia su parama Ukrainai susijusias veiklas ir skatina bendradarbiavimą su Ukrainos analitiniais ir tyrimų centrais."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Apie centro tyrimus – puslapyje ",
+          {
+            "s": "„Mokslinė ir ekspertinė veikla“",
+            "r": "researchActivity"
+          },
+          "."
+        ]
+      }
+    ]
+  }
+}

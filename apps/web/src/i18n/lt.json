@@ -291,5 +291,8 @@
   "route.publications": "LKA leidiniai",
   "route.library": "Biblioteka",
   "route.universityStudies": "Universitetinės studijos",
-  "route.withdrawal": "Studijų nutraukimas"
+  "route.withdrawal": "Studijų nutraukimas",
+  "route.cooperation": "Bendradarbiavimas",
+  "route.support": "Parama krašto apsaugos sistemai ir visuomenei",
+  "route.jkvm": "Jaunesniųjų karininkų vadų mokymai"
 }

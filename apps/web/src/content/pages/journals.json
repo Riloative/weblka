@@ -120,5 +120,120 @@
         "c": "„Kariūno“ numerių archyvas bus perkeltas vėliau"
       }
     ]
+  },
+  "en": {
+    "intro": "LKA's academic journals, the professional journal \"Mūsų žinynas\" and the cadets' magazine \"Kariūnas\".",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Academic journals"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The academic journals published by LKA are hosted on the electronic publishing platform ",
+          {
+            "s": "journals.lka.lt",
+            "a": "https://journals.lka.lt/"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The journals are open access under the CC BY 4.0 licence. Each publication receives a digital object identifier (DOI), which ensures permanent access to its content."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "\"Mūsų žinynas\""
+      },
+      {
+        "t": "p",
+        "c": [
+          "A professional journal of military science, military training and education, published twice a year by the LKA Military Thought Centre. It carries articles on military subjects by soldiers and staff of the national defence system. Its aim is to spread military thought, encourage interest in warfare and military science, and develop discussion of topics that matter to soldiers and staff."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Topics of the journal:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["strategic review;"],
+          ["logistics;"],
+          ["management;"],
+          ["military history and theory;"],
+          ["leadership, military training, teaching and education;"],
+          ["technology, equipment and armament;"],
+          ["warfighting functions;"],
+          ["essays on books recommended by the Chief of LKA, and book reviews."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "\"Mūsų žinynas\" was founded in 1921 and published until 1940. Publication was resumed in 2023 by order of the Minister of National Defence. ",
+          {
+            "s": "Issues of the journal",
+            "a": "https://journals.lka.lt/journal/mz"
+          },
+          " are available on the publishing platform."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "\"Kariūnas\""
+      },
+      {
+        "t": "p",
+        "c": [
+          "The magazine \"Kariūnas\" publishes articles on current matters important to the LKA community, soldiers and cadets, and on topics of military studies. Cadets themselves describe how their studies are going and what challenges they face, while researchers and teaching staff write about history, major events in Lithuania and the world, and studies. The magazine appears 4 times a year."
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "History of the magazine",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The first issue of \"Kariūnas\" appeared on 25 October 1932 at the Military School of the First President of Lithuania. It contained articles, poetry, illustrations and news of cadet life. The second issue came out on 20 December 1932 and announced that the magazine would appear every two months."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The magazine quickly became popular beyond the cadets: it represented the Military School, upheld cadet traditions, and fostered love of the Motherland, respect for Lithuanian culture, discipline and diligence."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "In 1940, when the Soviets occupied Lithuania, publication stopped. The magazine was revived in 1995; 12 issues appeared by 1998, then publication stopped and resumed in August 2001. The first colour issue appeared in March 2003, issues have been published online since 2005, and the 100th issue came out in spring 2009."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Today \"Kariūnas\" is read by LKA graduates, cadets, teaching staff, gymnasium pupils and students of other universities."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the archive of \"Kariūnas\" issues will be brought over later"
+      }
+    ]
   }
 }

@@ -1,0 +1,126 @@
+{
+  "route": "jkvm",
+  "sources": ["/jaunesniuju-karininku-vadu-mokymai/"],
+  "lt": {
+    "intro": "Jaunesniųjų karininkų vadų mokymai (JKVM) skirti aukštųjų mokyklų studentams ir absolventams, norintiems įgyti atsargos leitenanto laipsnį ir tapti Lietuvos kariuomenės karininkais.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Tikslas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Parengti Lietuvos kariuomenės Sausumos pajėgoms karininką, turintį teorinių karybos žinių ir praktinių įgūdžių, būtinų vadovauti rezervo būriui taikos ir kovinių veiksmų metu, išmanantį kuopos lygmens vadovavimą ir pasirengusį kovoti už Tėvynę."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Trukmė"
+      },
+      {
+        "t": "p",
+        "c": ["Mokymai trunka 3 metus."]
+      },
+      {
+        "t": "table",
+        "caption": "JKVM trukmė valandomis",
+        "head": true,
+        "rows": [
+          [["Kursas"], ["Iš viso valandų"], ["Iš jų savarankiško (nuotolinio) mokymosi"]],
+          [["I metų"], ["589"], ["44"]],
+          [["II metų"], ["585"], ["63"]],
+          [["III metų"], ["603"], ["51"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programa"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Mokoma šių dalykų: taktika, ginklai ir šaudyba, karo inžinerija, ryšiai, ChBRB sauga, karo topografija, karo teisė, medicina, fizinis rengimas, logistika, karinis administravimas, lyderystė, karinis mokymas."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Rezultatas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Mokymai laikomi sėkmingai baigtais išlaikius kvalifikacinį egzaminą. Baigusiems išduodamas baigimo pažymėjimas ir ženklas."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Išlaikęs kvalifikacinį egzaminą ir turintis aukštąjį išsilavinimą klausytojas išleidžiamas į atsargą: jam suteikiamas atsargos leitenanto laipsnis ir karinė specialybė – motorizuotųjų pėstininkų karininkas (kodas 010100), jis priskiriamas parengtajam kariuomenės personalo rezervui."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kur kreiptis"
+      },
+      {
+        "t": "p",
+        "c": ["Vilniaus regioninis karo prievolės ir komplektavimo skyrius:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "tel. ",
+            {
+              "s": "+370 5 230 9691",
+              "a": "tel:+37052309691"
+            },
+            ", ",
+            {
+              "s": "+370 706 84 376",
+              "a": "tel:+37070684376"
+            },
+            ";"
+          ],
+          [
+            "mob. ",
+            {
+              "s": "+370 660 07 962",
+              "a": "tel:+37066007962"
+            },
+            ";"
+          ],
+          [
+            "el. paštas ",
+            {
+              "s": "rkpkpvilnius@mil.lt",
+              "a": "mailto:rkpkpvilnius@mil.lt"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kiti tarnybos būdai aprašyti puslapyje ",
+          {
+            "s": "„Tarnyba Lietuvos kariuomenėje“",
+            "r": "serviceLk"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "nuotraukos bus pridėtos vėliau"
+      }
+    ]
+  }
+}

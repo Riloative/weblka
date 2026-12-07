@@ -48,5 +48,46 @@
         "c": "artimiausių konferencijų datos – pateiks LKA"
       }
     ]
+  },
+  "en": {
+    "intro": "LKA organises national and international academic conferences on security and defence.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Conferences are an important part of the academy's research and of its cooperation with other institutions. They present research results, share knowledge and good practice, and develop interdisciplinary and international cooperation between the academic community, state institutions, the defence sector and other partners. This promotes scientific progress, innovation and evidence-based decisions in national and international security."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Regular conferences"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "\"Challenges to National Defence in the Contemporary Geopolitical Situation\"",
+              "a": "https://forum.lka.lt/conferences/"
+            }
+          ],
+          [
+            {
+              "s": "\"The Baltic States and Regional Security\"",
+              "a": "https://forum.lka.lt/brs/"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["The LKA Defence Analysis Centre also organises the international Baltic Military Conference."]
+      },
+      {
+        "t": "gap",
+        "c": "the dates of the next conferences will be supplied by LKA"
+      }
+    ]
   }
 }

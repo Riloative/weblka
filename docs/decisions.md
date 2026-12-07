@@ -2,6 +2,12 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-07 — English subset: translated from the adapted Lithuanian pages
+- **[impl]** A text page gets an English version by adding an `en` part to its JSON file and an English address in `routes.ts`; menus and section lists already show only what exists in English.
+- **[impl]** The English text is translated from the adapted Lithuanian page, with the old English site used for LKA's own terms. The old English pages were not copied: several are machine translations with factual slips (for example the academy's centenary attributed to another institution). Translations are marked for LKA review like every other migrated page.
+- **[impl]** In English the academy stays "LKA", as elsewhere on the new site (the old site used "MAL"); its head is "Chief of LKA", the old site's term.
+- **[impl]** Cooperation content from the old site became three Lithuanian pages: Bendradarbiavimas and Parama krašto apsaugos sistemai ir visuomenei under Apie LKA, and Jaunesniųjų karininkų vadų mokymai under Studijos.
+
 ## 2026-12-07 — The legally required sections can show text kept in the repository
 - **[impl]** The thirteen Resolution 480 sections (`InstitutionalPage.astro`) now show, in this order: the text an editor wrote in the CMS; otherwise the text file in `apps/web/src/content/pages/<route>.json`; otherwise the "section pending" marker. Section names are unchanged.
 - **[impl]** Filled from the old site: structure and contacts, legal information, whistleblower protection, corruption prevention (twelve old pages merged into one), administrative information, personal data protection, frequently asked questions, careers. Still empty: activities, services, open data, links, public consultation (the old site has no text for them).
