@@ -289,5 +289,7 @@
   "route.conferences": "Conferences",
   "route.journals": "Journals",
   "route.publications": "Publications",
-  "route.library": "Library"
+  "route.library": "Library",
+  "route.universityStudies": "University studies",
+  "route.withdrawal": "Leaving the studies"
 }

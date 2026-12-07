@@ -21,7 +21,12 @@ const updated = new Date();
 // The section's other pages; on the English site only those that exist in English.
 const more = childrenOf("admissions").filter((id) => locale === "lt" || hasLocale(id, locale));
 const loc = (items: typeof c.faq) =>
-  items.map((i) => ({ title: i.title[locale], body: i.body ? i.body[locale] : null }));
+  items.map((i) => ({
+    title: i.title[locale],
+    body: i.body ? i.body[locale] : null,
+    list: i.list?.map((li) => li[locale]),
+    note: i.note?.[locale],
+  }));
 ---
 
 <Base

@@ -7,3 +7,6 @@
 .acc summary::after { content: "+"; flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--rule); font-size: 1.4rem; color: var(--gold); transition: transform 0.2s; }
 .acc details[open] summary::after { transform: rotate(45deg); }
 .acc .acc-body { padding-bottom: var(--space-l); color: var(--muted); max-width: var(--measure); }
+.acc .acc-list { margin-top: 0.8em; padding-left: 1.2em; list-style: square; }
+.acc .acc-list li + li { margin-top: 0.4em; }
+.acc .acc-body > * + p { margin-top: 0.9em; }

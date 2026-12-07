@@ -1,0 +1,77 @@
+{
+  "route": "withdrawal",
+  "sources": ["/studiju-nutraukimas/"],
+  "lt": {
+    "intro": "Ką svarbu žinoti prieš stojant: kada studijas galima nutraukti be finansinių įsipareigojimų ir kada tenka atlyginti mokymo išlaidas.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Finansiniai įsipareigojimai"
+      },
+      {
+        "t": "table",
+        "caption": "Kada reikia atlyginti mokymo išlaidas",
+        "head": true,
+        "rows": [
+          [["Atvejis"], ["Finansiniai įsipareigojimai"]],
+          [["Kariūnas pats nusprendžia netęsti studijų iki antro kurso pradžios"], ["Nėra"]],
+          [
+            ["Kariūnas pats nusprendžia netęsti studijų vėliau"],
+            ["Privalo atlyginti mokymo išlaidas, išskyrus pirmo kurso"]
+          ],
+          [["Kariūnas pašalinamas iš LKA"], ["Privalo atlyginti mokymo išlaidas, išskyrus pirmo kurso"]],
+          [["Kariūnas atleidžiamas iš LKA"], ["Nėra"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kada kariūnas pašalinamas"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Už nepažangumą, įskaitant karinio rengimo programos ir fizinio rengimo dalyko skolas."],
+          ["Netekęs Lietuvos Respublikos pilietybės."],
+          [
+            "Įsiteisėjus teismo nuosprendžiui, kuriuo jis nuteisiamas už tyčinį nusikaltimą arba jam skiriama bausmė, dėl kurios negalima tęsti studijų."
+          ],
+          ["Pažeidęs Akademijos etikos kodekso nuostatas."],
+          ["Už drausmės pažeidimus Lietuvos kariuomenės drausmės statute nustatytais atvejais."],
+          [
+            "Dėl savo kaltės netekęs teisės susipažinti su įslaptinta informacija ir ja naudotis arba kai tokia teisė jam negali būti suteikta."
+          ],
+          ["Nutraukęs studijas ar karinį rengimą dėl svarbiomis nepripažintų aplinkybių."],
+          ["Negrįžęs po akademinių atostogų."],
+          [
+            "Pašalintas iš Lietuvos aukštosios mokyklos, į kurią buvo išsiųstas studijuoti ir įgyti krašto apsaugos sistemai reikalingos specialybės."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kada kariūnas atleidžiamas"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Negali tęsti kariūno tarnybos dėl sveikatos būklės (karinės medicinos ekspertizės komisijos sprendimu)."
+          ],
+          ["Du kartus per studijų laikotarpį atestuojamas neigiamai."],
+          ["Iki antrųjų studijų metų pradžios pats nusprendžia netęsti studijų."],
+          [
+            "Pateikia rašytinį prašymą dėl šeimos nario – sutuoktinio, vaiko (įvaikio), motinos, tėvo (įmotės, įtėvio) – mirties."
+          ],
+          ["Dėl kitų svarbiomis pripažintų, nuo kariūno valios nepriklausančių ir nepašalinamų aplinkybių."]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "kaip apskaičiuojamos atlygintinos mokymo išlaidos, senojoje svetainėje nenurodyta: patikslins LKA"
+      }
+    ]
+  }
+}

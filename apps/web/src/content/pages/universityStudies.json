@@ -1,0 +1,182 @@
+{
+  "route": "universityStudies",
+  "sources": ["/universitetines-studijos/", "/studiju-programos/"],
+  "lt": {
+    "intro": "Ketveri metai, per kuriuos universitetinės gynybos studijos derinamos su kariniu rengimu.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Ką studijuosi"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA siūlo dvi gynybos studijų krypties programas – ",
+          {
+            "s": "Gynybos studijas",
+            "r": "progDefence"
+          },
+          " ir ",
+          {
+            "s": "Gynybos technologijas",
+            "r": "progTech"
+          },
+          ". Abiejose teorinis rengimas derinamas su praktinių įgūdžių formavimu, o dėsto savo sričių ekspertai iš Lietuvos ir užsienio gynybos ir saugumo institucijų."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijos vyksta ne tik auditorijose: vykstama į Lietuvos saugumo ir gynybos institucijas susipažinti su jų veikla. Be Lietuvos kariuomenės karininkui būtinų kompetencijų, studijuosi viešąjį valdymą, kariuomenių veiklos specifiką, gilinsiesi į saugumo grėsmes."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Universitetinės studijos derinamos su ",
+          {
+            "s": "kariniu rengimu",
+            "r": "militaryTraining"
+          },
+          ". Per ketverius metus daug laiko skiriama karinėms lauko pratyboms, fiziniam rengimui ir anglų kalbai."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Metai po metų"
+      },
+      {
+        "t": "p",
+        "c": ["Bendra studijų trukmė – 4 metai."]
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "Pirmieji metai",
+              "b": true
+            },
+            " – karinis rengimas ir bendrieji ugdymo dalykai."
+          ],
+          [
+            {
+              "s": "Antrieji metai",
+              "b": true
+            },
+            " – krypties ir bendrieji dalykai."
+          ],
+          [
+            {
+              "s": "Tretieji metai",
+              "b": true
+            },
+            " – pasirinktos programos dalykai. Prisijungia kariūnai iš užsienio šalių – tuos pačius dalykus studijuosite kartu."
+          ],
+          [
+            {
+              "s": "Ketvirtieji metai",
+              "b": true
+            },
+            " – pasirenkami moduliai ir stažuotė."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Per stažuotę įgytas žinias pritaikysi viename iš Lietuvos kariuomenės padalinių: tai proga patikrinti įgūdžius veikiant realiai ir pasirengti leitenanto laipsniui bei tarnybai."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Kartu su VILNIUS TECH rengiami specialistai Karinėms oro pajėgoms ir Karinėms jūrų pajėgoms."]
+      },
+      {
+        "t": "gap",
+        "c": "senojoje svetainėje semestrai, kuriais galima išvykti pagal „Erasmus+“, nurodyti neaiškiai (VI ir VII semestras – abu priskirti Gynybos technologijoms): patikslins LKA"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Tarptautinė patirtis"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA – viena iš nedaugelio Europos aukštųjų karo mokyklų, rengiančių tarptautinius rudens ir pavasario semestrus: trečio kurso kariūnai modulius studijuoja anglų kalba kartu su užsienio kariūnais, atvykusiais vienam ar dviem semestrams."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Per ketverius metus gali:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["išvykti semestro studijoms į Europos ir JAV karines aukštąsias mokyklas;"],
+          ["išvykti mokomosios praktikos (dažniausiai rašyti baigiamojo darbo);"],
+          [
+            "dalyvauti trumpalaikiuose renginiuose – užsienio partnerių akademiniuose ar karinio rengimo moduliuose, tarptautinėse savaitėse, sporto varžybose;"
+          ],
+          ["klausyti į LKA atvykstančių užsienio lektorių paskaitų;"],
+          ["dalyvauti LKA rengiamoje 3 ECTS kreditų Tarptautinėje savaitėje."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Keli kariūnai kasmet gali rinktis 4–5 metų studijas užsienio karinėse aukštosiose mokyklose. Daugiau – puslapyje ",
+          {
+            "s": "„Tarptautinės studijos ir „Erasmus+“",
+            "r": "international"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kasdienybė"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijų metu būsi aprūpintas apranga, ginklais ir kitais reikmenimis. Visi kariūnai gyvena kareivinėse. Savaitgaliais gali vykti namo, o darbo dienomis vakarais turi laisvo laiko. Stipendija mokama nuo pirmo kurso ir priklauso nuo mokymosi rezultatų."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Daugiau – puslapiuose ",
+          {
+            "s": "„Kodėl LKA“",
+            "r": "whyLka"
+          },
+          " ir ",
+          {
+            "s": "„Kariūno gyvenimas“",
+            "r": "cadetLife"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Ką įgysi"
+      },
+      {
+        "t": "p",
+        "c": ["Baigusiam studijas suteikiamas ir bakalauro laipsnis, ir pirmasis karininko laipsnis."]
+      },
+      {
+        "t": "gap",
+        "c": "nuotraukos bus pridėtos vėliau"
+      }
+    ]
+  }
+}

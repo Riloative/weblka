@@ -25,11 +25,36 @@ export const admissions = {
   requirements: [
     {
       title: { lt: "Reikalavimai stojantiesiems", en: "Requirements for applicants" } satisfies Text,
-      body: null,
+      // From the previous site's admissions page ("Kaip įstoti").
+      body: {
+        lt: "Įvertink, ar atitinki pagrindinius stojimo į LKA reikalavimus:",
+        en: "Check whether you meet the main requirements for admission to LKA:",
+      } satisfies Text,
+      list: [
+        { lt: "amžius – 18–30 metų (imtinai);", en: "age 18 to 30 (inclusive);" },
+        { lt: "Lietuvos Respublikos pilietybė;", en: "citizenship of the Republic of Lithuania;" },
+        {
+          lt: "gauta medikų išvada dėl tinkamumo kariūno tarnybai;",
+          en: "a medical conclusion that you are fit for cadet service;",
+        },
+        {
+          lt: "išlaikyti privalomieji valstybiniai egzaminai – lietuvių kalbos, matematikos ir trečias pasirenkamas;",
+          en: "the compulsory state examinations passed: Lithuanian, mathematics and a third of your choice;",
+        },
+        {
+          lt: "iki konkurso pabaigos įvykdyti visi stojimo etapai.",
+          en: "all admission stages completed before the competition closes.",
+        },
+      ] satisfies Text[],
+      // The previous site contradicts itself; LKA has to say which is right.
+      note: {
+        lt: "ankstesnės svetainės DUK skyriuje nurodytas kitas amžius (18–28 m.): teisingą patvirtins LKA",
+        en: "the previous site's FAQ gives a different age (18 to 28): LKA will confirm which is right",
+      } satisfies Text,
     },
     { title: { lt: "Konkursinis balas", en: "Competitive score" } satisfies Text, body: null },
     { title: { lt: "Papildomi balai", en: "Additional points" } satisfies Text, body: null },
-  ] as { title: Text; body: Text | null }[],
+  ] as { title: Text; body: Text | null; list?: Text[]; note?: Text }[],
   faq: [
     {
       title: {
@@ -55,7 +80,7 @@ export const admissions = {
         en: "Please call +370 682 31 072 or write to lka.atranka@mil.lt.",
       } satisfies Text,
     },
-  ] as { title: Text; body: Text | null }[],
+  ] as { title: Text; body: Text | null; list?: Text[]; note?: Text }[],
   phone: "+370 682 31 072",
   phoneHref: "tel:+37068231072",
   email: "lka.atranka@mil.lt",

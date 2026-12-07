@@ -289,5 +289,7 @@
   "route.conferences": "Konferencijos",
   "route.journals": "Žurnalai",
   "route.publications": "LKA leidiniai",
-  "route.library": "Biblioteka"
+  "route.library": "Biblioteka",
+  "route.universityStudies": "Universitetinės studijos",
+  "route.withdrawal": "Studijų nutraukimas"
 }

@@ -50,6 +50,7 @@ const INST: RouteId[] = [
 ];
 
 export const PAGES: PageDef[] = [
+  { route: "universityStudies", kind: "article", parent: "bachelor", tone: "ink" },
   { route: "progDefence", kind: "article", parent: "bachelor", tone: "olive" },
   { route: "progTech", kind: "article", parent: "bachelor", tone: "ink" },
   { route: "leadership", kind: "article", parent: "bachelor", tone: "purple" },
@@ -114,6 +115,7 @@ export const PAGES: PageDef[] = [
   { route: "prepare", kind: "article", parent: "admissions", tone: "olive" },
   { route: "cadetLife", kind: "article", parent: "admissions", tone: "warm" },
   { route: "serviceLk", kind: "article", parent: "admissions", tone: "ink" },
+  { route: "withdrawal", kind: "article", parent: "admissions", tone: "ink" },
   {
     route: "soldiers",
     kind: "hub",
@@ -173,10 +175,12 @@ export const SITE_INDEX: {
       "prepare",
       "cadetLife",
       "serviceLk",
+      "withdrawal",
       "parents",
       "stories",
       "studies",
       "bachelor",
+      "universityStudies",
       "progDefence",
       "progTech",
       "leadership",
