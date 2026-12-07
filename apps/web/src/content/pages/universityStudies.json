@@ -178,5 +178,164 @@
         "c": "nuotraukos bus pridėtos vėliau"
       }
     ]
+  },
+  "en": {
+    "intro": "Four years in which university studies in defence are combined with military training.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "What you will study"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA offers two programmes in the field of defence studies – ",
+          {
+            "s": "Defence Studies",
+            "r": "progDefence"
+          },
+          " and ",
+          {
+            "s": "Defence Technologies",
+            "r": "progTech"
+          },
+          ". Both combine theoretical education with practical skills, and are taught by experts in their fields from Lithuanian and foreign defence and security institutions."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studies do not take place only in lecture rooms: there are visits to Lithuania's security and defence institutions to learn about their work. Besides the competences an officer of the Lithuanian Armed Forces must have, you will study public governance and the specifics of how armed forces work, and look closely at security threats."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "University studies are combined with military training. Over the four years much time is given to military field exercises, physical training and English."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Year by year"
+      },
+      {
+        "t": "p",
+        "c": ["The studies last 4 years in total."]
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "First year",
+              "b": true
+            },
+            " – military training and general education subjects."
+          ],
+          [
+            {
+              "s": "Second year",
+              "b": true
+            },
+            " – field subjects and general subjects."
+          ],
+          [
+            {
+              "s": "Third year",
+              "b": true
+            },
+            " – the subjects of the chosen programme. Cadets from other countries join, and you study the same subjects together."
+          ],
+          [
+            {
+              "s": "Fourth year",
+              "b": true
+            },
+            " – elective modules and an internship."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "During the internship you apply what you have learned in one of the units of the Lithuanian Armed Forces: a chance to test your skills in real conditions and prepare for the rank of lieutenant and for service."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Specialists for the Air Force and the Navy are trained together with VILNIUS TECH."]
+      },
+      {
+        "t": "gap",
+        "c": "the previous website was unclear about the semesters in which cadets can go abroad under Erasmus+ (it assigned both the sixth and the seventh semester to Defence Technologies); LKA will confirm"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "International experience"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA is one of the few European military higher education institutions that run international autumn and spring semesters: third-year cadets study modules in English together with cadets from abroad who come for one or two semesters."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Over the four years you can:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "go for a semester of studies to military higher education institutions in Europe and the United States;"
+          ],
+          ["go abroad for a traineeship (most often to write the final thesis);"],
+          [
+            "take part in short events – academic or military training modules run by partner institutions abroad, international weeks, sports competitions;"
+          ],
+          ["attend lectures by visiting lecturers from abroad;"],
+          ["take part in the International Week held at LKA, worth 3 ECTS credits."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Each year a few cadets may choose 4–5 years of study at military higher education institutions abroad. See ",
+          {
+            "s": "International studies and Erasmus+",
+            "r": "international"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Daily life"
+      },
+      {
+        "t": "p",
+        "c": [
+          "During your studies you are provided with clothing, weapons and other equipment. All cadets live in the barracks. You can go home at weekends and have free time on weekday evenings. A stipend is paid from the first year and depends on academic results."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "What you gain"
+      },
+      {
+        "t": "p",
+        "c": ["A graduate is awarded both a bachelor's degree and the first officer rank."]
+      },
+      {
+        "t": "gap",
+        "c": "photographs will be added later"
+      }
+    ]
   }
 }

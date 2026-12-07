@@ -59,5 +59,68 @@
         "c": "kaip alumnams įsitraukti (kontaktai, renginiai) – pateiks LKA"
       }
     ]
+  },
+  "en": {
+    "intro": "More than 2,400 officers have graduated from LKA since 1992. The academy invites them to become its ambassadors.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "LKA alumni"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Over this time LKA has matured into a full-fledged higher education institution. It invites its graduates to share their experience and success stories and to become voluntary mentors to cadets when they need help or knowledge in a new environment."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["LKA alumni – from lieutenants to colonels – aim to:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "contribute to the further improvement of LKA's work and to a high standard of studies, especially in military science;"
+          ],
+          ["keep strong ties with one another and with the academy;"],
+          [
+            "help create the conditions for cadets to prepare properly for service in the Lithuanian Armed Forces;"
+          ],
+          ["strengthen the Lithuanian officer corps and uphold officers' values."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Alumni Gallery"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Marking the 100th anniversary of the founding of the Military School, LKA recorded the most important events, documents and people in the Alumni Gallery in its training building. It tells how the academy has grown and changed."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Alley of Honour"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The LKA Alumni Alley of Honour, established in 2024, commemorates the academy's most distinguished and accomplished graduates. The first two graduates were commemorated there on 25 March 2024."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the names of the graduates commemorated in the Alley of Honour will be added once LKA agrees to publish them"
+      },
+      {
+        "t": "gap",
+        "c": "how alumni can get involved (contacts, events) will be supplied by LKA"
+      }
+    ]
   }
 }

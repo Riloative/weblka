@@ -196,5 +196,190 @@
         "c": "grupių vadovai, nariai ir jų kontaktai bus pridėti gavus LKA sutikimą skelbti; ankstesnėje svetainėje pateikti du skirtingi narių sąrašai"
       }
     ]
+  },
+  "en": {
+    "intro": "Five research groups study the security and defence of small states and teach in LKA's study programmes.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Security Policy Research Group"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – by carrying out fundamental and applied research in political science and interdisciplinary research, to ensure the quality of studies at LKA and to raise the profile of LKA, in Lithuania and worldwide, as a research centre significant for national security."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Members of the group study the security and defence policy of small states (Lithuania among them) and of other international actors."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Research supporting the studies, 2026–2027:",
+            "b": true
+          },
+          " \"European security and defence in the face of international and regional threats: capabilities, institutions and the societal resilience factor\"."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "World Politics Research Group"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – by carrying out research in political science and interdisciplinary research, to ensure the quality of studies at LKA and to raise the prestige and profile of LKA, in Lithuania and worldwide, above all in the research community of NATO countries, as a research centre significant in international relations."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Members of the group study the policies initiated and implemented by small states (with reservations, Lithuania too) and by other international actors."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Research supporting the studies, 2026–2027:",
+            "b": true
+          },
+          " \"Small states in the global space: changes in international politics and their impact on Lithuania's national security and defence\"."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Defence Economics and Management Research Group"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – by carrying out socio-economic and management research on the security and defence of small states, to ensure the quality of studies at LKA and to raise the profile of LKA, in Lithuania and worldwide, as a centre of excellence for national security and defence."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Research themes:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["analysis of the economic aspects of defence and security in the context of small states;"],
+          ["how security challenges show themselves in the societies and organisations of small states."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Research supporting the studies, 2026–2027:",
+            "b": true
+          },
+          " \"Economic, social and management aspects of defence and security\"."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Logistics and Defence Technology Management Research Group"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – by carrying out research of the highest level that combines the most advanced management solutions and technologies in security and defence, to apply its results in studies and to ensure the profile of LKA, in Lithuania and worldwide, as a centre of excellence for national security and defence."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Research directions: the sustainability of logistics and modern supply chains, cyber security and defence technologies."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Research supporting the studies, 2026–2027:",
+            "b": true
+          },
+          " \"Logistics and defence technology management in small states: contemporary challenges and integration of digital solutions (including artificial intelligence)\"."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Security Institutions Management Research Group"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – by carrying out research on the management of the security and defence institutions of small states, to ensure the quality of studies at LKA and to raise the profile of LKA, in Lithuania and worldwide, as a centre of excellence for national security and defence."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Research themes:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["the interaction of defence and security institutions;"],
+          ["analysis of changes in the legal regulation of defence and security."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Research supporting the studies, 2026–2027:",
+            "b": true
+          },
+          " \"Research on the management and legal regulation of defence and security institutions in a changing threat environment\"."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "All research carried out by the groups, current and completed, is listed under ",
+          {
+            "s": "Projects and research",
+            "r": "researchProjects"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the heads and members of the groups and their contacts will be added once LKA agrees to publish them; the previous website gave two differing lists of members"
+      }
+    ]
   }
 }

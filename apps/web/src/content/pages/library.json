@@ -182,5 +182,191 @@
         "c": "bibliotekos išteklių puslapiai (prenumeruojamos ir laisvos prieigos duomenų bazės, elektroninė periodika, virtualios parodos) bus perkelti atskirai"
       }
     ]
+  },
+  "en": {
+    "intro": "The LKA library holds the country's largest collection of military science publications. Its public branch in Vilnius Old Town is open to everyone.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Where and when"
+      },
+      {
+        "t": "table",
+        "caption": "Library branches and opening hours",
+        "head": true,
+        "rows": [
+          [["Place"], ["For whom"], ["Opening hours"]],
+          [
+            ["Reading room, Šilo g. 5A (building K3, 2nd floor)"],
+            ["Cadets and the academic community"],
+            ["Monday to Thursday 8:00–17:00, Friday 8:00–16:45"]
+          ],
+          [
+            ["General Jonas Galvydis-Bykauskas (military literature) reading room, building K4, room 230"],
+            ["Cadets"],
+            ["Around the clock, every day"]
+          ],
+          [
+            ["Public branch of the library, Šv. Ignoto g. 6, Vilnius"],
+            ["All residents and visitors of the city"],
+            ["–"]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The library is closed on Saturdays and Sundays. On the eve of public holidays it closes 1 hour earlier."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the previous website gave the Friday closing time in two ways (16:45 and 15:45) and no opening hours for the public branch at Šv. Ignoto g.; LKA will confirm"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "In the reading room"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["an open-access collection of more than 6,300 publications;"],
+          ["7 computer workstations;"],
+          ["12 workplaces for working with mobile devices;"],
+          ["spaces for informal meetings."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Subject librarians advise on searching for information. In the military literature reading room documents can be copied on a self-service basis."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Publications needed for studies can be ordered at the library or remotely at any time in the ",
+          {
+            "s": "virtual library",
+            "a": "https://virtualibiblioteka.lka.lt/discovery/search?vid=370LABT_LKA:LKA"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Who can use the library"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Library users may be people who work, serve or study in the national defence system. The public branch (Šv. Ignoto g. 6) is open to all readers, who may use the reading room and the open collection of printed publications."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Mission and vision"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – to meet the study and research information needs of the academy and of the whole national defence community, and to build a unique collection of military science publications, the largest in the country."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Vision",
+            "b": true
+          },
+          " – a modern and dynamic centre of study and research information resources that fosters an information environment favourable to study and research, provides services and access to the information sources needed, and supports publishing."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Activities"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Provides library services to the academy's community and to soldiers and staff of other institutions of the national defence system."
+          ],
+          [
+            "Builds Lithuania's main collection of military science information resources and opens it to the public."
+          ],
+          [
+            "Organises publishing and publicises research output; LKA's ",
+            {
+              "s": "academic journals",
+              "r": "journals"
+            },
+            " are published on an open-access publishing platform."
+          ],
+          ["Promotes the results of the academy's research and military science."],
+          [
+            "Gives methodological support to units of the Lithuanian Armed Forces that perform library functions."
+          ],
+          [
+            "Represents LKA in the consortium of the Lithuanian Academic Electronic Library (eLABa), the Lithuanian Research Library Association, the Association of Lithuanian Serials and the Lithuanian Academic Publishers Association."
+          ],
+          [
+            "Cooperates with the Lithuanian Riflemen's Union, the Union of Women of Officers' Families named after Grand Duchess Birutė of Lithuania, and memory institutions – the Vytautas the Great War Museum, the Lithuanian Central State Archives and others."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Contacts"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Šilo g. 5A, LT-10322 Vilnius: tel. ",
+            {
+              "s": "+370 706 84 799",
+              "a": "tel:+37070684799"
+            },
+            "."
+          ],
+          [
+            "Šv. Ignoto g. 6, LT-01144 Vilnius: tel. ",
+            {
+              "s": "+370 5 262 2181",
+              "a": "tel:+37052622181"
+            },
+            "."
+          ],
+          [
+            "E-mail ",
+            {
+              "s": "biblioteka@lka.lt",
+              "a": "mailto:biblioteka@lka.lt"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the library's user service rules will be added later"
+      },
+      {
+        "t": "gap",
+        "c": "the library's resource pages (subscribed and open-access databases, electronic periodicals, virtual exhibitions) will be brought over separately"
+      }
+    ]
   }
 }

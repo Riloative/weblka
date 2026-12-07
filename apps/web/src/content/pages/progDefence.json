@@ -228,5 +228,230 @@
         "c": "programos vadovo kontaktai bus pridėti gavus LKA sutikimą skelbti"
       }
     ]
+  },
+  "en": {
+    "intro": "The programme trains officers who understand the political, management, economic, social and historical aspects of the defence sector and can critically assess and deal with its challenges.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Studies are combined with military training: alongside the chosen programme, cadets complete the Basic Officer Course. Graduates are awarded both a bachelor's degree and the first officer rank. The programme's outcomes are aligned with the European Union's qualification requirements for those seeking an officer's rank."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programme data"
+      },
+      {
+        "t": "table",
+        "caption": "Data of the study programme \"Defence Studies\"",
+        "rows": [
+          [["Group of study fields"], ["Public security (S)"]],
+          [["Field of study"], ["Defence studies (S01)"]],
+          [["Qualification awarded"], ["Bachelor of Public Security"]],
+          [["State code"], ["6121SX003"]],
+          [["ISCED code"], ["6450310"]],
+          [["Mode of study"], ["Full-time"]],
+          [["Duration"], ["4 years"]],
+          [["Volume"], ["210 ECTS credits"]],
+          [["Accredited"], ["Until 17 January 2030"]],
+          [["Admitted in 2025"], ["74 cadets"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "What you can do after graduating"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The Bachelor of Public Security degree secures an officer's post as a platoon leader in the Land Force of the Lithuanian Armed Forces and opens the way to a further officer career."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "For graduates who for various reasons cannot continue service in the Lithuanian Armed Forces, the qualification makes it possible to apply for many posts in the civil service, especially in national security and defence institutions."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Graduates are prepared to continue with master's studies in defence studies or related fields at LKA or other higher education institutions."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Subjects"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Semester 1",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Public Governance (5 ECTS)"],
+                  ["International and National Security (5 ECTS)"],
+                  ["Development of Defence Technologies (Operations) (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 2",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Military History (5 ECTS)"],
+                  ["English for Specific Purposes 1 (5 ECTS)"],
+                  ["Critical Thinking and Decision-Making (5 ECTS)"],
+                  ["Fundamentals of Political Science (5 ECTS)"],
+                  ["Ethics (5 ECTS)"],
+                  ["Language Culture and Academic Writing (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 3",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["English for Specific Purposes 2 (5 ECTS)"],
+                  ["Defence Economics (5 ECTS)"],
+                  ["Fundamentals of Management (5 ECTS)"],
+                  ["Quantitative and Qualitative Research Methods (5 ECTS)"],
+                  ["Didactics (5 ECTS)"],
+                  ["Fundamentals of Law (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 4",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Lithuanian Foreign, Security and Defence Policy (5 ECTS)"],
+                  ["General and Military Psychology (5 ECTS)"],
+                  ["Fundamentals of Communication and Information Warfare (5 ECTS)"],
+                  ["International Humanitarian Law (5 ECTS)"],
+                  ["Term Paper 1 (5 ECTS)"],
+                  ["Professional Practice 1 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 5",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Theory of War (5 ECTS)"],
+                  ["Contemporary Military Campaigns and Operations (5 ECTS)"],
+                  ["Theories of International Relations (5 ECTS)"],
+                  ["International Military Conflicts and Their Management (5 ECTS)"],
+                  ["European Security Architecture (5 ECTS)"],
+                  ["Intelligence and State Security (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 6",
+            "a": [
+              {
+                "t": "p",
+                "c": ["In this semester cadets take the subjects of one chosen group of free electives."]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Group \"Defence Management\":",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Public Sector Financial Management (5 ECTS)"],
+                  ["Emergency Management (5 ECTS)"],
+                  ["Project Management (5 ECTS)"],
+                  ["Administrative Legal Regulation of the Defence Sector (5 ECTS)"],
+                  ["Management of Defence and Security Institutions (5 ECTS)"],
+                  ["Term Paper 2 (5 ECTS)"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Group \"Defence Policy\":",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Research Methodology of Political Science (5 ECTS)"],
+                  ["Geopolitics (5 ECTS)"],
+                  ["Regional Studies (5 ECTS)"],
+                  ["Terrorism Studies (5 ECTS)"],
+                  ["Energy Security (5 ECTS)"],
+                  ["Term Paper 2 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 7",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Free elective module: International Relations Studies, Total Defence or Defence Economics (15 ECTS)"
+                  ],
+                  ["Research Paper Writing Workshop (5 ECTS)"],
+                  ["Professional Practice 2 (10 ECTS)"],
+                  ["Bachelor's Final Thesis (15 ECTS)"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The specific subjects of the module are offered depending on the teaching load of teaching and research staff in the current year."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the programme and its subjects are translations; LKA will confirm the official ones"
+      },
+      {
+        "t": "gap",
+        "c": "the previous website showed the structure of the competitive score as a picture; it will be brought over as text"
+      },
+      {
+        "t": "gap",
+        "c": "contacts of the head of the programme will be added once LKA agrees to publish them"
+      }
+    ]
   }
 }

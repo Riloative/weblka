@@ -132,5 +132,137 @@
         "c": "LKA akademinės etikos kodeksas, komiteto reglamentas, mokslinių tyrimų etikos vertinimo gairės ir pranešimo forma bus pridėti vėliau"
       }
     ]
+  },
+  "en": {
+    "intro": "Academic integrity, justice, trust, respect, responsibility and equality are the principles on which studies and research at LKA are based.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "LKA's commitments"
+      },
+      {
+        "t": "p",
+        "c": ["To foster a strong, open, honest and responsible community, LKA undertakes to:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "educate the community in academic ethics, inform it clearly about the requirements of academic integrity and ensure that all its members observe them;"
+          ],
+          [
+            "promote academic integrity as a value rather than merely a rule enforced by sanctions; apply measures with an educational effect, especially where a breach is unintentional or a first one;"
+          ],
+          [
+            "see that every member of the community understands their responsibility, observes the principles of academic integrity and carries out their duties responsibly;"
+          ],
+          [
+            "ensure and keep improving the transparency of studies and research, in accordance with the Law on Higher Education and Research, the LKA Statute, the LKA Code of Academic Ethics and other legal acts and guidelines."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "A lecturer's impartiality in assessing work and respect for cadets' privacy and expression of opinion are essential requirements of proper teaching. Cadets, students and course participants must avoid plagiarism, copying and presenting someone else's work as their own. Observing academic integrity is especially important in research as well."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The procedure for examining breaches of the Code of Academic Ethics is set out in the regulations of the LKA Academic Ethics Committee."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "How to apply to the Academic Ethics Committee"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Who can apply?",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Every member of the LKA community."]
+              }
+            ]
+          },
+          {
+            "q": "What can I apply about?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The main cases of improper academic conduct are named in the LKA Code of Academic Ethics. The Committee examines reports from members of the academic community who work or study at LKA – cadets, teaching staff and administrative staff."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "When can I apply?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "On learning of a possible breach of academic ethics, report it to the Committee without delay. No limitation period applies to breaches of academic ethics."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "What do I have to do?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Fill in the report form on a possible breach of academic ethics, sign it electronically or by hand and send it by e-mail to ",
+                  {
+                    "s": "etika@lka.lt",
+                    "a": "mailto:etika@lka.lt"
+                  },
+                  "."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["The report must contain:"]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "the reporting person's position, name and surname, telephone number and the e-mail address provided by LKA;"
+                  ],
+                  [
+                    "a description of the breach and the circumstances confirming it (or attached information about them);"
+                  ],
+                  ["a specific request;"],
+                  ["a signature."]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Can I apply anonymously?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Yes, anonymous reports are examined. They must be submitted on paper to the LKA report box."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the LKA Code of Academic Ethics, the Committee's regulations, the guidelines for assessing research ethics and the report form will be added later"
+      }
+    ]
   }
 }

@@ -105,5 +105,89 @@
         "c": "leidinių ir plakatų rinkmenos bei chronologinis leidinių katalogas (nuo 1992 m.) bus perkelti vėliau"
       }
     ]
+  },
+  "en": {
+    "intro": "Monographs, textbooks, dictionaries, handbooks and other LKA publications.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "LKA publications"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Every year LKA publishes monographs, dictionaries and handbooks, textbooks, teaching materials, conference proceedings and other publications prepared by its researchers and teaching staff. About half of them are intended for university studies and are on military subjects."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Much attention is given to publications on international relations and political science, information technology, management, military pedagogy and psychology, foreign languages and history."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Latest publications"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "\"Mažų padalinių taktika. Standartizuoti taktiniai veiksmai\"",
+              "b": true
+            },
+            " (Small unit tactics. Standardised tactical actions; two parts). Immediate standardised tactical actions of a light infantry small unit (a team of four or three) and a pair on unexpected contact with the enemy, and techniques for moving, crossing obstacles, and searching people and vehicles."
+          ],
+          [
+            {
+              "s": "\"Privati karinė bendrovė „Vagner“: nuo jos įkūrimo iki šių dienų\"",
+              "b": true
+            },
+            " (The private military company Wagner: from its founding to the present day). A monograph on the company's formation, tasks, composition and activities, and its involvement in Africa and Ukraine in 2014–2023."
+          ],
+          [
+            {
+              "s": "\"Hibridinės grėsmės: nuo neapibrėžtumo iki atsparumo\"",
+              "b": true
+            },
+            " (Hybrid threats: from uncertainty to resilience). A monograph prepared under the research project \"Resilience of various groups of society to hybrid threats\"."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "LKA repository"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The LKA repository ",
+          {
+            "s": "dspace.lka.lt",
+            "a": "https://dspace.lka.lt/"
+          },
+          " collects and stores the digital documents of the academic community's research."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Academic and professional journals are described on the ",
+          {
+            "s": "Journals",
+            "r": "journals"
+          },
+          " page."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the files of the publications and posters and the chronological catalogue of publications (since 1992) will be brought over later"
+      }
+    ]
   }
 }

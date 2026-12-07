@@ -374,5 +374,376 @@
         "c": "įvykdytų projektų aprašymai, rezultatai ir leidiniai bus pridėti vėliau"
       }
     ]
+  },
+  "en": {
+    "intro": "Research commissioned by the Ministry of National Defence, national and international projects, and research supporting the studies.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "LKA aims to develop scientific knowledge in military science and national security in a balanced way, to carry out fundamental and applied research at an international level, and to give methodological help to other institutions of the national defence system. The academy therefore takes part in the calls of national and international programmes and funds and carries out policy, management and interdisciplinary research relevant to the national defence system and the defence and security community."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Research commissioned by the Ministry of National Defence"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA researchers carry out research projects funded by the Ministry of National Defence for the needs of the national defence system."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Ongoing projects"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Engineering Nonviolent Resistance: Lithuania's Experiences in the Context of the Baltic, Eastern and Central European Countries (2026–2027)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Aim – to give a scientific basis to unarmed resistance and conceptualise it systematically as a strategic element that complements conventional military defence, in the Lithuanian and the wider regional context."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Between Isolationism and Globalism: Cycles in U.S. Foreign and Security Policy and Their Significance for European Security (2026–2027)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Aim – to analyse trends in the cycles of U.S. foreign and security policy, especially the meeting point of isolationism and globalism, assess their significance for European security and make recommendations to the national defence system."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Sociological Research on the Development of the Lithuanian Armed Forces in the Changing International Security Environment (2026–2027)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Aim – to continue the systematic research on the development of the Lithuanian Armed Forces that LKA began in 2003: to observe how defence policy and changes in society affect the armed forces' ability to adapt, identify problems and make research-based recommendations."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Lithuania's Societal Resilience to Hybrid Threats (2026–2027)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Aim – to identify trends in the resilience of Lithuanian society to hybrid threats by developing and applying a resilience index across various social, economic and cultural dimensions."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "A Management Model for Technological Innovation and Technical Testing: the Case of Unmanned Aircraft Systems at LKA (2025–2027)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Aim – to create a scientifically grounded management model for introducing technological innovation and for technical testing, focused on unmanned aircraft systems and the training of their operators."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "A Specialization-Based Officer Career Model: Opportunities and Challenges (2026–2027)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Aim – to create a research-based system for optimising the career model of Lithuanian officers, oriented towards specialisation, international commitments and technological progress."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Completed projects"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Sociological Research on the Development of the Lithuanian Armed Forces in a Changing International Security Environment (2024–2025)"
+          ],
+          [
+            "The Impact of Developments in the Transatlantic Area and Major European Powers' Security and Defence Processes on Lithuania's National Security and Defence (2023–2024)"
+          ],
+          ["Resilience of Various Groups of Lithuanian Society to Hybrid Threats (2023–2024)"],
+          ["The History of Lithuania's Struggles for Freedom and Lithuanian Military History (2019–2023)"],
+          [
+            "Sociological Research on the Development of the Lithuanian Armed Forces in a Changing International Security Environment (2019–2023)"
+          ],
+          ["Experiences and Lessons of the Lithuanian Partisan Resistance, 1944–1953 (2022–2023)"],
+          [
+            "A Study of the Possibilities for Establishing a Comprehensive National Defence System (Integration of the Non-Armed Defence Component into Armed Defence) (2021–2022)"
+          ],
+          [
+            "Feasibility Study on the Development and Implementation of Field Training Equipment for Short-Range Air Defence Systems (RBS-70 and Grom) in the Lithuanian Air Force (2021–2022)"
+          ],
+          [
+            "The Impact of Security and Defence Developments in the Transatlantic Area on the National Security and Defence of Lithuania as a Small State (2021–2022)"
+          ],
+          [
+            "The Application of Distance Learning Systems as a Solution for Training Future Soldiers in the Lithuanian Armed Forces (2021–2022)"
+          ],
+          [
+            "Research on the Impact of Changes in the Transatlantic Security Environment on Lithuania and the Baltic Sea Region (2019–2021)"
+          ],
+          ["Developing Lithuanian Society's Resilience and Capacity for Civil Defence (2019–2021)"],
+          ["Lithuania's Neighbours: A Range of Challenges and Opportunities (2019–2020)"],
+          [
+            "The Impact of Economic and Demographic Change on the Lithuanian Armed Forces and the National Defence System (2019–2020)"
+          ],
+          ["Leadership Research in the Lithuanian Armed Forces (2019–2020)"]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Research and experimental development projects"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA researchers carry out research and experimental development (R&D) projects whose aim is to help the Lithuanian and international defence community deal with security problems."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Ongoing projects"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Development of Course Content for Citizenship and Defence Skills Courses, and Institutional Collaboration in Fostering Schoolchildren's Civic Readiness (MPP)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "A need-driven research project carried out with Kaunas University of Technology. Aim – to ground in empirical research the content of citizenship and defence skills courses and its adaptation for grades 5–6, 7–8 and 9, so that pupils' civic readiness is developed consistently and effectively."
+                ]
+              },
+              {
+                "t": "list",
+                "items": [["Period: 3 November 2026 – 30 April 2028."], ["Value: EUR 75,000."]]
+              }
+            ]
+          },
+          {
+            "q": "Operational Energy Efficiency (NATO SPS G7933)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "A project of the NATO Science for Peace and Security Programme. Aim – to collect energy consumption data from the field camps of different NATO Allies and partner countries, analyse them and propose solutions for improving the energy efficiency and resilience of a deployed military unit."
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Period: 24 February 2025 – 24 February 2028."],
+                  ["Budget: EUR 1,300,000, of which LKA's share is EUR 60,000."],
+                  ["Lead partner: Natural Resources Canada (Canada)."]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Completed projects"
+      },
+      {
+        "t": "table",
+        "caption": "Completed research and experimental development projects",
+        "head": true,
+        "rows": [
+          [["Project"], ["Period"], ["Value"]],
+          [
+            [
+              "Factors of Personnel Recruitment to Professional Military Service in Lithuania: Incentives, Motivations, Potential Candidates, and Value Proposition (PKT PRITRAUKIMAS)"
+            ],
+            ["10 March 2025 – 9 March 2026"],
+            ["EUR 74,878"]
+          ],
+          [["Digital Education Transformation (EdTech)"], ["1 October 2021 – 31 October 2024"], ["–"]],
+          [
+            ["Ship-to-Ship Laser Communication System (POLARIS)"],
+            ["1 January 2023 – 30 June 2025"],
+            ["EUR 459,566.49"]
+          ],
+          [
+            ["Advancing Human Performance in Cybersecurity (ADVANCES)"],
+            ["1 January 2021 – 31 December 2023"],
+            ["–"]
+          ],
+          [
+            [
+              "Development of the National Ecosystem for Recognition and Analysis of Information Impact (NAAS)"
+            ],
+            ["2 March 2020 – 31 August 2023"],
+            ["–"]
+          ],
+          [
+            ["EcoQUIP Plus – innovative public procurement in the health sector"],
+            ["August 2019 – January 2024"],
+            ["EUR 2,295,795"]
+          ],
+          [
+            ["iProcureNet – networking of European procurers of security research services (Horizon 2020)"],
+            ["May 2019 – April 2024"],
+            ["EUR 1,588,262.50"]
+          ],
+          [
+            [
+              "Modelling the role of human potential in ensuring the country's defence in the face of contemporary threats (MRHPEDCFMT)"
+            ],
+            ["1 January 2022 – 31 December 2023"],
+            ["EUR 92,499"]
+          ],
+          [
+            [
+              "SPARTA – Strategic Programs for Advanced Research and Technology in Europe, cybersecurity (Horizon 2020)"
+            ],
+            ["1 February 2019 – 31 January 2022"],
+            ["EUR 15,999,913"]
+          ],
+          [
+            ["Creating a national map of cybersecurity competences (CIBERSEK)"],
+            ["1 February 2021 – 31 July 2022"],
+            ["EUR 69,847"]
+          ],
+          [
+            [
+              "The influence of modernisation changes on the formation of civil society: theoretical insights and practical applicability (PILIETIS)"
+            ],
+            ["9 March 2021 – 31 December 2022"],
+            ["EUR 97,886"]
+          ],
+          [
+            [
+              "Applying innovative non-interventional biomedical research to stress management in group dynamics: the case of conscripts in Lithuania (MIL_STRES)"
+            ],
+            ["1 July 2020 – 30 March 2022"],
+            ["EUR 141,999"]
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the table shows the value of the whole project; LKA's share in international projects and the missing values will be confirmed by LKA"
+      },
+      {
+        "t": "gap",
+        "c": "the titles of the last seven projects in the table are translations; LKA will confirm the official English titles"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Research supporting the studies"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Since 2021 the LKA ",
+          {
+            "s": "research groups",
+            "r": "researchGroups"
+          },
+          " have been carrying out the research programme \"Security and Defence of Small States\", which supports the studies. Study subjects are updated with the results of the research."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Research in 2026–2027"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Security Institutions Management Research Group:",
+              "b": true
+            },
+            " \"Research on the management and legal regulation of defence and security institutions in a changing threat environment\"."
+          ],
+          [
+            {
+              "s": "Defence Economics and Management Research Group:",
+              "b": true
+            },
+            " \"Economic, social and management aspects of defence and security\"."
+          ],
+          [
+            {
+              "s": "Logistics and Defence Technology Management Research Group:",
+              "b": true
+            },
+            " \"Logistics and defence technology management in small states: contemporary challenges and integration of digital solutions (including artificial intelligence)\"."
+          ],
+          [
+            {
+              "s": "Security Policy Research Group:",
+              "b": true
+            },
+            " \"European security and defence in the face of international and regional threats: capabilities, institutions and the societal resilience factor\"."
+          ],
+          [
+            {
+              "s": "World Politics Research Group:",
+              "b": true
+            },
+            " \"Small states in the global space: changes in international politics and their impact on Lithuania's national security and defence\"."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Projects in 2021–2024"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "\"Changing Security Environment in the Transatlantic Area and Security Policy of the Small Central and Eastern European States\""
+          ],
+          ["\"Global and National Governance: Institutional, Feminist and Communication Challenges\""],
+          ["\"Research on the Small State Logistics and Defence Technology Management\""],
+          ["\"Socio-economic and Management Research on Security and Defence of Small States\""],
+          ["\"Research on the Management of Security and Defence Institutions of Small States\""]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "project leaders, team members and their contacts will be added once LKA agrees to publish them"
+      },
+      {
+        "t": "gap",
+        "c": "descriptions, results and publications of the completed projects will be added later"
+      }
+    ]
   }
 }
