@@ -1,0 +1,180 @@
+{
+  "route": "researchActivity",
+  "sources": [
+    "/mokslininkai/",
+    "/moksline-ekspertine-veikla-mokslines-produkcijos-registravimas/",
+    "/mokslo-projektu-ir-analizes-centras/",
+    "/gynybos-analizes-centras/"
+  ],
+  "lt": {
+    "intro": "LKA atlieka karybos ir nacionalinio saugumo sričių mokslinius tyrimus ir jais grindžia universitetines studijas.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas vykdo tyrimus"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mokslo grupės",
+            "r": "researchGroups"
+          },
+          " yra LKA padaliniai, kurie atlieka su studijomis susijusius mokslinius tyrimus ir krašto apsaugos sistemai aktualius tyrimus bei eksperimentinę plėtrą. Grupių nariai – dėstytojai ir mokslo darbuotojai – dėsto bakalauro, magistrantūros ir doktorantūros studijų dalykus. Bendradarbiaudami su tarptautiniais partneriais ir gynybos bendruomene, jie dalyvauja aukšto lygio tarptautiniuose tyrimuose ir ",
+          {
+            "s": "projektuose",
+            "r": "researchProjects"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Mokslo projektų ir analizės centras"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Centras įkurtas 2020 m. rugsėjį. Jo misija – administruoti studijas remiančius ir Krašto apsaugos ministerijos finansuojamus mokslo tiriamųjų darbų projektus, koordinuoti LKA vykdomus nacionalinius ir tarptautinius projektus, stebėti ir analizuoti mokslinių tyrimų ir eksperimentinės plėtros rezultatus."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Pagrindiniai uždaviniai:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["administruoti studijas remiančius ir mokslo tiriamųjų darbų projektus;"],
+          [
+            "koordinuoti mokslinių tyrimų ir eksperimentinės plėtros projektus – nuo konsultacijos dėl kvietimo iki paraiškos biudžeto ir dokumentų parengimo;"
+          ],
+          [
+            "stebėti ir analizuoti LKA ir jos darbuotojų mokslinę veiklą, teikti duomenis kasmetiniam instituciniam vertinimui sistemoje „Vieversys“;"
+          ],
+          [
+            "koordinuoti ",
+            {
+              "s": "doktorantūros",
+              "r": "doctorate"
+            },
+            " studijų procesus;"
+          ],
+          [
+            "tvarkyti LKA darbuotojų duomenis Lietuvos akademinės elektroninės bibliotekos informacinėje sistemoje (eLABa) ir Pedagogų registre."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Centras kviečia kreiptis ieškančius partnerių bendriems nacionaliniams ar tarptautiniams projektams ir planuojančius studijuoti doktorantūroje."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Gynybos analizės centras"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Centro misija – inicijuoti, koordinuoti ir įgyvendinti nacionaliniam saugumui ir gynybai aktualius tyrimus ir perduoti žinias krašto apsaugos sistemai, kitoms viešojo sektoriaus institucijoms ir visuomenei."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Centras organizuoja tarptautinę Baltijos karinę konferenciją (angl. ",
+          {
+            "s": "Baltic Military Conference",
+            "i": true
+          },
+          ") ir strateginio lygmens kvalifikacijos tobulinimo kursus – Nacionalinio saugumo ir gynybos bei Tarptautinės politikos ir diplomatijos kursus."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Pagrindiniai uždaviniai:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["atlikti nacionaliniam saugumui ir gynybai reikšmingus tyrimus ir analizes;"],
+          [
+            "inicijuoti ir organizuoti veiklą, skatinančią formuoti, įgyvendinti ir visuomenei pristatyti duomenimis grįstą nacionalinio saugumo ir gynybos politiką."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Mokslinių tyrimų vertinimo reforma"
+      },
+      {
+        "t": "p",
+        "c": [
+          "2024 m. rugsėjį LKA prisijungė prie koalicijos CoARA (angl. ",
+          {
+            "s": "Coalition for Advancing Research Assessment",
+            "i": true
+          },
+          "), siekiančios reformuoti mokslinių tyrimų vertinimą. Pagal koalicijos susitarimo principus LKA parengė veiksmų planą, kuriuo remdamasi peržiūri ir atnaujina savo dokumentus, susijusius su mokslinių tyrimų vertinimu. Planas paskelbtas atvirojoje talpykloje ",
+          {
+            "s": "„Zenodo“",
+            "a": "https://zenodo.org/records/16535801"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Mokslinės produkcijos registravimas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA bendruomenės narių mokslinės veiklos rezultatai registruojami ir saugomi ",
+          {
+            "s": "Lietuvos akademinės elektroninės bibliotekos informacinėje sistemoje (eLABa)",
+            "a": "https://www.elaba.lt/elaba-portal/"
+          },
+          ":"
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "publikacijos su LKA prieskyra registruojamos eLABa publikacijų duomenų bazėje ir teikiamos Lietuvos mokslo tarybos vertinimo sistemai „Vieversys“;"
+          ],
+          [
+            "magistro baigiamieji darbai, daktaro disertacijos ir jų santraukos saugomi eLABa elektroninių tezių ir disertacijų duomenų bazėje."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Tvarką nustato LKA viršininko 2025 m. balandžio 30 d. įsakymu Nr. V-310 patvirtintas aprašas. Dėl publikacijų, baigiamųjų darbų ir disertacijų įkėlimo kreipkis el. paštu ",
+          {
+            "s": "publikacijos@lka.lt",
+            "a": "mailto:publikacijos@lka.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "centrų vadovų ir darbuotojų kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      },
+      {
+        "t": "gap",
+        "c": "dėstytojų ir mokslo darbuotojų priėmimo, vertinimo ir atestacijos tvarkos aprašas bei eLABa tvarkos aprašas bus pridėti vėliau"
+      }
+    ]
+  }
+}

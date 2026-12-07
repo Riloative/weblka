@@ -1,0 +1,186 @@
+{
+  "route": "library",
+  "sources": ["/apie-biblioteka/", "/darbo-laikas/", "/misija-vizija/", "/veikla/", "/biblioteka-kontaktai/"],
+  "lt": {
+    "intro": "LKA biblioteka kaupia didžiausią šalyje karo mokslo leidinių fondą. Jos viešoji dalis Vilniaus senamiestyje atvira visiems.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kur ir kada"
+      },
+      {
+        "t": "table",
+        "caption": "Bibliotekos padaliniai ir darbo laikas",
+        "head": true,
+        "rows": [
+          [["Vieta"], ["Kam skirta"], ["Darbo laikas"]],
+          [
+            ["Skaitykla, Šilo g. 5A (K3 korpusas, II aukštas)"],
+            ["Kariūnams ir akademinei bendruomenei"],
+            ["Pirmadienį–ketvirtadienį 8–17 val., penktadienį 8–16.45 val."]
+          ],
+          [
+            ["Generolo Jono Galvydžio-Bykausko (karinės literatūros) skaitykla, K4 korpusas, 230 kab."],
+            ["Kariūnams"],
+            ["Visą parą, kasdien"]
+          ],
+          [
+            ["Viešoji bibliotekos dalis, Šv. Ignoto g. 6, Vilnius"],
+            ["Visiems miesto gyventojams ir svečiams"],
+            ["–"]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Šeštadienį ir sekmadienį biblioteka nedirba. Prieššventinėmis dienomis darbo laikas trumpinamas 1 val."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "penktadienio darbo laikas ankstesnėje svetainėje nurodytas dvejopai (iki 16.45 ir iki 15.45 val.), o viešosios dalies Šv. Ignoto g. darbo laikas nenurodytas – patikslins LKA"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Skaitykloje"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["atvirasis leidinių fondas – daugiau kaip 6 300 leidinių;"],
+          ["7 kompiuterizuotos darbo vietos;"],
+          ["12 darbo vietų, pritaikytų dirbti su mobiliaisiais įrenginiais;"],
+          ["neformalaus bendravimo erdvės."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Teminiai bibliotekininkai konsultuoja informacijos paieškos klausimais. Karinės literatūros skaitykloje galima savarankiškai kopijuoti dokumentus."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijoms reikalingus leidinius galima užsisakyti atvykus į biblioteką arba bet kuriuo metu nuotoliniu būdu ",
+          {
+            "s": "virtualiojoje bibliotekoje",
+            "a": "https://virtualibiblioteka.lka.lt/discovery/search?vid=370LABT_LKA:LKA"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas gali naudotis"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Bibliotekos vartotojais gali būti krašto apsaugos sistemoje dirbantys, tarnaujantys ar studijuojantys asmenys. Viešojoje dalyje (Šv. Ignoto g. 6) gali lankytis visi skaitytojai ir naudotis skaitykla bei atviru spaudinių fondu."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Misija ir vizija"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Misija",
+            "b": true
+          },
+          " – tenkinti akademijos ir visos krašto apsaugos sistemos bendruomenės studijų ir mokslo informacijos poreikius ir formuoti unikalų, didžiausią šalyje karo mokslo leidinių fondą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Vizija",
+            "b": true
+          },
+          " – modernus ir dinamiškas studijų ir mokslo informacijos išteklių centras, kuriame puoselėjama studijoms ir mokslui palanki informacinė aplinka, teikiamos paslaugos ir prieiga prie reikalingų informacijos šaltinių, vykdomos paramos leidybai funkcijos."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Veikla"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Teikia bibliotekos paslaugas akademijos bendruomenei ir kitų krašto apsaugos sistemos institucijų kariams bei darbuotojams."
+          ],
+          ["Kaupia pagrindinį Lietuvos karo mokslų informacijos išteklių fondą ir atveria jį visuomenei."],
+          [
+            "Organizuoja leidybą ir viešina mokslinę produkciją; LKA ",
+            {
+              "s": "mokslo žurnalai",
+              "r": "journals"
+            },
+            " skelbiami atvirosios prieigos leidybos platformoje."
+          ],
+          ["Populiarina akademijos mokslinių tyrimų rezultatus ir karo mokslus."],
+          ["Teikia metodinę paramą Lietuvos kariuomenės vienetams, atliekantiems bibliotekų funkcijas."],
+          [
+            "Atstovauja LKA Lietuvos akademinės elektroninės bibliotekos (eLABa) konsorciume, Lietuvos mokslinių bibliotekų asociacijoje, Lietuvos mokslo periodikos asociacijoje, Lietuvos akademinių leidyklų asociacijoje."
+          ],
+          [
+            "Bendradarbiauja su Lietuvos šaulių sąjunga, Lietuvos didžiosios kunigaikštienės Birutės karininkų šeimų moterų sąjunga ir atminties institucijomis – Vytauto Didžiojo karo muziejumi, Lietuvos centriniu valstybės archyvu ir kitomis."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kontaktai"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Šilo g. 5A, LT-10322 Vilnius: tel. ",
+            {
+              "s": "+370 706 84 799",
+              "a": "tel:+37070684799"
+            },
+            "."
+          ],
+          [
+            "Šv. Ignoto g. 6, LT-01144 Vilnius: tel. ",
+            {
+              "s": "+370 5 262 2181",
+              "a": "tel:+37052622181"
+            },
+            "."
+          ],
+          [
+            "El. paštas ",
+            {
+              "s": "biblioteka@lka.lt",
+              "a": "mailto:biblioteka@lka.lt"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "bibliotekos vartotojų aptarnavimo taisyklės bus pridėtos vėliau"
+      },
+      {
+        "t": "gap",
+        "c": "bibliotekos išteklių puslapiai (prenumeruojamos ir laisvos prieigos duomenų bazės, elektroninė periodika, virtualios parodos) bus perkelti atskirai"
+      }
+    ]
+  }
+}

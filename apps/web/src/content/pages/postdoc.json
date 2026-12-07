@@ -1,0 +1,77 @@
+{
+  "route": "postdoc",
+  "sources": ["/podoktorantura/"],
+  "lt": {
+    "intro": "Podoktorantūros stažuotės įtraukia jaunuosius mokslininkus į LKA mokslinių tyrimų ir eksperimentinės plėtros veiklą.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas yra podoktorantūros stažuotė"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Tai mokslininko, laimėjusio LKA paskelbtą viešą konkursą, mokslo tiriamasis darbas einant mokslininko stažuotojo pareigas. Stažuotojas dirba visu etatu pagal terminuotą darbo sutartį, finansuojamą LKA lėšomis."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "Podoktorantūros stažuotės sąlygos",
+        "rows": [
+          [
+            ["Kas gali būti stažuotojas"],
+            [
+              "Tyrėjas, apgynęs daktaro disertaciją kitoje Lietuvos ar užsienio mokslo ir studijų institucijoje ne anksčiau kaip prieš 7 metus iki skyrimo į pareigas"
+            ]
+          ],
+          [
+            ["Tikslinė grupė"],
+            [
+              "Lietuvos, NATO ir Europos Sąjungos šalių jaunieji mokslininkai, gebantys atlikti aukšto lygio tyrimus krašto apsaugos sistemai aktualiomis temomis"
+            ]
+          ],
+          [["Trukmė"], ["Iki 2 metų; gali būti pratęsta, bet ne ilgiau kaip iki 3 metų"]],
+          [
+            ["Stažuotės vadovas"],
+            ["LKA mokslininkas, kuris nebuvo stažuotojo mokslinis vadovas doktorantūroje"]
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Stažuočių temos"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Stažuočių temas siūlo būsimi stažuočių vadovai. Kartu su tema pateikiamas jos aprašas: pavadinimas, tikslai ir uždaviniai, numatomi rezultatų rodikliai ir trumpas tyrimų aprašymas. Aprašai teikiami el. paštu ",
+          {
+            "s": "doktorantura@lka.lt",
+            "a": "mailto:doktorantura@lka.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Stažuotes reglamentuoja LKA viršininko 2026 m. kovo 9 d. įsakymu Nr. V-212 patvirtintas Podoktorantūros stažuočių organizavimo ir vykdymo tvarkos aprašas."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "kito temų teikimo ir stažuočių konkurso terminai – pateiks LKA; 2026 m. temų aprašai buvo teikiami rugsėjo 22 d. – spalio 6 d."
+      },
+      {
+        "t": "gap",
+        "c": "ankstesnėje svetainėje stažuotės trukmė nurodyta dvejopai: „nuo vienų iki trejų metų“ ir „iki 2 metų, pratęsiama iki 3“ – patikslins LKA"
+      },
+      {
+        "t": "gap",
+        "c": "tvarkos aprašas, temos aprašo ir paraiškos formos, pareigybės aprašymas bus pridėti vėliau"
+      }
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "route": "journals",
+  "sources": ["/mokslo-zurnalai/", "/lka-leidiniai-musu-zinynas/", "/kariunas/"],
+  "lt": {
+    "intro": "LKA mokslo žurnalai, profesinis žurnalas „Mūsų žinynas“ ir kariūnų žurnalas „Kariūnas“.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Mokslo žurnalai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA leidžiami mokslo žurnalai skelbiami ir saugomi elektroninėje leidybos platformoje ",
+          {
+            "s": "journals.lka.lt",
+            "a": "https://journals.lka.lt/"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Žurnalams taikoma atvirosios prieigos (angl. ",
+          {
+            "s": "Open Access",
+            "i": true
+          },
+          ") licencija CC BY 4.0. Kiekvienai publikacijai suteikiamas skaitmeninio objekto identifikatorius (DOI), užtikrinantis nuolatinę prieigą prie jos turinio."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "„Mūsų žinynas“"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Profesinis karo mokslo, karinio rengimo ir auklėjimo žurnalas, kurį du kartus per metus leidžia LKA Karinės minties centras. Jame skelbiami karių ir krašto apsaugos sistemos darbuotojų straipsniai karine tematika. Žurnalo tikslas – skleisti karinę mintį, skatinti domėtis karyba ir karo mokslu, plėtoti diskusijas kariams ir darbuotojams aktualiomis temomis."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Žurnalo temos:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["strateginė apžvalga;"],
+          ["logistika;"],
+          ["vadyba;"],
+          ["karo istorija ir teorija;"],
+          ["lyderystė, karinis rengimas, mokymas ir auklėjimas;"],
+          ["technologijos, technika ir ginkluotė;"],
+          ["mūšio funkcijos;"],
+          ["esė apie LKA viršininko rekomenduojamas knygas, knygų recenzijos."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "„Mūsų žinynas“ įsteigtas 1921 m. ir leistas iki 1940 m. Leidyba atkurta 2023 m. krašto apsaugos ministro įsakymu. ",
+          {
+            "s": "Žurnalo numeriai",
+            "a": "https://journals.lka.lt/journal/mz"
+          },
+          " skelbiami leidybos platformoje."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "„Kariūnas“"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Žurnale „Kariūnas“ skelbiami straipsniai apie LKA bendruomenei, kariams ir kariūnams svarbias aktualijas ir karybos studijų temas. Patys kariūnai pasakoja, kaip sekasi mokytis ir su kokiais iššūkiais susiduria, o mokslininkai ir dėstytojai apžvelgia istorijos, svarbiausių Lietuvos ir pasaulio įvykių, studijų temas. Žurnalas išeina 4 kartus per metus."
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Žurnalo istorija",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Pirmasis „Kariūno“ numeris pasirodė 1932 m. spalio 25 d. Pirmojo Lietuvos Prezidento karo mokykloje. Jame buvo straipsnių, poezijos, iliustracijų ir žinių apie kariūnų gyvenimą. Antrasis numeris išėjo 1932 m. gruodžio 20 d.; jame jau skelbta, kad žurnalas eis kas du mėnesius."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Žurnalas greitai išpopuliarėjo ne tik tarp kariūnų: jis reprezentavo Karo mokyklą, palaikė kariūnų tradicijas, ugdė meilę Tėvynei, pagarbą lietuviškai kultūrai, drausmę ir darbštumą."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "1940 m., Lietuvą okupavus sovietams, leidyba nutrūko. Žurnalas atkurtas 1995 m.; iki 1998 m. išėjo 12 numerių, tada leidyba sustojo ir vėl atnaujinta 2001 m. rugpjūtį. 2003 m. kovą pasirodė pirmasis spalvotas numeris, nuo 2005 m. numeriai skelbiami internete, 2009 m. pavasarį išėjo 100-asis numeris."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Šiandien „Kariūną“ skaito LKA absolventai, kariūnai, dėstytojai, gimnazijų moksleiviai ir kitų universitetų studentai."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "„Kariūno“ numerių archyvas bus perkeltas vėliau"
+      }
+    ]
+  }
+}

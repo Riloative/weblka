@@ -1,0 +1,109 @@
+{
+  "route": "publications",
+  "sources": ["/lka-leidiniai-naujienos/", "/lka-talpykla/", "/mokomieji-plakatai/"],
+  "lt": {
+    "intro": "Monografijos, vadovėliai, žodynai, žinynai ir kiti LKA leidiniai.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "LKA leidiniai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA kasmet išleidžia mokslininkų ir dėstytojų parengtų monografijų, žodynų ir žinynų, vadovėlių, mokomosios metodinės medžiagos, mokslinių konferencijų pranešimų rinkinių ir kitų leidinių. Apie pusė jų skirta universitetinėms studijoms ir yra karinės tematikos."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Daug dėmesio skiriama tarptautinių santykių ir politikos mokslų, informacinių technologijų, vadybos, karo pedagogikos ir psichologijos, užsienio kalbų ir istorijos leidiniams."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Naujausi leidiniai"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "„Mažų padalinių taktika. Standartizuoti taktiniai veiksmai“",
+              "b": true
+            },
+            " (dvi dalys). Lengvųjų pėstininkų mažo padalinio (ketverto ar trejeto) ir poros neatidėliotini standartizuoti taktiniai veiksmai netikėtai susidūrus su priešu ir veiksmų technika judant, įveikiant kliūtis, apieškant žmones ir transportą."
+          ],
+          [
+            {
+              "s": "„Privati karinė bendrovė „Vagner“: nuo jos įkūrimo iki šių dienų“.",
+              "b": true
+            },
+            " Monografija apie bendrovės kūrimosi istoriją, užduotis, sudėtį ir veiklą, jos dalyvavimą Afrikoje ir Ukrainoje 2014–2023 m."
+          ],
+          [
+            {
+              "s": "„Hibridinės grėsmės: nuo neapibrėžtumo iki atsparumo“.",
+              "b": true
+            },
+            " Monografija, parengta įgyvendinant mokslo tiriamojo darbo projektą „Įvairių visuomenės grupių atsparumas hibridinėms grėsmėms“."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Mokomieji plakatai"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Karo inžinerijos ženklai ir žymėjimai"],
+          ["Kliūčių įveikimas"],
+          ["Karinė kliūčių klasifikacija"],
+          ["Operacijos mieste. Gynyba"],
+          ["Operacijos mieste. Puolimas"],
+          ["Puolimo operacijų pagrindai"],
+          ["Puolimo operacijų rūšys"],
+          ["Staigiosios pėstininko kovos pozicijos"],
+          ["Suplanuotos pėstininko kovos pozicijos"],
+          ["Šaudymo vadovo atmintinė"],
+          ["Taiklaus šaudymo principai"]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "LKA talpykla"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA talpykloje ",
+          {
+            "s": "dspace.lka.lt",
+            "a": "https://dspace.lka.lt/"
+          },
+          " kaupiami ir saugomi akademinės bendruomenės narių mokslinės veiklos skaitmeniniai dokumentai."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Mokslo ir profesiniai žurnalai aprašyti puslapyje ",
+          {
+            "s": "Žurnalai",
+            "r": "journals"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "leidinių ir plakatų rinkmenos bei chronologinis leidinių katalogas (nuo 1992 m.) bus perkelti vėliau"
+      }
+    ]
+  }
+}

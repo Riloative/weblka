@@ -281,5 +281,13 @@
   "route.quality": "Quality of studies and operations",
   "route.academicEthics": "Academic ethics",
   "route.equalOpportunities": "Equal opportunities",
-  "route.alumni": "Alumni"
+  "route.alumni": "Alumni",
+  "route.researchActivity": "Research and expertise",
+  "route.researchGroups": "Research groups",
+  "route.researchProjects": "Projects and research",
+  "route.postdoc": "Postdoctoral fellowships",
+  "route.conferences": "Conferences",
+  "route.journals": "Journals",
+  "route.publications": "Publications",
+  "route.library": "Library"
 }

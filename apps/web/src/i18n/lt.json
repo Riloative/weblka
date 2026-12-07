@@ -281,5 +281,13 @@
   "route.quality": "Studijų ir veiklos kokybė",
   "route.academicEthics": "Akademinė etika",
   "route.equalOpportunities": "Lygios galimybės",
-  "route.alumni": "Alumnams"
+  "route.alumni": "Alumnams",
+  "route.researchActivity": "Mokslinė ir ekspertinė veikla",
+  "route.researchGroups": "Mokslo grupės",
+  "route.researchProjects": "Projektai ir tyrimai",
+  "route.postdoc": "Podoktorantūra",
+  "route.conferences": "Konferencijos",
+  "route.journals": "Žurnalai",
+  "route.publications": "LKA leidiniai",
+  "route.library": "Biblioteka"
 }
