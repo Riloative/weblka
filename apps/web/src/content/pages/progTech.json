@@ -1,0 +1,203 @@
+{
+  "route": "progTech",
+  "sources": ["/bakalauro-studijos-gynybos-technologijos/"],
+  "lt": {
+    "intro": "Vienintelė Lietuvoje studijų programa, orientuota į kariuomenėje naudojamos technikos ir technologijų vadybą.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Programa rengia karininkus, išmanančius gynybos sektoriaus politinius, vadybos, ekonominius, socialinius ir istorinius aspektus ir gebančius efektyviai naudoti sudėtingą kariuomenės techniką ir technologijas."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijos derinamos su kariniu rengimu: kartu su pasirinkta programa kariūnai išeina Bazinį karininko kursą. Baigus suteikiamas ir bakalauro laipsnis, ir pirmasis karininko laipsnis. Programos rezultatai suderinti su Europos Sąjungos kvalifikaciniais reikalavimais karininko laipsnio siekiantiems asmenims."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programos duomenys"
+      },
+      {
+        "t": "table",
+        "caption": "Studijų programos „Gynybos technologijos“ duomenys",
+        "rows": [
+          [["Studijų krypties grupė"], ["Visuomenės saugumas (S)"]],
+          [["Studijų kryptis"], ["Gynybos studijos (S01)"]],
+          [["Suteikiama kvalifikacija"], ["Visuomenės saugumo bakalauras"]],
+          [["Valstybinis kodas"], ["6121SX004"]],
+          [["Kodas pagal ISCED"], ["6450310"]],
+          [["Studijų forma"], ["Nuolatinė"]],
+          [["Trukmė"], ["4 metai"]],
+          [["Apimtis"], ["210 ECTS kreditų"]],
+          [["Akredituota"], ["Iki 2030 m. sausio 17 d."]],
+          [["Priimta 2025 m."], ["69 kariūnai"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Ką veiksi baigęs"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Visuomenės saugumo bakalauro laipsnis užtikrina karininko pareigas Lietuvos kariuomenėje ir sudaro sąlygas tolesnei karininko karjerai."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Baigusieji taip pat gali dirbti krašto apsaugos sistemoje transporto, logistikos ir kibernetinio saugumo specialistais, logistikos paslaugų sektoriuje ir informacinių technologijų įmonėse."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Baigusieji pasirengę tęsti vadybos ar gretimų krypčių magistrantūros studijas LKA arba kitose aukštosiose mokyklose."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Studijų dalykai"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "I semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Matematika (5 ECTS)"],
+                  ["Informacinių technologijų pagrindai (5 ECTS)"],
+                  ["Technologijų fizikiniai pagrindai (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "II semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Karo istorija (5 ECTS)"],
+                  ["Specialybės anglų kalba 1 (5 ECTS)"],
+                  ["Kritinis mąstymas ir sprendimų priėmimas (5 ECTS)"],
+                  ["Politikos mokslų pagrindai (5 ECTS)"],
+                  ["Etika (5 ECTS)"],
+                  ["Kalbos kultūra ir akademinis rašymas (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "III semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Specialybės anglų kalba 2 (5 ECTS)"],
+                  ["Gynybos ekonomika (5 ECTS)"],
+                  ["Vadybos pagrindai (5 ECTS)"],
+                  ["Kiekybiniai ir kokybiniai tyrimų metodai (5 ECTS)"],
+                  ["Didaktika (5 ECTS)"],
+                  ["Teisės pagrindai (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "IV semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Lietuvos užsienio, saugumo ir gynybos politika (5 ECTS)"],
+                  ["Bendroji ir karo psichologija (5 ECTS)"],
+                  ["Komunikacijos pagrindai ir informacinis karas (5 ECTS)"],
+                  ["Tarptautinė humanitarinė teisė (5 ECTS)"],
+                  ["Kursinis darbas 1 (5 ECTS)"],
+                  ["Specialybės praktika 1 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "V semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Karo teorija (5 ECTS)"],
+                  ["Šiuolaikinės karinės kampanijos ir operacijos (5 ECTS)"],
+                  ["Logistikos pagrindai (5 ECTS)"],
+                  ["Kibernetinio saugumo pagrindai (5 ECTS)"],
+                  ["Gynybos technologijų pagrindai (5 ECTS)"],
+                  ["Kovos platformų technologijų raida (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "VI semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Sandėlių logistikos pagrindai (5 ECTS)"],
+                  ["Transporto technikos eksploatavimas (5 ECTS)"],
+                  ["Transportavimo technologijos (5 ECTS)"],
+                  ["Kompiuterių tinklai (5 ECTS)"],
+                  ["Etiškas įsilaužimas (5 ECTS)"],
+                  ["Kursinis darbas 2 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "VII semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Laisvai pasirenkamųjų dalykų modulis iš Gynybos technologijų studijų modulio dalykų (15 ECTS)"
+                  ],
+                  ["Mokslinių darbų rengimo pratybos (5 ECTS)"],
+                  ["Specialybės praktika 2 (10 ECTS)"],
+                  ["Bakalauro baigiamasis darbas (15 ECTS)"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Konkretūs modulio dalykai siūlomi atsižvelgiant į einamųjų metų dėstytojų ir mokslo darbuotojų pedagoginį krūvį."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Konkursinis balas"
+      },
+      {
+        "t": "gap",
+        "c": "konkursinio balo sandaros lentelė ankstesnėje svetainėje pateikta paveikslėliu; ji bus perkelta kaip tekstas"
+      },
+      {
+        "t": "gap",
+        "c": "programos vadovo kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      }
+    ]
+  }
+}

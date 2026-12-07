@@ -5,14 +5,17 @@ import Accordion from "../page/Accordion.astro";
 import DocSection from "../page/DocSection.astro";
 import PageHero from "../page/PageHero.astro";
 import { steps } from "../../data/home";
+import { childrenOf } from "../../data/pages";
 import { bachelor as c } from "../../data/programme";
 import { t, type Locale } from "../../lib/i18n";
-import { href } from "../../lib/routes";
+import { ROUTE_LABELS } from "../../lib/route-labels";
+import { hasLocale, href } from "../../lib/routes";
 
 interface Props {
   locale: Locale;
 }
 const { locale } = Astro.props;
+const more = childrenOf("bachelor").filter((id) => locale === "lt" || hasLocale(id, locale));
 const pending = t(locale, "proof.pending");
 const two = (n: number) => String(n).padStart(2, "0");
 const faq = c.faq.map((i) => ({ title: i.title[locale], body: i.body ? i.body[locale] : null }));
@@ -85,6 +88,22 @@ const faq = c.faq.map((i) => ({ title: i.title[locale], body: i.body ? i.body[lo
           <p>{c.career ? c.career[locale] : <Gap>{t(locale, "page.sectionPending")}</Gap>}</p>
         </div>
       </DocSection>
+      {more.length > 0 && (
+        <DocSection id="programos" title={t(locale, "page.moreInSection")}>
+          <ul class="hub-list" role="list">
+            {more.map((id) => (
+              <li>
+                <a href={href(id, locale)}>
+                  <span>{t(locale, ROUTE_LABELS[id])}</span>
+                  <svg width="24" height="24" aria-hidden="true">
+                    <use href="#i-arrow" />
+                  </svg>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </DocSection>
+      )}
       <DocSection id="kaip-stoti" title={t(locale, "programme.howToApply")}>
         <ol class="mini-steps" role="list">
           {steps.map((s, i) => (

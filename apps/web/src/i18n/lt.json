@@ -262,5 +262,9 @@
   "route.cadetLife": "Kariūno gyvenimas",
   "route.serviceLk": "Tarnyba Lietuvos kariuomenėje",
   "page.fromOldSite": "tekstas perkeltas iš ankstesnės svetainės ir pritaikytas; faktus dar turi patvirtinti LKA",
-  "page.moreInSection": "Daugiau šiame skyriuje"
+  "page.moreInSection": "Daugiau šiame skyriuje",
+  "route.progDefence": "Gynybos studijos",
+  "route.progTech": "Gynybos technologijos",
+  "route.leadership": "Karinė lyderystė",
+  "route.militaryTraining": "Karinis rengimas"
 }

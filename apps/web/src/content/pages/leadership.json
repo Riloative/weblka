@@ -1,0 +1,119 @@
+{
+  "route": "leadership",
+  "sources": ["/karine-lyderyste/"],
+  "lt": {
+    "intro": "Lyderystės ugdymo tikslas – parengti Lietuvos karininką lyderį: patriotą, taktiką profesionalą, išsilavinusį žmogų.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Karinė lyderystė – pirmoji strateginė LKA kryptis. Ją įgyvendina Akademijos Lyderių ugdymo centras: jo kursuose kariūnai ir karininkai įgyja leitenantui, kapitonui ir majorui reikalingų lyderio kompetencijų."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip ugdomas lyderis"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Praktika.",
+              "b": true
+            },
+            " Lyderystės įgūdžiai formuojami vadovaujant kitiems kariūnams, šauliams ir jauniesiems kariūnams bei atliekant praktiką Lietuvos kariuomenėje."
+          ],
+          [
+            {
+              "s": "Stebėjimas ir grįžtamasis ryšys.",
+              "b": true
+            },
+            " Kariūnų elgesys ir pasiekimai nuolat stebimi, vertinami ir koreguojami."
+          ],
+          [
+            {
+              "s": "Mentorius.",
+              "b": true
+            },
+            " Kariūnas gali turėti mentorių – bent keleto metų patirtį sukaupusį karininką. Į jį galima kreiptis ir studijų metu, ir baigus LKA."
+          ],
+          [
+            {
+              "s": "Kviestinių lyderių paskaitos.",
+              "b": true
+            },
+            " Į Akademiją kviečiami Lietuvos valstybei nusipelnę žmonės. Kariūnai pristato svečią, rengia ir veda diskusiją, gauna klausytojų grįžtamąjį ryšį – taip ugdomi planavimo ir oratorystės įgūdžiai."
+          ],
+          [
+            {
+              "s": "Profesinė literatūra.",
+              "b": true
+            },
+            " Bendruomenei pateikiamas nuolat atnaujinamas knygų apie lyderystę ir istoriją sąrašas, vyksta jų aptarimai."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Lyderystės kompetencijų kursai"
+      },
+      {
+        "t": "p",
+        "c": ["Teorinės lyderiui reikalingos žinios suskirstytos į šešis modulius."]
+      },
+      {
+        "t": "table",
+        "caption": "Lyderystės kompetencijų kursų moduliai",
+        "head": true,
+        "rows": [
+          [["Modulis"], ["Trukmė"], ["Kam skirtas ir ko moko"]],
+          [
+            ["0"],
+            ["2 dienos"],
+            [
+              "Pirmoji pažintis su lyderyste studijų pradžioje. Pagrindas – asmeninės ir Lietuvos kariuomenės vertybės, generolo Jono Žemaičio pavyzdys, kariūno credo ir kario priesaika."
+            ]
+          ],
+          [
+            ["1"],
+            ["15 dienų"],
+            [
+              "Pažinti save kaip komandos narį. Transformacinės lyderystės teorija, emocinis intelektas, konfliktų ir pokyčių valdymas. Kariūnai rašo ir gina rašto darbą."
+            ]
+          ],
+          [
+            ["2"],
+            ["5 dienos"],
+            [
+              "Taikyti įtakos modelį keliant karių motyvaciją ir veiklos efektyvumą: komunikacijos įrankiai, ugdomasis vadovavimas."
+            ]
+          ],
+          [
+            ["3"],
+            ["5 dienos"],
+            [
+              "Paskutinis modulis prieš pirmąjį karininko laipsnį. Komandos formavimas, komandų lyderystės modelis, pokyčiai padalinyje, lyderystės kultūra."
+            ]
+          ],
+          [
+            ["4"],
+            ["5 dienos"],
+            [
+              "Būsimam kuopos vadui: padalinio mikroklimato gerinimas ir operacinės veiklos efektyvumas. Kapitono laipsniui reikalingo L2A kurso dalis."
+            ]
+          ],
+          [
+            ["5"],
+            ["4 dienos"],
+            [
+              "Vyksta anglų kalba. Lyderystės kultūros vystymas dalinyje ar batalione, Kotterio 8 žingsnių pokyčių modelis. Majoro laipsniui reikalingo L2B kurso dalis."
+            ]
+          ]
+        ]
+      }
+    ]
+  }
+}

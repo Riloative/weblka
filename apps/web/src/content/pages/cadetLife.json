@@ -2,6 +2,7 @@
   "route": "cadetLife",
   "sources": [
     "/pasirenkamoji-veikla/",
+    "/neformalus-ugdymas-kariunu-savivalda/",
     "/sportas/",
     "/chorai-kariunas-ir-carmina-bellum/",
     "/kariunu-vokaline-muzikos-grupe-vetra/",
@@ -15,8 +16,19 @@
     "intro": "Studijos ir karinis rengimas – ne viskas. Kariūnai sportuoja, dainuoja, groja, šoka, konstruoja dronus ir dalyvauja visuomeninėje veikloje.",
     "blocks": [
       {
+        "t": "p",
+        "c": [
+          "Apie apgyvendinimą, maitinimą, aprangą ir stipendiją skaityk puslapyje ",
+          {
+            "s": "Kodėl LKA",
+            "r": "whyLka"
+          },
+          "."
+        ]
+      },
+      {
         "t": "gap",
-        "c": "skyrius „Kariūnų savivalda“ ir kasdienio gyvenimo aprašymas (diena, apgyvendinimas, aprūpinimas) bus pridėti"
+        "c": "kariūno dienos aprašymas (dienotvarkė, laisvas laikas) – parengs LKA"
       },
       {
         "t": "h",
@@ -125,6 +137,73 @@
         "t": "p",
         "c": [
           "Antro ir trečio kurso kariūnai privalomai lanko šešis estetinio lavinimo fakultatyvus: dailės, teatro, kino, muzikos, literatūros ir architektūros. Kiekvienam skiriama 10 akademinių valandų; trys veiklos vyksta III–IV, kitos trys – V–VI semestrais. Fakultatyvus veda kviestiniai dėstytojai iš Vilniaus universiteto, Lietuvos muzikos ir teatro akademijos ir Vilniaus dailės akademijos."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kariūnų savivalda"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Akademijos studentų atstovybė – viešas, pelno nesiekiantis juridinis asmuo, vienijantis visus Akademijos kariūnus ir studentus. Tai iš kariūnų sudarytas savivaldos organas, Lietuvos studentų sąjungos narys. Atstovybė reiškia kariūnų nuomonę jiems rūpimais klausimais ir organizuoja daugelį Akademijos bendruomenės renginių."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Vizija",
+              "b": true
+            },
+            " – vieninga ir pilietiška Akademijos bendruomenė."
+          ],
+          [
+            {
+              "s": "Misija",
+              "b": true
+            },
+            " – veiksmingai atstovauti Akademijoje studijuojantiems kariūnams ir studentams, skatinti pilietiškumą ir visuomeniškumą."
+          ],
+          [
+            {
+              "s": "Vertybės",
+              "b": true
+            },
+            " – patriotizmas, ištikimybė, pasiaukojimas, sąžiningumas, drąsa, pagarba, garbė."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Atstovybės veikla:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Savanorystė:",
+              "b": true
+            },
+            " pagalba Vilniaus arkivyskupijos „Caritui“, gyvūnų prieglaudai „Tautmilės globa“, maskuojamųjų tinklų pynimas Ukrainai su „Vilniaus vorais“."
+          ],
+          [
+            {
+              "s": "Veikla Lietuvos studentų sąjungoje:",
+              "b": true
+            },
+            " mokymai, sąskrydžiai, konferencijos, dalyvavimas kitų aukštųjų mokyklų pirmakursių stovyklose."
+          ],
+          [
+            {
+              "s": "Tradiciniai renginiai:",
+              "b": true
+            },
+            " Nepriklausomybės laužai Kovo 11-ąją ant Stalo kalno, Lietuvos partizanų pagerbimo šventė, Tarptautinė diena su „Erasmus+“ kadetais, Kariūnų Kalėdos su padėkomis dėstytojams, vadams ir instruktoriams."
+          ]
         ]
       },
       {

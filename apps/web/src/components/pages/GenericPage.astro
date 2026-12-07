@@ -12,7 +12,7 @@ import SearchBox from "../page/SearchBox.astro";
 import { admissions } from "../../data/admissions";
 import { events, fromCms, pageContent } from "../../data/cms-content";
 import { contentFor } from "../../data/content";
-import { PAGES, SITE_INDEX, childrenOf, type PageDef } from "../../data/pages";
+import { SITE_INDEX, ancestorsOf, childrenOf, type PageDef } from "../../data/pages";
 import { isoDate, t, type Locale } from "../../lib/i18n";
 import { ROUTE_LABELS } from "../../lib/route-labels";
 import { hasLocale, href, linkLocale, type RouteId } from "../../lib/routes";
@@ -24,9 +24,8 @@ interface Props {
 const { locale, page } = Astro.props;
 const label = (id: RouteId) => t(locale, ROUTE_LABELS[id]);
 const title = label(page.route);
-const parentDef = page.parent ? PAGES.find((p) => p.route === page.parent) : undefined;
 const eyebrow = page.parent ? label(page.parent) : t(locale, "site.nameLine2");
-const trail = page.parent ? [{ route: page.parent, label: label(page.parent) }] : [];
+const trail = ancestorsOf(page.route).map((route) => ({ route, label: label(route) }));
 // Text written by editors in the CMS, when there is any for this page and language.
 const cms = pageContent(page.route, locale);
 // These pages have a built-in draft body, which the editors' text replaces. Elsewhere it is added below.
@@ -47,7 +46,6 @@ const updated = cms ? new Date(cms.updated) : new Date();
 const hasEvents = (list: typeof events.upcoming) => list.some((e) => e.text[locale]);
 // On English pages, list only children that exist in English, plus Lithuanian-only ones marked as such.
 const children = (page.children ?? []).map((id) => ({ id, lt: !hasLocale(id, locale) }));
-void parentDef;
 ---
 
 <Base locale={locale} route={page.route} title={title} noindex={page.noindex ?? false}>

@@ -50,6 +50,10 @@ const INST: RouteId[] = [
 ];
 
 export const PAGES: PageDef[] = [
+  { route: "progDefence", kind: "article", parent: "bachelor", tone: "olive" },
+  { route: "progTech", kind: "article", parent: "bachelor", tone: "ink" },
+  { route: "leadership", kind: "article", parent: "bachelor", tone: "purple" },
+  { route: "militaryTraining", kind: "article", parent: "bachelor", tone: "olive" },
   {
     route: "studies",
     kind: "hub",
@@ -78,6 +82,21 @@ export const PAGES: PageDef[] = [
   { route: "newsletterConfirm", kind: "newsletterConfirm", tone: "ink", noindex: true },
 ];
 
+// Pages with their own component are not in PAGES; their place in the tree is recorded here.
+const OTHER_PARENTS: Partial<Record<RouteId, RouteId>> = { bachelor: "studies", events: "news" };
+
+/** The chain of sections above a page, outermost first: for the breadcrumb trail. */
+export function ancestorsOf(route: RouteId): RouteId[] {
+  const chain: RouteId[] = [];
+  let current: RouteId | undefined = route;
+  for (let i = 0; i < 6 && current; i++) {
+    const def = PAGES.find((p) => p.route === current);
+    current = def?.parent ?? OTHER_PARENTS[current];
+    if (current) chain.unshift(current);
+  }
+  return chain;
+}
+
 /** The pages under a section, in menu order: used for the "more in this section" list. */
 export const childrenOf = (parent: RouteId): RouteId[] =>
   PAGES.filter((p) => p.parent === parent).map((p) => p.route);
@@ -99,6 +118,10 @@ export const SITE_INDEX: {
       "stories",
       "studies",
       "bachelor",
+      "progDefence",
+      "progTech",
+      "leadership",
+      "militaryTraining",
       "soldiers",
       "community",
       "research",

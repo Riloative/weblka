@@ -1,0 +1,174 @@
+{
+  "route": "militaryTraining",
+  "sources": ["/karinis-rengimas/"],
+  "lt": {
+    "intro": "Bazinio karininkų rengimo programa (L1) įgyvendinama moduliais per visus ketverius studijų metus, lygiagrečiai su universitetinėmis studijomis.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Karinio rengimo modulio metu mokymai vyksta 5 dienas per savaitę po 9 valandas per dieną. Rekomenduojama dienos struktūra: 3 teorinės ir 4 praktinės veiklos, 2 saviruošos valandos. Lauko pratybų metu praktinė veikla vyksta visą parą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariūnai mokomi taktikos, ginkluotės ir šaudybos, karo inžinerijos, ryšių, ChBRB saugos, karo topografijos, logistikos, karo teisės, medicinos, fizinio rengimo, vadovavimo ir valdymo, karių didaktinio ir metodinio rengimo, karinio administravimo."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Rengimo metu įgyjamos kvalifikacijos"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Instruktoriaus kursas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Andragogikos kursas būsimiems karininkams, kariškiams ir dėstytojams. Jo tikslas – suteikti žinių ir įgūdžių, būtinų vadovauti karių mokymui ir jį vertinti."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kursas trunka 5 dienas iš eilės ir vedamas mažoms grupėms (iki 6 klausytojų), remiantis Danijos kariuomenės Instruktoriaus kurso medžiaga ir patirtimi. Klausytojai planuoja ir veda 4 mokomuosius užsiėmimus ir po kiekvieno gauna grįžtamąjį ryšį."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Baigusieji geba savarankiškai vesti mokomąsias veiklas, taikyti refleksijos ir grįžtamojo ryšio technikas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Šaudymo vadovo kursas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas suteikia šaudyklų valdymo ir kovinio šaudymo vadovų 1–3 etapų kvalifikaciją. Jo tikslas – parengti karius, gebančius eiti šaudymo vadovo ir saugos instruktoriaus pareigas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Klausytojai įgyja teorinių žinių ir praktinių įgūdžių, būtinų savarankiškai pasiruošti ir vesti kovinio šaudymo pratybas uždarose ir atvirose šaudyklose įvairiu paros metu ir įvairiomis gamtinėmis sąlygomis."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kandidatai turi turėti pratybų vedimo patirties, būti baigę Kario lyderio kursą ir būti pasiruošę laikyti pėstininkų padalinio ginkluotės (automatinio šautuvo, lengvojo kulkosvaidžio, granatsvaidžio, pistoleto) valdymo testus."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kursas trunka 2 savaites ir vyksta LKA; praktinės šaudymo pratybos šviesiu ir tamsiu paros metu organizuojamos viename iš Lietuvos kariuomenės poligonų."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Fizinio rengimo instruktoriaus kvalifikacija",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Fizinis rengimas apima visus keturis kursus."]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    {
+                      "s": "I–II semestrai:",
+                      "b": true
+                    },
+                    " formuojami pradiniai bendrojo fizinio rengimo įgūdžiai – kovinės savigynos, atletinės gimnastikos grupiniai ir individualūs užsiėmimai."
+                  ],
+                  [
+                    {
+                      "s": "III–IV semestrai:",
+                      "b": true
+                    },
+                    " Fizinio rengimo instruktoriaus kursas, sudėtinė karinio rengimo dalis. Teorinėje dalyje supažindinama su fizinių ypatybių lavinimo, užsiėmimų vedimo ir testavimo metodikomis, praktinėje – kariūnai patys organizuoja užsiėmimus."
+                  ],
+                  [
+                    {
+                      "s": "V–VIII semestrai:",
+                      "b": true
+                    },
+                    " kariūnai fizinį aktyvumą planuoja savarankiškai; prireikus Fizinio rengimo centras organizuoja individualias ar grupines treniruotes."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Baigę kursą kariūnai geba vesti fizinio rengimo užsiėmimus kariams ir vykdyti bendrojo fizinio pasirengimo testavimą."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kasmet vyksta kariūnų žaidynės LKA viršininko taurei laimėti, kariūnai varžosi dėl apdovanojimų „Už geriausius metinius KFPT rezultatus“, „Už valią laimėti“ ir „Metų sportininkas“."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Karinių pratybų aplinkos apsaugos kursas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kurso tikslas – parengti karius, gebančius taikyti aplinkos apsaugos reikalavimus ir vykdyti kario, atsakingo už aplinkos apsaugą karinėse pratybose, pareigas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kursas vyksta nuotoliniu būdu: 23,5 valandos (5 dienos), po 4 valandas per dieną savarankiškai."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Programa sudaryta pagal Lietuvos kariuomenės vado 2020 m. rugpjūčio 26 d. įsakymą Nr. V-1000. Baigusiems įteikiamas kurso baigimo pažymėjimas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Pirmosios medicinos pagalbos kursas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas suteikia žinių ir praktinių įgūdžių teikti pirmąją medicinos pagalbą: prieinamomis priemonėmis sugrąžinti ar palaikyti nukentėjusiojo gyvybines funkcijas, kol bus suteikta kvalifikuota pagalba."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Kursas trunka iki 4 dienų (apie 30 valandų)."]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Programa sudaryta pagal Lietuvos kariuomenės vado 2015 m. gegužės 22 d. įsakymą Nr. V-655 ir 2011 m. spalio 20 d. įsakymą Nr. V-1067. Baigusiems išduodamas kurso baigimo pažymėjimas."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

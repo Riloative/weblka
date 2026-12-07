@@ -1,0 +1,232 @@
+{
+  "route": "progDefence",
+  "sources": ["/bakalauro-studijos-gynybos-studijos/", "/studiju-programos/"],
+  "lt": {
+    "intro": "Programa rengia karininkus, išmanančius gynybos sektoriaus politinius, vadybos, ekonominius, socialinius ir istorinius aspektus ir gebančius kritiškai vertinti bei spręsti gynybos sektoriaus iššūkius.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Studijos derinamos su kariniu rengimu: kartu su pasirinkta programa kariūnai išeina Bazinį karininko kursą. Baigus suteikiamas ir bakalauro laipsnis, ir pirmasis karininko laipsnis. Programos rezultatai suderinti su Europos Sąjungos kvalifikaciniais reikalavimais karininko laipsnio siekiantiems asmenims."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programos duomenys"
+      },
+      {
+        "t": "table",
+        "caption": "Studijų programos „Gynybos studijos“ duomenys",
+        "rows": [
+          [["Studijų krypties grupė"], ["Visuomenės saugumas (S)"]],
+          [["Studijų kryptis"], ["Gynybos studijos (S01)"]],
+          [["Suteikiama kvalifikacija"], ["Visuomenės saugumo bakalauras"]],
+          [["Valstybinis kodas"], ["6121SX003"]],
+          [["Kodas pagal ISCED"], ["6450310"]],
+          [["Studijų forma"], ["Nuolatinė"]],
+          [["Trukmė"], ["4 metai"]],
+          [["Apimtis"], ["210 ECTS kreditų"]],
+          [["Akredituota"], ["Iki 2030 m. sausio 17 d."]],
+          [["Priimta 2025 m."], ["74 kariūnai"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Ką veiksi baigęs"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Visuomenės saugumo bakalauro laipsnis užtikrina karininko – būrio vado pareigas Lietuvos kariuomenės Sausumos pajėgose ir sudaro sąlygas tolesnei karininko karjerai."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Absolventams, dėl įvairių priežasčių negalintiems tęsti tarnybos Lietuvos kariuomenėje, įgyta kvalifikacija leidžia pretenduoti į daugelį pareigų valstybės tarnyboje, ypač nacionalinio saugumo ir gynybos institucijose."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Baigusieji pasirengę tęsti gynybos studijų ar gretimų krypčių magistrantūros studijas LKA arba kitose aukštosiose mokyklose."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Studijų dalykai"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "I semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Viešasis valdymas (5 ECTS)"],
+                  ["Tarptautinis ir nacionalinis saugumas (5 ECTS)"],
+                  ["Gynybos technologijų raida (operacijos) (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "II semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Karo istorija (5 ECTS)"],
+                  ["Specialybės anglų kalba 1 (5 ECTS)"],
+                  ["Kritinis mąstymas ir sprendimų priėmimas (5 ECTS)"],
+                  ["Politikos mokslų pagrindai (5 ECTS)"],
+                  ["Etika (5 ECTS)"],
+                  ["Kalbos kultūra ir akademinis rašymas (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "III semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Specialybės anglų kalba 2 (5 ECTS)"],
+                  ["Gynybos ekonomika (5 ECTS)"],
+                  ["Vadybos pagrindai (5 ECTS)"],
+                  ["Kiekybiniai ir kokybiniai tyrimų metodai (5 ECTS)"],
+                  ["Didaktika (5 ECTS)"],
+                  ["Teisės pagrindai (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "IV semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Lietuvos užsienio, saugumo ir gynybos politika (5 ECTS)"],
+                  ["Bendroji ir karo psichologija (5 ECTS)"],
+                  ["Komunikacijos pagrindai ir informacinis karas (5 ECTS)"],
+                  ["Tarptautinė humanitarinė teisė (5 ECTS)"],
+                  ["Kursinis darbas 1 (5 ECTS)"],
+                  ["Specialybės praktika 1 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "V semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Karo teorija (5 ECTS)"],
+                  ["Šiuolaikinės karinės kampanijos ir operacijos (5 ECTS)"],
+                  ["Tarptautinių santykių teorijos (5 ECTS)"],
+                  ["Tarptautiniai kariniai konfliktai ir jų valdymas (5 ECTS)"],
+                  ["Europos saugumo architektūra (5 ECTS)"],
+                  ["Žvalgyba ir valstybės saugumas (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "VI semestras",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Šį semestrą išklausomi vienos pasirinktos laisvai pasirenkamųjų dalykų grupės dalykai."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Grupė „Gynybos vadyba“:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Viešojo sektoriaus finansų valdymas (5 ECTS)"],
+                  ["Nepaprastųjų situacijų valdymas (5 ECTS)"],
+                  ["Projektų vadyba (5 ECTS)"],
+                  ["Gynybos sektoriaus administracinis teisinis reguliavimas (5 ECTS)"],
+                  ["Gynybos ir saugumo institucijų vadyba (5 ECTS)"],
+                  ["Kursinis darbas 2 (5 ECTS)"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Grupė „Gynybos politika“:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Politikos mokslų tyrimo metodologija (5 ECTS)"],
+                  ["Geopolitika (5 ECTS)"],
+                  ["Regionų studijos (5 ECTS)"],
+                  ["Terorizmo studijos (5 ECTS)"],
+                  ["Energetinis saugumas (5 ECTS)"],
+                  ["Kursinis darbas 2 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "VII semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Laisvai pasirenkamųjų dalykų modulis: Tarptautinių santykių studijų, Visuotinės gynybos arba Gynybos ekonomikos (15 ECTS)"
+                  ],
+                  ["Mokslinių darbų rengimo pratybos (5 ECTS)"],
+                  ["Specialybės praktika 2 (10 ECTS)"],
+                  ["Bakalauro baigiamasis darbas (15 ECTS)"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Konkretūs modulio dalykai siūlomi atsižvelgiant į einamųjų metų dėstytojų ir mokslo darbuotojų pedagoginį krūvį."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Konkursinis balas"
+      },
+      {
+        "t": "gap",
+        "c": "konkursinio balo sandaros lentelė ankstesnėje svetainėje pateikta paveikslėliu; ji bus perkelta kaip tekstas"
+      },
+      {
+        "t": "gap",
+        "c": "programos vadovo kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      }
+    ]
+  }
+}

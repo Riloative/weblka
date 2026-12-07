@@ -262,5 +262,9 @@
   "route.cadetLife": "Cadet life",
   "route.serviceLk": "Service in the Lithuanian Armed Forces",
   "page.fromOldSite": "text brought over from the previous website and adapted; LKA has yet to confirm the facts",
-  "page.moreInSection": "More in this section"
+  "page.moreInSection": "More in this section",
+  "route.progDefence": "Defence Studies",
+  "route.progTech": "Defence Technologies",
+  "route.leadership": "Military leadership",
+  "route.militaryTraining": "Military training"
 }

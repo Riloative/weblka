@@ -15,8 +15,9 @@ export const bachelor = {
     lt: "Generolo Jono Žemaičio Lietuvos karo akademija yra vienintelė aukštoji mokykla Lietuvoje, kuri rengia karininkus lyderius, pasirengusius vadovauti Lietuvos kariuomenės padaliniams karo ir taikos metu.",
     en: "The General Jonas Žemaitis Military Academy of Lithuania is the only higher-education institution in Lithuania that trains officers to lead Lithuanian Armed Forces units in war and peace.",
   } satisfies Text,
-  duration: null as Text | null,
-  credits: null as Text | null,
+  // Both programmes: 4 years, 210 ECTS (previous site, programme pages; LKA to confirm).
+  duration: { lt: "4 metai", en: "4 years" } as Text | null,
+  credits: { lt: "210 ECTS", en: "210 ECTS" } as Text | null,
   language: null as Text | null,
   /** Programme list and subject groups: to be migrated from "Studijų programos" and "Ką studijuosi" (O6). */
   modules: [null, null, null, null] as (Text | null)[],
