@@ -1,0 +1,577 @@
+{
+  "route": "officerCourses",
+  "sources": [
+    "/kariniai-kursai/",
+    "/burio-vado-kursas-bvk/",
+    "/karininku-specialistu-pagrindinio-karinio-parengimo-kursas-kspkpk/",
+    "/vytauto-didziojo-karininku-kursu-vadu-ir-jaunesniuju-stabo-karininku-kursas-vjskk-l2a/",
+    "/vytauto-didziojo-karininku-kursas-vdkk-l2b/",
+    "/oro-pajegu-stabo-karininku-kursu-vadu-ir-jaunesniuju-stabo-karininku-kursas-l2a/",
+    "/oro-pajegu-stabo-karininku-kursu-oro-pajegu-vadu-ir-stabo-karininku-kursas-l2b/"
+  ],
+  "lt": {
+    "intro": "Šeši kariniai kursai profesinės karo tarnybos kariams ir karininkams: nuo pirmojo karininko laipsnio iki vyresniojo štabo karininko parengimo.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kursai trumpai"
+      },
+      {
+        "t": "table",
+        "caption": "LKA organizuojami kariniai kursai",
+        "head": true,
+        "rows": [
+          [["Kursas"], ["Kam skirtas"], ["Trukmė"], ["Kalba"]],
+          [
+            ["Būrio vado kursas (BVK)"],
+            [
+              "Aukštąjį universitetinį išsilavinimą turintiems kariams, siekiantiems būrio vado kvalifikacijos"
+            ],
+            ["32 savaitės"],
+            ["–"]
+          ],
+          [
+            ["Karininkų specialistų pagrindinio karinio parengimo kursas (KSPKPK)"],
+            ["Į profesinę karo tarnybą priimtiems aukštąjį išsilavinimą turintiems specialistams"],
+            ["6 savaitės"],
+            ["–"]
+          ],
+          [
+            ["Vadų ir jaunesniųjų štabo karininkų kursas (VJŠKK), L2A"],
+            ["Būsimiems kuopos vadams ir bataliono štabo karininkams"],
+            ["Iki 14 savaičių"],
+            ["Lietuvių"]
+          ],
+          [
+            ["Vytauto Didžiojo karininkų kursas (VDKK), L2B"],
+            ["Sausumos pajėgų vyresniesiems štabo karininkams"],
+            ["Iki 18 savaičių"],
+            ["Anglų"]
+          ],
+          [
+            ["Oro pajėgų vadų ir jaunesniųjų štabo karininkų kursas (KOP VJŠKK), L2A"],
+            ["Būsimiems baterijos ar eskadrilės vadams, Karinių oro pajėgų dalinio štabo karininkams"],
+            ["12 savaičių"],
+            ["–"]
+          ],
+          [
+            ["Oro pajėgų vadų ir štabo karininkų kursas (OPŠKK), L2B"],
+            ["Lietuvos, Latvijos ir Estijos karinių oro pajėgų štabo karininkams"],
+            ["17 savaičių"],
+            ["Anglų"]
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Apie kiekvieną kursą"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Būrio vado kursas (BVK)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas skirtas būrio vado kvalifikacijai įgyti, kad karys galėtų eiti būrio vado (karininko) pareigas. Kandidatuoti gali profesinės karo tarnybos kariai, turintys aukštąjį universitetinį išsilavinimą; kandidatai dalyvauja atrankoje. Kursas organizuojamas kartą per metus, registruojamasi savo dalinio Personalo skyriuje."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Reikalavimai kandidatui:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["baigtas skyriaus vado kursas;"],
+                  ["ne žemesnė kaip C sveikatos grupė;"],
+                  ["darbo kompiuteriu įgūdžiai (teksto, skaičiuoklių, pateikčių ir el. pašto programos);"],
+                  [
+                    "kurso metu privaloma gauti leidimą dirbti ar susipažinti su informacija, žymima slaptumo žyma „Slaptai“, ir atitinkamus NATO bei ES asmens patikimumo pažymėjimus."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " 32 savaitės: 4 savaitės – skyriaus vado rengimo etapas Lietuvos kariuomenės Sausumos pajėgų Juozo Lukšos mokymo centre, 28 savaitės – būrio vado rengimo etapas LKA. Į antrąjį etapą priimami tik sėkmingai baigusieji pirmąjį."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programa:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Lietuvos Respublikos politinė sandara ir nacionalinis saugumas"],
+                  ["Karo teorija ir karybos istorija"],
+                  ["Padalinių valdymo procedūros"],
+                  ["Taktika"],
+                  ["Ginklai ir šaudyba"],
+                  ["Karo inžinerija"],
+                  ["CHBRB gynyba"],
+                  ["Logistika ir medicina"],
+                  ["Paviršinė oro erdvės gynyba"],
+                  ["Ryšiai"],
+                  ["Karo topografija"],
+                  ["Informacinių operacijų pagrindai ir bendravimas su žiniasklaida"],
+                  ["Lyderystė ir karo psichologija"],
+                  ["Etika"],
+                  ["Karinis rengimas ir administravimas"],
+                  ["Teisės aktai ir krašto apsaugos statutai"],
+                  ["Ginkluoto konflikto teisė"],
+                  ["Fizinis rengimas"],
+                  ["Karių mokymo metodika"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Sėkmingai baigusiems suteikiama būrio vado kvalifikacija ir įteikiamas kurso baigimo pažymėjimas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Karininkų specialistų pagrindinio karinio parengimo kursas (KSPKPK)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas skirtas į profesinę karo tarnybą priimtiems, Lietuvos kariuomenei reikalingiems specialistams, turintiems aukštąjį išsilavinimą. Jo tikslas – suteikti bazinių karinių žinių ir praktinių įgūdžių, būtinų tarnybai pagal specialybę krašto apsaugos sistemos institucijose."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " 6 savaitės. Teorinėms ir praktinėms pratyboms LKA skiriama 130 val., praktinėms pratyboms Lietuvos kariuomenės poligone – 96 val., kompleksiniam egzaminui – 6 val."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programa.",
+                    "b": true
+                  },
+                  " Karybos administravimas, tarptautinė humanitarinė teisė, karybos pagrindai ir štabo darbas, ginkluotė, topografija, ryšiai ir karo inžinerijos pagrindai. Po 4 savaičių teorinio mokymo paskutines 2 savaites vyksta praktiniai užsiėmimai poligone, pabaigoje laikomas kompleksinis egzaminas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Sėkmingai baigusiems išduodamas kurso baigimo pažymėjimas ir teisės aktų nustatyta tvarka suteikiamas pirmasis karininko laipsnis. Laipsnis suteikiamas tarnybos vietoje."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Vytauto Didžiojo karininkų kursų vadų ir jaunesniųjų štabo karininkų kursas (VJŠKK), L2A",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kuopos vadų ir bataliono štabo karininkų kursas. Šio lygmens parengimas būtinas einant kapitono (kapitono leitenanto) lygmens pareigas, siekiant šio laipsnio ir kandidatuojant į aukštesnio lygmens Vytauto Didžiojo karininkų kursą (L2B)."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Apie 75 proc. kurso laiko skiriama karinių operacijų planavimui. Klausytojai taip pat mokosi lyderystės, planuoja ir organizuoja kuopos karinį rengimą, skaito karinę grožinę literatūrą ir rengia knygos recenziją. Kursas vyksta lietuvių kalba – tai padeda plėtoti lietuvišką karinę terminiją."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Reikalavimai kandidatui:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["ne žemesnis kaip vyresniojo leitenanto laipsnis;"],
+                  ["anglų kalba ne žemesniu kaip 2 lygiu pagal STANAG 6001;"],
+                  ["išlaikytas karinio fizinio parengtumo testas;"],
+                  [
+                    "paskutinių 12 mėn. tarnybos vertinimas, atitinkantis karininkų karjeros koncepcijos reikalavimus."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " Iki 14 savaičių: apie 440 mokymo valandų ir 40 valandų savarankiškam mokymuisi."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Pagrindiniai mokymo siekiniai:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["suformuoti taktikos pagrindus planuojant ir vykdant karines operacijas;"],
+                  ["analizuoti konvencinių priešiškų pajėgų struktūrą ir taktikos pagrindus;"],
+                  ["pagrįsti sprendimą planuojant ir vykdant kuopos karines operacijas;"],
+                  ["taikyti karinio sprendimo priėmimo procesą bataliono lygmeniu;"],
+                  ["planuoti ir organizuoti kuopos karinį rengimą;"],
+                  ["planuoti žmogiškuosius išteklius einant kuopos vado ar štabo karininko pareigas."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Sėkmingai baigusiems įteikiami kursų baigimo ženklai ir pažymėjimai. Geriausiam absolventui įteikiamas LKA viršininko vardinis apdovanojimas – lietuviškas kovos kirvis, geriausio rašto darbo autoriui – vardinis rašiklis."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Vytauto Didžiojo karininkų kursas (VDKK), L2B",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Tarptautinis Sausumos pajėgų vyresniųjų štabo karininkų rengimo kursas. Jis orientuotas į Lietuvos karininkus, tačiau mokytis atvyksta ir Azerbaidžano, Estijos, Latvijos, Lenkijos, Moldovos, Sakartvelo ir Ukrainos karininkai. Kursas vyksta anglų kalba, paprastai kartą per metus."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Tikslas – parengti karininkus, gebančius vykdyti Sausumos pajėgų karininkų funkcijas nacionaliniuose ir tarptautiniuose bataliono ir brigados lygmens štabuose. Baigę kursą, gavę majoro laipsnį ir ištarnavę ne mažiau kaip 3 metus, absolventai gali būti siunčiami į aukštesnio operacinio lygmens kursus Baltijos gynybos koledže Estijoje arba jiems prilygstančius kursus kitose šalyse."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Reikalavimai kandidatui:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["kapitono (kapitono leitenanto) laipsnis;"],
+                  ["ne mažiau kaip 6 tarnybos metai nuo pirmojo karininko laipsnio suteikimo;"],
+                  ["iki išleidimo į atsargą likę ne mažiau kaip 4 metai;"],
+                  ["nacionalinis slaptumo patikimumo pažymėjimas (pageidautina ir NATO SECRET);"],
+                  ["anglų kalba ne žemesniu kaip 2222 lygiu pagal STANAG 6001."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Tarnyba kuopos vado arba bataliono ar brigados štabo karininko pareigose – privalumas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " Iki 18 savaičių: apie 600 mokymo valandų ir 50 valandų savarankiškam mokymuisi."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Pagrindiniai mokymo siekiniai:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "analizuoti ir taikyti mišrios ginkluotės (angl. ",
+                    {
+                      "s": "Combined Arms",
+                      "i": true
+                    },
+                    ") principus karinėse operacijose;"
+                  ],
+                  ["susipažinti su krizių valdymo operacijų ir teritorinės gynybos principais;"],
+                  ["taikyti taktinio planavimo procesą bataliono ir brigados lygmeniu;"],
+                  [
+                    "suprasti tikslinio vadovavimo (angl. ",
+                    {
+                      "s": "Mission Command",
+                      "i": true
+                    },
+                    ") principus;"
+                  ],
+                  [
+                    "suprasti kovinės paramos ir kovinio aprūpinimo planavimo, valdymo ir koordinavimo principus;"
+                  ],
+                  ["susipažinti su informacinių operacijų ir jungtinių operacijų principais."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Klausytojai taip pat supažindinami su saugumo teorija, projektų valdymu, lyderyste ir kario etika, karo teorija ir tarptautine humanitarine teise, parengia rašto darbą apie pasirinkto mūšio taktiką."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Sėkmingai baigusiems įteikiami kursų baigimo ženklai ir pažymėjimai. Geriausiam absolventui įteikiamas LKA viršininko vardinis apdovanojimas – peilis-durklas, geriausio rašto darbo autoriui – vardinis rašiklis."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Oro pajėgų štabo karininkų kursų vadų ir jaunesniųjų štabo karininkų kursas (KOP VJŠKK), L2A",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas organizuojamas nuo 2023 m. Jo tikslas – parengti karininkus baterijos arba eskadrilės vado, dalinio štabo karininko ar Karinių oro pajėgų (KOP) vieneto specialisto pareigoms, atitinkančioms kapitono laipsnį."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Reikalavimai kandidatui:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["vyresniojo leitenanto laipsnis, turimas ne trumpiau kaip 1 metus;"],
+                  ["aukštasis išsilavinimas arba baigta užsienio karo mokymo įstaiga;"],
+                  ["ne mažiau kaip 3 tarnybos metai nuo pirmojo karininko laipsnio suteikimo;"],
+                  ["iki išleidimo į atsargą likę ne mažiau kaip 5 metai;"],
+                  [
+                    "leidimas dirbti ar susipažinti su informacija, žymima slaptumo žyma „Slaptai“ ar aukštesne;"
+                  ],
+                  ["anglų kalba ne žemesniu kaip 2 lygiu;"],
+                  ["išlaikytas karinio fizinio parengtumo testas;"],
+                  [
+                    "paskutinių 12 mėn. tarnybos vertinimas, atitinkantis karininkų karjeros koncepcijos reikalavimus."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " 12 savaičių, iki 480 mokymo valandų. Kurso metu karininkai aplanko KOP karinius vienetus."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programa.",
+                    "b": true
+                  },
+                  " Penki mokymo dalykai: lyderio ugdymas, karinė aviacija, taktika (taktikos pagrindai, padalinių valdymo procedūros, karinio sprendimo priėmimo procesas), pajėgų lygmens oro operacijų planavimas ir karinis administravimas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Baigusieji yra pasirengę eiti baterijos arba eskadrilės vado, karinio vieneto štabo karininko ar specialisto pareigas KOP arba kituose nacionaliniuose ir NATO štabuose ir kandidatuoti į OPŠKK (L2B) arba jam prilygstančius NATO kursus. Išlaikiusiems visus testus ir egzaminus įteikiamas kurso baigimo pažymėjimas ir ženklas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Kontaktai.",
+                    "b": true
+                  },
+                  " Oro pajėgų štabo karininkų kursai: tel. ",
+                  {
+                    "s": "+370 706 76 161",
+                    "a": "tel:+37070676161"
+                  },
+                  ", el. paštas ",
+                  {
+                    "s": "AFCSC@mil.lt",
+                    "a": "mailto:AFCSC@mil.lt"
+                  },
+                  "."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Oro pajėgų štabo karininkų kursų oro pajėgų vadų ir štabo karininkų kursas (OPŠKK), L2B",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas organizuojamas nuo 2004 m. Tai vienintelis tarptautinis kursas, skirtas trijų Baltijos šalių karinių oro pajėgų karininkams rengti. Jo tikslas – rengti štabo karininkus, gebančius planuoti ir vykdyti oro operacijas komponento lygmeniu, vartoti NATO apibrėžimus ir terminus, analizuoti situaciją ir laiku priimti sprendimus. Mokoma anglų kalba."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Reikalavimai kandidatui",
+                    "b": true
+                  },
+                  " (juos nustato Baltijos šalių kariuomenių vadai):"
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["kapitono (kapitono leitenanto) laipsnis;"],
+                  ["ne mažiau kaip 6 tarnybos metai nuo pirmojo karininko laipsnio suteikimo;"],
+                  ["iki išleidimo į atsargą likę ne mažiau kaip 4 metai;"],
+                  ["NATO slaptumo patikimumo pažymėjimas (iki SECRET);"],
+                  ["anglų kalba ne žemesniu kaip 2222 lygiu pagal STANAG 6001."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " 17 savaičių: iki 500 kontaktinių mokymo valandų ir 250 valandų savarankiškam mokymuisi. Į kursą įeina 2 savaičių vizitas į NATO šalių karinių oro pajėgų dalinius ir 1 savaitė mokymų Vokietijos oro pajėgų vadovavimo ir valdymo mokymo centre."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programa.",
+                    "b": true
+                  },
+                  " Keturios mokymo sritys:"
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "operacijų planavimas komponento lygmeniu: oro operacijų analizė ir planavimas, logistika, pajėgų apsauga, karo aviacija ir jos technologijos, jūrų ir sausumos pajėgų operacijų planavimo pagrindai;"
+                  ],
+                  [
+                    "politikos studijos: tarptautinių santykių ir saugumo teorijos, nacionalinio saugumo strategija, civilių ir karių bendradarbiavimas, tarptautinės organizacijos;"
+                  ],
+                  ["projektų vadyba;"],
+                  ["lyderystė ir karinė etika, ginkluoto konflikto teisė, bendravimas su žiniasklaida."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Baigusieji yra pasirengę eiti vadovaujamas pareigas KOP arba kituose nacionaliniuose ir NATO štabuose iki komponento lygmens ir kandidatuoti į Baltijos gynybos koledžo jungtinius vadų ir generalinio štabo karininkų kursus ar jiems prilygstančius NATO koledžų kursus. Įteikiami kursų baigimo ženklai ir pažymėjimai."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Kontaktai.",
+                    "b": true
+                  },
+                  " Oro pajėgų štabo karininkų kursai: tel. ",
+                  {
+                    "s": "+370 706 76 161",
+                    "a": "tel:+37070676161"
+                  },
+                  ", el. paštas ",
+                  {
+                    "s": "AFCSC@mil.lt",
+                    "a": "mailto:AFCSC@mil.lt"
+                  },
+                  "."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "artimiausių kursų datos ir registracijos terminai – pateiks LKA (ankstesnėje svetainėje nurodyta tik 2024 m. BVK registracija)"
+      },
+      {
+        "t": "gap",
+        "c": "BVK, KSPKPK, VJŠKK ir VDKK kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      },
+      {
+        "t": "gap",
+        "c": "BVK, KSPKPK ir KOP VJŠKK mokymo kalba ankstesnėje svetainėje nenurodyta"
+      }
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "route": "international",
+  "sources": [
+    "/erasmus/",
+    "/erasmus-politikos-nuostatai/",
+    "/tarptautiskumas/",
+    "/dvisalis-bendradarbiavimas/"
+  ],
+  "lt": {
+    "intro": "Kasmet daugiau kaip pusė trečio kurso kariūnų išvyksta studijuoti ar į trumpalaikius mainus kitų šalių karo akademijose.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "LKA – vienintelė aukštoji karo mokykla Lietuvoje, todėl pirmenybę teikia bendradarbiavimui su kitų Europos Sąjungos ir NATO šalių aukštosiomis karo mokyklomis. Akademija aktyviai dalyvauja Europos jaunųjų karininkų mainų iniciatyvoje ",
+          {
+            "s": "EMILYO",
+            "a": "https://www.emilyo.eu/"
+          },
+          " (angl. ",
+          {
+            "s": "European Initiative for the Exchange of Military Young Officers",
+            "i": true
+          },
+          "), jungiančioje 65 ES aukštąsias karo mokyklas."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kariūnų mainai"
+      },
+      {
+        "t": "p",
+        "c": ["Kiekvienais akademiniais metais LKA išsiunčia daugiau kaip 50 proc. III kurso kariūnų:"]
+      },
+      {
+        "t": "list",
+        "items": [["semestro studijų;"], ["į trumpalaikius mainus."]]
+      },
+      {
+        "t": "p",
+        "c": [
+          "IV kurso kariūnai gali išvykti rašyti baigiamojo darbo. Informacija kariūnams apie mainų galimybes skelbiama akademijos vidiniame portale."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "„Erasmus+“ veiklos"
+      },
+      {
+        "t": "p",
+        "c": ["Pagal programą „Erasmus+“ LKA vykdo:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["kariūnų mobilumą semestro studijoms;"],
+          ["kariūnų mobilumą praktikai;"],
+          ["trumpalaikį kariūnų mobilumą;"],
+          ["personalo mobilumą dėstymui;"],
+          ["personalo mobilumą mokymuisi."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA „Erasmus+“ kodas – LT VILNIUS16. Akademijai suteikta „Erasmus+“ aukštojo mokslo chartija 2021–2027 m. programos etapui (Nr. 101012604 – MAL ECHE 2021). Tai Europos Komisijos akreditacija, leidžianti dalyvauti programoje."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Daugiau apie programą: ",
+          {
+            "s": "Europos Komisijos „Erasmus+“ svetainė",
+            "a": "https://ec.europa.eu/programmes/erasmus-plus/"
+          },
+          ", ",
+          {
+            "s": "„Erasmus+“ mobilumo gidas",
+            "a": "https://www.mobilumogidas.lt/"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Personalo mainai"
+      },
+      {
+        "t": "p",
+        "c": ["LKA personalas pagal „Erasmus+“ gali išvykti dėstyti arba mokytis."]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Dėstytojų mainai – akademijos skatinama veikla. LKA dėstytojų paskaitos užsienyje ir užsienio dėstytojų mokymai kariūnams iš anksto derinami su mokslo grupių vadovais ir pripažįstami kaip studijų dalis."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Mobilumas mokymosi tikslais skirtas darbinėms, dalykinėms ir asmeninėms kompetencijoms tobulinti ir institucijų ryšiams stiprinti. Pirmenybė teikiama EMILYO veikloms ir LKA strateginių partnerių institucijoms."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Dvišalis bendradarbiavimas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pagal dvišalius susitarimus LKA glaudžiai bendradarbiauja su karinio profilio aukštosiomis mokyklomis: keičiasi kariūnais, kariais ir akademiniu personalu, rengia mokslo publikacijas."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Baltijos regionas:",
+              "b": true
+            },
+            " Estijos karo akademija, Latvijos nacionalinė gynybos akademija, Baltijos gynybos koledžas, Generolo Tado Kosciuškos sausumos pajėgų karo akademija."
+          ],
+          [
+            {
+              "s": "Jungtinės Amerikos Valstijos",
+              "b": true
+            },
+            " (kariūnų studijos ir pratybos): JAV karo akademija (West Point), Šiaurės Džordžijos universitetas, Virdžinijos karo institutas."
+          ],
+          [
+            {
+              "s": "Parama Ukrainai",
+              "b": true
+            },
+            " (partnerių kariūnų priėmimas į tarptautinius semestrus ir LKA tarptautinius renginius, anglų kalbos mokymas): Odesos karo akademija, Ukrainos karo akademija, Žytomyro S. P. Koroliovo karo institutas."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Tarptautiškumo nuostatos"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kuriame naudą ten, kur galime nuveikti daugiausia",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Pirmenybę teikiame bendradarbiavimui su kitomis ES ir NATO sąjungininkių aukštosiomis karo mokyklomis ir jų tinklais. Taip perimame senas tradicijas turinčių Europos karo universitetų patirtį ir prisidedame prie Lietuvos ir ES saugumo: padedame ugdyti Europos karininkų bendruomenę, kuri vertina ir siekia didinti karinių pajėgų tarptautinį sąveikumą."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Svarbiausia – kariūnai",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kariūnai yra ir kariai, todėl jiems dažnai sunkiau įsitraukti į tarptautines veiklas nei kitiems studentams. Tarptautinis mobilumas ugdo akademines ir tarpkultūrines kompetencijas, kurių reikės tarnaujant tarptautinėse operacijose ir studijuojant toliau. Skatiname dalines kariūnų studijas užsienyje, kviečiame vizituojančius dėstytojus ir sudarome palankias sąlygas atvykstantiems užsienio karo universitetų kariūnams."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Vykstame ir kviečiame dėstyti",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Daug dėmesio skiriame dėstytojų ir mokslo darbuotojų mobilumui kituose karo universitetuose ir institucijose, atliekančiose aukščiausio lygio saugumo ir gynybos tyrimus. Asmeniniu pasitikėjimu grįsti mokslininkų tinklai ir dėstytojų mainai stiprina kariūnų, studentų ir darbuotojų kompetenciją."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Mažiname administracines kliūtis",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Siekiame, kad studijas administruojanti komanda turėtų aukščiausias kompetencijas ir galėtų konsultuoti kitas krašto apsaugos sistemos institucijas. Mažiname administracines kliūtis tarptautiškumui, ieškodami būdų visus dokumentus tvarkyti elektroniniu būdu."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Tarptautiškumas – trečioji universiteto misija",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kad sukurtume nacionaliniam saugumui ir gynybai svarbias inovacijas, turime glaudžiai bendradarbiauti su partneriais kitose Europos valstybėse. Siekiame dalyvauti Europos universitetų, saugumo institucijų ir pramonės tinkluose."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "partnerinių užsienio mokyklų sąrašas ir „Erasmus+“ studento chartija bus pridėti vėliau"
+      },
+      {
+        "t": "gap",
+        "c": "„Erasmus+“ koordinatorių kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      },
+      {
+        "t": "gap",
+        "c": "tarptautiškumo nuostatos ankstesnėje svetainėje siejamos su LKA strategija 2018–2024 m.; ar jos tebegalioja, patikslins LKA"
+      }
+    ]
+  }
+}

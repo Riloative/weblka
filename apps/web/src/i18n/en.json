@@ -266,5 +266,13 @@
   "route.progDefence": "Defence Studies",
   "route.progTech": "Defence Technologies",
   "route.leadership": "Military leadership",
-  "route.militaryTraining": "Military training"
+  "route.militaryTraining": "Military training",
+  "route.partTime": "Part-time bachelor's studies",
+  "route.masters": "Master's studies",
+  "route.masterDefence": "Defence Studies (master's)",
+  "route.masterDiplomacy": "Military Diplomacy",
+  "route.doctorate": "Doctoral studies",
+  "route.officerCourses": "Officer courses",
+  "route.languageCourses": "Foreign language courses",
+  "route.international": "International studies and Erasmus+"
 }

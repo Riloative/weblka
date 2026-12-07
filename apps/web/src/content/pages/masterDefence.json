@@ -1,0 +1,250 @@
+{
+  "route": "masterDefence",
+  "sources": ["/magistranturos-studijos-gynybos-studijos/"],
+  "lt": {
+    "intro": "Magistrantūros programa, rengianti vadovus ginkluotųjų pajėgų ir saugumo institucijų padaliniams.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Programa rengia specialistus, gebančius veiksmingai vadovauti ginkluotųjų pajėgų ir saugumo institucijų padaliniams sudėtingomis ir neapibrėžtomis sąlygomis, skatinti pavaldinių kūrybiškumą ir iniciatyvą, siūlyti, vertinti ir įgyvendinti gynybos politikos pokyčius."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studentai mokosi taikyti naujausias vadybos teorijas, pagal aplinkybes parinkti sprendimų priėmimo ir įgyvendinimo metodus, studijuoja politinį ir teisinį ginkluotųjų pajėgų veiklos kontekstą nacionaliniu, NATO ir pasauliniu lygmeniu."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programos duomenys"
+      },
+      {
+        "t": "table",
+        "caption": "Magistrantūros programos „Gynybos studijos“ duomenys",
+        "rows": [
+          [["Studijų krypties grupė"], ["Visuomenės saugumas (J)"]],
+          [["Studijų kryptis"], ["Gynybos studijos (J08)"]],
+          [["Suteikiama kvalifikacija"], ["Visuomenės saugumo magistras"]],
+          [["Valstybinis kodas"], ["6211SX001"]],
+          [["Kodas pagal ISCED"], ["7471031"]],
+          [["Studijų forma"], ["Ištęstinė"]],
+          [["Trukmė"], ["2 metai"]],
+          [["Apimtis"], ["90 ECTS kreditų"]],
+          [["Akredituota"], ["Iki 2030 m. sausio 17 d."]],
+          [["Priimta 2022 m."], ["8 studentai"]],
+          [["Priimta 2023 m."], ["10 studentų"]],
+          [["Priimta 2024 m."], ["5 studentai"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Studijų dalykai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Programą sudaro 90 ECTS kreditų: 60 – gilinamųjų studijų dalykai, 30 – magistro baigiamasis darbas. Jis rašomas ketvirtą semestrą ir ginamas birželį viešame Magistro baigiamųjų darbų gynimo komisijos posėdyje."
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "I semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Karinė jurisprudencija (5 ECTS)"],
+                  ["Mokslinių tyrimų metodologija (5 ECTS)"],
+                  ["Viešojo valdymo modeliai gynybos sektoriuje (5 ECTS)"],
+                  ["Globalus saugumas (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "II semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Tarptautinės organizacijos ir bendradarbiavimas (5 ECTS)"],
+                  ["Gynybos pokyčių ir inovacijų valdymas (5 ECTS)"],
+                  ["Finansų valdymas gynybos sistemoje (5 ECTS)"],
+                  ["Sprendimų priėmimo teorijos (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "III semestras",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Privalomasis dalykas:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [["Gynybos politika (5 ECTS)"]]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Pasirenkamas pajėgų vystymo ir parengties sistemų dalykų blokas:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Gynybos projektų valdymas (5 ECTS)"],
+                  ["Karinio personalo ugdymas (5 ECTS)"],
+                  ["Rizikų ir nepaprastųjų situacijų valdymas (5 ECTS)"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Pasirenkamas pajėgų panaudojimo ir užtikrinimo sistemų dalykų blokas:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Naujosios technologijos karyboje (5 ECTS)"],
+                  ["Aprūpinimo sistemos organizavimas (5 ECTS)"],
+                  ["Operacijų valdymas (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "IV semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [["Magistro baigiamasis darbas (30 ECTS)"]]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip vyksta studijos"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Dalis paskaitų vyksta sesijomis: įžanginė sesija trunka 2 savaites, antroji – iki 4 savaičių, trečioji – 2 savaites. Tarp sesijų tarpiniai atsiskaitymai ir konsultacijos vyksta nuotoliniu būdu darbo dienomis nuo 18 val., po 4 akademines valandas kiekvienam dalykui."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijos orientuotos į studentą ir grindžiamos mokslo tyrimais. Per paskaitas, diskusijas, pratybas ir seminarus taikomi aktyvūs metodai: diskusijos, minčių žemėlapiai, pristatymai, praktinių problemų sprendimas, darbas grupėmis. Rezultatai vertinami testais, rašto darbais, pristatymais, esė, problemų sprendimo užduotimis, projektais ir magistro darbo gynimu; taikomas kaupiamasis vertinimas."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Ko išmoksi"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Žinios ir jų taikymas.",
+              "b": true
+            },
+            " Žinoti ir profesinėje veikloje taikyti naujausių mokslinių tyrimų rezultatais pagrįstas išteklių valdymo priemones, darančias mažiausią neigiamą poveikį aplinkai, visuomenei ir šalies ekonomikai."
+          ],
+          [
+            {
+              "s": "Tyrimai.",
+              "b": true
+            },
+            " Analizuoti ir kritiškai vertinti šalies gynybai reikalingų išteklių sistemą, priimti sprendimus, leidžiančius kurti alternatyvius jos variantus taikos, krizių ir karo metu."
+          ],
+          [
+            {
+              "s": "Specialieji gebėjimai.",
+              "b": true
+            },
+            " Parinkti inovatyvias priemones, užtikrinančias tinkamą gynybos išteklių naudojimą mobilizacijai ir priimančiosios šalies paramai organizuoti."
+          ],
+          [
+            {
+              "s": "Socialiniai gebėjimai.",
+              "b": true
+            },
+            " Aiškiai ir argumentuotai perteikti informaciją daugiakultūrėje aplinkoje, dirbti savarankiškai ir komandoje, prisiimti atsakomybę už veiklos kokybę ir imtis lyderio vaidmens."
+          ],
+          [
+            {
+              "s": "Asmeniniai gebėjimai.",
+              "b": true
+            },
+            " Savarankiškai tobulėti profesinėje srityje ir, remiantis sisteminiu bei kritiniu mąstymu, priimti inovatyvius sprendimus suvokiant jų poveikį ginkluotosioms pajėgoms, visuomenei ir aplinkai."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "studijų rezultatų aprašymas ankstesnėje svetainėje kalba apie gynybos išteklių valdymą – gali būti likęs iš ankstesnės programos; patikslins LKA"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Karjera"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Programa pirmiausia ugdo kompetencijas, kurių reikia Lietuvos kariuomenės, kitų krašto apsaugos sistemos ir valstybės saugumo institucijų padalinių vadovams ir specialistams. Visuomenės saugumo magistro laipsnis taip pat leidžia dirbti kitose viešojo ir privataus sektoriaus organizacijose, ypač saugumo užtikrinimo, organizacinių procesų planavimo, įgyvendinimo ir kontrolės srityse, ir siekti mokslų daktaro laipsnio ",
+          {
+            "s": "doktorantūroje",
+            "r": "doctorate"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kaip stoti, skaityk puslapyje ",
+          {
+            "s": "Magistrantūra",
+            "r": "masters"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "Studijų kokybės vertinimo centro 2022 m. vertinimo dokumentai bus pridėti vėliau"
+      },
+      {
+        "t": "gap",
+        "c": "programos vadovo kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      }
+    ]
+  }
+}

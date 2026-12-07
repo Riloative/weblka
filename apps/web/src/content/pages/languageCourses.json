@@ -1,0 +1,156 @@
+{
+  "route": "languageCourses",
+  "sources": ["/uzsienio-kalbu-kursai/"],
+  "lt": {
+    "intro": "Anglų ir kitų užsienio kalbų kursai krašto apsaugos sistemos kariams ir darbuotojams. Juos organizuoja LKA Užsienio kalbų centras.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Kursai skirti krašto apsaugos sistemos ir kitų institucijų atstovams, kurie dalyvauja daugianacionalinėse NATO, Jungtinių Tautų ar Europos Sąjungos misijose ir operacijose, kelia kvalifikaciją užsienyje ar atlieka užduotis, kurioms reikia užsienio kalbų. Kalbos mokėjimo lygiai nustatomi pagal standartą LKS STANAG 6001."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Bendrieji anglų kalbos kursai"
+      },
+      {
+        "t": "table",
+        "caption": "Bendrieji anglų kalbos kursai ir jų trukmė",
+        "head": true,
+        "rows": [
+          [["Kursas"], ["Trukmė"], ["Tikslas"]],
+          [
+            ["Papildomo įvadinio lygio"],
+            ["6 savaitės"],
+            [
+              "Susipažinti su pagrindiniais gramatikos ir žodyno principais (0+ lygis). Skirta nesimokiusiems anglų kalbos ir per testą AKAT surinkusiems 0–30 balų"
+            ]
+          ],
+          [
+            ["Įvadinio lygio"],
+            ["4 savaitės"],
+            [
+              "Įtvirtinti pagrindinius gramatikos ir žodyno principus (0+ lygis). Sudėtinė Pirmo lygio kursų dalis: baigusieji iškart tęsia Pirmo lygio kursus"
+            ]
+          ],
+          [["Pirmo lygio"], ["14 savaičių"], ["Pasiekti pirmą kalbos mokėjimo lygį"]],
+          [
+            ["Pirmo lygio kartojimo"],
+            ["6 savaitės"],
+            ["Pakartoti Pirmo lygio medžiagą pagal sutrumpintą programą"]
+          ],
+          [["Antro lygio"], ["18 savaičių"], ["Pasiekti antrą kalbos mokėjimo lygį"]],
+          [
+            ["Antro lygio kartojimo"],
+            ["6 savaitės"],
+            ["Pakartoti Antro lygio medžiagą pagal sutrumpintą programą"]
+          ],
+          [
+            ["Trečio lygio"],
+            ["24 savaitės: du etapai po 12 savaičių su pertrauka (iki 6 savaičių)"],
+            ["Pasiekti trečią kalbos mokėjimo lygį"]
+          ],
+          [
+            ["Trečio lygio kartojimo"],
+            ["6 savaitės"],
+            ["Pakartoti Trečio lygio medžiagą pagal sutrumpintą programą"]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pirmo, antro ir trečio lygio kursuose vienodai ugdomos visos keturios kalbinės veiklos rūšys: klausymas, kalbėjimas, skaitymas ir rašymas. Per kursus klausytojai laiko pažangos testus, kurių rezultatų vidurkis sudaro įvertinimą. Trečio lygio kursų paskutinę savaitę laikomas LKS STANAG 6001 testas, kurį vykdo Mokymo ir doktrinų valdybos štabo Anglų kalbos testavimo skyrius."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Tarptautiniai antro ir trečio lygio anglų kalbos kursai organizuojami pagal tuos pačius reikalavimus; juose abiejų lygių klausytojai vertinami taip, kaip Trečio lygio kursuose."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Specialieji anglų kalbos kursai"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "IMET anglų kalbos kursai",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursai pagal Jungtinių Amerikos Valstijų tarptautinio karinio mokymo ir rengimo programą (IMET) skirti kariams ir valstybės tarnautojams, atrinktiems mokytis JAV. Mokoma pagal JAV karinio kalbų instituto metodiką. Trukmė – iki 16 savaičių, atsižvelgiant į AKAT balus. Klausytojus testuoja Mokymo ir doktrinų valdybos štabo Anglų kalbos testavimo skyrius."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Specializuoti anglų kalbos kursai",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Skirti tam tikros srities anglų kalbos terminijai, specialiosioms žinioms ir įgūdžiams tobulinti. Vertinama testais kas savaitę arba taip, kaip numatyta kursų programoje; pabaigoje išvedamas rezultatų vidurkis."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Parengiamieji kursai karininkams, vykstantiems į karjeros kursus užsienyje (BDCL)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Tikslas – pagerinti akademinio rašymo, skaitymo ir pristatymų rengimo įgūdžius. Trukmė – 5 savaitės. Siunčiami Lietuvos kariuomenės karininkai, vykstantys mokytis į karjeros kursus užsienyje (taip pat atsarginiai kandidatai), turintys antrą anglų kalbos mokėjimo lygį. Pabaigoje vertinamas akademinio rašymo darbas ir nurodyta tema parengtas pristatymas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Jungtinės paramos ugnimi valdymo specialistų kursai (JPUVS)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Tikslas – pasiekti trečią anglų kalbos mokėjimo lygį, ypač daug dėmesio skiriant klausymui ir kalbėjimui. Trukmė – 6 savaitės. Siunčiami Specialiųjų operacijų pajėgų jungtinės paramos ugnimi valdymo specialistai ar kandidatai (esant laisvų vietų – ir kitų Lietuvos kariuomenės vienetų), turintys antrą anglų kalbos mokėjimo lygį. Paskutinę savaitę laikomas LKS STANAG 6001 testas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Parengiamieji kursai vykstantiems tarnauti į užsienį (PKU)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Tikslas – tobulinti turimas anglų kalbos žinias, ypatingą dėmesį skiriant kalbėjimui. Trukmė – 5 savaitės. Siunčiamas krašto apsaugos sistemos personalas, atrinktas tarnauti užsienio valstybėse (taip pat atsarginiai kandidatai), turintis antrą anglų kalbos mokėjimo lygį. Vertinama pagal pažangos testų rezultatų vidurkį."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kitų užsienio kalbų kursai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kursai suteikia bazinių kitų užsienio kalbų žinių arba padeda tobulinti turimas. Jie organizuojami pagal Europos Tarybos „Bendruosius Europos kalbų mokymosi, mokymo ir vertinimo metmenis“. Trukmė – nuo 6 iki 18 savaičių, pagal atitinkamos kalbos poreikį. Prieš kursus Užsienio kalbų centras patikrina klausytojų žinias ir paskirsto juos į grupes pagal lygį. Žinios tikrinamos testais viso kurso metu, pabaigoje išvedamas rezultatų vidurkis."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "kaip patekti į kursus (kas siunčia, kur kreiptis) ir artimiausių kursų tvarkaraštis – pateiks LKA"
+      }
+    ]
+  }
+}

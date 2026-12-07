@@ -1,0 +1,160 @@
+{
+  "route": "masters",
+  "sources": ["/magistrantura/"],
+  "lt": {
+    "intro": "Ištęstinės magistrantūros studijos tarnaujantiems ir dirbantiems krašto apsaugos sistemoje: dveji metai, dvi programos, magistro diplomas.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programos"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Gynybos studijos",
+              "r": "masterDefence"
+            },
+            " – visuomenės saugumo magistras."
+          ],
+          [
+            {
+              "s": "Karinė diplomatija",
+              "r": "masterDiplomacy"
+            },
+            " – socialinių mokslų magistras."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas gali stoti"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Į ištęstines antrosios pakopos studijas konkurso tvarka priimami pirmosios pakopos universitetines studijas baigę:"
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "profesinės karo tarnybos kariai, turintys Lietuvos kariuomenės vado sprendimą leisti stoti į LKA;"
+          ],
+          [
+            "kariai savanoriai, krašto apsaugos sistemos valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis, turintys krašto apsaugos ministro arba jo įgalioto asmens sprendimą leisti stoti į LKA;"
+          ],
+          [
+            "kitų valstybės institucijų valstybės tarnautojai – pagal Krašto apsaugos ministerijos susitarimus su tomis institucijomis."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariai savanoriai prašymą dėl leidimo stoti teikia rinktinės, kurioje tarnauja, Personalo skyriui."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Stojimo eiga"
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "Leidimas stoti.",
+              "b": true
+            },
+            " Gaunamas Lietuvos kariuomenės vado arba krašto apsaugos ministro (jo įgalioto asmens) sprendimas."
+          ],
+          [
+            {
+              "s": "Prašymas.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Dokumentų pateikimas.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Papildomi egzaminai",
+              "b": true
+            },
+            " – jei jų reikia."
+          ],
+          [
+            {
+              "s": "Stojimo rezultatai.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Studijų sutartis.",
+              "b": true
+            }
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "kito priėmimo terminai – pateiks LKA; 2026 m. priėmimui leidimą stoti reikėjo gauti iki kovo 15 d."
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Reikalavimai"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Baigtos pirmosios pakopos universitetinės studijos."],
+          [
+            "Baigusiems pirmosios pakopos neuniversitetines studijas – akredituotoje Lietuvos aukštojoje mokykloje sėkmingai baigta papildoma studijų programa."
+          ],
+          [
+            "Jei magistrantūros studijų kryptis nesutampa su baigtų bakalauro studijų kryptimi – LKA viršininko nustatyta tvarka išlaikyti trūkstamų papildomųjų studijų dalykų egzaminai. Papildomąsias studijas sudaro privalomieji bakalauro studijų pagrindų dalykai, būtini sėkmingoms magistrantūros studijoms."
+          ],
+          ["Leidimas stoti į LKA."]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "stojimo taisyklių dokumentas bus pridėtas vėliau"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kur kreiptis"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijų skyrius: tel. ",
+          {
+            "s": "+370 706 84 597",
+            "a": "tel:+37070684597"
+          },
+          ", el. paštas ",
+          {
+            "s": "priemimo.komisija@mil.lt",
+            "a": "mailto:priemimo.komisija@mil.lt"
+          },
+          "."
+        ]
+      }
+    ]
+  }
+}

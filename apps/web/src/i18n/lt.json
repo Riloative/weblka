@@ -266,5 +266,13 @@
   "route.progDefence": "Gynybos studijos",
   "route.progTech": "Gynybos technologijos",
   "route.leadership": "Karinė lyderystė",
-  "route.militaryTraining": "Karinis rengimas"
+  "route.militaryTraining": "Karinis rengimas",
+  "route.partTime": "Ištęstinės bakalauro studijos",
+  "route.masters": "Magistrantūra",
+  "route.masterDefence": "Gynybos studijos (magistrantūra)",
+  "route.masterDiplomacy": "Karinė diplomatija",
+  "route.doctorate": "Doktorantūra",
+  "route.officerCourses": "Karininkų kursai",
+  "route.languageCourses": "Užsienio kalbų kursai",
+  "route.international": "Tarptautinės studijos ir „Erasmus+“"
 }

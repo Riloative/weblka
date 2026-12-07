@@ -1,0 +1,214 @@
+{
+  "route": "masterDiplomacy",
+  "sources": ["/magistranturos-studijos-karine-diplomatija/"],
+  "lt": {
+    "intro": "Magistrantūros programa, rengianti tarptautinio saugumo ir konfliktų ekspertus.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Programa rengia ekspertus, gebančius analizuoti tarptautinio saugumo procesus ir tarptautinius konfliktus iš skirtingų tarptautinių santykių ir konfliktų teorijų perspektyvų ir siūlyti tinkamus jų sprendimo būdus, remiantis diplomatijos teorija ir mokslinių tyrimų įgūdžiais."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studentai nagrinėja tarptautinio saugumo iššūkių ir konfliktų priežastis, eigą ir sprendimo būdus, remdamiesi klasikinėmis ir naujausiomis teorijomis, geopolitiniu ir istoriniu kontekstu, diplomatijos ir tarptautinės teisės žiniomis. Jie mokosi atlikti mokslinius tyrimus kiekybiniais, kokybiniais ir mišriaisiais metodais ir teikti rekomendacijas dėl užsienio ir saugumo politikos bei diplomatinių sprendimų."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programos duomenys"
+      },
+      {
+        "t": "table",
+        "caption": "Magistrantūros programos „Karinė diplomatija“ duomenys",
+        "rows": [
+          [["Studijų krypties grupė"], ["Socialiniai mokslai (J)"]],
+          [["Studijų kryptis"], ["Politikos mokslai (J02)"]],
+          [["Suteikiama kvalifikacija"], ["Socialinių mokslų magistras"]],
+          [["Valstybinis kodas"], ["6211JX001"]],
+          [["Kodas pagal ISCED"], ["7470312"]],
+          [["Studijų forma"], ["Ištęstinė"]],
+          [["Trukmė"], ["2 metai"]],
+          [["Apimtis"], ["90 ECTS kreditų"]],
+          [["Akredituota"], ["Iki 2032 m. rugsėjo 1 d."]],
+          [["Priimta 2022 m."], ["11 studentų"]],
+          [["Priimta 2023 m."], ["8 studentai"]],
+          [["Priimta 2024 m."], ["4 studentai"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Studijų dalykai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Programą sudaro 90 ECTS kreditų: 60 – gilinamųjų studijų dalykai, 30 – magistro baigiamasis darbas. Jis rašomas trečią ir ketvirtą semestrą ir ginamas birželį viešame Magistro baigiamųjų darbų gynimo komisijos posėdyje."
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "I semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Gynybos politikos studijos (5 ECTS)"],
+                  ["Karo ir diplomatijos istorija (5 ECTS)"],
+                  ["Tarptautinių santykių teorijos (5 ECTS)"],
+                  ["Karo studijos (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "II semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Diplomatijos teorija ir praktika (5 ECTS)"],
+                  ["Užsienio politikos analizė (5 ECTS)"],
+                  ["NATO ir ES gynybos ir saugumo politika (5 ECTS)"],
+                  ["Strateginės studijos (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "III semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Strateginė komunikacija (5 ECTS)"],
+                  ["Ginklų kontrolė (5 ECTS)"],
+                  ["Tarptautinių santykių ir saugumo tyrimų metodologija (5 ECTS)"],
+                  ["Taikos ir konfliktų studijos tarptautiniuose santykiuose (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "IV semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [["Magistro baigiamasis darbas (30 ECTS)"]]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip vyksta studijos"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Dalis paskaitų vyksta sesijomis: įžanginė sesija trunka 2 savaites, antroji – iki 4 savaičių, trečioji – 2 savaites. Tarp sesijų tarpiniai atsiskaitymai ir konsultacijos vyksta nuotoliniu būdu darbo dienomis nuo 18 val., po 4 akademines valandas kiekvienam dalykui."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijos orientuotos į studentą ir grindžiamos mokslo tyrimais. Per paskaitas, diskusijas, seminarus ir savarankišką darbą studentai nagrinėja tarptautinio saugumo iššūkius, konfliktus ir jų reguliavimą, pasitelkdami praktinius pavyzdžius, žemėlapius ir statistinius duomenis, dirba grupėmis, analizuoja mokslinę literatūrą. Pasiekimai vertinami egzaminais raštu, rašto darbais, atvejų analizėmis, pristatymais, simuliacijomis ir magistro baigiamuoju darbu; taikomas kaupiamasis vertinimas."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Ko išmoksi"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Žinios ir jų taikymas.",
+              "b": true
+            },
+            " Įvardyti tarptautinių konfliktų ir saugumo iššūkių priežastis, jų geopolitinį, istorinį ir ekonominį kontekstą, klasikines ir naujausias tarptautinių santykių, karo ir konfliktų teorijas, diplomatijos ir tarptautinės teisės problemas."
+          ],
+          [
+            {
+              "s": "Tyrimai.",
+              "b": true
+            },
+            " Savarankiškai atlikti tarptautinio saugumo ir konfliktų tyrimus, taikant įvairias teorines prieigas, kokybinius ir kiekybinius metodus, įvertinant jų patikimumą ir ribotumą, ir teikti subalansuotas rekomendacijas."
+          ],
+          [
+            {
+              "s": "Specialieji gebėjimai.",
+              "b": true
+            },
+            " Kritiškai vertinti saugumo, konfliktų ir diplomatijos procesus nacionaliniu, regioniniu ir pasauliniu lygmeniu, papildant tarptautinį diskursą savo tyrimais ir publikacijomis."
+          ],
+          [
+            {
+              "s": "Socialiniai gebėjimai.",
+              "b": true
+            },
+            " Kokybiškai pristatyti tyrimus Lietuvos ir užsienio akademinei bendruomenei ir viešosiose diskusijose, vadovaujantis profesine etika ir pilietiškumu."
+          ],
+          [
+            {
+              "s": "Asmeniniai gebėjimai.",
+              "b": true
+            },
+            " Kritiškai vertinti naujausius mokslinių tyrimų rezultatus ir teikti inovatyvius sprendimus, vadovaujantis valstybės ir jos sąjungininkų interesais bei tarptautine teise, suvokiant atsakomybę už sprendimų pasekmes."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Karjera"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Programos studentai tarnauja Lietuvos krašto apsaugos sistemoje arba dirba jos institucijose. Baigus magistrantūrą atsiveria galimybė siekti karinio paaukštinimo."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Baigusieji gali tęsti studijas politikos mokslų ",
+          {
+            "s": "doktorantūroje",
+            "r": "doctorate"
+          },
+          " LKA arba kitame Lietuvos ar užsienio universitete."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kaip stoti, skaityk puslapyje ",
+          {
+            "s": "Magistrantūra",
+            "r": "masters"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "Studijų kokybės vertinimo centro 2025 m. vertinimo dokumentai bus pridėti vėliau"
+      },
+      {
+        "t": "gap",
+        "c": "programos vadovo kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      }
+    ]
+  }
+}

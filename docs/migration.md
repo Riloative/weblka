@@ -105,7 +105,7 @@ How the old sections fall into the new sitemap (`docs/sitemap.md`):
 
 Most of these new sub-pages do not exist yet. They are being built section by section as text pages in the repository (`apps/web/src/content/pages/`, decision of 2026-12-04), without pictures and documents for now. Each file lists the old addresses it replaces in `sources`; the redirect list will be made from those.
 
-Done so far: Stojantiesiems → Kodėl LKA, Pasiruošk atrankai ir studijoms, Kariūno gyvenimas, Tarnyba Lietuvos kariuomenėje; Studijos → Nuolatinės bakalauro studijos → Gynybos studijos, Gynybos technologijos, Karinė lyderystė, Karinis rengimas.
+Done so far: Stojantiesiems → Kodėl LKA, Pasiruošk atrankai ir studijoms, Kariūno gyvenimas, Tarnyba Lietuvos kariuomenėje; Studijos → Nuolatinės bakalauro studijos → Gynybos studijos, Gynybos technologijos, Karinė lyderystė, Karinis rengimas; Studijos → Kariams ir KAM darbuotojams (now a section list) → Ištęstinės bakalauro studijos, Magistrantūra (Gynybos studijos, Karinė diplomatija), Doktorantūra, Karininkų kursai (six courses on one page), Užsienio kalbų kursai; Studijos → Tarptautinės studijos ir „Erasmus+“.
 
 Rich text in the CMS has no tables, and the old pages use them (admission scores, course plans). Either the editor gains a table block or each table is turned into a list by hand; to be decided when the pages are built.
 
