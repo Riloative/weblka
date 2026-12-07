@@ -15,7 +15,7 @@ describe("text pages kept in the repository", () => {
 
   it("finds a page's text by route and language", () => {
     expect(contentFor("prepare", "lt")?.blocks.length).toBeGreaterThan(3);
-    expect(contentFor("prepare", "en")).toBeNull();
+    expect(contentFor("prepare", "en")?.blocks.length).toBeGreaterThan(3);
     expect(contentFor("home", "lt")).toBeNull();
   });
 

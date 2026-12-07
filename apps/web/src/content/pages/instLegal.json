@@ -101,5 +101,110 @@
         "c": "senojoje svetainėje LURK santrumpa neišskleista: išskleidimą turi patvirtinti LKA"
       }
     ]
+  },
+  "en": {
+    "intro": "The legal acts LKA follows in its work.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Main legal acts"
+      },
+      {
+        "t": "p",
+        "c": ["The texts are in Lithuanian."]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Statute of LKA",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.85019/asr"
+            }
+          ],
+          [
+            {
+              "s": "Law on Higher Education and Research",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.343430"
+            }
+          ],
+          [
+            {
+              "s": "Statute of Military Service",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.315695"
+            }
+          ],
+          [
+            {
+              "s": "Disciplinary Statute of the Armed Forces",
+              "a": "https://www.e-tar.lt/portal/lt/legalActEditions/TAR.29CFE27F6B13?faces-redirect=true"
+            }
+          ],
+          [
+            {
+              "s": "Law on the Organisation of the National Defence System and Military Service",
+              "a": "https://www.e-tar.lt/portal/lt/legalActEditions/TAR.15C705E93776?faces-redirect=true"
+            }
+          ],
+          [
+            {
+              "s": "Declarations of the Lithuanian University Rectors' Conference (LURK)",
+              "a": "https://lurk.lt/index.php/dokumentai/lurk-deklaracijos/"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Related topics"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Legal acts on corruption prevention – in the section ",
+            {
+              "s": "Corruption prevention",
+              "r": "instAnticorruption"
+            },
+            "."
+          ],
+          [
+            "Legal acts on whistleblower protection – in the section ",
+            {
+              "s": "Whistleblower protection",
+              "r": "instWhistleblowers"
+            },
+            "."
+          ],
+          [
+            "Legal acts on the processing of personal data – in the section ",
+            {
+              "s": "Personal data protection",
+              "r": "instDataProtection"
+            },
+            "."
+          ],
+          [
+            "LKA's strategy – on the page ",
+            {
+              "s": "Strategy",
+              "r": "strategy"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "LKA's internal legal acts (the procedure for the assessment and competition of lecturers and researchers, the remuneration procedure and others) will be added when documents are moved"
+      },
+      {
+        "t": "gap",
+        "c": "the previous website does not expand the abbreviation LURK: LKA must confirm the expansion"
+      }
+    ]
   }
 }

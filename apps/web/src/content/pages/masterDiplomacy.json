@@ -210,5 +210,219 @@
         "c": "programos vadovo kontaktai bus pridėti gavus LKA sutikimą skelbti"
       }
     ]
+  },
+  "en": {
+    "intro": "A master's programme that educates experts in international security and conflicts.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "The programme educates experts able to analyse international security processes and international conflicts from the perspectives of different theories of international relations and conflict, and to propose suitable ways of resolving them, relying on the theory of diplomacy and research skills."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Students examine the causes, course and ways of resolving international security challenges and conflicts, drawing on classical and the latest theories, the geopolitical and historical context, and knowledge of diplomacy and international law. They learn to carry out research using quantitative, qualitative and mixed methods and to make recommendations on foreign and security policy and diplomatic decisions."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programme details"
+      },
+      {
+        "t": "table",
+        "caption": "Details of the Military Diplomacy master's programme",
+        "rows": [
+          [["Group of study fields"], ["Social sciences (J)"]],
+          [["Study field"], ["Political sciences (J02)"]],
+          [["Qualification awarded"], ["Master of Social Sciences"]],
+          [["State code"], ["6211JX001"]],
+          [["ISCED code"], ["7470312"]],
+          [["Mode of study"], ["Part-time"]],
+          [["Duration"], ["2 years"]],
+          [["Volume"], ["90 ECTS credits"]],
+          [["Accredited"], ["Until 1 September 2032"]],
+          [["Admitted in 2022"], ["11 students"]],
+          [["Admitted in 2023"], ["8 students"]],
+          [["Admitted in 2024"], ["4 students"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Subjects"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The programme consists of 90 ECTS credits: 60 for advanced study subjects and 30 for the master's thesis. The thesis is written in the third and fourth semesters and defended in June at a public meeting of the Master's Thesis Defence Board."
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Semester 1",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Defence Policy Studies (5 ECTS)"],
+                  ["History of War and Diplomacy (5 ECTS)"],
+                  ["Theories of International Relations (5 ECTS)"],
+                  ["War Studies (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 2",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Theory and Practice of Diplomacy (5 ECTS)"],
+                  ["Foreign Policy Analysis (5 ECTS)"],
+                  ["NATO and EU Defence and Security Policy (5 ECTS)"],
+                  ["Strategic Studies (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 3",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Strategic Communication (5 ECTS)"],
+                  ["Arms Control (5 ECTS)"],
+                  ["Research Methodology of International Relations and Security (5 ECTS)"],
+                  ["Peace and Conflict Studies in International Relations (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 4",
+            "a": [
+              {
+                "t": "list",
+                "items": [["Master's Thesis (30 ECTS)"]]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "How the studies are organised"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Some lectures are held in sessions: the introductory session lasts 2 weeks, the second up to 4 weeks and the third 2 weeks. Between sessions, interim assessments and consultations are held remotely on working days from 18:00, 4 academic hours for each subject."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The studies are student-centred and research-based. In lectures, discussions, seminars and independent work students examine international security challenges, conflicts and their regulation using practical examples, maps and statistical data, work in groups and analyse academic literature. Achievement is assessed by written examinations, written papers, case analyses, presentations, simulations and the master's thesis; cumulative assessment is used."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "What you will learn"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Knowledge and its application.",
+              "b": true
+            },
+            " To name the causes of international conflicts and security challenges, their geopolitical, historical and economic context, classical and the latest theories of international relations, war and conflict, and problems of diplomacy and international law."
+          ],
+          [
+            {
+              "s": "Research.",
+              "b": true
+            },
+            " To carry out research on international security and conflicts independently, applying various theoretical approaches and qualitative and quantitative methods, assessing their reliability and limits, and to make balanced recommendations."
+          ],
+          [
+            {
+              "s": "Special abilities.",
+              "b": true
+            },
+            " To assess critically the processes of security, conflict and diplomacy at national, regional and global level, adding to the international discourse with one's own research and publications."
+          ],
+          [
+            {
+              "s": "Social abilities.",
+              "b": true
+            },
+            " To present research well to the Lithuanian and foreign academic community and in public discussions, guided by professional ethics and civic-mindedness."
+          ],
+          [
+            {
+              "s": "Personal abilities.",
+              "b": true
+            },
+            " To assess critically the latest research results and to offer innovative solutions, guided by the interests of the state and its allies and by international law, with an understanding of responsibility for the consequences of decisions."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Career"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Students of the programme serve in Lithuania's national defence system or work in its institutions. Completing master's studies opens the way to military promotion."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Graduates can continue in ",
+          {
+            "s": "doctoral studies",
+            "r": "doctorate"
+          },
+          " in political sciences at LKA or at another university in Lithuania or abroad."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "For how to apply, see ",
+          {
+            "s": "Master's studies",
+            "r": "masters"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the programme and its subjects are translations; LKA will confirm the official ones"
+      },
+      {
+        "t": "gap",
+        "c": "the 2025 evaluation documents of the Centre for Quality Assessment in Higher Education will be added later"
+      },
+      {
+        "t": "gap",
+        "c": "the contacts of the head of the programme will be added once LKA agrees to publish them"
+      }
+    ]
   }
 }

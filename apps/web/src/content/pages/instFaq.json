@@ -149,5 +149,131 @@
         "c": "senosios svetainės stojimo puslapyje nurodytas kitas amžius (18–30 m. imtinai): teisingą turi patvirtinti LKA"
       }
     ]
+  },
+  "en": {
+    "intro": "Short answers to the questions LKA is asked most often.",
+    "blocks": [
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "What age limits apply when applying to the Military Academy of Lithuania?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Young men and women who are citizens of the Republic of Lithuania aged 18–28 can apply to LKA."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Do I also have to take part in the introductory interview when applying to the International Relations programme?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Yes. For all LKA study programmes, only those who took part in the introductory interview and scored at least 5.4 points take part in the competition."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "I have heard that at the Military Academy of Lithuania it is all study and very little practice. Is that true?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Cadets study under LKA's university study programmes, which are combined with the Basic Military Training Programme. Graduates gain the platoon commander qualification, the rank of lieutenant and a bachelor's degree."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The military training of a platoon commander lasts four years – from the first day at LKA to the qualification examination in the last week of studies – and runs in parallel with university studies (university studies last 3.5 years, military training 4 years)."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Cadets who choose the Defence Technology Management programme can, after the first semester, continue their studies at other Lithuanian higher education institutions and choose the speciality of a Navy or Air Force officer. Future Navy officers (navigators, ship mechanical engineers, electromechanics, logistics specialists) study at the Lithuanian Maritime Academy and complete the military training programme at the Navy Training Centre in Klaipėda. Future Air Force officers (pilots, air traffic controllers, engineers) study at the Antanas Gustaitis Aviation Institute of Vilnius Gediminas Technical University."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "More on the page ",
+                  {
+                    "s": "Military training",
+                    "r": "militaryTraining"
+                  },
+                  "."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "What are the rules for admission to LKA's master's studies?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The applicant must hold a bachelor's diploma in any field and, if they have not studied the required subjects, must pass examinations in the compulsory subjects of the chosen programme."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Only soldiers of professional military service, civil servants and employees under employment contracts of the national defence system, and civil servants of other state institutions (under agreements between the Ministry of National Defence and those institutions) are admitted."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "More on the page ",
+                  {
+                    "s": "Master's studies",
+                    "r": "masters"
+                  },
+                  "."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Which events presenting the study programmes are held at LKA, and when?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "You can visit LKA and get to know cadets' everyday life and the study programmes at the Open Day. It is held every year, on one weekend in spring, and lasts all day."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "LKA also takes part in study fairs and exhibitions. Everyone interested in studying at LKA is welcome."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Does LKA run military training for people in their forties in Vilnius outside working hours?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "No, LKA does not run such courses. We suggest joining the Lithuanian Riflemen's Union – it will help you prepare better to defend the country."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the admissions page of the previous website gives a different age (18–30 inclusive): LKA must confirm the correct one"
+      }
+    ]
   }
 }

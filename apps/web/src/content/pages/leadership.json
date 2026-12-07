@@ -115,5 +115,120 @@
         ]
       }
     ]
+  },
+  "en": {
+    "intro": "The aim of leadership development is to prepare the Lithuanian officer leader: a patriot, a professional tactician, an educated person.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Military leadership is LKA's first strategic direction. It is carried out by the academy's Leader Development Centre: in its courses cadets and officers gain the leadership competences a lieutenant, a captain and a major need."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "How a leader is developed"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Practice.",
+              "b": true
+            },
+            " Leadership skills are formed by leading other cadets, riflemen and junior cadets, and through practice in the Lithuanian Armed Forces."
+          ],
+          [
+            {
+              "s": "Observation and feedback.",
+              "b": true
+            },
+            " Cadets' conduct and achievements are continuously observed, assessed and corrected."
+          ],
+          [
+            {
+              "s": "A mentor.",
+              "b": true
+            },
+            " A cadet can have a mentor – an officer with at least a few years of experience – to turn to both during studies and after graduating from LKA."
+          ],
+          [
+            {
+              "s": "Lectures by invited leaders.",
+              "b": true
+            },
+            " People who have rendered distinguished service to the State of Lithuania are invited to the academy. Cadets introduce the guest, prepare and chair the discussion and receive feedback from the audience – this develops planning and public speaking skills."
+          ],
+          [
+            {
+              "s": "Professional reading.",
+              "b": true
+            },
+            " The community is given a regularly updated list of books on leadership and history, and discussions of them are held."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Leadership competence courses"
+      },
+      {
+        "t": "p",
+        "c": ["The theoretical knowledge a leader needs is divided into six modules."]
+      },
+      {
+        "t": "table",
+        "caption": "Modules of the leadership competence courses",
+        "head": true,
+        "rows": [
+          [["Module"], ["Duration"], ["For whom and what it teaches"]],
+          [
+            ["0"],
+            ["2 days"],
+            [
+              "A first introduction to leadership at the start of studies. Based on personal values and those of the Lithuanian Armed Forces, the example of General Jonas Žemaitis, the cadet's creed and the soldier's oath."
+            ]
+          ],
+          [
+            ["1"],
+            ["15 days"],
+            [
+              "Knowing yourself as a member of a team. Transformational leadership theory, emotional intelligence, conflict and change management. Cadets write and defend a paper."
+            ]
+          ],
+          [
+            ["2"],
+            ["5 days"],
+            [
+              "Applying the influence model to raise soldiers' motivation and performance: communication tools, coaching."
+            ]
+          ],
+          [
+            ["3"],
+            ["5 days"],
+            [
+              "The last module before the first officer rank. Team building, the team leadership model, change in a unit, leadership culture."
+            ]
+          ],
+          [
+            ["4"],
+            ["5 days"],
+            [
+              "For the future company commander: improving the unit's climate and the effectiveness of operations. Part of the L2A course required for the rank of captain."
+            ]
+          ],
+          [
+            ["5"],
+            ["4 days"],
+            [
+              "Taught in English. Developing leadership culture in a unit or battalion, Kotter's 8-step change model. Part of the L2B course required for the rank of major."
+            ]
+          ]
+        ]
+      }
+    ]
   }
 }

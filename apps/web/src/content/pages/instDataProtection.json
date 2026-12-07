@@ -158,5 +158,156 @@
         "c": "duomenų subjektų teisių įgyvendinimo tvarka ir prašymų formos bus pridėtos, kai bus keliami dokumentai"
       }
     ]
+  },
+  "en": {
+    "intro": "Who controls personal data at LKA, which legal acts are followed and whom to contact.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Data controller"
+      },
+      {
+        "t": "p",
+        "c": ["General Jonas Žemaitis Military Academy of Lithuania"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Legal entity code 211959040"],
+          ["Address: Šilo g. 5A, LT-10322 Vilnius, Lithuania"],
+          [
+            "E-mail ",
+            {
+              "s": "lka@mil.lt",
+              "a": "mailto:lka@mil.lt"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Data protection officer"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Tel. ",
+            {
+              "s": "+370 706 76 120",
+              "a": "tel:+37070676120"
+            }
+          ],
+          [
+            "E-mail ",
+            {
+              "s": "dap.lka@mil.lt",
+              "a": "mailto:dap.lka@mil.lt"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the previous website gives the officer's e-mail in two ways (dap.lka@mil.lt and lka@mil.lt): LKA must confirm the correct one"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "What LKA follows"
+      },
+      {
+        "t": "p",
+        "c": ["LKA processes personal data in accordance with:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (the General Data Protection Regulation);"
+          ],
+          ["the Law on Legal Protection of Personal Data of the Republic of Lithuania;"],
+          [
+            "the Law of the Republic of Lithuania on the Legal Protection of Personal Data Processed for the Purposes of the Prevention, Investigation, Detection or Prosecution of Criminal Offences, the Execution of Penalties, or National Security or Defence;"
+          ],
+          [
+            "the Rules for the Processing of Personal Data and the Exercise of Data Subjects' Rights in the National Defence System, approved by order No. V-1253 of the Minister of National Defence of 3 December 2015;"
+          ],
+          ["other legal acts governing the processing and protection of personal data."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Data of candidates for vacant posts"
+      },
+      {
+        "t": "p",
+        "c": [
+          "This information is for persons taking part in a selection of LKA employees or a competition for a vacant post."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA processes candidates' personal data in order to assess and select the most suitable candidate for a vacant post and to conclude an employment contract with them. By sending a curriculum vitae, a motivation letter or other documents, the candidate gives LKA the right to be the controller of their personal data and to process these data for the purpose of selection (internal administration)."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["The data processed are those the candidate provides:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["first name and surname;"],
+          ["date of birth;"],
+          ["address;"],
+          ["telephone number;"],
+          ["e-mail address;"],
+          ["education;"],
+          ["other data confirming the required qualification;"],
+          ["former and (or) current workplaces."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA collects data about a candidate's qualification, professional abilities and professional qualities from a former employer only after informing the candidate, and from a current employer only with the candidate's consent."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA ensures that the candidate's personal data remain confidential and are used only for selection."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "This website"
+      },
+      {
+        "t": "p",
+        "c": [
+          "What data this website collects is described on the ",
+          {
+            "s": "Cookies",
+            "r": "cookies"
+          },
+          " page."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the privacy and cookie policy of the previous website described that website's cookies and has not been brought over; the text of this website's privacy notice will be supplied by LKA"
+      },
+      {
+        "t": "gap",
+        "c": "the procedure for exercising data subjects' rights and the request forms will be added when documents are moved"
+      }
+    ]
   }
 }

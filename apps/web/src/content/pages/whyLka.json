@@ -205,5 +205,192 @@
         ]
       }
     ]
+  },
+  "en": {
+    "intro": "At the Military Academy of Lithuania you gain a double education – military and higher – and during your studies the state takes care of tuition, a stipend, accommodation and a service post after graduation.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "The academy educates leaders who can take responsible decisions, lead a team and serve Lithuania in peace and in crisis alike. Here knowledge rests on practice, and character is tempered by challenges."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "You can choose one of two study programmes: ",
+          {
+            "s": "Defence Studies",
+            "r": "progDefence"
+          },
+          " or ",
+          {
+            "s": "Defence Technologies",
+            "r": "progTech"
+          },
+          ". Admission starts with selection – all the steps are described on the ",
+          {
+            "s": "Admissions",
+            "r": "admissions"
+          },
+          " page."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "10 reasons to choose LKA"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "1. State-funded studies",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Persons who have studied or are studying under a programme of the same cycle and gained more than half of its credits with state budget funds, and those who have studied or are studying under a programme of a higher cycle and gained more than half of its credits with state budget funds, are also admitted by competition to the academy's state-funded full-time first-cycle studies."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "2. Free accommodation",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Cadets live in the academy's barracks. Living conditions are improved continuously in line with cadets' needs. Accommodation is free of charge."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "3. Free meals",
+            "a": [
+              {
+                "t": "p",
+                "c": ["All cadets receive three free meals a day in the canteen on the academy's grounds."]
+              }
+            ]
+          },
+          {
+            "q": "4. Clothing and equipment",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "As in the armed forces as a whole, cadets receive uniforms and the resources needed for their studies, including those needed when away from the academy."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "5. Stipend",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Cadets are paid a stipend of EUR 580–1,480."]
+              },
+              {
+                "t": "gap",
+                "c": "what the amount of the stipend depends on and when it is paid will be confirmed by LKA"
+              }
+            ]
+          },
+          {
+            "q": "6. Bachelor's diploma",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "On graduation a Bachelor of Public Security degree is awarded. It is equal to a bachelor's degree awarded by any other higher education institution and allows you to continue with master's studies at LKA or elsewhere."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "7. Officer rank",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "After the studies you receive not only a bachelor's diploma but also the rank of lieutenant – the first officer rank."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Military ranks (kariuomene.lt, in Lithuanian)",
+                    "a": "https://kariuomene.lt/kas-mes-esame/kariniai-laipsniai/16"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "8. International outlook",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "LKA is the only military higher education institution in Lithuania where university studies are combined with the Basic Officer Course. The academy cooperates with military higher education institutions of other EU and NATO countries and takes part in the European Initiative for the Exchange of Military Young Officers (EMILYO), which brings together 65 EU military higher education institutions."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Under the Erasmus+ programme there is:"]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["cadet mobility for semester studies;"],
+                  ["cadet mobility for traineeships;"],
+                  ["short-term cadet mobility;"],
+                  ["staff mobility for teaching and training."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["The Erasmus+ code of LKA is LT VILNIUS16."]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "About Erasmus+ (European Commission)",
+                    "a": "https://ec.europa.eu/programmes/erasmus-plus/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "9. A guaranteed service post",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Having gained a bachelor's degree and an officer rank, a lieutenant starts service straight after graduation: the post is assigned according to their abilities, needs and possibilities."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "10. Salary after graduation",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The salary after graduation starts at EUR 1,560 a month before allowances. An officer's pay consists of a fixed part, a food allowance, supplements and, where needed, accommodation costs."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

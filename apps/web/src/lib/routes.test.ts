@@ -27,12 +27,12 @@ describe("routes", () => {
     expect(href("home", "en")).toBe("/en/");
   });
   it("falls back to the Lithuanian page when there is no English one", () => {
-    expect(href("instLegal", "en")).toBe("/teisine-informacija/");
-    expect(linkLocale("instLegal", "en")).toBe("lt");
+    expect(href("instLinks", "en")).toBe("/nuorodos/");
+    expect(linkLocale("instLinks", "en")).toBe("lt");
   });
   it("language switcher goes to the twin page or the other home page", () => {
     expect(switchHref("admissions", "en")).toBe("/en/admissions/");
     expect(switchHref("admissions", "lt")).toBe("/stojantiesiems/");
-    expect(switchHref("instLegal", "en")).toBe("/en/");
+    expect(switchHref("instLinks", "en")).toBe("/en/");
   });
 });

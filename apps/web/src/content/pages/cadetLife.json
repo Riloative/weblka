@@ -218,5 +218,201 @@
         ]
       }
     ]
+  },
+  "en": {
+    "intro": "Studies and military training are not everything. Cadets do sport, sing, play music, dance, build drones and take part in community work.",
+    "blocks": [
+      {
+        "t": "gap",
+        "c": "a description of the cadet's day (daily routine, free time) will be prepared by LKA"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Sport"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Cadets have exceptional conditions for sport: you can continue with your own sport or join the training sessions and teams of other sports. Cadets are encouraged to raise their level so that they can take part in competitions of the Lithuanian Armed Forces, the city and the country, and compete internationally."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The choirs \"Kariūnas\" and \"Carmina Bellum\""
+      },
+      {
+        "t": "p",
+        "c": [
+          "\"Kariūnas\" is the only military men's choir in Lithuania. It is a laureate of competitions and festivals (\"Dainuokime, kariai\", \"Sidabriniai balsai\" and others). In 2001 the choir and its vocal group were named the best debut of the year and received the \"Aukso paukštė\" award; in 2002 it won first place in the Lithuanian choir competition."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The choir has performed in Latvia, the United States and Austria, toured Italy (2016), took part in the Baltic students' choir festival \"Gaudeamus\" in Estonia (2018) and, in 2024, in the opening events of the Lithuanian Season in France in Paris. It regularly takes part in television projects, student choir festivals, the Song Festivals and events of the national defence system."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The women's choir \"Carmina Bellum\" was founded in 2021. It takes part in national celebrations, television projects, the Song Festivals and events of the national defence system, and in 2024 also performed at the opening of the Lithuanian Season in France in Paris."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The band \"Vėtra\""
+      },
+      {
+        "t": "p",
+        "c": [
+          "The cadets' band was formed in autumn 2013, then under the name \"Vytis\". In January 2014 it gave its first public performance at the Vilnius Officers' Club. From the 2021 academic year, with a new class of cadets, the band's line-up, repertoire and name changed – it is now \"Vėtra\"."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The band plays at military units, at the Independence bonfire on Stalas Hill, and at LKA celebrations and cultural events."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Rehearsals are held twice a week."],
+          ["Style: rock, metal, instrumental music."],
+          ["Repertoire: cover versions and original songs."],
+          ["Instruments: drums, vocals, bass, rhythm and lead guitars."],
+          ["New members are taken on as the band needs them, by audition."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The dance club \"Šokte marš\""
+      },
+      {
+        "t": "p",
+        "c": [
+          "Cadets learn not only to sing but also to dance: from the slow waltz and tango to the Latin cha-cha-cha. Audiences are often captivated by sport dances performed to rock and roll. The cadets' partners are students of Vilnius higher education institutions."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Sessions are held twice a week."],
+          ["Style: classical ballroom and sport dances."],
+          ["The club takes part in the amateur sports festival \"Sportas visiems\"."],
+          ["No more than 20 couples are selected."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Drone club"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Once a week (3 hours), second-year cadets deepen their knowledge and skills in non-formal education by building and flying remotely piloted unmanned aircraft. Cadets can also use the premises and equipment in their free time."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Aesthetic education"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Non-formal education of cadets is purposeful additional activity that meets a future officer's needs for knowledge, development and self-expression. Its aim is to build an officer's additional competences, instil the values of the Lithuanian Armed Forces and educate an officer leader with a broad outlook."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Second- and third-year cadets attend six compulsory aesthetic education electives: fine art, theatre, cinema, music, literature and architecture. Each is given 10 academic hours; three take place in semesters 3–4 and the other three in semesters 5–6. The electives are led by visiting lecturers from Vilnius University, the Lithuanian Academy of Music and Theatre and the Vilnius Academy of Arts."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Cadet self-government"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The academy's Students' Representation is a public, non-profit legal entity that unites all the academy's cadets and students. It is a self-governing body made up of cadets and a member of the Lithuanian National Union of Students. The Representation voices cadets' opinions on matters that concern them and organises many events of the academy's community."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Vision",
+              "b": true
+            },
+            " – a united and civic-minded academy community."
+          ],
+          [
+            {
+              "s": "Mission",
+              "b": true
+            },
+            " – to represent effectively the cadets and students studying at the academy and to encourage civic-mindedness and community spirit."
+          ],
+          [
+            {
+              "s": "Values",
+              "b": true
+            },
+            " – patriotism, loyalty, self-sacrifice, honesty, courage, respect, honour."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["What the Representation does:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Volunteering:",
+              "b": true
+            },
+            " helping Caritas of the Archdiocese of Vilnius and the animal shelter \"Tautmilės globa\", weaving camouflage nets for Ukraine with \"Vilniaus vorai\"."
+          ],
+          [
+            {
+              "s": "Work in the Lithuanian National Union of Students:",
+              "b": true
+            },
+            " training, gatherings, conferences, taking part in first-year camps of other higher education institutions."
+          ],
+          [
+            {
+              "s": "Traditional events:",
+              "b": true
+            },
+            " the Independence bonfires on 11 March on Stalas Hill, the celebration honouring Lithuania's partisans, the International Day with Erasmus+ cadets, and the Cadets' Christmas with thanks to lecturers, commanders and instructors."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Community work"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Future officers take an active part in community work and social campaigns, and can show their creative abilities in the arts clubs."
+        ]
+      }
+    ]
   }
 }

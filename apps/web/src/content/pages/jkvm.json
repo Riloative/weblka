@@ -122,5 +122,127 @@
         "c": "nuotraukos bus pridėtos vėliau"
       }
     ]
+  },
+  "en": {
+    "intro": "Junior officer command training is for students and graduates of higher education institutions who want to gain the rank of reserve lieutenant and become officers of the Lithuanian Armed Forces.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Aim"
+      },
+      {
+        "t": "p",
+        "c": [
+          "To prepare an officer for the Land Force of the Lithuanian Armed Forces who has the theoretical knowledge of warfare and the practical skills needed to lead a reserve platoon in peacetime and in combat, understands command at company level and is ready to fight for the Motherland."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Duration"
+      },
+      {
+        "t": "p",
+        "c": ["The training lasts 3 years."]
+      },
+      {
+        "t": "table",
+        "caption": "Duration of the training in hours",
+        "head": true,
+        "rows": [
+          [["Year"], ["Total hours"], ["Of which self-study (distance learning)"]],
+          [["Year 1"], ["589"], ["44"]],
+          [["Year 2"], ["585"], ["63"]],
+          [["Year 3"], ["603"], ["51"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programme"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The subjects taught are tactics, weapons and marksmanship, military engineering, communications, CBRN protection, military topography, the law of war, medicine, physical training, logistics, military administration, leadership and military instruction."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Result"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The training is considered successfully completed once the qualification examination is passed. Graduates receive a certificate of completion and a badge."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "A participant who has passed the qualification examination and holds a higher education degree is released into the reserve: they are awarded the rank of reserve lieutenant and the military speciality of motorised infantry officer (code 010100) and are assigned to the trained reserve of armed forces personnel."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Where to apply"
+      },
+      {
+        "t": "p",
+        "c": ["Vilnius Regional Military Conscription and Recruitment Office:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "tel. ",
+            {
+              "s": "+370 5 230 9691",
+              "a": "tel:+37052309691"
+            },
+            ", ",
+            {
+              "s": "+370 706 84 376",
+              "a": "tel:+37070684376"
+            },
+            ";"
+          ],
+          [
+            "mobile ",
+            {
+              "s": "+370 660 07 962",
+              "a": "tel:+37066007962"
+            },
+            ";"
+          ],
+          [
+            "e-mail ",
+            {
+              "s": "rkpkpvilnius@mil.lt",
+              "a": "mailto:rkpkpvilnius@mil.lt"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Other ways to serve are described on the page ",
+          {
+            "s": "Service in the Lithuanian Armed Forces",
+            "r": "serviceLk"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "photographs will be added later"
+      }
+    ]
   }
 }

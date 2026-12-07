@@ -108,5 +108,109 @@
         ]
       }
     ]
+  },
+  "en": {
+    "intro": "Admission to the Military Academy of Lithuania starts with selection, and in the first weeks of studies physical fitness and the level of English are tested. Here is what is worth preparing for in advance.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Selection"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Admission to the Military Academy of Lithuania (LKA) starts with selection. Eleventh-grade students can take part too."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "All the admission steps and registration are described on the ",
+          {
+            "s": "Admissions",
+            "r": "admissions"
+          },
+          " page."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "If you have registered but have had no message from us within two days, or if you have questions, be sure to call ",
+          {
+            "s": "+370 682 31 072",
+            "a": "tel:+37068231072"
+          },
+          " or write to ",
+          {
+            "s": "lka.atranka@mil.lt",
+            "a": "mailto:lka.atranka@mil.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Physical fitness test"
+      },
+      {
+        "t": "p",
+        "c": [
+          "In the first weeks of studies the physical fitness of first-year cadets is tested. It is put to the test in the very first days, when cadets leave for the Cadet Basic Soldier Course."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["To prepare for the soldiers' physical fitness test, start training now."]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Video about the physical fitness test (YouTube, in Lithuanian)",
+            "a": "https://www.youtube.com/watch?v=_nfusttdro4"
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "English test"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The state examination in English is not compulsory for admission to LKA. However, every cadet needs English throughout their studies. Applicants should preferably have reached level B2."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["At the start of studies, first-year cadets are tested if they:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["did not take or did not pass the state matriculation examination in English;"],
+          ["completed secondary education earlier than in the last few years."]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the exact years from which a passed state examination in English is accepted without the test: the previous website gave 2020–2022; LKA is confirming"
+      },
+      {
+        "t": "p",
+        "c": [
+          "You can get a first idea of your English with a general test: ",
+          {
+            "s": "language level test",
+            "a": "https://www.europa-school.co.uk/language-level-test/"
+          },
+          "."
+        ]
+      }
+    ]
   }
 }

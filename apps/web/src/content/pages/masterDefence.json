@@ -246,5 +246,255 @@
         "c": "programos vadovo kontaktai bus pridėti gavus LKA sutikimą skelbti"
       }
     ]
+  },
+  "en": {
+    "intro": "A master's programme that educates leaders for units of the armed forces and security institutions.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "The programme educates specialists able to lead units of the armed forces and security institutions effectively in complex and uncertain conditions, to encourage the creativity and initiative of their subordinates, and to propose, assess and carry out changes in defence policy."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Students learn to apply the latest management theories and to choose methods of taking and carrying out decisions according to circumstances, and they study the political and legal context in which armed forces operate at national, NATO and global level."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programme details"
+      },
+      {
+        "t": "table",
+        "caption": "Details of the Defence Studies master's programme",
+        "rows": [
+          [["Group of study fields"], ["Public security (J)"]],
+          [["Study field"], ["Defence studies (J08)"]],
+          [["Qualification awarded"], ["Master of Public Security"]],
+          [["State code"], ["6211SX001"]],
+          [["ISCED code"], ["7471031"]],
+          [["Mode of study"], ["Part-time"]],
+          [["Duration"], ["2 years"]],
+          [["Volume"], ["90 ECTS credits"]],
+          [["Accredited"], ["Until 17 January 2030"]],
+          [["Admitted in 2022"], ["8 students"]],
+          [["Admitted in 2023"], ["10 students"]],
+          [["Admitted in 2024"], ["5 students"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Subjects"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The programme consists of 90 ECTS credits: 60 for advanced study subjects and 30 for the master's thesis. The thesis is written in the fourth semester and defended in June at a public meeting of the Master's Thesis Defence Board."
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Semester 1",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Military Jurisprudence (5 ECTS)"],
+                  ["Research Methodology (5 ECTS)"],
+                  ["Models of Public Governance in the Defence Sector (5 ECTS)"],
+                  ["Global Security (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 2",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["International Organisations and Cooperation (5 ECTS)"],
+                  ["Management of Defence Change and Innovation (5 ECTS)"],
+                  ["Financial Management in the Defence System (5 ECTS)"],
+                  ["Decision-making Theories (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 3",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Compulsory subject:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [["Defence Policy (5 ECTS)"]]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Elective block on force development and readiness systems:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Defence Project Management (5 ECTS)"],
+                  ["Development of Military Personnel (5 ECTS)"],
+                  ["Risk and Emergency Management (5 ECTS)"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Elective block on force employment and sustainment systems:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["New Technologies in Warfare (5 ECTS)"],
+                  ["Organisation of the Supply System (5 ECTS)"],
+                  ["Operations Management (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 4",
+            "a": [
+              {
+                "t": "list",
+                "items": [["Master's Thesis (30 ECTS)"]]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "How the studies are organised"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Some lectures are held in sessions: the introductory session lasts 2 weeks, the second up to 4 weeks and the third 2 weeks. Between sessions, interim assessments and consultations are held remotely on working days from 18:00, 4 academic hours for each subject."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The studies are student-centred and research-based. Active methods are used in lectures, discussions, exercises and seminars: discussions, mind maps, presentations, solving practical problems, group work. Results are assessed by tests, written papers, presentations, essays, problem-solving tasks, projects and the defence of the master's thesis; cumulative assessment is used."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "What you will learn"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Knowledge and its application.",
+              "b": true
+            },
+            " To know and apply in professional work resource management tools that are based on the latest research and have the least negative effect on the environment, society and the country's economy."
+          ],
+          [
+            {
+              "s": "Research.",
+              "b": true
+            },
+            " To analyse and critically assess the system of resources needed for the country's defence, and to take decisions that allow alternative versions of it to be created in peace, crisis and war."
+          ],
+          [
+            {
+              "s": "Special abilities.",
+              "b": true
+            },
+            " To choose innovative means that ensure the proper use of defence resources for organising mobilisation and host nation support."
+          ],
+          [
+            {
+              "s": "Social abilities.",
+              "b": true
+            },
+            " To convey information clearly and with reasons in a multicultural setting, to work independently and in a team, to take responsibility for the quality of work and to take on the role of leader."
+          ],
+          [
+            {
+              "s": "Personal abilities.",
+              "b": true
+            },
+            " To develop independently in the professional field and, relying on systemic and critical thinking, to take innovative decisions with an understanding of their effect on the armed forces, society and the environment."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the description of learning outcomes on the previous website speaks of defence resource management – it may be left over from an earlier programme; LKA will confirm"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Career"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The programme first of all develops the competences needed by heads and specialists of units of the Lithuanian Armed Forces and of other national defence and state security institutions. The Master of Public Security degree also makes it possible to work in other public and private sector organisations, especially in ensuring security and in planning, carrying out and controlling organisational processes, and to seek a doctoral degree in ",
+          {
+            "s": "doctoral studies",
+            "r": "doctorate"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "For how to apply, see ",
+          {
+            "s": "Master's studies",
+            "r": "masters"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the programme and its subjects are translations; LKA will confirm the official ones"
+      },
+      {
+        "t": "gap",
+        "c": "the 2022 evaluation documents of the Centre for Quality Assessment in Higher Education will be added later"
+      },
+      {
+        "t": "gap",
+        "c": "the contacts of the head of the programme will be added once LKA agrees to publish them"
+      }
+    ]
   }
 }

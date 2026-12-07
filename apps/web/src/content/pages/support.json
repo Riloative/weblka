@@ -219,5 +219,216 @@
         ]
       }
     ]
+  },
+  "en": {
+    "intro": "LKA does more than train officers: it runs courses for the national defence system and shares knowledge of national security and defence with society.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Courses"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "National Security and Defence Course",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "A strategic-level course intended to develop the competence of state officials and representatives of society in national security and defence, and to improve leadership skills and cooperation in carrying out national security and defence tasks."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The course is meant not only for soldiers but also for civilians who want to understand better how Lithuania's defence system works, geopolitical threats and the strengthening of the state's resilience."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Objectives:"]
+              },
+              {
+                "t": "list",
+                "ordered": true,
+                "items": [
+                  [
+                    "To give participants thorough and concentrated information about Lithuania's national security and defence system: the main threats, the system's main components (institutions, legal acts and so on), and its strengths and weaknesses."
+                  ],
+                  [
+                    "To give participants and speakers the opportunity to discuss and share views on national security and defence."
+                  ],
+                  [
+                    "To give participants the opportunity to strengthen ties with one another and so encourage cooperation between institutions in ensuring Lithuania's national security."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Resilience to Hybrid Threats Course",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "A strategic-level course. Its aim is to give participants the basic knowledge and skills that help to recognise hybrid threats and to apply methods of deterring and managing them in their work. Participants are introduced to the dynamics of various threats (informational, cyber, economic and others)."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Course outcomes:"]
+              },
+              {
+                "t": "list",
+                "ordered": true,
+                "items": [
+                  [
+                    "To explain the concept and nature of hybrid threats, the circumstances in which they arise and the harm they do to the national security of the Republic of Lithuania."
+                  ],
+                  ["To explain the ways and means of identifying and countering hybrid threats."],
+                  [
+                    "To apply measures for preventing hybrid threats in scenarios of deterring and managing them."
+                  ]
+                ]
+              },
+              {
+                "t": "gap",
+                "c": "one page of the previous website said this course is not run for representatives of society, another that it is meant for society; LKA will confirm whom the course is for"
+              }
+            ]
+          },
+          {
+            "q": "Civilian unmanned aircraft piloting course for the public",
+            "a": [
+              {
+                "t": "p",
+                "c": ["The course is run by the Unmanned Aircraft Competence Centre (see below)."]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Upcoming events are published in the ",
+          {
+            "s": "events calendar",
+            "r": "events"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the previous website gave no course dates or registration procedure; LKA will supply them"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Unmanned Aircraft Competence Centre"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The centre was opened at LKA on 3 September 2024, in view of the importance of unmanned aircraft in the war in Ukraine. It is intended for improving skills in piloting unmanned aircraft: it runs practical and theoretical training, trains specialists and informs the public about the use of unmanned technologies."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "By running training the centre helps to strengthen national security and develops the abilities citizens of the Republic of Lithuania need for civil resistance."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Military Thought Centre"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The centre was established at LKA in 2023. It supports the personnel of LKA and the national defence system in military matters and organises events and activities on warfare. Its main aim is to help develop military thought and to strengthen military science and the training of soldiers, non-commissioned officers, officers and cadets at LKA and in the national defence system. The head of the centre reports directly to the Deputy Chief of LKA for Cooperation."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["The centre:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "publishes the periodical professional journal \"Mūsų žinynas\" (see ",
+            {
+              "s": "Journals",
+              "r": "journals"
+            },
+            ");"
+          ],
+          [
+            "studies innovations in warfare and recommends how to apply them in the military courses run by LKA;"
+          ],
+          ["analyses and assesses trends in warfare and advises on military matters;"],
+          ["organises discussions, seminars, conferences and other events;"],
+          [
+            "keeps in touch with military science institutions in Lithuania and abroad and builds an inter-institutional and international network of partners."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Defence Analysis Centre"
+      },
+      {
+        "t": "p",
+        "c": ["The centre is an LKA unit that supports the national defence system and society. Its tasks:"]
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "To give expert support to the national defence system.",
+              "b": true
+            },
+            " The centre analyses and assesses defence and security trends, prepares analyses and reviews, and organises strategic-level professional development courses, conferences, expert seminars and discussions on national security and defence policy."
+          ],
+          [
+            {
+              "s": "To educate the public on national security and defence.",
+              "b": true
+            },
+            " The centre carries out activities that increase public understanding of national security and defence and encourage public discussion, keeps in touch with Lithuanian and foreign institutions, and builds a network of partners for joint projects, events and analytical work."
+          ],
+          [
+            {
+              "s": "To contribute to the support LKA and the national defence system give to Ukraine.",
+              "b": true
+            },
+            " Within its competence the centre supports activities related to support for Ukraine and encourages cooperation with Ukrainian analytical and research centres."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "For the centre's research see ",
+          {
+            "s": "Research activity",
+            "r": "researchActivity"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the courses and centres are translations; LKA will confirm the official ones"
+      }
+    ]
   }
 }
