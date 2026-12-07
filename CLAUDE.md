@@ -19,7 +19,7 @@ Read first:
 - Styles: `tokens.css` (design tokens) → `global.css` (fonts, reset, a11y) → `styles/k1/*.css` (one file per component, imported in order in `Base.astro`).
 - `src/lib/routes.ts`: every page's LT and EN path. Always link with `href(routeId, locale)`; never hand-write paths. Add new pages here first.
 - `src/components/page/*`: inner-page building blocks. `src/components/pages/*`: whole pages shared by both languages; `src/pages/**` files are thin wrappers that pick the locale.
-- Text pages adapted from the old site: add the route (`routes.ts`, `route-labels.ts`, both i18n files), a `kind: "article"` entry with its `parent` in `src/data/pages.ts`, and `src/content/pages/<route>.json` (format in `src/data/content.ts`). No named people, no links to the old site, no pictures or documents yet.
+- Text pages adapted from the old site: add the route (`routes.ts`, `route-labels.ts`, both i18n files), a `kind: "article"` entry with its `parent` in `src/data/pages.ts`, and `src/content/pages/<route>.json` (format in `src/data/content.ts`). No named people, no links to the old site, no pictures or documents yet. The Resolution 480 sections take the same JSON file (named after the `inst…` route) with no other registration.
 - Simple pages (hubs, contacts, legal pages, search) are entries in `src/data/pages.ts`, rendered by `GenericPage.astro` via the catch-all routes; menu/index labels come from `src/lib/route-labels.ts`.
 - `pnpm build` runs `astro build` and then Pagefind, which writes the search index to `dist/pagefind/`.
 - Content-generated pages (news articles) pass `paths` to `Base.astro`; route-table pages pass only `route`.

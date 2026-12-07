@@ -1,0 +1,83 @@
+{
+  "route": "instAdministrative",
+  "sources": ["/finansines-ataskaitos/", "/viesieji-pirkimai/", "/teisines-bazes-dokumentai/"],
+  "lt": {
+    "intro": "Kaip finansuojama LKA, kas vykdo viešuosius pirkimus ir kur bus skelbiamos ataskaitos.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Finansavimas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA lėšas sudaro Lietuvos Respublikos valstybės biudžeto ir kitos teisėtai gaunamos lėšos. Biudžeto lėšos LKA skiriamos iš krašto apsaugos sistemai finansuoti skirtų asignavimų, vadovaujantis krašto apsaugos sistemos prioritetais, LKA uždaviniais ir bendraisiais krašto apsaugos sistemos struktūrinių vienetų finansavimo principais ir normatyvais."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA įstatymų ir kitų teisės aktų nustatyta tvarka planuoja, tvarko ir naudoja biudžeto ir kitas gaunamas lėšas. Laikydamasi krašto apsaugos ministro nustatyto tikslinio lėšų paskirstymo ir sandorių sudarymo apribojimų, LKA turi teisę įsigyti reikiamų medžiagų, prekių ir paslaugų, sudaryti kitus civilinius sandorius."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Ginkluote, šaudmenimis, sprogmenimis, imitacinėmis priemonėmis, kovos, specialiąja, kompiuterine ir kitokia technika, programine ir kitokia įranga, transporto ir kitomis priemonėmis, apranga ir amunicija, kitais specialiais karinių studijų reikmenimis LKA aprūpinama krašto apsaugos ministro ir Lietuvos kariuomenės vado nustatyta tvarka."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["LKA finansinė ir ūkinė veikla tikrinama Lietuvos Respublikos įstatymų nustatyta tvarka."]
+      },
+      {
+        "t": "gap",
+        "c": "biudžeto vykdymo ir finansinių ataskaitų rinkiniai bus pridėti, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Viešieji pirkimai"
+      },
+      {
+        "t": "p",
+        "c": ["LKA viešuosius pirkimus vykdo Įsigijimų skyrius."]
+      },
+      {
+        "t": "gap",
+        "c": "metiniai viešųjų pirkimų planai ir jų pakeitimai bus pridėti, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Darbo užmokestis"
+      },
+      {
+        "t": "gap",
+        "c": "darbo apmokėjimo tvarkos aprašas ir darbuotojų darbo užmokesčio vidurkiai bus pridėti, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Lėšos veiklai viešinti"
+      },
+      {
+        "t": "gap",
+        "c": "duomenys apie lėšas, skirtas LKA veiklai viešinti, bus pridėti, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Rekvizitai"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Generolo Jono Žemaičio Lietuvos karo akademija, Šilo g. 5A, LT-10322 Vilnius"],
+          ["Kodas 211959040, PVM mokėtojo kodas LT119590416"]
+        ]
+      }
+    ]
+  }
+}

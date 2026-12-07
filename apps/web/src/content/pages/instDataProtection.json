@@ -1,0 +1,162 @@
+{
+  "route": "instDataProtection",
+  "sources": [
+    "/duomenu-tvarkymas/",
+    "/duomenu-apsauga/",
+    "/akademinis-personalas/",
+    "/neakademinis-personalas/",
+    "/konkursai-eiti-pareigas/",
+    "/struktura/"
+  ],
+  "lt": {
+    "intro": "Kas valdo asmens duomenis LKA, kokiais teisės aktais vadovaujamasi ir į ką kreiptis.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Duomenų valdytojas"
+      },
+      {
+        "t": "p",
+        "c": ["Generolo Jono Žemaičio Lietuvos karo akademija"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Juridinio asmens kodas 211959040"],
+          ["Adresas: Šilo g. 5A, LT-10322 Vilnius"],
+          [
+            "El. paštas ",
+            {
+              "s": "lka@mil.lt",
+              "a": "mailto:lka@mil.lt"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Duomenų apsaugos pareigūnas"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Tel. ",
+            {
+              "s": "+370 706 76 120",
+              "a": "tel:+37070676120"
+            }
+          ],
+          [
+            "El. paštas ",
+            {
+              "s": "dap.lka@mil.lt",
+              "a": "mailto:dap.lka@mil.lt"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "senojoje svetainėje pareigūno el. paštas nurodytas dvejopai (dap.lka@mil.lt ir lka@mil.lt): LKA turi patvirtinti teisingą"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kuo vadovaujamasi"
+      },
+      {
+        "t": "p",
+        "c": ["LKA asmens duomenis tvarko vadovaudamasi:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "2016 m. balandžio 27 d. Europos Parlamento ir Tarybos reglamentu (ES) 2016/679 (Bendruoju duomenų apsaugos reglamentu);"
+          ],
+          ["Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymu;"],
+          [
+            "Lietuvos Respublikos asmens duomenų, tvarkomų nusikalstamų veikų prevencijos, tyrimo, atskleidimo ar baudžiamojo persekiojimo už jas, bausmių vykdymo arba nacionalinio saugumo ar gynybos tikslais, teisinės apsaugos įstatymu;"
+          ],
+          [
+            "Asmens duomenų tvarkymo ir duomenų subjektų teisių įgyvendinimo krašto apsaugos sistemoje taisyklėmis, patvirtintomis krašto apsaugos ministro 2015 m. gruodžio 3 d. įsakymu Nr. V-1253;"
+          ],
+          ["kitais teisės aktais, reglamentuojančiais asmens duomenų tvarkymą ir apsaugą."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kandidatų į laisvas pareigas duomenys"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Ši informacija skirta asmenims, dalyvaujantiems LKA darbuotojų atrankoje ar konkurse laisvoms pareigoms užimti."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA tvarko kandidatų asmens duomenis, kad įvertintų ir atrinktų tinkamiausią kandidatą į laisvą darbo vietą ir sudarytų su juo darbo sutartį. Siųsdamas gyvenimo aprašymą, motyvacinį laišką ar kitus dokumentus, kandidatas suteikia teisę LKA būti jo asmens duomenų valdytoja ir tvarkyti šiuos duomenis atrankos (vidaus administravimo) tikslu."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Tvarkomi tie duomenys, kuriuos kandidatas pateikia pats:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["vardas ir pavardė;"],
+          ["gimimo data;"],
+          ["adresas;"],
+          ["telefono numeris;"],
+          ["elektroninio pašto adresas;"],
+          ["išsilavinimas;"],
+          ["kiti reikalaujamą kvalifikaciją patvirtinantys duomenys;"],
+          ["buvusios ir (ar) esama darbovietės."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Duomenis apie kandidato kvalifikaciją, profesinius gebėjimus ir dalykines savybes iš buvusio darbdavio LKA renka tik prieš tai informavusi kandidatą, o iš esamo darbdavio – tik kandidato sutikimu."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA užtikrina, kad kandidato asmens duomenys išliks konfidencialūs ir bus naudojami tik atrankai."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Ši svetainė"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kokius duomenis renka ši svetainė, aprašyta puslapyje ",
+          {
+            "s": "„Slapukai“",
+            "r": "cookies"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "senosios svetainės privatumo ir slapukų politika aprašė senosios svetainės slapukus ir čia neperkelta; šios svetainės privatumo pranešimo tekstą pateiks LKA"
+      },
+      {
+        "t": "gap",
+        "c": "duomenų subjektų teisių įgyvendinimo tvarka ir prašymų formos bus pridėtos, kai bus keliami dokumentai"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "route": "instCareers",
+  "sources": ["/konkursai-eiti-pareigas/", "/akademinis-personalas/", "/neakademinis-personalas/"],
+  "lt": {
+    "intro": "LKA dirba dėstytojai, mokslo darbuotojai, kariai ir civiliai specialistai.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kur skelbiamos laisvos pareigos"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Konkursai eiti pareigas.",
+              "b": true
+            },
+            " Skelbiami Valstybės tarnybos portale ",
+            {
+              "s": "dirbuvalstybei.vva.lt",
+              "a": "https://dirbuvalstybei.vva.lt"
+            },
+            ". Dokumentai teikiami elektroniniu būdu per portalo prašymo teikimo modulį iki skelbime nurodytos dienos."
+          ],
+          [
+            {
+              "s": "Akademinis personalas.",
+              "b": true
+            },
+            " LKA skelbia laisvų dėstytojų ir mokslo darbuotojų pareigybių suvestinę."
+          ],
+          [
+            {
+              "s": "Neakademinis personalas.",
+              "b": true
+            },
+            " LKA skelbia laisvų neakademinių pareigybių suvestinę ir atskirus atrankų skelbimus."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "laisvų pareigybių suvestinės ir galiojantys skelbimai bus skelbiami, kai bus keliami dokumentai ir naujienos; senosios svetainės skelbimai, kurių terminas pasibaigęs, neperkelti"
+      },
+      {
+        "t": "gap",
+        "c": "personalo specialistų kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kandidatų asmens duomenys"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kaip LKA tvarko kandidatų duomenis, aprašyta skyriuje ",
+          {
+            "s": "„Asmens duomenų apsauga“",
+            "r": "instDataProtection"
+          },
+          "."
+        ]
+      }
+    ]
+  }
+}

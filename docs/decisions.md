@@ -2,6 +2,11 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-07 — The legally required sections can show text kept in the repository
+- **[impl]** The thirteen Resolution 480 sections (`InstitutionalPage.astro`) now show, in this order: the text an editor wrote in the CMS; otherwise the text file in `apps/web/src/content/pages/<route>.json`; otherwise the "section pending" marker. Section names are unchanged.
+- **[impl]** Filled from the old site: structure and contacts, legal information, whistleblower protection, corruption prevention (twelve old pages merged into one), administrative information, personal data protection, frequently asked questions, careers. Still empty: activities, services, open data, links, public consultation (the old site has no text for them).
+- **[impl]** Left out on purpose: named people and their contacts (O17), documents, job advertisements (dated, and the deadlines have passed; they belong in news), and the old site's cookie policy (it describes the old site's cookies, including Google Analytics, which this site does not use).
+
 ## 2026-12-04 — Text pages from the old site live in the repository for now
 - **[owner]** Leave pictures and documents for later; keep building the site with the text already taken from the old site.
 - **[impl]** New page kind "article": one JSON file per page in `apps/web/src/content/pages/`, named after its route, holding headings, paragraphs, lists, tables, fold-out sections and gap markers (`src/data/content.ts`, rendered by `components/page/ContentBlocks.astro`). A unit test refuses unknown routes, unsafe links and any link to the old site. Text an editor writes in the CMS for the same page replaces the file's text.

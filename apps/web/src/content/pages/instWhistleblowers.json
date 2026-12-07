@@ -1,0 +1,178 @@
+{
+  "route": "instWhistleblowers",
+  "sources": ["/praneseju-apsauga/", "/pranesk-apie-korupcija/"],
+  "lt": {
+    "intro": "Jei LKA ar kitoje krašto apsaugos sistemos institucijoje susidūrei su pažeidimu, apie jį gali pranešti konfidencialiai.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip pranešti"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Užpildyk pranešimo apie pažeidimą formą ir atsiųsk ją el. paštu ",
+          {
+            "s": "pranesk@kam.lt",
+            "a": "mailto:pranesk@kam.lt"
+          },
+          ". Krašto apsaugos sistemos (KAS) vidinį informacijos apie pažeidimus teikimo kanalą administruoja Krašto apsaugos ministerijos Korupcijos prevencijos ir tyrimų skyrius. Daugiau – ",
+          {
+            "s": "Krašto apsaugos ministerijos svetainėje",
+            "a": "https://kam.lt/praneseju-apsauga-informacijos-apie-pazeidimus-teikimas/"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pranešimą taip pat galima pateikti ",
+          {
+            "s": "Lietuvos Respublikos prokuratūrai",
+            "a": "https://www.prokuraturos.lt/lt/praneseju-apsauga/5954"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "pranešimo apie pažeidimą forma bus pridėta, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas gali pranešti"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Esami ir buvę kariai, darbuotojai ir asmenys, sutartiniais santykiais (konsultavimo, rangos, stažuotės, praktikos, savanorystės ir pan.) susiję su LKA ar kitomis KAS institucijomis."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pagal Pranešėjų apsaugos įstatymą informaciją apie pažeidimą pateikiantis asmuo – fizinis asmuo, kuris apie pažeidimą įstaigoje sužinojo iš turimų ar turėtų tarnybos, darbo ar sutartinių santykių su ta įstaiga arba įdarbinimo ar kitų ikisutartinių santykių metu. Tai gali būti ir savarankiškai dirbantis asmuo, akcininkas, įmonės administracinio, valdymo ar priežiūros organo narys, savanoris, apmokamas ar neapmokamas stažuotojas, taip pat asmuo, dirbantis prižiūrint ir vadovaujant rangovams, subrangovams ar tiekėjams."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Apie ką pranešti"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Apie LKA ar kitose KAS institucijose galbūt rengiamą, daromą ar padarytą nusikalstamą veiką, administracinį nusižengimą, tarnybinį nusižengimą ar darbo pareigų pažeidimą, šiurkštų privalomų profesinės etikos normų pažeidimą ar kitą grėsmę viešajam interesui keliantį arba jį pažeidžiantį teisės pažeidimą, apie kurį sužinojai iš tarnybos, darbo ar sutartinių santykių."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Informacija teikiama dėl:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["pavojaus visuomenės saugumui ar sveikatai, asmens gyvybei ar sveikatai;"],
+          ["pavojaus aplinkai;"],
+          [
+            "kliudymo teisėsaugos institucijų tyrimams ar teismams vykdant teisingumą arba neteisėto poveikio jiems;"
+          ],
+          ["neteisėtos veiklos finansavimo;"],
+          ["neteisėto ar neskaidraus viešųjų lėšų ar turto naudojimo;"],
+          ["neteisėtu būdu įgyto turto;"],
+          ["padaryto pažeidimo padarinių slėpimo, trukdymo nustatyti padarinių mastą;"],
+          ["kito grėsmę viešajam interesui keliančio arba jį pažeidžiančio teisės pažeidimo."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Informacijos pateikimas siekiant apginti išskirtinai asmeninius interesus nelaikomas pranešimu."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Konfidencialumas ir apsauga"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Informaciją apie pažeidimą pateikusio asmens konfidencialumas užtikrinamas nepaisant to, kokie yra tyrimo rezultatai. Konfidencialumo nebūtina užtikrinti, kai to raštu prašo pats informaciją pateikęs asmuo arba kai žinoma, kad jo pateikta informacija yra melaginga."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pateikusiems informaciją apie pažeidimus gali būti taikomos apsaugos, skatinimo ir pagalbos priemonės, nustatytos ",
+          {
+            "s": "Pranešėjų apsaugos įstatyme",
+            "a": "https://www.e-tar.lt/portal/lt/legalAct/2986b360db3611e7910a89ac20768b0f/LkUuyHnlnl"
+          },
+          " ir ",
+          {
+            "s": "kituose teisės aktuose",
+            "a": "https://www.prokuraturos.lt/lt/praneseju-apsauga/5954"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Už šmeižtą, melagingą kito asmens kaltinimą padarius nusikalstamą veiką, valstybės, tarnybos ar profesinės paslapties atskleidimą numatyta teisinė atsakomybė."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Teisinis pagrindas"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Pranešėjų apsaugos įstatymas",
+            "a": "https://www.e-tar.lt/portal/lt/legalAct/2986b360db3611e7910a89ac20768b0f/asr"
+          },
+          " įtvirtina asmenų, pateikusių informaciją apie pažeidimą įstaigoje, su kuria juos sieja ar siejo tarnybos, darbo ar sutartiniai santykiai, apsaugos mechanizmą. Jis nustato šių asmenų teises ir pareigas, teisinės apsaugos pagrindus ir formas, apsaugos, skatinimo ir pagalbos priemones."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Informacijos apie teisės pažeidimus teikimą ir administravimą KAS institucijose, taip pat ir LKA, reglamentuoja krašto apsaugos ministro 2023 m. sausio 2 d. įsakymu Nr. V-2 patvirtintas ",
+          {
+            "s": "Pranešėjų apsaugos įgyvendinimo krašto apsaugos sistemoje tvarkos aprašas",
+            "a": "https://www.teisesakturegistras.lt/portal/lt/legalAct/f3644e908b5d11ed8df094f359a60216"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Kiti pranešėjui aktualūs teisės aktai:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Pranešimų apie pažeidimus įstaigose pateikimo Lietuvos Respublikos prokuratūrai tvarkos aprašas",
+              "a": "https://www.e-tar.lt/portal/lt/legalAct/ad3c8de0784a11e8ae2bfd1913d66d57"
+            }
+          ],
+          [
+            {
+              "s": "Nutarimas dėl Pranešėjų apsaugos įstatymo įgyvendinimo",
+              "a": "https://e-tar.lt/portal/lt/legalAct/c5d99180ed8a11e88568e724760eeafa"
+            }
+          ]
+        ]
+      }
+    ]
+  }
+}

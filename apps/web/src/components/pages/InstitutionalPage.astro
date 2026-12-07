@@ -2,9 +2,11 @@
 import Base from "../../layouts/Base.astro";
 import Gap from "../Gap.astro";
 import CmsBody from "../page/CmsBody.astro";
+import ContentBlocks from "../page/ContentBlocks.astro";
 import PageHero from "../page/PageHero.astro";
 import ServiceRating from "../page/ServiceRating.astro";
 import { pageContent } from "../../data/cms-content";
+import { contentFor } from "../../data/content";
 import { isoDate, t, type Locale, type MessageKey } from "../../lib/i18n";
 import { ROUTES, hasLocale, href, type RouteId } from "../../lib/routes";
 
@@ -18,6 +20,8 @@ const INST_ROUTES = (Object.keys(ROUTES) as RouteId[]).filter((id) => id.startsW
 const keyOf = (id: RouteId) => `inst.${id.charAt(4).toLowerCase()}${id.slice(5)}` as MessageKey;
 const title = t(locale, keyOf(route));
 const cms = pageContent(route, locale);
+// Text kept in the repository (src/content/pages), shown until editors write the section in the CMS.
+const article = cms ? null : contentFor(route, locale);
 const updated = cms ? new Date(cms.updated) : new Date();
 ---
 
@@ -35,6 +39,14 @@ const updated = cms ? new Date(cms.updated) : new Date();
       <div class="k1-doc-in">
         {cms ? (
           <CmsBody locale={locale} content={cms} />
+        ) : article ? (
+          <div class="prose article">
+            {article.intro && <p class="lead">{article.intro}</p>}
+            <ContentBlocks locale={locale} blocks={article.blocks} />
+            <p class="muted" data-pagefind-ignore>
+              <Gap>{t(locale, "page.fromOldSite")}</Gap>
+            </p>
+          </div>
         ) : (
           <div class="prose">
             <p>

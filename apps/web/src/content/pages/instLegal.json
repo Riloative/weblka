@@ -1,0 +1,105 @@
+{
+  "route": "instLegal",
+  "sources": ["/teisines-bazes-dokumentai/", "/teises-aktai/"],
+  "lt": {
+    "intro": "Teisės aktai, kuriais LKA vadovaujasi savo veikloje.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Pagrindiniai teisės aktai"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "LKA statutas",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.85019/asr"
+            }
+          ],
+          [
+            {
+              "s": "Mokslo ir studijų įstatymas",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.343430"
+            }
+          ],
+          [
+            {
+              "s": "Karo tarnybos statutas",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.315695"
+            }
+          ],
+          [
+            {
+              "s": "Kariuomenės drausmės statutas",
+              "a": "https://www.e-tar.lt/portal/lt/legalActEditions/TAR.29CFE27F6B13?faces-redirect=true"
+            }
+          ],
+          [
+            {
+              "s": "Krašto apsaugos sistemos organizavimo ir karo tarnybos įstatymas",
+              "a": "https://www.e-tar.lt/portal/lt/legalActEditions/TAR.15C705E93776?faces-redirect=true"
+            }
+          ],
+          [
+            {
+              "s": "Lietuvos universitetų rektorių konferencijos (LURK) deklaracijos",
+              "a": "https://lurk.lt/index.php/dokumentai/lurk-deklaracijos/"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Susijusios temos"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Korupcijos prevencijos teisės aktai – skyriuje ",
+            {
+              "s": "„Korupcijos prevencija“",
+              "r": "instAnticorruption"
+            },
+            "."
+          ],
+          [
+            "Pranešėjų apsaugos teisės aktai – skyriuje ",
+            {
+              "s": "„Pranešėjų apsauga“",
+              "r": "instWhistleblowers"
+            },
+            "."
+          ],
+          [
+            "Asmens duomenų tvarkymo teisės aktai – skyriuje ",
+            {
+              "s": "„Asmens duomenų apsauga“",
+              "r": "instDataProtection"
+            },
+            "."
+          ],
+          [
+            "LKA strategija – puslapyje ",
+            {
+              "s": "„Strategija“",
+              "r": "strategy"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "LKA vidaus teisės aktai (dėstytojų ir mokslo darbuotojų atestacijos ir konkurso tvarkos aprašas, darbo apmokėjimo tvarkos aprašas ir kt.) bus pridėti, kai bus keliami dokumentai"
+      },
+      {
+        "t": "gap",
+        "c": "senojoje svetainėje LURK santrumpa neišskleista: išskleidimą turi patvirtinti LKA"
+      }
+    ]
+  }
+}

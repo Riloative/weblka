@@ -7,9 +7,10 @@ describe("text pages kept in the repository", () => {
     expect(contentProblems()).toEqual([]);
   });
 
-  it("belongs only to pages of kind 'article'", () => {
-    const articles = new Set(PAGES.filter((p) => p.kind === "article").map((p) => p.route));
-    expect(CONTENT_PAGES.filter((p) => !articles.has(p.route)).map((p) => p.route)).toEqual([]);
+  it("belongs only to pages of kind 'article' and to the institutional sections", () => {
+    const articles = new Set<string>(PAGES.filter((p) => p.kind === "article").map((p) => p.route));
+    const stray = CONTENT_PAGES.filter((p) => !articles.has(p.route) && !p.route.startsWith("inst"));
+    expect(stray.map((p) => p.route)).toEqual([]);
   });
 
   it("finds a page's text by route and language", () => {
