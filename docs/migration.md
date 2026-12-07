@@ -125,6 +125,6 @@ Owner's instruction (2026-12-04): the new site is the final product. Old content
 - Content is imported into the CMS **as drafts**. Someone at LKA approves each piece before it is published.
 - Staff details and photos of identifiable people wait for the non-publication list (O17) and photo approvals (O8).
 - Facts on key pages (admissions) are confirmed by the people who own them (O9).
-- The old addresses in `pages.jsonl` become the redirect list (`docs/redirects.md`).
+- The old page addresses are in the redirect list (`docs/redirects.md`); news, event, gallery and file addresses are added as each is imported.
 
 The mapping and the import step are not built yet; they are written against `extracted/content.jsonl`.

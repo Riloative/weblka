@@ -11,7 +11,20 @@ People have bookmarks, other sites link to lka.lt, and search engines know the o
 - `pnpm redirects --built` (after `pnpm build`) also checks that every new address exists in the built site. News stories and CMS files exist only in a build that reads the CMS, so run it where `CMS_URL` and `CMS_API_KEY` are set.
 - On the server the table is read at start: after `git pull`, `docker compose restart web`.
 
-**The list is empty today.** The old addresses must come from the old site's export (open item O6). The live site refuses automated readers (HTTP 403), so the addresses cannot be collected from here, and none were guessed.
+**The list has 257 old page addresses** (183 Lithuanian, 74 English), all seen in the 2026 crawl of the old site (`docs/migration.md`); none were guessed.
+
+- An old page whose text was adapted leads to the new page that carries it (the `sources` of each file in `apps/web/src/content/pages/`). Where one old page fed two new ones, it leads to the one that took most of it.
+- Old pages with no successor (closed study programmes, library resource lists, video pages, unit pages of the old structure tree, yearly news lists) lead to the closest section page.
+- The old English pages had no `/en/` prefix; they lead to the new English pages.
+- Two old addresses are the same as the new ones (`/korupcijos-prevencija/`, `/praneseju-apsauga/`) and need no redirect.
+
+Not in the list yet:
+
+- **News stories, events and photo galleries** (about 650 addresses). They get redirects when they are imported into the CMS and have new addresses. Until then they answer "page not found".
+- **Uploaded files** (`/uploads/…`), including the historical statutes and officers' portraits archives. Documents are moved later; several of these addresses contain spaces, which the list does not support yet.
+- **Old staff pages whose address contains a person's name** (about 50). A name is personal data and this repository is public, so they are left out on purpose and answer "page not found".
+- Six old pages with no clear content or successor (`/gic/`, `/1x/` to `/4x/`, `/nuo-5-56-iki-155/` and its English twin) and the old English links page.
+- Addresses that only the old server's access logs or Search Console would show (both need LKA IT).
 
 What the check refuses, with the line number:
 

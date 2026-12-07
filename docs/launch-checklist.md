@@ -68,7 +68,7 @@ Status on 2026-12-03: the site, CMS, forms and deployment are built and tested o
 
 ## F. Redirects (docs/redirects.md)
 
-- [ ] `deploy/redirects.tsv` filled from the export, the old server's logs and Search Console. (Empty today.)
+- [ ] `deploy/redirects.tsv` filled from the export, the old server's logs and Search Console. (257 page addresses from the crawl are in; news, events, galleries and files follow their import; logs and Search Console still needed.)
 - [ ] `pnpm redirects --built` passes against a build with real content.
 - [ ] `SITE_ALIASES` lists the bare domain and any other old name; DNS for each points at the server.
 - [ ] If the old site used addresses with query strings, support added (not built).

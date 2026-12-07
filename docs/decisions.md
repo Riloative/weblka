@@ -2,6 +2,13 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-07 — Redirect list filled with the old site's page addresses [impl]
+
+- `deploy/redirects.tsv` now holds 257 old page addresses from the crawl, each leading to the new page that carries its text or to the closest section page.
+- Old staff pages whose address contains a person's name are left out: the repository is public (D15) and names stay out of it (O17). They answer "page not found", which offers search and the site index.
+- News, events and galleries wait for their import, so that each leads to its own new address and not to the news list.
+- Where one old page fed two new pages, the redirect goes to the page that took most of the text.
+
 ## 2026-12-07 — English subset: translated from the adapted Lithuanian pages
 - **[impl]** A text page gets an English version by adding an `en` part to its JSON file and an English address in `routes.ts`; menus and section lists already show only what exists in English.
 - **[impl]** The English text is translated from the adapted Lithuanian page, with the old English site used for LKA's own terms. The old English pages were not copied: several are machine translations with factual slips (for example the academy's centenary attributed to another institution). Translations are marked for LKA review like every other migrated page.
