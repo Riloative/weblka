@@ -55,6 +55,19 @@ Teksto spalvą galima keisti tik LKA stiliaus knygos spalvomis. Pažymėkite tek
 
 Redaktoriuje spalvotas tekstas rodomas tamsiame fone, nes toks yra svetainės fonas. Spalvas naudokite saikingai: spalva neturi būti vienintelis būdas pasakyti, kad kas nors svarbu (ekrano skaitytuvai spalvos neperskaito), todėl svarbią mintį parašykite ir žodžiais. Iš „Word“ įklijuoto teksto spalvos neperkeliamos – parinkite jas čia.
 
+## Vaizdo įrašai (Videoteka)
+
+Vaizdo įrašai lieka „YouTube“ – į svetainę įkeliama tik nuoroda.
+
+1. Meniu pasirinkite **Vaizdo įrašai** ir spauskite „Sukurti naują“.
+2. Įrašykite **pavadinimą** – taip, kaip jis turi būti rodomas svetainėje.
+3. Į lauką **„YouTube“ nuoroda** įklijuokite įrašo adresą iš naršyklės arba iš „YouTube“ mygtuko „Bendrinti“. Tinka tik „YouTube“ įrašai. Tas pats įrašas gali būti įkeltas tik vieną kartą.
+4. Patikrinkite **metus**: svetainėje įrašai grupuojami pagal metus, o tų pačių metų naujausiai įkelti rodomi pirmi.
+5. Angliškas pavadinimas neprivalomas: perjunkite kalbą į „English“ ir įrašykite pavadinimą. Be jo angliškame puslapyje rodomas lietuviškas.
+6. Įrašas svetainėje atsiranda, kai jį paskelbia tvirtintojas.
+
+Prieš įkeldami įsitikinkite, kad įrašas „YouTube“ yra viešas ir jį leidžiama rodyti kitose svetainėse (nustatymas „Leisti įterpti“).
+
 ## Nuotraukos
 
 - Tinka JPEG, PNG, WebP, AVIF. Sistema pati sumažina nuotrauką ir pašalina fotoaparato duomenis (vietą, datą, įrenginį).

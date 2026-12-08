@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { mapEvent, mapImage, mapNews, mapPage, splitEvents, vilniusDate } from "./cms";
+import { mapEvent, mapImage, mapNews, mapPage, mapVideos, splitEvents, vilniusDate } from "./cms";
 
 describe("CMS content mapping", () => {
   const base = {
@@ -107,6 +107,26 @@ describe("CMS events", () => {
   it("has English text only when an English title exists", () => {
     expect(all[0]!.text.en).toBeNull();
     expect(all[1]!.text.en).toMatchObject({ title: "B" });
+  });
+});
+
+describe("CMS videos", () => {
+  it("orders by year, then newest added; keeps English titles; drops what is not a video id", () => {
+    const v = (youtube: string, year: number, createdAt: string, en: string | null = null) => ({
+      title: { lt: `LT ${youtube}`, en },
+      youtube,
+      year,
+      createdAt,
+    });
+    const videos = mapVideos([
+      v("aaaaaaaaaaa", 2025, "2026-01-01T10:00:00Z"),
+      v("bbbbbbbbbbb", 2026, "2026-02-01T10:00:00Z", "B"),
+      v("ccccccccccc", 2025, "2026-03-01T10:00:00Z"),
+      v("https://evil.example/x", 2026, "2026-04-01T10:00:00Z"),
+    ]);
+    expect(videos.map((x) => x.id)).toEqual(["bbbbbbbbbbb", "ccccccccccc", "aaaaaaaaaaa"]);
+    expect(videos[0]).toEqual({ id: "bbbbbbbbbbb", year: 2026, lt: "LT bbbbbbbbbbb", en: "B" });
+    expect(videos[1]).not.toHaveProperty("en");
   });
 });
 

@@ -1,10 +1,12 @@
 /**
  * Loads the file made by tools/make-cms-import.py into the CMS, as drafts (docs/migration.md).
+ * Also loads a video list (apps/web/src/content/videos.json: an array of { id, year, lt, en? }) into "videos".
  *
  *   CMS_IMPORT_KEY=<API key> node tools/cms-import.mjs <CMS address> <import file> [--dry-run]
  *
  * The key belongs to a CMS user with the role "author": such an account can create drafts and cannot publish.
- * Safe to run again: a story or event whose address part (slug) is already in the CMS is left alone.
+ * Safe to run again: a story or event whose address part (slug) is already in the CMS is left alone, and so is
+ * a video that is already there.
  * On the server use deploy/scripts/import-content.sh, which runs this inside the CMS container.
  * Needs Node 20+ and nothing else. The key is read from the environment so that it never appears in a command line.
  */
@@ -17,7 +19,10 @@ if (!base || !file || !key) {
   process.exit(2);
 }
 const dryRun = flag === "--dry-run";
-const data = JSON.parse(readFileSync(file, "utf8"));
+const parsed = JSON.parse(readFileSync(file, "utf8"));
+// A bare array is a video list. It is loaded last-first, so that the CMS's "most recently added first" order
+// shows the list in the order of the file.
+const data = Array.isArray(parsed) ? { videos: [...parsed].reverse() } : parsed;
 const headers = { Authorization: `users API-Key ${key}`, "Content-Type": "application/json" };
 
 async function call(path, init) {
@@ -38,12 +43,13 @@ async function call(path, init) {
   return json;
 }
 
-const exists = async (collection, slug) =>
-  (
-    await call(
-      `/api/${collection}?locale=lt&draft=true&depth=0&limit=1&where[slug][equals]=${encodeURIComponent(slug)}`,
-    )
-  ).totalDocs > 0;
+/** The field that tells whether a record is already in the CMS, and the record's value for it. */
+const identity = { news: ["slug", "slug"], events: ["slug", "slug"], videos: ["youtube", "id"] };
+const exists = async (collection, item) => {
+  const [field, from] = identity[collection];
+  const where = `where[${field}][equals]=${encodeURIComponent(item[from])}`;
+  return (await call(`/api/${collection}?locale=lt&draft=true&depth=0&limit=1&${where}`)).totalDocs > 0;
+};
 
 /** What the CMS stores for one record: the import file's own notes (source) are not sent. */
 const fields = {
@@ -56,6 +62,7 @@ const fields = {
     body,
   }),
   events: ({ title, slug, startsAt, summary, body }) => ({ title, slug, startsAt, summary, body }),
+  videos: ({ id, year, lt }) => ({ title: lt, youtube: id, year }),
 };
 
 const me = await call("/api/users/me");
@@ -65,24 +72,31 @@ console.log(
 );
 
 let failed = 0;
-for (const collection of ["news", "events"]) {
+for (const collection of ["news", "events", "videos"]) {
   let created = 0;
   let skipped = 0;
   for (const item of data[collection] ?? []) {
     try {
-      if (await exists(collection, item.slug)) {
+      if (await exists(collection, item)) {
         skipped++;
         continue;
       }
-      if (!dryRun)
-        await call(`/api/${collection}?locale=lt&draft=true&depth=0`, {
+      if (!dryRun) {
+        const made = await call(`/api/${collection}?locale=lt&draft=true&depth=0`, {
           method: "POST",
           body: JSON.stringify({ ...fields[collection](item), _status: "draft" }),
         });
+        // An English title goes in as the English version of the same record.
+        if (collection === "videos" && item.en)
+          await call(`/api/videos/${made.doc.id}?locale=en&draft=true&depth=0`, {
+            method: "PATCH",
+            body: JSON.stringify({ title: item.en }),
+          });
+      }
       created++;
     } catch (error) {
       failed++;
-      console.error(`  not imported: ${item.source ?? item.slug}: ${error.message}`);
+      console.error(`  not imported: ${item.source ?? item.slug ?? item.id}: ${error.message}`);
     }
   }
   console.log(

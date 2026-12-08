@@ -13,6 +13,7 @@ import { Media } from "./collections/Media";
 import { News } from "./collections/News";
 import { Pages } from "./collections/Pages";
 import { Users } from "./collections/Users";
+import { Videos } from "./collections/Videos";
 import { editor } from "./editor";
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -58,7 +59,7 @@ export default buildConfig({
     defaultLocale: "lt",
     fallback: false,
   },
-  collections: [News, Events, Pages, Media, Documents, Users],
+  collections: [News, Events, Videos, Pages, Media, Documents, Users],
   editor,
   db: postgresAdapter({
     pool: { connectionString: required("CMS_DATABASE_URL") },

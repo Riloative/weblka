@@ -312,18 +312,49 @@ export function mapPage(doc: CmsPage): SitePage {
   };
 }
 
+// ---------- videos
+
+export interface CmsVideo {
+  title: Localized<string>;
+  youtube: string;
+  year: number;
+  createdAt: string;
+}
+export interface SiteVideo {
+  /** The YouTube video id. */
+  id: string;
+  year: number;
+  lt: string;
+  en?: string;
+}
+
+/** Newest year first; within a year the most recently added first. Anything that is not a video id is dropped. */
+export function mapVideos(docs: CmsVideo[]): SiteVideo[] {
+  return docs
+    .filter((d) => d.title.lt && /^[\w-]{11}$/.test(d.youtube) && Number.isInteger(d.year))
+    .sort((a, b) => b.year - a.year || b.createdAt.localeCompare(a.createdAt))
+    .map((d) => ({
+      id: d.youtube,
+      year: d.year,
+      lt: d.title.lt ?? "",
+      ...(d.title.en && { en: d.title.en }),
+    }));
+}
+
 // ---------- loading
 
 export interface CmsContent {
   news: CmsNewsItem[];
   events: SiteEvent[];
+  videos: SiteVideo[];
   pages: Map<string, SitePage>;
 }
 
 async function load(): Promise<CmsContent> {
-  const [newsDocs, eventDocs, pageDocs] = await Promise.all([
+  const [newsDocs, eventDocs, videoDocs, pageDocs] = await Promise.all([
     getAll<CmsNews>("news"),
     getAll<CmsEvent>("events"),
+    getAll<CmsVideo>("videos"),
     getAll<CmsPage>("pages"),
   ]);
   // Never publish a story dated in the future, and show the newest first.
@@ -335,6 +366,7 @@ async function load(): Promise<CmsContent> {
       .filter((n) => n.date <= today)
       .sort((a, b) => b.date.localeCompare(a.date)),
     events: eventDocs.map(mapEvent).filter((e) => e !== null),
+    videos: mapVideos(videoDocs),
     pages: new Map(pageDocs.map((p) => [p.route, mapPage(p)])),
   };
   await downloadFiles();

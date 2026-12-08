@@ -2,6 +2,14 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-08 — Videos are kept in the CMS [owner + impl]
+
+- **[owner]** Editors add videos in the CMS.
+- **[impl]** A new collection "Vaizdo įrašai": title (LT, optional EN), YouTube link, year, with drafts and the same publish rule as news. The link field accepts any usual YouTube address and stores only the video's id; anything that is not a YouTube video is refused, because the website's security policy allows no other player. A video can be entered once.
+- **[impl]** Order: newest year first, then the most recently added first. A year and not a date, because the old site gave no dates and none may be invented.
+- **[impl]** Videoteka shows the repository list until the CMS has at least one published video, then only the CMS list. This keeps the page from going empty between the import (drafts) and approval.
+- **[impl]** Database migration `20261208_143135_videos`; the CMS applies it when it starts.
+
 ## 2026-12-08 — Videos play on the page after a click [owner + impl]
 
 - **[owner]** Videos in Videoteka play on the page after a click; the security policy may allow YouTube's player for this.

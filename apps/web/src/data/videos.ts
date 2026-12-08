@@ -1,10 +1,14 @@
 import list from "../content/videos.json";
+import { cmsVideos } from "./cms-content";
 
 /**
- * The video list (src/content/videos.json), adapted from the previous site's "Videoteka". Videos are on YouTube.
- * The page holds links only; nothing from YouTube loads until the visitor clicks a video, which then plays in
- * YouTube's privacy-enhanced player (src/scripts/videos.ts). No preview pictures.
- * Authors' names are left out, like other named people (docs/migration.md).
+ * The video list of Videoteka. Videos are on YouTube. The page holds links only; nothing from YouTube loads until
+ * the visitor clicks a video, which then plays in YouTube's privacy-enhanced player (src/scripts/videos.ts).
+ *
+ * Editors keep the list in the CMS (collection "Vaizdo įrašai"). Until at least one video is published there, the
+ * list adapted from the previous site (src/content/videos.json) is shown, so the page is never empty; once the
+ * CMS has published videos, only those are shown. Authors' names are left out of the old list, like other named
+ * people (docs/migration.md).
  */
 export interface Video {
   /** The YouTube video id: 11 letters, digits, "-" or "_". */
@@ -15,7 +19,10 @@ export interface Video {
   en?: string;
 }
 
-export const VIDEOS: Video[] = list;
+/** The list kept in the repository: the previous site's videos. Also what tools/cms-import.mjs loads. */
+export const REPO_VIDEOS: Video[] = list;
+
+export const VIDEOS: Video[] = cmsVideos.length > 0 ? cmsVideos : REPO_VIDEOS;
 
 export const videoUrl = (v: Pick<Video, "id">): string => `https://www.youtube.com/watch?v=${v.id}`;
 
@@ -26,7 +33,7 @@ export function videosByYear(videos: Video[] = VIDEOS): { year: number; videos: 
 }
 
 /** Every problem in the list, as readable messages. Run by a unit test. */
-export function videoProblems(videos: Video[] = VIDEOS): string[] {
+export function videoProblems(videos: Video[] = REPO_VIDEOS): string[] {
   const problems: string[] = [];
   const seen = new Set<string>();
   for (const v of videos) {

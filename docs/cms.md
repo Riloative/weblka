@@ -12,6 +12,7 @@ For editors there is a separate guide: `docs/editor-guide.md`.
 |---|---|---|
 | Naujienos (`news`) | headline, slug, date, category, introduction, image, text; LT required, EN optional | yes |
 | Renginiai (`events`) | title, start/end, location, summary, image, description | yes |
+| Vaizdo įrašai (`videos`) | title (LT required, EN optional), YouTube link (stored as the video's id, each video once), year | yes |
 | Puslapiai (`pages`) | the text of the site's fixed pages, including the 13 institutional sections | yes |
 | Nuotraukos (`media`) | images with alternative text, credit and a consent tick | no |
 | Dokumentai (`documents`) | PDF files | no |
@@ -52,7 +53,7 @@ Editors must tick a box confirming consent when identifiable people are shown.
 
 Without `CMS_URL` the site builds with sample news, marked as samples and `noindex`.
 
-**Connected:** news (list, articles, home page, RSS, search, lead photo), events (`/renginiai/`: upcoming events and the three latest past ones as short cards, every past event as one line under its year, folded; each event has a page of its own at `/renginiai/<address part>/`, in English at `/en/events/<address part>/` when it has an English title), page texts (hubs, institutional sections and legal pages; a page without CMS text keeps its gap marker), images and PDF documents placed inside text.
+**Connected:** videos (Videoteka shows the videos published in the CMS, newest year first and the most recently added first within a year; until the first video is published there, the list in `apps/web/src/content/videos.json` is shown), news (list, articles, home page, RSS, search, lead photo), events (`/renginiai/`: upcoming events and the three latest past ones as short cards, every past event as one line under its year, folded; each event has a page of its own at `/renginiai/<address part>/`, in English at `/en/events/<address part>/` when it has an English title), page texts (hubs, institutional sections and legal pages; a page without CMS text keeps its gap marker), images and PDF documents placed inside text.
 
 - Images and documents are downloaded at build time and published as plain files under `/cms-media/` and `/cms-docs/`; visitors never reach the CMS.
 - A page marked "not applicable" shows the standard sentence required for Resolution 480 sections.

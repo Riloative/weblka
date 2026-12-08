@@ -42,7 +42,7 @@ describe.skipIf(!hasDb)("CMS rules", () => {
   beforeAll(async () => {
     const { default: config } = await import("../src/payload.config");
     payload = await getPayload({ config });
-    for (const collection of ["news", "events", "pages", "media", "users"] as const) {
+    for (const collection of ["news", "events", "videos", "pages", "media", "users"] as const) {
       await payload.delete({ collection, where: { id: { exists: true } } });
     }
     for (const role of ["author", "translator", "approver", "admin", "builder"] as const) {
@@ -59,7 +59,7 @@ describe.skipIf(!hasDb)("CMS rules", () => {
 
   it("nobody reads content without signing in", async () => {
     await payload.create({ collection: "news", data: { ...story("Vieša naujiena"), _status: "published" } });
-    for (const collection of ["news", "events", "pages", "media", "documents", "users"] as const) {
+    for (const collection of ["news", "events", "videos", "pages", "media", "documents", "users"] as const) {
       await expect(payload.find({ collection, overrideAccess: false })).rejects.toThrow(DENIED);
     }
   });
@@ -90,6 +90,42 @@ describe.skipIf(!hasDb)("CMS rules", () => {
       locale: "lt",
     });
     expect(leaked.totalDocs).toBe(0);
+  });
+
+  it("a video is stored by its YouTube id, once, and an author cannot publish it", async () => {
+    const draft = await payload.create({
+      collection: "videos",
+      data: { title: "Priesaika", youtube: " https://youtu.be/dQw4w9WgXcQ?si=abc ", year: 2026 },
+      draft: true,
+      locale: "lt",
+      ...as("author"),
+    });
+    expect(draft.youtube).toBe("dQw4w9WgXcQ");
+    expect(draft._status).toBe("draft");
+    await expect(
+      payload.update({ collection: "videos", id: draft.id, data: { _status: "published" }, ...as("author") }),
+    ).rejects.toThrow(DENIED);
+    await expect(
+      payload.create({
+        collection: "videos",
+        data: { title: "Tas pats", youtube: "https://www.youtube.com/watch?v=dQw4w9WgXcQ", year: 2026 },
+        locale: "lt",
+        ...as("approver"),
+      }),
+    ).rejects.toThrow();
+    await expect(
+      payload.create({
+        collection: "videos",
+        data: {
+          title: "Ne YouTube",
+          youtube: "https://vimeo.com/123456789",
+          year: 2026,
+          _status: "published",
+        },
+        locale: "lt",
+        ...as("approver"),
+      }),
+    ).rejects.toThrow();
   });
 
   it("an approver publishes; an author can then propose changes but not alter or remove the live story", async () => {

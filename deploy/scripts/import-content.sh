@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Loads old news stories and events into the CMS as drafts (docs/migration.md, "Importing news and events").
+# Loads old news stories and events, or a video list, into the CMS as drafts (docs/migration.md, "Importing news
+# and events").
 #   deploy/scripts/import-content.sh <import file> [--dry-run]
 # The import file is made by tools/make-cms-import.py and must stay out of the repository.
 # Asks for the API key of a CMS user with the role "author"; the key is not stored or printed.

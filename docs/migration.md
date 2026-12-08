@@ -142,6 +142,8 @@ Built on 2026-12-08 and tried on a throwaway CMS: 338 stories and 65 events arri
 3. **Load it** on the server: `deploy/scripts/import-content.sh cms-import.json` (add `--dry-run` first to see the counts). It asks for the key and runs the loader inside the CMS container. Against a CMS on your own machine: `CMS_IMPORT_KEY=… node tools/cms-import.mjs http://localhost:3100 cms-import.json`.
 4. **Afterwards** switch off the import account's API key or delete the account.
 
+**Videos.** The same loader takes the video list: `deploy/scripts/import-content.sh ../apps/web/src/content/videos.json` loads the previous site's 29 videos into "Vaizdo įrašai" as drafts, in the order of the file, with the English titles that exist. Videoteka keeps showing the list from the repository until the first video is published in the CMS; from then on it shows only what is published there, so publish all the imported videos together.
+
 What the import does and does not do:
 
 - **Lithuanian only, text only.** Pictures (about 3,600), videos and attached documents are left out for now (owner, 2026-12-05). The 20 old English stories are not imported: they cannot be matched to their Lithuanian stories by program, and the CMS holds English as a version of a Lithuanian story.
