@@ -1,5 +1,4 @@
 import { postgresAdapter } from "@payloadcms/db-postgres";
-import { lexicalEditor } from "@payloadcms/richtext-lexical";
 import { en } from "@payloadcms/translations/languages/en";
 import { lt } from "@payloadcms/translations/languages/lt";
 import path from "node:path";
@@ -14,6 +13,7 @@ import { Media } from "./collections/Media";
 import { News } from "./collections/News";
 import { Pages } from "./collections/Pages";
 import { Users } from "./collections/Users";
+import { editor } from "./editor";
 
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -52,7 +52,7 @@ export default buildConfig({
     fallback: false,
   },
   collections: [News, Events, Pages, Media, Documents, Users],
-  editor: lexicalEditor(),
+  editor,
   db: postgresAdapter({
     pool: { connectionString: required("CMS_DATABASE_URL") },
     schemaName: "cms",

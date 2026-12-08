@@ -6,7 +6,8 @@ export const Users: CollectionConfig = {
   labels: { singular: { lt: "Naudotojas", en: "User" }, plural: { lt: "Naudotojai", en: "Users" } },
   admin: { useAsTitle: "email", defaultColumns: ["name", "email", "role"] },
   auth: {
-    // API keys are for the website build only (role "builder").
+    // API keys are for programs, not people: the website build (role "builder") and the one-off content import
+    // (an "author" account, which can only create drafts; docs/migration.md).
     useAPIKey: true,
     tokenExpiration: 2 * 60 * 60,
     maxLoginAttempts: 5,

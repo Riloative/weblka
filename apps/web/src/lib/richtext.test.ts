@@ -32,6 +32,83 @@ describe("CMS rich text to HTML", () => {
     );
   });
 
+  it("keeps what a Word paste brings: underline, strikethrough, alignment, indents, nested lists and tables", () => {
+    const cell = (text: string, more: object = {}, format = "") => ({
+      type: "tablecell",
+      ...more,
+      children: [{ type: "paragraph", format, children: [t(text)] }],
+    });
+    const html = richTextToHtml(
+      doc(
+        { type: "paragraph", format: "center", children: [t("pabraukta", 8), t("perbraukta", 4)] },
+        { type: "paragraph", format: "justify", indent: 2, children: [t("įtrauka")] },
+        { type: "paragraph", format: "left", indent: 99, children: [t("riba")] },
+        { type: "heading", tag: "h2", format: "right", children: [t("Dešinėje")] },
+        {
+          type: "list",
+          listType: "bullet",
+          children: [
+            { type: "listitem", children: [t("vienas")] },
+            {
+              type: "listitem",
+              children: [
+                {
+                  type: "list",
+                  listType: "number",
+                  children: [{ type: "listitem", children: [t("vidinis")] }],
+                },
+              ],
+            },
+            { type: "listitem", children: [t("du")] },
+          ],
+        },
+        {
+          type: "table",
+          children: [
+            {
+              type: "tablerow",
+              children: [cell("Kursas", { headerState: 3 }), cell("Trukmė", { headerState: 1 }, "center")],
+            },
+            { type: "tablerow", children: [cell("BVK", { headerState: 2 }), cell("32 savaitės")] },
+            { type: "tablerow", children: [cell("Sujungta", { colSpan: 2, rowSpan: 1 })] },
+          ],
+        },
+      ),
+    );
+    expect(html).toBe(
+      '<p class="ta-center"><u>pabraukta</u><s>perbraukta</s></p>' +
+        '<p class="ta-justify indent-2">įtrauka</p><p class="indent-6">riba</p>' +
+        '<h2 class="ta-right">Dešinėje</h2>' +
+        "<ul><li>vienas<ol><li>vidinis</li></ol></li><li>du</li></ul>" +
+        '<div class="table-wrap" tabindex="0"><table><thead><tr><th scope="col">Kursas</th>' +
+        '<th scope="col" class="ta-center">Trukmė</th></tr></thead><tbody>' +
+        '<tr><th scope="row">BVK</th><td>32 savaitės</td></tr><tr><td colspan="2">Sujungta</td></tr></tbody></table></div>',
+    );
+  });
+
+  it("never lets a table attribute or class carry what an editor typed", () => {
+    const html = richTextToHtml(
+      doc({
+        type: "table",
+        children: [
+          {
+            type: "tablerow",
+            children: [
+              {
+                type: "tablecell",
+                colSpan: '2" onmouseover="x',
+                children: [{ type: "paragraph", format: 'center" onclick="x', children: [t("a")] }],
+              },
+            ],
+          },
+        ],
+      }),
+    );
+    expect(html).toBe(
+      '<div class="table-wrap" tabindex="0"><table><tbody><tr><td>a</td></tr></tbody></table></div>',
+    );
+  });
+
   it("escapes everything an editor types", () => {
     const html = richTextToHtml(
       doc({ type: "paragraph", children: [t('<script>alert("x")</script> & co')] }),

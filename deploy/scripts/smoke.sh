@@ -116,7 +116,12 @@ moved=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' "ht
 [ "$moved" = "301 http://$WEB/stojantiesiems/" ] || fail "old address should move for good to the new page (got $moved)"
 alias=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' -H 'Host: old.weblka.test' "http://$WEB/apie/?a=1")
 [ "$alias" = "301 http://$WEB/apie/?a=1" ] || fail "another name of the site should send to the main address (got $alias)"
-ok "redirects: old address, other site name"
+for pair in "/2026-m/sena-naujiena/ /naujienos/2026/sena-naujiena/" "/naujienos-2024-m/kita-naujiena /naujienos/2024/kita-naujiena/" "/renginiai/senas-renginys/ /renginiai/"; do
+  moved=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' "http://$WEB${pair%% *}")
+  [ "$moved" = "301 http://$WEB${pair##* }" ] || fail "old news or event address ${pair%% *} should move to ${pair##* } (got $moved)"
+done
+[ "$(status "http://$WEB/renginiai/")" = 200 ] || fail "the events page itself must not be redirected"
+ok "redirects: old address, old news and event addresses, other site name"
 
 [ "$(status "http://$WEB/api/forms/health")" = 404 ] || fail "forms health check must not be public"
 [ "$(status "http://$WEB/api/forms/challenge")" = 200 ] || fail "forms API through the web server"

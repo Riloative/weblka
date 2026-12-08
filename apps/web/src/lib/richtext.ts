@@ -8,8 +8,15 @@ export interface RichNode {
   type?: string;
   tag?: string;
   text?: string;
+  /** Text nodes: bit flags (bold, italic, …). Block nodes: alignment ("center", "right", "justify"). */
   format?: number | string;
+  /** Block nodes: indent steps. */
+  indent?: number;
   listType?: string;
+  /** Table cells: 1 = header of a column, 2 = header of a row, 3 = both. */
+  headerState?: number;
+  colSpan?: number;
+  rowSpan?: number;
   fields?: { url?: string; newTab?: boolean };
   children?: RichNode[];
   /** Upload nodes: which collection the file is in, and the file's record. */
@@ -27,6 +34,8 @@ export const esc = (s: string) =>
 const FORMATS: [number, string][] = [
   [1, "strong"],
   [2, "em"],
+  [4, "s"],
+  [8, "u"],
   [32, "sub"],
   [64, "sup"],
 ];
@@ -46,6 +55,25 @@ function text(node: RichNode): string {
   return out;
 }
 
+/**
+ * Alignment and indent as class names (the site's policy allows no inline styles). Left and "start" are the default.
+ * Styled in styles/k1/pages.css.
+ */
+function layout(node: RichNode): string {
+  const classes: string[] = [];
+  if (node.format === "center" || node.format === "right" || node.format === "justify")
+    classes.push(`ta-${node.format}`);
+  else if (node.format === "end") classes.push("ta-right");
+  const indent = Math.min(6, Math.max(0, Math.trunc(Number(node.indent) || 0)));
+  if (indent > 0) classes.push(`indent-${indent}`);
+  return classes.length ? ` class="${classes.join(" ")}"` : "";
+}
+
+const span = (name: string, value: unknown) => {
+  const n = Math.trunc(Number(value) || 1);
+  return n > 1 && n <= 50 ? ` ${name}="${n}"` : "";
+};
+
 type Ctx = { upload?: UploadRenderer | undefined };
 
 const kids = (node: RichNode, ctx: Ctx): string => (node.children ?? []).map((c) => render(c, ctx)).join("");
@@ -58,21 +86,53 @@ function render(node: RichNode, ctx: Ctx): string {
       return "<br>";
     case "paragraph": {
       const inner = kids(node, ctx);
-      return inner.trim() === "" ? "" : `<p>${inner}</p>`;
+      return inner.trim() === "" ? "" : `<p${layout(node)}>${inner}</p>`;
     }
     case "heading": {
       // The page already has its h1 (the title); body headings start at h2 and stop at h4.
       const level = Math.min(4, Math.max(2, Number(/^h([1-6])$/.exec(node.tag ?? "")?.[1] ?? 2)));
-      return `<h${level}>${kids(node, ctx)}</h${level}>`;
+      return `<h${level}${layout(node)}>${kids(node, ctx)}</h${level}>`;
     }
     case "quote":
       return `<blockquote><p>${kids(node, ctx)}</p></blockquote>`;
     case "list": {
       const tag = node.listType === "number" || node.tag === "ol" ? "ol" : "ul";
-      return `<${tag}>${kids(node, ctx)}</${tag}>`;
+      // The editor stores a nested list as an item of its own that holds only the list: hang it on the item before.
+      const items: string[] = [];
+      for (const item of node.children ?? []) {
+        const only = item.children?.length === 1 ? item.children[0] : undefined;
+        if (only?.type === "list" && items.length > 0) items[items.length - 1] += render(only, ctx);
+        else items.push(kids(item, ctx));
+      }
+      return `<${tag}>${items.map((i) => `<li>${i}</li>`).join("")}</${tag}>`;
     }
     case "listitem":
       return `<li>${kids(node, ctx)}</li>`;
+    case "table": {
+      const rows = (node.children ?? []).filter((r) => r.type === "tablerow");
+      const row = (r: RichNode) => `<tr>${kids(r, ctx)}</tr>`;
+      // Leading rows made only of header cells form the table head.
+      const isHead = (r: RichNode) =>
+        (r.children ?? []).length > 0 && (r.children ?? []).every((c) => ((c.headerState ?? 0) & 1) === 1);
+      let split = 0;
+      while (split < rows.length - 1 && rows.slice(split, split + 1).every(isHead)) split++;
+      const head = split ? `<thead>${rows.slice(0, split).map(row).join("")}</thead>` : "";
+      // The wrapper scrolls sideways on narrow screens; tabindex lets keyboard users scroll it.
+      return `<div class="table-wrap" tabindex="0"><table>${head}<tbody>${rows.slice(split).map(row).join("")}</tbody></table></div>`;
+    }
+    case "tablerow":
+      return `<tr>${kids(node, ctx)}</tr>`;
+    case "tablecell": {
+      const header = node.headerState ?? 0;
+      const tag = header ? "th" : "td";
+      const scope = header & 1 ? ' scope="col"' : header & 2 ? ' scope="row"' : "";
+      // A cell with one paragraph needs no <p>: its alignment moves to the cell.
+      const blocks = (node.children ?? []).filter((c) => !(c.type === "paragraph" && !c.children?.length));
+      const first = blocks[0];
+      const only = blocks.length === 1 && first?.type === "paragraph" ? first : null;
+      const inner = only ? kids(only, ctx) : blocks.map((c) => render(c, ctx)).join("");
+      return `<${tag}${scope}${span("colspan", node.colSpan)}${span("rowspan", node.rowSpan)}${only ? layout(only) : ""}>${inner}</${tag}>`;
+    }
     case "upload":
       return ctx.upload && typeof node.relationTo === "string" ? ctx.upload(node.relationTo, node.value) : "";
     case "horizontalrule":

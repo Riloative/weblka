@@ -231,6 +231,9 @@ export interface Event {
    * Lowercase Latin letters, digits and hyphens only. Left empty, it is made from the title. Do not change after publishing: links will break.
    */
   slug?: string | null;
+  /**
+   * If the time is not known, leave 00:00: the website then shows the day only.
+   */
   startsAt: string;
   endsAt?: string | null;
   location?: string | null;

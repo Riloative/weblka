@@ -16,7 +16,9 @@ const time = new Intl.DateTimeFormat(tag, { timeStyle: "short", timeZone: "Europ
 /** "3 December 2026, 10:00–12:00" on one day; both dates when the event spans several. */
 function when(e: SiteEvent): string {
   const start = new Date(e.startsAt);
-  if (!e.endsAt) return `${day.format(start)}, ${time.format(start)}`;
+  // A start at midnight with no end means "that day, time not given" (events brought from the old site).
+  if (!e.endsAt)
+    return time.format(start) === "00:00" ? day.format(start) : `${day.format(start)}, ${time.format(start)}`;
   const end = new Date(e.endsAt);
   return day.format(start) === day.format(end)
     ? `${day.format(start)}, ${time.format(start)}–${time.format(end)}`

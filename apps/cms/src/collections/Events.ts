@@ -24,7 +24,13 @@ export const Events: CollectionConfig = {
           type: "date",
           required: true,
           label: { lt: "Pradžia", en: "Starts" },
-          admin: { date: { pickerAppearance: "dayAndTime" } },
+          admin: {
+            date: { pickerAppearance: "dayAndTime" },
+            description: {
+              lt: "Jei laikas nežinomas, palikite 00:00: svetainėje bus rodoma tik diena.",
+              en: "If the time is not known, leave 00:00: the website then shows the day only.",
+            },
+          },
         },
         {
           name: "endsAt",

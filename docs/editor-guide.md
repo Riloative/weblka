@@ -31,6 +31,20 @@ Viršuje dešinėje perjunkite **Lokalė: English** ir užpildykite antraštę, 
 Naujiena angliškoje svetainėje rodoma **tik tada**, kai užpildyta angliška antraštė ir įvadas.
 Jei angliškos versijos nereikia, laukus palikite tuščius.
 
+### Tekstas iš „Word“
+
+Tekstą galima kopijuoti iš „Word“ ir įklijuoti tiesiai į teksto lauką. Išlieka:
+
+- antraštės, paryškinimas, kursyvas, pabraukimas, perbraukimas, viršutinis ir apatinis indeksai;
+- lygiuotė (kairėje, centre, dešinėje, abipusė) ir įtraukos;
+- ženkliniai ir numeruoti sąrašai su lygiais;
+- lentelės, taip pat sujungti langeliai (jei pirmoji eilutė paryškinta, ji tampa antraščių eilute);
+- nuorodos.
+
+Neišlieka šriftai, šrifto dydžiai ir spalvos: svetainėje visas tekstas rodomas LKA stiliaus šriftu ir spalvomis. Paveikslai iš „Word“ dokumento neįklijuojami – juos įkelkite kaip nuotraukas.
+
+Lentelę galima sukurti ir pačiame redaktoriuje (įrankių juostoje arba surinkus „/“). Pirmąją eilutę pažymėkite kaip antraščių eilutę: taip lentelę supras ekrano skaitytuvai.
+
 ## Nuotraukos
 
 - Tinka JPEG, PNG, WebP, AVIF. Sistema pati sumažina nuotrauką ir pašalina fotoaparato duomenis (vietą, datą, įrenginį).

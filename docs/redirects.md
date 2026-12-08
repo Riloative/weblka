@@ -20,7 +20,9 @@ People have bookmarks, other sites link to lka.lt, and search engines know the o
 
 Not in the list yet:
 
-- **News stories, events and photo galleries** (about 650 addresses). They get redirects when they are imported into the CMS and have new addresses. Until then they answer "page not found".
+- **News stories and events** are not in the list because a pattern in `deploy/caddy/web.Caddyfile` covers them: imported stories keep their address part, so `/2026-m/<story>/` and `/naujienos-2025-m/<story>/` lead to `/naujienos/<year>/<story>/`, and `/renginiai/<event>/` leads to the events page. A story that was not imported or is not published yet answers "page not found" after the redirect.
+- **Photo galleries** (about 220 addresses): no decision yet on whether they are brought over.
+- **The 20 old English news stories**: not imported.
 - **Uploaded files** (`/uploads/…`), including the historical statutes and officers' portraits archives. Documents are moved later; several of these addresses contain spaces, which the list does not support yet.
 - **Old staff pages whose address contains a person's name** (about 50). A name is personal data and this repository is public, so they are left out on purpose and answer "page not found".
 - Six old pages with no clear content or successor (`/gic/`, `/1x/` to `/4x/`, `/nuo-5-56-iki-155/` and its English twin) and the old English links page.

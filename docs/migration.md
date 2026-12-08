@@ -113,7 +113,7 @@ English subset so far: every page that has Lithuanian text also has English text
 
 The legally required sections (Resolution 480) can also show text kept in the repository until editors write them in the CMS. Filled from the old site: Struktūra ir kontaktinė informacija, Teisinė informacija, Pranešėjų apsauga, Korupcijos prevencija, Administracinė informacija, Asmens duomenų apsauga, Dažniausiai užduodami klausimai, Karjera. Job advertisements and the old site's cookie policy were not brought over (the first are dated news, the second describes the old site).
 
-Rich text in the CMS has no tables, and the old pages use them (admission scores, course plans). Either the editor gains a table block or each table is turned into a list by hand; to be decided when the pages are built.
+The CMS editor has tables since 2026-12-08 (`docs/cms.md`), so old tables can be kept as tables.
 
 Open question for the owner: **photo galleries**. 7,842 pictures of events since 2020, nearly all showing identifiable people, with no captions or descriptions. Options: bring none (news stories already carry their own pictures); bring a selection; bring all. They also fall under the photo approval (O8).
 
@@ -127,4 +127,24 @@ Owner's instruction (2026-12-04): the new site is the final product. Old content
 - Facts on key pages (admissions) are confirmed by the people who own them (O9).
 - The old page addresses are in the redirect list (`docs/redirects.md`); news, event, gallery and file addresses are added as each is imported.
 
-The mapping and the import step are not built yet; they are written against `extracted/content.jsonl`.
+## Importing news and events
+
+Built on 2026-12-08 and tried on a throwaway CMS: 338 stories and 65 events arrive as drafts in about 15 seconds; a second run adds nothing.
+
+1. **Make the import file** (anywhere the crawl folder is; the file must stay out of the repository):
+   `python3 tools/make-cms-import.py <crawl>/extracted/content.jsonl -o cms-import.json`
+   It prints what it did: how many stories and events, what was skipped, how many pictures were left out, what happened to links.
+2. **Create the import account.** In the CMS, as administrator: new user, role "Autorius", tick "Enable API key", save, copy the key. An author can create drafts and cannot publish.
+3. **Load it** on the server: `deploy/scripts/import-content.sh cms-import.json` (add `--dry-run` first to see the counts). It asks for the key and runs the loader inside the CMS container. Against a CMS on your own machine: `CMS_IMPORT_KEY=… node tools/cms-import.mjs http://localhost:3100 cms-import.json`.
+4. **Afterwards** switch off the import account's API key or delete the account.
+
+What the import does and does not do:
+
+- **Lithuanian only, text only.** Pictures (about 3,600), videos and attached documents are left out for now (owner, 2026-12-05). The 20 old English stories are not imported: they cannot be matched to their Lithuanian stories by program, and the CMS holds English as a version of a Lithuanian story.
+- **Drafts.** Nothing is published. An approver reviews and publishes each one; stories that will not be kept are deleted.
+- **The address part stays the same** as on the old site, so the web server redirects every old story address by one pattern (`docs/redirects.md`). Do not change the slug of an imported story.
+- **Introduction.** The opening sentences of the first paragraph, at most 400 characters; the text continues where the introduction stops.
+- **Category.** Every story gets "Akademija": the old site had no categories. Change it when reviewing.
+- **Events** carry a day but no time on the old site. They start at 00:00, which the website shows as the day only.
+- **Links** to old pages lead to the matching new page; where there is none the words stay and the link is dropped. Links to other websites are kept.
+- One old event has no text and is skipped.

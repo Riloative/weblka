@@ -83,6 +83,18 @@ pnpm --filter @weblka/cms dev                                # http://localhost:
 CMS_TEST_DATABASE_URL=postgres://... pnpm --filter @weblka/cms test
 ```
 
+## The text editor and pasting from Word
+
+Every rich text field uses the editor set up in `apps/cms/src/editor/index.ts`: Payload's defaults plus a toolbar that stays in view, tables, and a paste handler for Microsoft Word (`wordHtml.ts`, tested in `tests/wordHtml.test.ts` against a sample of Word's clipboard format).
+
+What is kept from a Word paste, in the editor and on the website: headings, bold, italic, underline, strikethrough, subscript and superscript, left/centre/right/justified alignment, indents, bulleted and numbered lists with their levels, tables with merged cells (a bold first row becomes the header row), links and line breaks.
+
+What is not kept, on purpose: **fonts, font sizes and colours**. The website's typeface and colours come from the brand book, the text sits on a dark background where Word's black text would be unreadable, and the security policy allows no inline styles. Pictures inside a Word document are not pasted either: upload them as images.
+
+Word sends lists as ordinary paragraphs with typed bullets; the paste handler rebuilds real lists from them. Word Online and other programs already send real lists and are left to the editor.
+
+The website shows only what `apps/web/src/lib/richtext.ts` allows; alignment and indents become class names styled in `styles/k1/pages.css`.
+
 ## Not done yet
 
 - Installing on an LKA server (`docs/deployment.md`); one sign-in instead of two if LKA has an identity provider (O10).

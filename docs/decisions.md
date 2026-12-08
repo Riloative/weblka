@@ -2,6 +2,15 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-08 — Word formatting in the CMS; import of old news and events [owner + impl]
+
+- **[owner]** Text pasted from Word must keep its formatting. Kept: headings, bold, italic, underline, strikethrough, sub- and superscript, alignment, indents, lists with levels, tables with merged cells, links. **Not kept: fonts, sizes and colours** (brand book typeface and colours, dark background, no inline styles under the security policy). The owner is told; this can be revisited with a fixed palette of brand colours if wanted.
+- **[impl]** The editor gains tables (Payload's table feature, still marked experimental by its authors), a fixed toolbar and a Word paste handler. The website renderer stays an allowlist; alignment and indent are class names.
+- **[impl]** Old news and events are imported as drafts through the CMS's own API by an "author" account, never straight into the database, so the publish rule and version history apply.
+- **[impl]** Imported stories keep the old address part. One redirect pattern then covers all old story addresses and no list of story addresses (which contain people's names) has to be kept in this public repository.
+- **[impl]** An event that starts at 00:00 and has no end is shown with its day only.
+- **[impl]** Old English stories are not imported (20, from 2023–2024): they cannot be paired with Lithuanian stories by program.
+
 ## 2026-12-07 — Redirect list filled with the old site's page addresses [impl]
 
 - `deploy/redirects.tsv` now holds 257 old page addresses from the crawl, each leading to the new page that carries its text or to the closest section page.
