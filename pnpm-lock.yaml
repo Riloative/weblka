@@ -89,7 +89,7 @@ importers:
         specifier: 19.2.3
         version: 19.2.3(@types/react@19.2.14)
       happy-dom:
-        specifier: 21.0.4
+        specifier: '>=21.0.4'
         version: 21.0.4
       typescript:
         specifier: ~6.0.3
