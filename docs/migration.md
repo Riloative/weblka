@@ -101,7 +101,7 @@ How the old sections fall into the new sitemap (`docs/sitemap.md`):
 | Finansinės ataskaitos (152 documents), viešieji pirkimai | Administracinė informacija (13.5) |
 | Duomenų apsauga, privatumo ir slapukų politika | Asmens duomenų apsauga (13.8) |
 | D.U.K., nuorodos, karjera (3 pages) | DUK (13.10), Nuorodos (13.9), Karjera |
-| Videoteka (3 years; 29 different videos with a recoverable title) | Naujienos → Videoteka: a list of links to YouTube by year (`apps/web/src/content/videos.json`). No player and no preview pictures, so nothing from YouTube loads on the site |
+| Videoteka (3 years; 29 different videos with a recoverable title) | Naujienos → Videoteka: a list by year (`apps/web/src/content/videos.json`); a video plays on the page after a click, and nothing from YouTube loads before that |
 
 Most of these new sub-pages do not exist yet. They are being built section by section as text pages in the repository (`apps/web/src/content/pages/`, decision of 2026-12-04), without pictures and documents for now. Each file lists the old addresses it replaces in `sources`; the redirect list will be made from those.
 

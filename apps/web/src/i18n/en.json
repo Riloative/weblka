@@ -208,7 +208,7 @@
   "easy.textPending": "the easy-to-read text will be prepared by a specialist following the official guidelines",
   "sign.intro": "This page will give basic information about the academy in Lithuanian Sign Language.",
   "sign.videoPending": "video in Lithuanian Sign Language with captions – to be produced",
-  "cookies.intro": "At present the website uses no cookies and loads nothing from third parties.",
+  "cookies.intro": "At present the website uses no cookies and loads nothing from third parties. The one exception is the Videos page: clicking a video plays it in YouTube's privacy-enhanced player.",
   "cookies.reviewPending": "this page will be reviewed before launch, once all tools in use (analytics, video) are known",
   "page.contentDraft": "content to be prepared with LKA",
   "route.newsletterConfirm": "Confirm your newsletter subscription",
@@ -298,5 +298,5 @@
   "route.jkvm": "Junior officer command training",
   "route.libraryResources": "Library resources",
   "route.videos": "Videos",
-  "videos.onYoutube": "YouTube"
+  "videos.onYoutube": "Play here · YouTube"
 }

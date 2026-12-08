@@ -1,8 +1,9 @@
 import list from "../content/videos.json";
 
 /**
- * The video list (src/content/videos.json), adapted from the previous site's "Videoteka". Videos are on YouTube;
- * the site only links to them, so nothing from YouTube loads here (no player, no preview pictures).
+ * The video list (src/content/videos.json), adapted from the previous site's "Videoteka". Videos are on YouTube.
+ * The page holds links only; nothing from YouTube loads until the visitor clicks a video, which then plays in
+ * YouTube's privacy-enhanced player (src/scripts/videos.ts). No preview pictures.
  * Authors' names are left out, like other named people (docs/migration.md).
  */
 export interface Video {

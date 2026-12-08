@@ -2,6 +2,11 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-08 — Videos play on the page after a click [owner + impl]
+
+- **[owner]** Videos in Videoteka play on the page after a click; the security policy may allow YouTube's player for this.
+- **[impl]** The policy gains exactly `frame-src https://www.youtube-nocookie.com` (the privacy-enhanced player); nothing else is loosened. Until the click the page holds links only and nothing from YouTube loads, so the click is the visitor's choice; the page and the cookie page say so. Without JavaScript, or with a new-tab click, the link opens YouTube as before. No preview pictures (they would come from YouTube before the click).
+
 ## 2026-12-08 — Library resources page and Videoteka [impl]
 
 - Library resources are one page under Biblioteka, not nine: a table of subscribed databases and short link lists. Subscription sign-up links that carry the academy's codes are not published (public repository, public site); the page points to the library's e-mail address instead. To confirm with the owner.

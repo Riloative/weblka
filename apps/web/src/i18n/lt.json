@@ -208,7 +208,7 @@
   "easy.textPending": "lengvai suprantamos kalbos tekstą pagal oficialias rekomendacijas parengs specialistas",
   "sign.intro": "Šiame puslapyje pagrindinė informacija apie akademiją bus pateikta lietuvių gestų kalba.",
   "sign.videoPending": "vaizdo įrašas lietuvių gestų kalba su subtitrais – bus parengtas",
-  "cookies.intro": "Šiuo metu svetainė nenaudoja slapukų ir neįkelia jokių trečiųjų šalių išteklių.",
+  "cookies.intro": "Šiuo metu svetainė nenaudoja slapukų ir neįkelia jokių trečiųjų šalių išteklių. Vienintelė išimtis – Videoteka: paspaudus vaizdo įrašą, jis paleidžiamas „YouTube“ grotuvu, veikiančiu padidinto privatumo režimu.",
   "cookies.reviewPending": "šis puslapis bus peržiūrėtas prieš paleidimą, kai bus žinomos visos naudojamos priemonės (statistika, vaizdo įrašai)",
   "page.contentDraft": "turinys bus parengtas kartu su LKA",
   "route.newsletterConfirm": "Naujienlaiškio prenumeratos patvirtinimas",
@@ -298,5 +298,5 @@
   "route.jkvm": "Jaunesniųjų karininkų vadų mokymai",
   "route.libraryResources": "Bibliotekos ištekliai",
   "route.videos": "Videoteka",
-  "videos.onYoutube": "„YouTube“"
+  "videos.onYoutube": "Paleisti čia · „YouTube“"
 }

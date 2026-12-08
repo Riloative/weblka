@@ -14,7 +14,7 @@ const years = videosByYear();
     <h2 id={`vid-${year}`}>{year}</h2>
     <ul class="video-list" role="list">
       {videos.map((v) => (
-        <li>
+        <li data-video={v.id} data-video-title={locale === "en" ? (v.en ?? v.lt) : v.lt}>
           <a href={videoUrl(v)} rel="noopener noreferrer">
             <span class="video-play" aria-hidden="true" />
             <span lang={locale === "en" && !v.en ? "lt" : undefined}>
@@ -27,3 +27,8 @@ const years = videosByYear();
     </ul>
   </section>
 ))}
+
+<script>
+  import { enhanceVideos } from "../../scripts/videos";
+  enhanceVideos();
+</script>

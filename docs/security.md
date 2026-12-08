@@ -29,6 +29,8 @@ How it is kept true:
 - `tests/e2e/csp.spec.ts` reads the policy from the Caddyfile, loads **every page** under it, uses the menu, search and a form, and fails on anything the browser blocks. It also checks that the hash matches the one inline line. Confirmed that it fails when the policy is deliberately broken.
 - `deploy/scripts/smoke.sh` checks that the running web server sends the policy.
 
+**The one outside address in the policy** is `frame-src https://www.youtube-nocookie.com` (owner, 2026-12-08): Videoteka plays a video in YouTube's privacy-enhanced player after the visitor clicks it (`apps/web/src/scripts/videos.ts`). Before the click the page holds only links and nothing from YouTube loads; `tests/e2e/csp.spec.ts` checks both halves. Scripts, styles, pictures and connections from outside stay forbidden.
+
 **When something new is embedded** (video, a map, analytics): do not loosen the policy by hand. Self-host where possible; a third-party embed loads only after consent and needs its own `frame-src` entry, agreed with the owner first.
 
 ## Other response headers

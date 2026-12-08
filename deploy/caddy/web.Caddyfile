@@ -46,7 +46,7 @@
 		# Content security policy (docs/security.md). Everything comes from the site itself: no inline styles, no
 		# third parties. The one hash is the single-line script in the page head that marks JavaScript as available;
 		# 'wasm-unsafe-eval' is for the search index. tests/e2e/csp.spec.ts loads every page under this exact policy.
-		Content-Security-Policy "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-bzj1/G7ufmPs16GH7hpbUtULFgCVTI+R92tGb1VTP9w='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
+		Content-Security-Policy "default-src 'none'; script-src 'self' 'wasm-unsafe-eval' 'sha256-bzj1/G7ufmPs16GH7hpbUtULFgCVTI+R92tGb1VTP9w='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src https://www.youtube-nocookie.com; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; object-src 'none'"
 		Cross-Origin-Resource-Policy "same-origin"
 		# "noindex, nofollow" until launch; set SITE_ROBOTS=all for the live site.
 		X-Robots-Tag "{$SITE_ROBOTS}"

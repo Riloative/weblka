@@ -49,7 +49,8 @@ test("the policy is strict: nothing inline, nothing from elsewhere", () => {
   expect(POLICY).toContain("default-src 'none'");
   expect(POLICY).not.toContain("unsafe-inline");
   expect(POLICY).not.toContain("unsafe-eval'; ");
-  expect(POLICY).not.toMatch(/https?:|\*/);
+  // The only outside address: YouTube's privacy-enhanced player, in a frame, after a click in Videoteka (owner).
+  expect(POLICY.replace("frame-src https://www.youtube-nocookie.com;", "")).not.toMatch(/https?:|\*/);
   expect(POLICY).toContain("frame-ancestors 'none'");
 });
 
@@ -112,5 +113,29 @@ test("menu, search and forms work under the policy", async ({ page }) => {
   await page.goto("/paslaugos/");
   await page.getByRole("button", { name: "Taip", exact: true }).click();
   await expect(page.locator("form[data-form=rating] [data-status]")).toHaveText("Ačiū už įvertinimą.");
+  expect(blocked).toEqual([]);
+});
+
+test("a video plays on the page only after a click, in the one allowed frame", async ({ page }) => {
+  const blocked = await underPolicy(page);
+  const outside: string[] = [];
+  await page.route(/^https:\/\/[^/]*(youtube|ytimg|google)[^/]*\//, (route) => {
+    outside.push(route.request().url());
+    return route.fulfill({ contentType: "text/html", body: "<title>player</title>" });
+  });
+  await page.goto("/naujienos/videoteka/");
+  await expect(page.locator(".video-list li").first()).toBeVisible();
+  expect(outside).toEqual([]);
+  await expect(page.locator("iframe")).toHaveCount(0);
+
+  const first = page.locator(".video-list li").first();
+  const id = await first.getAttribute("data-video");
+  await first.locator("a").click();
+  const frame = first.locator("iframe");
+  await expect(frame).toHaveAttribute("src", `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`);
+  await expect(frame).toHaveAttribute("title", /\S/);
+  await expect(frame).toBeFocused();
+  await expect.poll(() => outside.length).toBeGreaterThan(0);
+  expect(outside.every((url) => url.startsWith("https://www.youtube-nocookie.com/embed/"))).toBe(true);
   expect(blocked).toEqual([]);
 });
