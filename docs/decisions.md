@@ -2,6 +2,12 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-08 — Library resources page and Videoteka [impl]
+
+- Library resources are one page under Biblioteka, not nine: a table of subscribed databases and short link lists. Subscription sign-up links that carry the academy's codes are not published (public repository, public site); the page points to the library's e-mail address instead. To confirm with the owner.
+- Videoteka is a list of links to YouTube by year, kept in `apps/web/src/content/videos.json`. No embedded player: the security policy allows no frames from other sites and nothing third-party may load before consent. A click-to-load player would need the owner's agreement to widen the policy for YouTube's no-cookie address. Editors cannot add videos in the CMS yet.
+- The news list page links to the events calendar and Videoteka.
+
 ## 2026-12-08 — Events page made short; each event has its own page [impl]
 
 - The events page showed the full text of every event and became very long once the old site's events were published. Now it lists upcoming events and the three latest past events as cards (date, title, place, summary cut at three lines); all past events follow as one-line links grouped by year in fold-out sections, closed by default. The old limit of 20 past events is gone.

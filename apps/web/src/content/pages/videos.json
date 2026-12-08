@@ -1,0 +1,26 @@
+{
+  "route": "videos",
+  "sources": ["/video-gallery-2023-m/", "/2024-m/", "/videoteka-2025-m/"],
+  "lt": {
+    "intro": "Vaizdo įrašai apie kariūnų studijas, pratybas ir akademijos šventes.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Įrašai laikomi „YouTube“. Paspaudę pavadinimą, pereisite į „YouTube“ svetainę – jai galioja jos pačios privatumo ir slapukų taisyklės."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "Videos about cadets' studies, exercises and the academy's celebrations.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "The videos are hosted on YouTube. Following a title takes you to the YouTube website, which has its own privacy and cookie rules. Most videos are in Lithuanian."
+        ]
+      }
+    ]
+  }
+}

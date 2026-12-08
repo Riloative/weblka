@@ -295,5 +295,8 @@
   "route.withdrawal": "Leaving the studies",
   "route.cooperation": "Cooperation",
   "route.support": "Support to the defence system and society",
-  "route.jkvm": "Junior officer command training"
+  "route.jkvm": "Junior officer command training",
+  "route.libraryResources": "Library resources",
+  "route.videos": "Videos",
+  "videos.onYoutube": "YouTube"
 }

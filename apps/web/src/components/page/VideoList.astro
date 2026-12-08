@@ -1,0 +1,29 @@
+---
+import { videoUrl, videosByYear } from "../../data/videos";
+import { t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const years = videosByYear();
+---
+
+{years.map(({ year, videos }) => (
+  <section aria-labelledby={`vid-${year}`}>
+    <h2 id={`vid-${year}`}>{year}</h2>
+    <ul class="video-list" role="list">
+      {videos.map((v) => (
+        <li>
+          <a href={videoUrl(v)} rel="noopener noreferrer">
+            <span class="video-play" aria-hidden="true" />
+            <span lang={locale === "en" && !v.en ? "lt" : undefined}>
+              {locale === "en" ? (v.en ?? v.lt) : v.lt}
+            </span>
+            <span class="video-out">{t(locale, "videos.onYoutube")}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+))}

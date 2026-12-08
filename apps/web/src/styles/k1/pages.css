@@ -67,6 +67,15 @@
 .event-rows time { font-size: var(--step--1); color: var(--muted); }
 @media (min-width: 40rem) { .event-rows li { grid-template-columns: 12rem 1fr; align-items: baseline; } }
 .event-facts time { color: var(--gold); font-weight: 700; }
+.news-also { display: flex; flex-wrap: wrap; gap: var(--space-s) var(--space-xl); margin-bottom: var(--space-xl); }
+/* Videoteka: links to YouTube, no player and no pictures from YouTube. */
+.video-list { display: grid; gap: var(--space-s); max-width: var(--measure); }
+@media (min-width: 64rem) { .video-list { grid-template-columns: 1fr 1fr; max-width: none; } }
+.video-list a { display: grid; grid-template-columns: auto 1fr; gap: var(--space-2xs) var(--space-m); align-items: center; height: 100%; padding: var(--space-m); border: 1px solid var(--rule); border-radius: 4px; color: var(--text); font-weight: 700; text-decoration: none; }
+.video-list a:hover { border-color: var(--gold); }
+.video-play { grid-row: span 2; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--gold); }
+.video-play::before { content: ""; margin-left: 3px; border-style: solid; border-width: 7px 0 7px 12px; border-color: transparent transparent transparent var(--gold); }
+.video-out { grid-column: 2; font-size: var(--step--1); font-weight: 400; color: var(--muted); }
 /* Brand colours picked in the CMS editor (lib/richtext.ts). Only combinations that pass contrast on the dark page. */
 .tc-gold { color: var(--lka-gold); }
 .tc-silver { color: var(--lka-silver); }

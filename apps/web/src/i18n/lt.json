@@ -295,5 +295,8 @@
   "route.withdrawal": "Studijų nutraukimas",
   "route.cooperation": "Bendradarbiavimas",
   "route.support": "Parama krašto apsaugos sistemai ir visuomenei",
-  "route.jkvm": "Jaunesniųjų karininkų vadų mokymai"
+  "route.jkvm": "Jaunesniųjų karininkų vadų mokymai",
+  "route.libraryResources": "Bibliotekos ištekliai",
+  "route.videos": "Videoteka",
+  "videos.onYoutube": "„YouTube“"
 }

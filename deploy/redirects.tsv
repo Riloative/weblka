@@ -7,7 +7,7 @@
 # uploaded files, and old staff pages whose address contains a person's name.
 
 # Old Lithuanian pages
-/2024-m/	/naujienos/
+/2024-m/	/naujienos/videoteka/
 /2026-m/	/naujienos/
 /akademijos-akreditacija/	/apie/akreditacija/
 /akademijos-strategija/	/apie/strategija/
@@ -33,8 +33,8 @@
 /duomenu-tvarkymas/	/asmens-duomenu-apsauga/
 /dvisalis-bendradarbiavimas/	/apie/bendradarbiavimas/
 /ekspertine-komanda/	/struktura-ir-kontaktai/
-/elektronine-periodika/	/mokslas/biblioteka/
-/elektronines-knygos/	/mokslas/biblioteka/
+/elektronine-periodika/	/mokslas/biblioteka/istekliai/
+/elektronines-knygos/	/mokslas/biblioteka/istekliai/
 /erasmus-politikos-nuostatai/	/studijos/tarptautines-studijos/
 /erasmus/	/studijos/tarptautines-studijos/
 /finansines-ataskaitos/	/administracine-informacija/
@@ -69,13 +69,13 @@
 /korupcijos-rizikos-analize/	/korupcijos-prevencija/
 /korupcinio-pobudzio-pazeidimu-tyrimai/	/korupcijos-prevencija/
 /kuo-busi/	/stojantiesiems/
-/laisvos-prieigos-duomenu-bazes/	/mokslas/biblioteka/
+/laisvos-prieigos-duomenu-bazes/	/mokslas/biblioteka/istekliai/
 /lka-leidiniai-chronologine-seka/	/mokslas/leidiniai/
 /lka-leidiniai-musu-zinynas/	/mokslas/zurnalai/
 /lka-leidiniai-naujienos/	/mokslas/leidiniai/
 /lka-personalo-skaidrumas/	/korupcijos-prevencija/
 /lka-talpykla/	/mokslas/leidiniai/
-/lka-virsininkas-rekomenduoja/	/mokslas/biblioteka/
+/lka-virsininkas-rekomenduoja/	/mokslas/biblioteka/istekliai/
 /lka-virsininko-pavaduotojas-kariniam-rengimui-baziniai-karininku-kursai-jaunesniuju-karininku-vadu-mokymu-sekcija/	/struktura-ir-kontaktai/
 /lka-virsininko-pavaduotojas-kariniam-rengimui-baziniai-karininku-kursai-kovines-paramos-ir-kovinio-aprupinimo-sekcija/	/struktura-ir-kontaktai/
 /lka-virsininko-pavaduotojas-kariniam-rengimui-baziniai-karininku-kursai-taktikos-sekcija/	/struktura-ir-kontaktai/
@@ -97,7 +97,7 @@
 /magistranturos-studijos/	/studijos/magistrantura/
 /misija-vizija/	/mokslas/biblioteka/
 /mokomieji-plakatai/	/mokslas/leidiniai/
-/mokomoji-medziaga/	/mokslas/biblioteka/
+/mokomoji-medziaga/	/mokslas/biblioteka/istekliai/
 /moksline-ekspertine-veikla-mokslines-produkcijos-registravimas/	/mokslas/moksline-veikla/
 /moksline-ekspertine-veikla-projektai-ir-tyrimai/	/mokslas/projektai/
 /mokslininkai/	/mokslas/moksline-veikla/
@@ -111,7 +111,7 @@
 /mokymo-platforma/	/korupcijos-prevencija/
 /mtep-projektai/	/mokslas/projektai/
 /nacionalinis-saugumas-ir-gynyba/	/studijos/nuolatines-bakalauro-studijos/
-/naudingos-nuorodos/	/mokslas/biblioteka/
+/naudingos-nuorodos/	/mokslas/biblioteka/istekliai/
 /naujienos-2023-m/	/naujienos/
 /naujienos-2024-m/	/naujienos/
 /naujienos-2025-m/	/naujienos/
@@ -122,7 +122,7 @@
 /nuolatines-bakalauro-studijos/	/studijos/nuolatines-bakalauro-studijos/
 /oro-pajegu-stabo-karininku-kursu-oro-pajegu-vadu-ir-stabo-karininku-kursas-l2b/	/studijos/karininku-kursai/
 /oro-pajegu-stabo-karininku-kursu-vadu-ir-jaunesniuju-stabo-karininku-kursas-l2a/	/studijos/karininku-kursai/
-/paieska-bibliotekoje/	/mokslas/biblioteka/
+/paieska-bibliotekoje/	/mokslas/biblioteka/istekliai/
 /parama-kas/	/apie/parama-visuomenei/
 /parama-visuomenei/	/apie/parama-visuomenei/
 /pasaulio-politikos-mokslo-grupe/	/mokslas/mokslo-grupes/
@@ -133,7 +133,7 @@
 /podoktorantura/	/mokslas/podoktorantura/
 /politikos-mokslai/	/studijos/doktorantura/
 /pranesk-apie-korupcija/	/korupcijos-prevencija/
-/prenumeruojamos-duomenu-bazes/	/mokslas/biblioteka/
+/prenumeruojamos-duomenu-bazes/	/mokslas/biblioteka/istekliai/
 /produktai/leidiniai/	/mokslas/leidiniai/
 /produktai/leidiniai/zurnalas-kariunas/	/mokslas/zurnalai/
 /prorektorius-biblioteka/	/mokslas/biblioteka/
@@ -182,11 +182,11 @@
 /uzsienio-kalbu-kursai/	/studijos/kalbu-kursai/
 /veikla/	/mokslas/biblioteka/
 /veiklos-kokybe/	/apie/kokybe/
-/video-gallery-2023-m/	/naujienos/
-/videoteka-2025-m/	/naujienos/
+/video-gallery-2023-m/	/naujienos/videoteka/
+/videoteka-2025-m/	/naujienos/videoteka/
 /viesieji-pirkimai/	/administracine-informacija/
 /viesuju-ir-privaciu-interesu-derinimas/	/korupcijos-prevencija/
-/virtualios-parodos/	/mokslas/biblioteka/
+/virtualios-parodos/	/mokslas/biblioteka/istekliai/
 /visuomenine-veikla/	/stojantiesiems/kariuno-gyvenimas/
 /vytauto-didziojo-karininku-kursas-vdkk-l2b/	/studijos/karininku-kursai/
 /vytauto-didziojo-karininku-kursu-vadu-ir-jaunesniuju-stabo-karininku-kursas-vjskk-l2a/	/studijos/karininku-kursai/
@@ -232,7 +232,7 @@
 /musu-zinynas/	/en/research/journals/
 /news-archive-2023/	/en/news/
 /news-archive-2024/	/en/news/
-/open-access-databases/	/en/research/library/
+/open-access-databases/	/en/research/library/resources/
 /oro-pajegu-stabo-karininku-kursu-oro-pajegu-vadu-ir-stabo-karininku-kursas-opskk-l2b/	/en/studies/officer-courses/
 /oro-pajegu-stabo-karininku-kursu-vadu-ir-jaunesniuju-stabo-karininku-kursas-kop-vjskk-l2a/	/en/studies/officer-courses/
 /postdoctoral-research-fellowship/	/en/research/postdoctoral-fellowships/
@@ -254,15 +254,15 @@
 /studijos-doktorantura/	/en/studies/doctorate/
 /studijos-istestines-bakalauro-studijos/	/en/studies/part-time-bachelor/
 /studijos-magistrantura/	/en/studies/masters/
-/subscribed-databases/	/en/research/library/
+/subscribed-databases/	/en/research/library/resources/
 /support-for-the-border-protection-system/	/en/about/support/
 /support-to-society/	/en/about/support/
 /tarptautiskumas-erasmus/	/en/studies/international/
 /the-research-is-being-conducted-at-the-request-of-the-ministry-of-national-defense/	/en/research/projects/
 /training-for-junior-officer-commanders/	/en/studies/junior-officer-command-training/
 /valstybes-tarnautoju-karybos-pagrindu-kursas-vtkpk/	/en/studies/officer-courses/
-/video-gallery-2023/	/en/news/
-/videoteka-2024/	/en/news/
-/videoteka-2025/	/en/news/
+/video-gallery-2023/	/en/news/videos/
+/videoteka-2024/	/en/news/videos/
+/videoteka-2025/	/en/news/videos/
 /working-hours/	/en/research/library/
 /world-politics-research-group/	/en/research/groups/

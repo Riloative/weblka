@@ -8,6 +8,7 @@ import ContactForm from "../page/ContactForm.astro";
 import EventList from "../page/EventList.astro";
 import PageHero from "../page/PageHero.astro";
 import NewsletterConfirm from "../page/NewsletterConfirm.astro";
+import VideoList from "../page/VideoList.astro";
 import SearchBox from "../page/SearchBox.astro";
 import { admissions } from "../../data/admissions";
 import { events, fromCms, pageContent } from "../../data/cms-content";
@@ -99,6 +100,8 @@ const children = (page.children ?? []).map((id) => ({ id, lt: !hasLocale(id, loc
           </p>
         </div>
       )}
+
+      {page.route === "videos" && <VideoList locale={locale} />}
 
       {page.kind === "contacts" && (
         <div class="contact-grid">

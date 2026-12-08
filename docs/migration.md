@@ -101,7 +101,7 @@ How the old sections fall into the new sitemap (`docs/sitemap.md`):
 | Finansinės ataskaitos (152 documents), viešieji pirkimai | Administracinė informacija (13.5) |
 | Duomenų apsauga, privatumo ir slapukų politika | Asmens duomenų apsauga (13.8) |
 | D.U.K., nuorodos, karjera (3 pages) | DUK (13.10), Nuorodos (13.9), Karjera |
-| Videoteka (3 years, 64 videos) | Naujienos → videoteka, click-to-load |
+| Videoteka (3 years; 29 different videos with a recoverable title) | Naujienos → Videoteka: a list of links to YouTube by year (`apps/web/src/content/videos.json`). No player and no preview pictures, so nothing from YouTube loads on the site |
 
 Most of these new sub-pages do not exist yet. They are being built section by section as text pages in the repository (`apps/web/src/content/pages/`, decision of 2026-12-04), without pictures and documents for now. Each file lists the old addresses it replaces in `sources`; the redirect list will be made from those.
 
@@ -114,6 +114,10 @@ English subset so far: every page that has Lithuanian text also has English text
 The legally required sections (Resolution 480) can also show text kept in the repository until editors write them in the CMS. Filled from the old site: Struktūra ir kontaktinė informacija, Teisinė informacija, Pranešėjų apsauga, Korupcijos prevencija, Administracinė informacija, Asmens duomenų apsauga, Dažniausiai užduodami klausimai, Karjera. Job advertisements and the old site's cookie policy were not brought over (the first are dated news, the second describes the old site).
 
 The CMS editor has tables since 2026-12-08 (`docs/cms.md`), so old tables can be kept as tables.
+
+Library resources (2026-12-08): the old site's nine resource pages (search, subscribed and open-access databases, electronic periodicals, e-books, useful links, study aids, the Commandant's reading list, virtual exhibitions) are one page, Mokslas → Biblioteka → Bibliotekos ištekliai. Left out on purpose: the sign-up links for 15min and Verslo žinios and the trial link for ProQuest Dissertations, because those addresses contain the academy's subscription codes and this repository is public (the page says to ask the library); PDF lists and instructions (documents are not brought over yet); a named librarian's e-mail address (the library's general address is given); two open-access links that used insecure addresses; and the two exhibitions the library kept as files on the old site.
+
+Videoteka (2026-12-08): authors' names are left out and one title that named a cadet is worded without the name. The old 2024 page showed four titles and one video; the video is listed under the title that stood next to it, the other three titles had no video to go with. A video listed twice in 2025 is listed once.
 
 Open question for the owner: **photo galleries**. 7,842 pictures of events since 2020, nearly all showing identifiable people, with no captions or descriptions. Options: bring none (news stories already carry their own pictures); bring a selection; bring all. They also fall under the photo approval (O8).
 

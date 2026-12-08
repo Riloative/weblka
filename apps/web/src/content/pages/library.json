@@ -178,8 +178,20 @@
         "c": "bibliotekos vartotojų aptarnavimo taisyklės bus pridėtos vėliau"
       },
       {
-        "t": "gap",
-        "c": "bibliotekos išteklių puslapiai (prenumeruojamos ir laisvos prieigos duomenų bazės, elektroninė periodika, virtualios parodos) bus perkelti atskirai"
+        "t": "h",
+        "level": 2,
+        "c": "Ištekliai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Prenumeruojamos ir laisvos prieigos duomenų bazės, elektroninė periodika, naudingos nuorodos ir virtualios parodos surinktos puslapyje ",
+          {
+            "s": "Bibliotekos ištekliai",
+            "r": "libraryResources"
+          },
+          "."
+        ]
       }
     ]
   },
@@ -364,8 +376,20 @@
         "c": "the library's user service rules will be added later"
       },
       {
-        "t": "gap",
-        "c": "the library's resource pages (subscribed and open-access databases, electronic periodicals, virtual exhibitions) will be brought over separately"
+        "t": "h",
+        "level": 2,
+        "c": "Resources"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Subscribed and open-access databases, electronic periodicals, useful links and virtual exhibitions are gathered on the page ",
+          {
+            "s": "Library resources",
+            "r": "libraryResources"
+          },
+          "."
+        ]
       }
     ]
   }
