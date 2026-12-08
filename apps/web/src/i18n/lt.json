@@ -234,6 +234,7 @@
   "confirm.noToken": "Šį puslapį reikia atidaryti paspaudus nuorodą iš patvirtinimo laiško.",
   "confirm.noJs": "Patvirtinimui reikalinga „JavaScript“.",
   "events.upcoming": "Artimiausi renginiai",
+  "events.all": "Visi renginiai",
   "events.past": "Įvykę renginiai",
   "contact.formTitle": "Parašykite mums",
   "contact.formIntro": "Ši forma skirta bendriems klausimams ir pastaboms apie svetainę.",

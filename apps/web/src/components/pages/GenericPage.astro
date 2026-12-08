@@ -12,6 +12,7 @@ import SearchBox from "../page/SearchBox.astro";
 import { admissions } from "../../data/admissions";
 import { events, fromCms, pageContent } from "../../data/cms-content";
 import { contentFor } from "../../data/content";
+import { byYear } from "../../lib/events";
 import { SITE_INDEX, ancestorsOf, childrenOf, type PageDef } from "../../data/pages";
 import { isoDate, t, type Locale } from "../../lib/i18n";
 import { ROUTE_LABELS } from "../../lib/route-labels";
@@ -44,6 +45,10 @@ const siblings =
 const builtIn = !(cms && replaces);
 const updated = cms ? new Date(cms.updated) : new Date();
 const hasEvents = (list: typeof events.upcoming) => list.some((e) => e.text[locale]);
+// The events page: the latest few past events as cards, then every past event by year, folded.
+const pastHere = events.past.filter((e) => e.text[locale]);
+const recentPast = pastHere.slice(0, 3);
+const pastYears = byYear(pastHere);
 // On English pages, list only children that exist in English, plus Lithuanian-only ones marked as such.
 const children = (page.children ?? []).map((id) => ({ id, lt: !hasLocale(id, locale) }));
 ---
@@ -177,15 +182,28 @@ const children = (page.children ?? []).map((id) => ({ id, lt: !hasLocale(id, loc
           {hasEvents(events.upcoming) ? (
             <section aria-labelledby="ev-up">
               <h2 id="ev-up">{t(locale, "events.upcoming")}</h2>
-              <EventList locale={locale} events={events.upcoming} idPrefix="up" />
+              <EventList locale={locale} events={events.upcoming} />
             </section>
           ) : (
             <p class="lead">{t(locale, "events.none")}</p>
           )}
-          {hasEvents(events.past) && (
+          {pastYears.length > 0 && (
             <section aria-labelledby="ev-past">
               <h2 id="ev-past">{t(locale, "events.past")}</h2>
-              <EventList locale={locale} events={events.past} idPrefix="past" />
+              <EventList locale={locale} events={recentPast} />
+              {/* Everything older folds away by year, one line per event, so the page stays short. */}
+              <div class="acc event-years">
+                {pastYears.map(({ year, events: list }) => (
+                  <details>
+                    <summary>
+                      {year} <span class="muted event-count">{list.length}</span>
+                    </summary>
+                    <div class="acc-body">
+                      <EventList locale={locale} events={list} variant="rows" />
+                    </div>
+                  </details>
+                ))}
+              </div>
             </section>
           )}
           {!fromCms && (

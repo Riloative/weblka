@@ -51,13 +51,22 @@
 .prose figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-media); }
 .prose figcaption { margin-top: 0.5em; font-size: var(--step--1); color: var(--muted); }
 .prose .doc-link { font-weight: 700; }
-.events-full { max-width: var(--measure); }
-.events-full li { padding-block: var(--space-m); border-bottom: 1px solid var(--rule); }
-.events-full li > article > * + * { margin-top: var(--space-xs); }
-.events-full h3 { font-size: var(--step-1); }
-.events-full .event-when { font-size: var(--step--1); color: var(--muted); }
-.events-full .event-when time { color: var(--gold); font-weight: 700; }
-.events-full .prose { font-size: var(--step-0); }
+/* Events page: cards for upcoming and the latest past events, one-line rows by year for the rest. */
+.event-cards { max-width: var(--measure); }
+.event-cards li { padding-block: var(--space-m); border-bottom: 1px solid var(--rule); }
+.event-cards li > * + * { margin-top: var(--space-xs); }
+.event-cards h3, .event-cards h4 { font-size: var(--step-1); }
+.event-cards a, .event-rows a { color: var(--text); text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
+.event-cards a:hover, .event-rows a:hover { text-decoration-color: var(--gold); }
+.event-when { font-size: var(--step--1); color: var(--muted); }
+.event-when time { color: var(--gold); font-weight: 700; }
+.event-sum { color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+.event-years { margin-top: var(--space-xl); max-width: var(--measure); }
+.event-years .event-count { margin-left: var(--space-s); margin-right: auto; font-size: var(--step--1); font-weight: 400; }
+.event-rows li { display: grid; gap: 0 var(--space-m); padding-block: var(--space-xs); }
+.event-rows time { font-size: var(--step--1); color: var(--muted); }
+@media (min-width: 40rem) { .event-rows li { grid-template-columns: 12rem 1fr; align-items: baseline; } }
+.event-facts time { color: var(--gold); font-weight: 700; }
 /* Brand colours picked in the CMS editor (lib/richtext.ts). Only combinations that pass contrast on the dark page. */
 .tc-gold { color: var(--lka-gold); }
 .tc-silver { color: var(--lka-silver); }

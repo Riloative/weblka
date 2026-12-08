@@ -52,7 +52,7 @@ Editors must tick a box confirming consent when identifiable people are shown.
 
 Without `CMS_URL` the site builds with sample news, marked as samples and `noindex`.
 
-**Connected:** news (list, articles, home page, RSS, search, lead photo), events (`/renginiai/`, upcoming and the 20 most recent past ones), page texts (hubs, institutional sections and legal pages; a page without CMS text keeps its gap marker), images and PDF documents placed inside text.
+**Connected:** news (list, articles, home page, RSS, search, lead photo), events (`/renginiai/`: upcoming events and the three latest past ones as short cards, every past event as one line under its year, folded; each event has a page of its own at `/renginiai/<address part>/`, in English at `/en/events/<address part>/` when it has an English title), page texts (hubs, institutional sections and legal pages; a page without CMS text keeps its gap marker), images and PDF documents placed inside text.
 
 - Images and documents are downloaded at build time and published as plain files under `/cms-media/` and `/cms-docs/`; visitors never reach the CMS.
 - A page marked "not applicable" shows the standard sentence required for Resolution 480 sections.

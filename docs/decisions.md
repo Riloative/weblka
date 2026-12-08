@@ -2,6 +2,11 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-08 — Events page made short; each event has its own page [impl]
+
+- The events page showed the full text of every event and became very long once the old site's events were published. Now it lists upcoming events and the three latest past events as cards (date, title, place, summary cut at three lines); all past events follow as one-line links grouped by year in fold-out sections, closed by default. The old limit of 20 past events is gone.
+- Each event has its own page (`/renginiai/<address part>/`, as the sitemap D14 already planned), with event data for search engines. Imported events keep the old site's address part, so old links to them now work without a redirect; the redirect to the events list remains only for old event addresses that have no page.
+
 ## 2026-12-08 — Brand colour palette in the CMS editor [owner + impl]
 
 - **[owner]** The editor gets a palette of brand colours.

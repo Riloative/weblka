@@ -116,7 +116,7 @@ moved=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' "ht
 [ "$moved" = "301 http://$WEB/stojantiesiems/" ] || fail "old address should move for good to the new page (got $moved)"
 alias=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' -H 'Host: old.weblka.test' "http://$WEB/apie/?a=1")
 [ "$alias" = "301 http://$WEB/apie/?a=1" ] || fail "another name of the site should send to the main address (got $alias)"
-for pair in "/2026-m/sena-naujiena/ /naujienos/2026/sena-naujiena/" "/naujienos-2024-m/kita-naujiena /naujienos/2024/kita-naujiena/" "/renginiai/senas-renginys/ /renginiai/"; do
+for pair in "/2026-m/sena-naujiena/ /naujienos/2026/sena-naujiena/" "/naujienos-2024-m/kita-naujiena /naujienos/2024/kita-naujiena/" "/renginiai/senas-renginys/ /renginiai/" "/renginiai/senas-renginys /renginiai/"; do
   moved=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' "http://$WEB${pair%% *}")
   [ "$moved" = "301 http://$WEB${pair##* }" ] || fail "old news or event address ${pair%% *} should move to ${pair##* } (got $moved)"
 done

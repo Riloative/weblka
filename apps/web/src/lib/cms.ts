@@ -242,7 +242,11 @@ export interface SiteEvent {
   startsAt: string;
   endsAt: string | null;
   image: SiteImage | null;
-  text: Record<Lang, { title: string; location: string; summary: string; bodyHtml: string } | null>;
+  /** `slug` is the last part of the event's own page address in that language. */
+  text: Record<
+    Lang,
+    { title: string; slug: string; location: string; summary: string; bodyHtml: string } | null
+  >;
 }
 
 export function mapEvent(doc: CmsEvent): SiteEvent | null {
@@ -252,6 +256,7 @@ export function mapEvent(doc: CmsEvent): SiteEvent | null {
     return title
       ? {
           title,
+          slug: doc.slug[lang] ?? doc.slug.lt ?? "",
           location: doc.location?.[lang] ?? "",
           summary: doc.summary?.[lang] ?? "",
           bodyHtml: html(doc.body?.[lang], lang),
@@ -268,19 +273,12 @@ export function mapEvent(doc: CmsEvent): SiteEvent | null {
 }
 
 /** Splits events into upcoming (soonest first) and past (latest first) as of `now`. */
-export function splitEvents(
-  events: SiteEvent[],
-  now: Date,
-  pastLimit = 20,
-): { upcoming: SiteEvent[]; past: SiteEvent[] } {
+export function splitEvents(events: SiteEvent[], now: Date): { upcoming: SiteEvent[]; past: SiteEvent[] } {
   const end = (e: SiteEvent) => new Date(e.endsAt ?? e.startsAt).getTime();
   const start = (e: SiteEvent) => new Date(e.startsAt).getTime();
   return {
     upcoming: events.filter((e) => end(e) >= now.getTime()).sort((a, b) => start(a) - start(b)),
-    past: events
-      .filter((e) => end(e) < now.getTime())
-      .sort((a, b) => start(b) - start(a))
-      .slice(0, pastLimit),
+    past: events.filter((e) => end(e) < now.getTime()).sort((a, b) => start(b) - start(a)),
   };
 }
 

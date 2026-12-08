@@ -27,11 +27,14 @@
 	@moved expression `{moved_to} != ""`
 	redir @moved {moved_to} 301
 	# Old news stories keep their address part when imported (docs/migration.md), so one pattern covers them all:
-	# /2026-m/<story>/ and /naujienos-2025-m/<story>/ lead to /naujienos/<year>/<story>/. Old events had pages of
-	# their own; the new site lists them on one page.
+	# /2026-m/<story>/ and /naujienos-2025-m/<story>/ lead to /naujienos/<year>/<story>/. Imported events keep their
+	# address (/renginiai/<event>/), so only an event that has no page on the new site is sent to the events list.
 	@oldnews path_regexp oldnews ^/(?:naujienos-)?(20[0-9][0-9])-m/([a-z0-9-]+)/?$
 	redir @oldnews /naujienos/{re.oldnews.1}/{re.oldnews.2}/ 301
-	@oldevent path_regexp ^/renginiai/[a-z0-9-]+/?$
+	@oldevent {
+		path_regexp ^/renginiai/[a-z0-9-]+/?$
+		not file {path}/index.html {path}index.html
+	}
 	redir @oldevent /renginiai/ 301
 
 	header {

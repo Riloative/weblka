@@ -1,55 +1,49 @@
 ---
-import Media from "../Media.astro";
 import type { SiteEvent } from "../../lib/cms";
+import { eventPath, eventWhen } from "../../lib/events";
 import { type Locale } from "../../lib/i18n";
 
 interface Props {
   locale: Locale;
   events: SiteEvent[];
-  /** Prefix for heading ids, unique per list on the page. */
-  idPrefix: string;
+  /** "cards": date, title, place and summary. "rows": one line per event, for long lists of past events. */
+  variant?: "cards" | "rows";
+  /** Heading level of the titles in "cards". */
+  level?: "h3" | "h4";
 }
-const { locale, events, idPrefix } = Astro.props;
-const tag = locale === "lt" ? "lt-LT" : "en-GB";
-const day = new Intl.DateTimeFormat(tag, { dateStyle: "long", timeZone: "Europe/Vilnius" });
-const time = new Intl.DateTimeFormat(tag, { timeStyle: "short", timeZone: "Europe/Vilnius" });
-/** "3 December 2026, 10:00–12:00" on one day; both dates when the event spans several. */
-function when(e: SiteEvent): string {
-  const start = new Date(e.startsAt);
-  // A start at midnight with no end means "that day, time not given" (events brought from the old site).
-  if (!e.endsAt)
-    return time.format(start) === "00:00" ? day.format(start) : `${day.format(start)}, ${time.format(start)}`;
-  const end = new Date(e.endsAt);
-  return day.format(start) === day.format(end)
-    ? `${day.format(start)}, ${time.format(start)}–${time.format(end)}`
-    : `${day.format(start)} – ${day.format(end)}`;
-}
-// English lists only events that have an English version (D10).
+const { locale, events, variant = "cards", level: H = "h3" } = Astro.props;
+// English lists only events that have an English version (D10). Each links to the event's own page.
 const items = events.flatMap((e) => {
   const text = e.text[locale];
-  return text ? [{ e, text }] : [];
+  const path = eventPath(e, locale);
+  return text && path ? [{ e, text, url: (locale === "lt" ? "" : "/en") + path }] : [];
 });
 ---
 
-<ul class="events-full" role="list">
-  {items.map(({ e, text }) => (
-    <li>
-      <article aria-labelledby={`${idPrefix}-${e.id}`}>
+{variant === "cards" ? (
+  <ul class="event-cards" role="list">
+    {items.map(({ e, text, url }) => (
+      <li>
         <p class="event-when">
-          <time datetime={e.startsAt}>{when(e)}</time>
+          <time datetime={e.startsAt}>{eventWhen(e, locale)}</time>
           {text.location && <span> · {text.location}</span>}
         </p>
-        <h3 id={`${idPrefix}-${e.id}`}>{text.title}</h3>
-        {text.summary && <p>{text.summary}</p>}
-        {e.image && (
-          <Media ratio="16/9" image={e.image} locale={locale} sizes="(min-width: 48rem) 44rem, 100vw" />
-        )}
-        {text.bodyHtml && (
-          <div class="prose">
-            <Fragment set:html={text.bodyHtml} />
-          </div>
-        )}
-      </article>
-    </li>
-  ))}
-</ul>
+        <H>
+          <a href={url}>{text.title}</a>
+        </H>
+        {text.summary && <p class="event-sum">{text.summary}</p>}
+      </li>
+    ))}
+  </ul>
+) : (
+  <ul class="event-rows" role="list">
+    {items.map(({ e, text, url }) => (
+      <li>
+        <time datetime={e.startsAt}>
+          {eventWhen({ startsAt: e.startsAt, endsAt: null }, locale).split(",")[0]}
+        </time>
+        <a href={url}>{text.title}</a>
+      </li>
+    ))}
+  </ul>
+)}

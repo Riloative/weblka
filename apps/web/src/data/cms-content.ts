@@ -9,6 +9,8 @@ export const fromCms = content !== null;
 
 // "Upcoming" is decided when the site is built, so the site is rebuilt at least nightly (docs/cms.md).
 export const events = splitEvents(content?.events ?? [], new Date());
+/** Every published event, for the events' own pages. */
+export const allEvents = content?.events ?? [];
 
 export interface PageContent {
   notApplicable: boolean;

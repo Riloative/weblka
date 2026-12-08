@@ -20,7 +20,7 @@ People have bookmarks, other sites link to lka.lt, and search engines know the o
 
 Not in the list yet:
 
-- **News stories and events** are not in the list because a pattern in `deploy/caddy/web.Caddyfile` covers them: imported stories keep their address part, so `/2026-m/<story>/` and `/naujienos-2025-m/<story>/` lead to `/naujienos/<year>/<story>/`, and `/renginiai/<event>/` leads to the events page. A story that was not imported or is not published yet answers "page not found" after the redirect.
+- **News stories and events** are not in the list because a pattern in `deploy/caddy/web.Caddyfile` covers them: imported stories keep their address part, so `/2026-m/<story>/` and `/naujienos-2025-m/<story>/` lead to `/naujienos/<year>/<story>/`, and an imported event keeps its old address `/renginiai/<event>/`, which is now its own page. Only an old event address with no page on the new site is sent to the events list. A story that was not imported or is not published yet answers "page not found" after the redirect.
 - **Photo galleries** (about 220 addresses): no decision yet on whether they are brought over.
 - **The 20 old English news stories**: not imported.
 - **Uploaded files** (`/uploads/…`), including the historical statutes and officers' portraits archives. Documents are moved later; several of these addresses contain spaces, which the list does not support yet.

@@ -234,6 +234,7 @@
   "confirm.noToken": "Open this page by following the link in the confirmation email.",
   "confirm.noJs": "Confirmation needs JavaScript.",
   "events.upcoming": "Upcoming events",
+  "events.all": "All events",
   "events.past": "Past events",
   "contact.formTitle": "Write to us",
   "contact.formIntro": "This form is for general questions and comments about the website.",
