@@ -41,7 +41,14 @@ export default buildConfig({
     meta: { titleSuffix: " – LKA turinio valdymas", robots: "noindex, nofollow" },
   },
   // The admin panel speaks Lithuanian by default; each user can switch to English.
-  i18n: { supportedLanguages: { lt, en }, fallbackLanguage: "lt" },
+  i18n: {
+    supportedLanguages: { lt, en },
+    fallbackLanguage: "lt",
+    // The text editor ships no Lithuanian for these two toolbar labels.
+    translations: {
+      lt: { lexical: { paragraph: { label2: "Pastraipa" }, textState: { defaultStyle: "Įprasta spalva" } } },
+    },
+  },
   // Content languages. English is not filled from Lithuanian: an empty English field means "no English version".
   localization: {
     locales: [

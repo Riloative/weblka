@@ -45,6 +45,16 @@ Neišlieka šriftai, šrifto dydžiai ir spalvos: svetainėje visas tekstas rodo
 
 Lentelę galima sukurti ir pačiame redaktoriuje (įrankių juostoje arba surinkus „/“). Pirmąją eilutę pažymėkite kaip antraščių eilutę: taip lentelę supras ekrano skaitytuvai.
 
+### Spalvos
+
+Teksto spalvą galima keisti tik LKA stiliaus knygos spalvomis. Pažymėkite tekstą ir įrankių juostoje paspauskite raidę „A“:
+
+- **Auksinis, sidabrinis arba alyvuogių žalias tekstas** – žodžiui ar frazei išskirti.
+- **Auksinis arba purpurinis žymeklis** – svarbiai vietai pažymėti spalvotu fonu.
+- **Įprasta spalva** – spalvai nuimti.
+
+Redaktoriuje spalvotas tekstas rodomas tamsiame fone, nes toks yra svetainės fonas. Spalvas naudokite saikingai: spalva neturi būti vienintelis būdas pasakyti, kad kas nors svarbu (ekrano skaitytuvai spalvos neperskaito), todėl svarbią mintį parašykite ir žodžiais. Iš „Word“ įklijuoto teksto spalvos neperkeliamos – parinkite jas čia.
+
 ## Nuotraukos
 
 - Tinka JPEG, PNG, WebP, AVIF. Sistema pati sumažina nuotrauką ir pašalina fotoaparato duomenis (vietą, datą, įrenginį).

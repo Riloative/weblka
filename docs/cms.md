@@ -91,6 +91,12 @@ What is kept from a Word paste, in the editor and on the website: headings, bold
 
 What is not kept, on purpose: **fonts, font sizes and colours**. The website's typeface and colours come from the brand book, the text sits on a dark background where Word's black text would be unreadable, and the security policy allows no inline styles. Pictures inside a Word document are not pasted either: upload them as images.
 
+### Brand colours
+
+The toolbar's "A" menu offers five choices and nothing else: gold, silver or olive text, a gold highlighter (ink text on gold) and a purple highlighter (white text on purple). They are the style book's colours in the combinations that pass contrast on the website's dark background; purple or ink text is deliberately missing. The list is `brandColours` in `apps/cms/src/editor/index.ts` (Payload's text state feature, marked experimental by its authors).
+
+The editor stores only the name on the piece of text (`"$": {"color": "gold"}`), no styles. `apps/web/src/lib/richtext.ts` turns a known name into a class (`tc-gold`, `tc-mark-gold`, …; highlights are `<mark>`) and ignores any other name; the colours themselves are in `apps/web/src/styles/k1/pages.css`. To add a colour, change all three places and check its contrast. Colours pasted from Word are still dropped: an editor picks a brand colour by hand.
+
 Word sends lists as ordinary paragraphs with typed bullets; the paste handler rebuilds real lists from them. Word Online and other programs already send real lists and are left to the editor.
 
 The website shows only what `apps/web/src/lib/richtext.ts` allows; alignment and indents become class names styled in `styles/k1/pages.css`.

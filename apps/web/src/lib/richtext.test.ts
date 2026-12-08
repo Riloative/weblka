@@ -32,6 +32,34 @@ describe("CMS rich text to HTML", () => {
     );
   });
 
+  it("shows the editor's brand colours as classes and ignores any other colour name", () => {
+    const t = (text: string, color: unknown, format = 0) => ({ type: "text", text, format, $: { color } });
+    const html = richTextToHtml({
+      root: {
+        children: [
+          {
+            type: "paragraph",
+            children: [
+              t("auksas", "gold", 1),
+              t("sidabras", "silver"),
+              t("alyva", "olive"),
+              t("žymeklis", "mark-gold"),
+              t("purpuras", "mark-purple"),
+              t("kita", 'x" onclick="alert(1)'),
+              t("raudona", "red"),
+              t("skaičius", 7),
+            ],
+          },
+        ],
+      },
+    });
+    expect(html).toBe(
+      '<p><span class="tc-gold"><strong>auksas</strong></span><span class="tc-silver">sidabras</span>' +
+        '<span class="tc-olive">alyva</span><mark class="tc-mark-gold">žymeklis</mark>' +
+        '<mark class="tc-mark-purple">purpuras</mark>kitaraudonaskaičius</p>',
+    );
+  });
+
   it("keeps what a Word paste brings: underline, strikethrough, alignment, indents, nested lists and tables", () => {
     const cell = (text: string, more: object = {}, format = "") => ({
       type: "tablecell",

@@ -10,6 +10,8 @@ export interface RichNode {
   text?: string;
   /** Text nodes: bit flags (bold, italic, …). Block nodes: alignment ("center", "right", "justify"). */
   format?: number | string;
+  /** Text nodes: what the editor's colour menu stored, e.g. { color: "gold" }. */
+  $?: { color?: unknown };
   /** Block nodes: indent steps. */
   indent?: number;
   listType?: string;
@@ -48,10 +50,21 @@ export function safeUrl(url: unknown): string | null {
   return /^(https?:\/\/|mailto:|tel:)/i.test(u) ? u : null;
 }
 
+/**
+ * The brand colours an editor can pick (apps/cms/src/editor/index.ts; keep in step). A name not listed here is
+ * ignored, so nothing from the CMS reaches a class attribute. Styled in styles/k1/pages.css.
+ */
+const TEXT_COLOURS = new Set(["gold", "silver", "olive"]);
+const HIGHLIGHTS = new Set(["mark-gold", "mark-purple"]);
+
 function text(node: RichNode): string {
   let out = esc(node.text ?? "");
   const format = typeof node.format === "number" ? node.format : 0;
   for (const [bit, tag] of FORMATS) if (format & bit) out = `<${tag}>${out}</${tag}>`;
+  const colour = node.$?.color;
+  if (typeof colour !== "string" || out === "") return out;
+  if (TEXT_COLOURS.has(colour)) return `<span class="tc-${colour}">${out}</span>`;
+  if (HIGHLIGHTS.has(colour)) return `<mark class="tc-${colour}">${out}</mark>`;
   return out;
 }
 

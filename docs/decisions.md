@@ -2,6 +2,14 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-08 — Brand colour palette in the CMS editor [owner + impl]
+
+- **[owner]** The editor gets a palette of brand colours.
+- **[impl]** Five fixed choices, no free colour picker: gold, silver and olive text; gold highlighter with ink text; purple highlighter with white text. Purple text and ink text are left out because the site's background is dark (style book rule: no purple on dark). All five pass WCAG AA contrast on the site background (checked with axe in Chrome, Firefox and Safari engines).
+- **[impl]** The CMS stores the colour's name, not a style; the website maps known names to classes (no inline styles, so the security policy is unchanged) and ignores unknown names.
+- **[impl]** Colours in text pasted from Word are still not carried over; editors pick a brand colour by hand.
+- **[impl]** Lithuanian labels added for two editor toolbar items that the editor ships untranslated.
+
 ## 2026-12-08 — Word formatting in the CMS; import of old news and events [owner + impl]
 
 - **[owner]** Text pasted from Word must keep its formatting. Kept: headings, bold, italic, underline, strikethrough, sub- and superscript, alignment, indents, lists with levels, tables with merged cells, links. **Not kept: fonts, sizes and colours** (brand book typeface and colours, dark background, no inline styles under the security policy). The owner is told; this can be revisited with a fixed palette of brand colours if wanted.
