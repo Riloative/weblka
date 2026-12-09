@@ -3,13 +3,19 @@
 
 Reads   <crawl>/extracted/content.jsonl   (written by extract-old-site.py)
         deploy/redirects.tsv              (to point links between old pages at their new addresses)
-Writes  one JSON file: {"news": [...], "events": [...], "report": {...}}
+Writes  one JSON file: {"news": [...], "events": [...], "documents": [...], "report": {...}}
 
 Load it with tools/cms-import.mjs (on the server: deploy/scripts/import-content.sh). Everything arrives in the
 CMS as a draft; nothing is published by the import.
 
 What is brought over, and how:
-  - Lithuanian stories and events, text only. Pictures, videos and attached documents are left out for now.
+  - Lithuanian stories and events. Videos are left out (they have their own list, "Vaizdo įrašai").
+  - Pictures and PDF documents are named by their old address ("pictures", "files"); the loader finds the
+    downloaded file for each address in the crawl folder (cms-import.mjs --files). A story's first picture
+    becomes its main picture, the rest its gallery. Photo galleries of the old site are not included.
+  - Documents linked from the old site's Lithuanian pages go to "documents", each with the address of the new
+    page it belongs to and the heading it stood under. They arrive unlisted: someone who may publish ticks them.
+    Left out: files that are not PDF, documents called "CV" (a named person's), pages without a new address.
   - The address part (slug) stays the same as on the old site, so old links can be redirected by a pattern.
   - The introduction is the opening sentences of the first paragraph (at most 400 characters); the text
     carries on from where the introduction stops, so nothing is said twice and nothing is lost.
@@ -36,6 +42,9 @@ from zoneinfo import ZoneInfo
 VILNIUS = ZoneInfo("Europe/Vilnius")
 OLD_HOSTS = {"www.lka.lt", "lka.lt"}
 LEAD_MAX = 400
+GALLERY_MAX = 60  # the same limit as the CMS field
+TITLE_MAX = 300
+PICTURE = re.compile(r"\.(?:jpe?g|png)$", re.I)
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 OLD_NEWS = re.compile(r"^/(?:naujienos-)?\d{4}-m/([^/]+)/?$")
 
@@ -221,7 +230,95 @@ def convert(row: dict, links: Links, left: dict) -> dict | None:
     return {
         "source": row["url"], "slug": slug, "title": row["title"].strip(), "date": row["date"],
         "lead": lead, "body": rich(body_nodes(blocks, links, left)),
+        "pictures": pictures(row, left), "files": files(row, left),
     }  # fmt: skip
+
+
+def on_old_site(url: str, pattern: re.Pattern[str]) -> bool:
+    parts = urlsplit(url)
+    return parts.hostname in OLD_HOSTS and bool(pattern.search(parts.path))
+
+
+PDF = re.compile(r"\.pdf$", re.I)
+
+
+def pictures(row: dict, left: dict) -> list[str]:
+    """The story's own pictures, in the old page's order, each once."""
+    urls = list(dict.fromkeys(i["src"] for i in row.get("images", []) if on_old_site(i.get("src", ""), PICTURE)))
+    left["pictures beyond the gallery limit"] = left.get("pictures beyond the gallery limit", 0) + max(0, len(urls) - GALLERY_MAX - 1)
+    return urls[: GALLERY_MAX + 1]
+
+
+def clean(text: str) -> str:
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def files(row: dict, left: dict) -> list[dict]:
+    """PDF documents a story or event links to."""
+    out: dict[str, dict] = {}
+    for d in row.get("documents", []):
+        if not on_old_site(d.get("url", ""), PDF):
+            left["documents that are not PDF"] = left.get("documents that are not PDF", 0) + 1
+            continue
+        out.setdefault(d["url"], {"url": d["url"], "title": clean(d.get("text", ""))[:TITLE_MAX]})
+    return list(out.values())
+
+
+def block_runs(block: dict) -> list[list[dict]]:
+    """The pieces of text in a block, one list per line of the page (paragraph, list item, table cell)."""
+    t = block["t"]
+    if t in ("p", "h"):
+        return [block["c"]]
+    if t == "list":
+        return [item.get("c", []) for item in block.get("items", [])]
+    if t == "table":
+        return [cell for row in block.get("rows", []) for cell in row]
+    return []
+
+
+def page_documents(rows: list[dict], redirects: dict[str, str], left: dict) -> list[dict]:
+    """PDF documents the old Lithuanian pages link to, with the new page and the heading they stood under."""
+    out: list[dict] = []
+    seen: set[tuple[str, str]] = set()
+
+    def skip(why: str) -> None:
+        left[why] = left.get(why, 0) + 1
+
+    for row in rows:
+        if row.get("lang") != "lt" or row.get("kind") != "page" or "duplicate_of" in row:
+            continue
+        page = redirects.get(row["path"])
+        group = ""
+        for block in row["blocks"]:
+            if block["t"] == "h":
+                group = clean("".join(r.get("s", "") for r in block["c"]))[:120]
+                continue
+            for line in block_runs(block):
+                whole = clean("".join(r.get("s", "") for r in line))
+                for run in line:
+                    url = run.get("a", "")
+                    if not url or urlsplit(url).hostname not in OLD_HOSTS or "/uploads/" not in url:
+                        continue
+                    text = clean(run.get("s", ""))
+                    if not PDF.search(urlsplit(url).path):
+                        skip("documents that are not PDF")
+                    elif text.upper() == "CV":
+                        skip('documents called "CV"')
+                    elif not page or not re.fullmatch(r"/(?:[a-z0-9]+(?:-[a-z0-9]+)*/)*", page):
+                        skip("documents on pages without a new address")
+                    elif (page, url) in seen:
+                        skip("documents linked twice from one page")
+                    else:
+                        seen.add((page, url))
+                        # "PDF" or "II dalis" alone says nothing: keep the line it stood in.
+                        # The line it stood in names it best ("Author (2010). Title"); a long paragraph does not.
+                        others = sum(1 for r in line if r.get("a") and PDF.search(urlsplit(r["a"]).path)) > 1
+                        if whole and len(whole) <= TITLE_MAX and whole != text:
+                            title = f"{whole} ({text})" if others and text and not whole.startswith(text) else whole
+                        else:
+                            title = text or whole
+                        out.append({"source": row["url"], "url": url, "title": title[:TITLE_MAX], "page": page, "group": group})
+    return out
 
 
 def read_redirects(path: Path) -> dict[str, str]:
@@ -249,7 +346,8 @@ def main() -> int:
         for r in wanted
         if r["kind"] == "news" and r.get("date") and OLD_NEWS.match(r["path"])
     }
-    links = Links(read_redirects(args.redirects), news_paths)
+    redirects = read_redirects(args.redirects)
+    links = Links(redirects, news_paths)
     left: dict[str, int] = {}
     news, events, skipped = [], [], []
     for r in wanted:
@@ -266,14 +364,19 @@ def main() -> int:
     news.sort(key=lambda d: d["publishedAt"])
     events.sort(key=lambda d: d["startsAt"])
     # Old stories whose address names one year and whose date falls in another: the pattern redirect would miss them.
+    documents = page_documents(rows, redirects, left)
     odd = sorted(p for p, new in news_paths.items() if re.search(r"(\d{4})-m/", p).group(1) != new.split("/")[2])
     report = {
         "news": len(news), "events": len(events), "skipped (no text, date or usable address)": skipped,
-        "pictures left out": left.get("image", 0), "videos left out": left.get("video", 0),
+        "pictures in stories and events": sum(len(d["pictures"]) for d in news + events),
+        "documents in stories and events": sum(len(d["files"]) for d in news + events),
+        "documents for pages": len(documents),
+        "pages that get documents": dict(sorted(((p, sum(d["page"] == p for d in documents)) for p in {d["page"] for d in documents}), key=lambda kv: -kv[1])),
+        "left out": {k: v for k, v in sorted(left.items()) if v and k not in ("image",)},
         "links kept": links.kept, "links pointed to new pages": links.moved, "links dropped": links.dropped,
         "stories that need their own redirect line": odd,
     }  # fmt: skip
-    args.out.write_text(json.dumps({"news": news, "events": events, "report": report}, ensure_ascii=False), encoding="utf-8")
+    args.out.write_text(json.dumps({"news": news, "events": events, "documents": documents, "report": report}, ensure_ascii=False), encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
     return 0
 

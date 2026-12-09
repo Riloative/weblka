@@ -298,5 +298,8 @@
   "route.jkvm": "Jaunesniųjų karininkų vadų mokymai",
   "route.libraryResources": "Bibliotekos ištekliai",
   "route.videos": "Videoteka",
-  "videos.onYoutube": "Paleisti čia · „YouTube“"
+  "videos.onYoutube": "Paleisti čia · „YouTube“",
+  "docs.heading": "Dokumentai",
+  "gallery.heading": "Nuotraukos",
+  "gallery.open": "Atverti didesnę nuotrauką"
 }

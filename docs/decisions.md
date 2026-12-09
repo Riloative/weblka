@@ -2,6 +2,17 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-09 — Pictures and documents of the old site [owner + impl]
+
+- **[owner]** Bring over the old site's pictures and documents.
+- **[impl]** The files themselves are not in the repository or in the development environment (the old site cannot be reached from there). The import therefore works from the crawl folder: `crawl-old-site.py --files-list` downloads the files where the old site is reachable, `make-cms-import.py` names each picture and document by its old address, and `cms-import.mjs --files <crawl folder>` uploads them. Tried on a throwaway CMS with stand-in files, not with the real ones.
+- **[impl]** Stories and events get a new field, "Daugiau nuotraukų" (a gallery, up to 60 pictures), shown as a grid below the text; each picture opens its larger file, with no script. An old story's first picture becomes its main picture and the rest its gallery, because the old site showed them the same way: as a row of pictures, not placed in the text.
+- **[impl]** Alternative text: the old site described almost none of its pictures, and a description may not be invented. Imported pictures carry the story's headline and their number ("… (2 iš 7)") as a stand-in; editors replace it when reviewing. The consent box stays unticked.
+- **[impl]** Documents can now be listed on a page: a document names the page's address ("Rodyti puslapyje") and, optionally, a group, and the page shows them in a "Dokumentai" section, the most recently added first. Listing is publishing, so the box "Paskelbtas puslapyje" can be ticked only by an approver or administrator; the import (an author account) cannot tick it. This is how the 609 documents of the old pages arrive: uploaded, placed, not shown until someone checks them.
+- **[impl]** Left out: Word files (14; the CMS takes PDF only), documents linked as "CV" (85; a named person's), pictures inside old text pages (those pages are rewritten in the repository without pictures), and the photo galleries (still the owner's open question). Redirects from old file addresses are not made yet.
+- **[impl]** Nothing the import does changes the public site: a published story gets a new draft and its published version stays as it was (the publish rule enforces this), and page documents arrive unlisted.
+- **[impl]** Database migration `20261209_085146_files_import`; the CMS applies it when it starts.
+
 ## 2026-12-08 — Videos are kept in the CMS [owner + impl]
 
 - **[owner]** Editors add videos in the CMS.

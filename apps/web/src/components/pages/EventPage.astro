@@ -1,4 +1,5 @@
 ---
+import Gallery from "../page/Gallery.astro";
 import Base from "../../layouts/Base.astro";
 import Media from "../Media.astro";
 import PageHero from "../page/PageHero.astro";
@@ -70,6 +71,7 @@ const jsonLd = {
         {/* Built by an allowlist serializer that escapes all text (src/lib/richtext.ts). */}
         <Fragment set:html={text.bodyHtml} />
       </div>
+      <Gallery locale={locale} images={event.gallery} />
       <p class="share">
         <a class="more" href={href("events", locale)}>
           {t(locale, "events.all")}

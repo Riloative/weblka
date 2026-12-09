@@ -1,5 +1,16 @@
 import { describe, expect, it } from "vitest";
-import { mapEvent, mapImage, mapNews, mapPage, mapVideos, splitEvents, vilniusDate } from "./cms";
+import {
+  documentGroups,
+  mapEvent,
+  mapGallery,
+  mapImage,
+  mapNews,
+  mapPage,
+  mapPageDocuments,
+  mapVideos,
+  splitEvents,
+  vilniusDate,
+} from "./cms";
 
 describe("CMS content mapping", () => {
   const base = {
@@ -169,5 +180,73 @@ describe("CMS pages", () => {
       '<p><a class="doc-link" href="/cms-docs/isakymas.pdf">Įsakymas &quot;A&quot; &lt;1&gt; (PDF, 2.3 MB)</a></p>' +
         '<figure><img src="/cms-media/f.webp" srcset="/cms-media/f.webp 800w" sizes="(min-width: 48rem) 44rem, 100vw" width="800" height="600" alt="Alt" loading="lazy" decoding="async"></figure>',
     );
+  });
+});
+
+describe("gallery and page documents", () => {
+  const picture = (name: string) => ({ filename: name, width: 800, height: 600, alt: { lt: "Aprašas" } });
+
+  it("keeps the editor's order of gallery pictures and drops what is not a picture", () => {
+    const gallery = mapGallery([picture("a.webp"), 7, picture("b.webp"), null]);
+    expect(gallery.map((g) => g.src)).toEqual(["/cms-media/a.webp", "/cms-media/b.webp"]);
+    expect(mapGallery(undefined)).toEqual([]);
+    const story = {
+      id: 1,
+      title: { lt: "Antraštė" },
+      slug: { lt: "antraste" },
+      lead: { lt: "Įvadas." },
+      publishedAt: "2026-12-01T10:00:00.000Z",
+      category: "academy",
+      gallery: [picture("c.webp")],
+    };
+    expect(mapNews(story)?.gallery).toHaveLength(1);
+  });
+
+  const doc = (n: number, extra: object = {}) => ({
+    title: { lt: `Dokumentas ${n}` },
+    page: "/administracine-informacija/",
+    listed: true,
+    filename: `d${n}.pdf`,
+    filesize: 2048,
+    createdAt: `2026-12-0${n}T10:00:00.000Z`,
+    ...extra,
+  });
+
+  it("lists only ticked documents that name a page, newest first", () => {
+    const pages = mapPageDocuments([
+      doc(1),
+      doc(2, { listed: false }),
+      doc(3),
+      doc(4, { page: "" }),
+      doc(5, { filename: "../x.pdf" }),
+      doc(6, { page: "/karjera/" }),
+    ]);
+    expect([...pages.keys()].sort()).toEqual(["/administracine-informacija/", "/karjera/"]);
+    expect(pages.get("/administracine-informacija/")?.map((d) => d.href)).toEqual([
+      "/cms-docs/d3.pdf",
+      "/cms-docs/d1.pdf",
+    ]);
+    expect(pages.get("/karjera/")?.[0]).toMatchObject({
+      size: "2 KB",
+      title: { lt: "Dokumentas 6", en: null },
+    });
+  });
+
+  it("groups a page's documents under their subheadings; English shows only translated ones", () => {
+    const docs =
+      mapPageDocuments([
+        doc(1, { group: { lt: "2025 m." } }),
+        doc(2, { group: { lt: "2026 m.", en: "2026" }, title: { lt: "Ataskaita", en: "Report" } }),
+        doc(3, { group: { lt: "2026 m." } }),
+        doc(4),
+      ]).get("/administracine-informacija/") ?? [];
+    expect(documentGroups(docs, "lt").map((g) => [g.heading, g.docs.length])).toEqual([
+      ["", 1],
+      ["2026 m.", 2],
+      ["2025 m.", 1],
+    ]);
+    expect(documentGroups(docs, "en")).toEqual([
+      { heading: "2026", docs: [{ href: "/cms-docs/d2.pdf", title: "Report", size: "2 KB" }] },
+    ]);
   });
 });

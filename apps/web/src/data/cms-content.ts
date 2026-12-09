@@ -1,6 +1,6 @@
-import { cmsContent, splitEvents, type SitePage } from "../lib/cms";
+import { cmsContent, documentGroups, splitEvents, type DocumentGroup, type SitePage } from "../lib/cms";
 import type { Locale } from "../lib/i18n";
-import type { RouteId } from "../lib/routes";
+import { ROUTES, type RouteId } from "../lib/routes";
 
 const content = await cmsContent();
 
@@ -33,4 +33,9 @@ export function pageContent(route: RouteId, locale: Locale): PageContent | null 
     intro: text?.intro ?? "",
     bodyHtml: text?.bodyHtml ?? "",
   };
+}
+
+/** The documents the CMS lists on a page, under their subheadings. Empty when there are none. */
+export function pageDocuments(route: RouteId, locale: Locale): DocumentGroup[] {
+  return documentGroups(content?.documents.get(ROUTES[route].lt) ?? [], locale);
 }

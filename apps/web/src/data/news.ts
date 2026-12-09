@@ -15,6 +15,8 @@ export interface NewsItem {
   tone: Tone;
   /** Main photo from the CMS. Absent on sample entries, which show a placeholder. */
   image?: SiteImage | null;
+  /** More photos, shown below the text. */
+  gallery?: SiteImage[];
   /** Body as HTML made from the CMS rich text (src/lib/richtext.ts). Absent on sample entries. */
   bodyHtml?: string;
   /** The English version, when one exists (English news is a curated selection, D10). */

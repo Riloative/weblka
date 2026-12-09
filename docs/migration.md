@@ -131,22 +131,28 @@ Owner's instruction (2026-12-04): the new site is the final product. Old content
 - Facts on key pages (admissions) are confirmed by the people who own them (O9).
 - The old page addresses are in the redirect list (`docs/redirects.md`); news, event, gallery and file addresses are added as each is imported.
 
-## Importing news and events
+## Importing news, events, pictures and documents
 
 Built on 2026-12-08 and tried on a throwaway CMS: 338 stories and 65 events arrive as drafts in about 15 seconds; a second run adds nothing.
 
 1. **Make the import file** (anywhere the crawl folder is; the file must stay out of the repository):
    `python3 tools/make-cms-import.py <crawl>/extracted/content.jsonl -o cms-import.json`
-   It prints what it did: how many stories and events, what was skipped, how many pictures were left out, what happened to links.
+   It prints what it did: how many stories, events, pictures and documents, which pages get documents, what was left out, what happened to links.
 2. **Create the import account.** In the CMS, as administrator: new user, role "Autorius", tick "Enable API key", save, copy the key. An author can create drafts and cannot publish.
 3. **Load it** on the server: `deploy/scripts/import-content.sh cms-import.json` (add `--dry-run` first to see the counts). It asks for the key and runs the loader inside the CMS container. Against a CMS on your own machine: `CMS_IMPORT_KEY=… node tools/cms-import.mjs http://localhost:3100 cms-import.json`.
-4. **Afterwards** switch off the import account's API key or delete the account.
+4. **Pictures and documents** (2026-12-09). First download the files, where the old site can be reached: `python3 tools/crawl-old-site.py --ignore-robots --files-list <crawl>/extracted/files-needed.txt` (about 4,350 pictures and 835 documents; it can be stopped and run again). Then load them from the crawl folder: `deploy/scripts/import-content.sh cms-import.json --files <crawl>` (add `--dry-run` first: it says how many files it would upload and how many the crawl folder does not have). It can be run before or after the text import, and again whenever more files have been downloaded: a file is uploaded once, and a story that already has a picture is left alone. Thousands of pictures take a while, because the CMS re-encodes each one. Against a CMS on your own machine: add `--files <crawl>` to the `node tools/cms-import.mjs` command.
+5. **Afterwards** switch off the import account's API key or delete the account.
 
 **Videos.** The same loader takes the video list: `deploy/scripts/import-content.sh ../apps/web/src/content/videos.json` loads the previous site's 29 videos into "Vaizdo įrašai" as drafts, in the order of the file, with the English titles that exist. Videoteka keeps showing the list from the repository until the first video is published in the CMS; from then on it shows only what is published there, so publish all the imported videos together.
 
 What the import does and does not do:
 
-- **Lithuanian only, text only.** Pictures (about 3,600), videos and attached documents are left out for now (owner, 2026-12-05). The 20 old English stories are not imported: they cannot be matched to their Lithuanian stories by program, and the CMS holds English as a version of a Lithuanian story.
+- **Pictures** (3,604 in 332 stories and 25 events). A story's first picture becomes its main picture, the rest its gallery below the text (at most 60). The CMS re-encodes every picture, which removes camera and location data. The old site described almost none of its pictures, so each carries the headline and its number as alternative text until an editor writes a real one, and the consent box is not ticked. **Photos of identifiable people still need the owner's approval (O8) before a story is published.**
+- **Documents in stories** (22). Added at the end of the story's text as document links.
+- **Documents of pages** (609 on 24 pages; most on Leidiniai, 323, and Administracinė informacija, 173). Each goes to "Dokumentai" with the address of its new page and the heading it stood under, **not listed**. An approver or administrator checks them and ticks "Paskelbtas puslapyje" (several at once: select rows in the list and edit them together). Titles are the old link's line of text; some are cut, repeated or bare and need tidying.
+- **Left out:** Word files (14), documents linked as "CV" (85), pictures inside old text pages, the photo galleries (open question above), videos (they have their own list).
+- **A published story is not changed:** it gets a new draft with the pictures, which an approver publishes.
+- **Lithuanian only.** The 20 old English stories are not imported: they cannot be matched to their Lithuanian stories by program, and the CMS holds English as a version of a Lithuanian story.
 - **Drafts.** Nothing is published. An approver reviews and publishes each one; stories that will not be kept are deleted.
 - **The address part stays the same** as on the old site, so the web server redirects every old story address by one pattern (`docs/redirects.md`). Do not change the slug of an imported story.
 - **Introduction.** The opening sentences of the first paragraph, at most 400 characters; the text continues where the introduction stops.

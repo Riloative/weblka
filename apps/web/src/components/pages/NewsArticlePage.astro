@@ -1,4 +1,5 @@
 ---
+import Gallery from "../page/Gallery.astro";
 import Base from "../../layouts/Base.astro";
 import Media from "../Media.astro";
 import PageHero from "../page/PageHero.astro";
@@ -100,6 +101,7 @@ const bodyHtml = locale === "lt" ? item.bodyHtml : item.en?.bodyHtml;
           <Fragment set:html={bodyHtml ?? ""} />
         </div>
       )}
+      <Gallery locale={locale} images={item.gallery ?? []} />
       <p class="share">
         <span class="muted">{t(locale, "news.share")}</span>
         <a href={`https://www.facebook.com/sharer/sharer.php?u=${share}`} rel="noopener noreferrer">

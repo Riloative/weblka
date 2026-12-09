@@ -1,0 +1,34 @@
+---
+import { pageDocuments } from "../../data/cms-content";
+import { t, type Locale } from "../../lib/i18n";
+import type { RouteId } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+  route: RouteId;
+}
+const { locale, route } = Astro.props;
+// PDF documents the CMS lists on this page ("Dokumentai" → "Rodyti puslapyje"). Nothing is shown when there are none.
+const groups = pageDocuments(route, locale);
+---
+
+{groups.length > 0 && (
+  <section class="page-docs" aria-labelledby="page-docs-h">
+    <h2 id="page-docs-h">{t(locale, "docs.heading")}</h2>
+    {groups.map((group) => (
+      <>
+        {group.heading && <h3>{group.heading}</h3>}
+        <ul role="list">
+          {group.docs.map((doc) => (
+            <li>
+              <a class="doc-link" href={doc.href}>
+                {doc.title}
+              </a>
+              <span class="muted">PDF{doc.size && `, ${doc.size}`}</span>
+            </li>
+          ))}
+        </ul>
+      </>
+    ))}
+  </section>
+)}

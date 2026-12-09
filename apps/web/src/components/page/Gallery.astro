@@ -1,0 +1,35 @@
+---
+import type { SiteImage } from "../../lib/cms";
+import { t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  images: SiteImage[];
+}
+const { locale, images } = Astro.props;
+// More photos of a story or event, below its text. Each opens its larger file; no script is involved.
+---
+
+{images.length > 0 && (
+  <section class="gallery" aria-labelledby="gallery-h">
+    <h2 id="gallery-h">{t(locale, "gallery.heading")}</h2>
+    <ul role="list">
+      {images.map((image) => (
+        <li>
+          <a href={image.src} aria-label={`${t(locale, "gallery.open")}: ${image.alt[locale]}`}>
+            <img
+              src={image.src}
+              srcset={image.srcset}
+              sizes="(min-width: 64rem) 20rem, (min-width: 40rem) 33vw, 50vw"
+              width={image.width}
+              height={image.height}
+              alt={image.alt[locale]}
+              loading="lazy"
+              decoding="async"
+            />
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}

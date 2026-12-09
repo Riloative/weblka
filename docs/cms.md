@@ -43,6 +43,14 @@ How the rules are enforced:
 Every upload is re-encoded to WebP on arrival and resized to at most 2560 px, with 480/960/1600 px variants.
 Re-encoding **removes EXIF and GPS data**; the original camera file is never stored (tested). SVG is refused.
 Editors must tick a box confirming consent when identifiable people are shown.
+Stories and events have a main picture and a gallery ("Daugiau nuotraukų", up to 60), shown as a grid below the text.
+
+## Documents
+
+PDF only. A document reaches the website in two ways: an editor places it in a text, or it is listed on a page.
+For the second, the document names the page by its Lithuanian address ("Rodyti puslapyje", e.g. `/administracine-informacija/`) and optionally a group; the page then shows a "Dokumentai" section with the groups as subheadings, the most recently added document first.
+A document is listed only when "Paskelbtas puslapyje" is ticked, and only approvers and administrators can tick it (field-level access, tested): listing is publishing.
+The English page shows only documents that have an English title.
 
 ## How content reaches the website
 

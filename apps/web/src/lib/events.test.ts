@@ -7,6 +7,7 @@ const ev = (startsAt: string, endsAt: string | null = null, en = false): SiteEve
   startsAt,
   endsAt,
   image: null,
+  gallery: [],
   text: {
     lt: { title: "Atvirų durų diena", slug: "atviru-duru-diena", location: "", summary: "", bodyHtml: "" },
     en: en ? { title: "Open day", slug: "open-day", location: "", summary: "", bodyHtml: "" } : null,

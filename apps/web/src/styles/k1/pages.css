@@ -51,6 +51,22 @@
 .prose figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-media); }
 .prose figcaption { margin-top: 0.5em; font-size: var(--step--1); color: var(--muted); }
 .prose .doc-link { font-weight: 700; }
+/* Documents the CMS lists on a page, and the photo gallery below a story or event. */
+.page-docs { max-width: var(--measure); margin-top: var(--space-2xl); }
+.page-docs h3 { margin-top: var(--space-l); font-size: var(--step-1); }
+.page-docs ul { margin-top: var(--space-s); }
+.page-docs li { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-2xs) var(--space-s); padding-block: var(--space-xs); border-bottom: 1px solid var(--rule); }
+.page-docs .doc-link { font-weight: 700; color: var(--text); text-decoration-color: var(--rule); text-underline-offset: 0.2em; overflow-wrap: anywhere; }
+.page-docs .doc-link:hover { text-decoration-color: var(--gold); }
+.page-docs .muted { font-size: var(--step--1); white-space: nowrap; }
+.gallery { margin-block: var(--space-2xl); }
+.gallery h2 { font-size: var(--step-1); }
+.gallery ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xs); margin-top: var(--space-m); }
+.gallery a { display: block; overflow: hidden; border-radius: var(--radius-media); }
+.gallery img { display: block; width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.3s ease; }
+.gallery a:hover img { transform: scale(1.03); }
+@media (min-width: 40rem) { .gallery ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .gallery img { transition: none; } }
 /* Events page: cards for upcoming and the latest past events, one-line rows by year for the rest. */
 .event-cards { max-width: var(--measure); }
 .event-cards li { padding-block: var(--space-m); border-bottom: 1px solid var(--rule); }

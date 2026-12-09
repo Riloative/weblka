@@ -298,5 +298,8 @@
   "route.jkvm": "Junior officer command training",
   "route.libraryResources": "Library resources",
   "route.videos": "Videos",
-  "videos.onYoutube": "Play here · YouTube"
+  "videos.onYoutube": "Play here · YouTube",
+  "docs.heading": "Documents",
+  "gallery.heading": "Photos",
+  "gallery.open": "Open the larger photo"
 }

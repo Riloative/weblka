@@ -153,6 +153,7 @@ export interface News {
    */
   lead: string;
   image?: (number | null) | Media;
+  gallery?: (number | Media)[] | null;
   body?: {
     root: {
       type: string;
@@ -241,6 +242,7 @@ export interface Event {
   location?: string | null;
   summary?: string | null;
   image?: (number | null) | Media;
+  gallery?: (number | Media)[] | null;
   body?: {
     root: {
       type: string;
@@ -347,6 +349,18 @@ export interface Page {
 export interface Document {
   id: number;
   title: string;
+  /**
+   * The page's address in the Lithuanian part of the site, e.g. /administracine-informacija/. The document is shown in that page's “Documents” section. Leave empty when the document is only placed in a text.
+   */
+  page?: string | null;
+  /**
+   * Optional. Documents with the same group are shown under one subheading on the page, e.g. “2026”.
+   */
+  group?: string | null;
+  /**
+   * Ticked by an approver or administrator after checking the document. Until then it is not shown in the page's list.
+   */
+  listed?: boolean | null;
   accessible?: boolean | null;
   updatedAt: string;
   createdAt: string;
@@ -589,6 +603,7 @@ export interface NewsSelect<T extends boolean = true> {
   category?: T;
   lead?: T;
   image?: T;
+  gallery?: T;
   body?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -606,6 +621,7 @@ export interface EventsSelect<T extends boolean = true> {
   location?: T;
   summary?: T;
   image?: T;
+  gallery?: T;
   body?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -697,6 +713,9 @@ export interface MediaSelect<T extends boolean = true> {
  */
 export interface DocumentsSelect<T extends boolean = true> {
   title?: T;
+  page?: T;
+  group?: T;
+  listed?: T;
   accessible?: T;
   updatedAt?: T;
   createdAt?: T;

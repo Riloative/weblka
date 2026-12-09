@@ -73,6 +73,14 @@ export const News: CollectionConfig = {
       relationTo: "media",
       label: { lt: "Pagrindinė nuotrauka", en: "Main image" },
     },
+    {
+      name: "gallery",
+      type: "upload",
+      relationTo: "media",
+      hasMany: true,
+      maxRows: 60,
+      label: { lt: "Daugiau nuotraukų (galerija po tekstu)", en: "More images (gallery below the text)" },
+    },
     { name: "body", type: "richText", localized: true, label: { lt: "Tekstas", en: "Text" } },
   ],
 };

@@ -75,9 +75,23 @@ Prieš įkeldami įsitikinkite, kad įrašas „YouTube“ yra viešas ir jį le
 - Jei nuotraukoje **atpažįstami žmonės**, pažymėkite, kad jų sutikimas viešinti gautas. Be sutikimo nuotraukos nekelkite.
 - Nekelkite nuotraukų, kuriose matoma neviešinama informacija (ekranai, dokumentai, žemėlapiai, technikos detalės). Kilus abejonių, klauskite atsakingo padalinio.
 
+- **Galerija.** Naujiena ir renginys turi pagrindinę nuotrauką ir lauką „Daugiau nuotraukų“ (iki 60). Jos rodomos po tekstu tinkleliu, tokia tvarka, kokia sudėtos; paspaudus atsiveria didesnė nuotrauka.
+- **Iš senosios svetainės perkeltos nuotraukos** neturi tikro aprašo: vietoj jo įrašyta naujienos antraštė ir numeris („… (2 iš 7)“). Peržiūrėdami naujieną, pakeiskite jį tikru aprašu ir, jei matomi atpažįstami žmonės, pažymėkite sutikimą arba nuotrauką pašalinkite.
+
 ## Dokumentai
 
 Tik PDF. Dokumentas turi būti **prieinamas**: tekstas turi būti tekstas, ne nuskenuotas paveikslėlis.
+
+Dokumentą galima parodyti dviem būdais:
+
+1. **Tekste.** Rašydami naujieną ar puslapį, įterpkite dokumentą į tekstą (įkėlimo mygtukas redaktoriuje).
+2. **Puslapio skyriuje „Dokumentai“.** Dokumento kortelėje lauke „Rodyti puslapyje (adresas)“ įrašykite puslapio adresą lietuviškoje svetainės dalyje, pvz., `/administracine-informacija/` (nukopijuokite iš naršyklės adreso juostos, be svetainės vardo). Lauke „Grupė“ galite įrašyti paantraštę, pvz., „2026 m.“: dokumentai su ta pačia grupe rodomi kartu. Naujausias įkeltas dokumentas rodomas viršuje.
+
+Puslapyje dokumentas pasirodo tik tada, kai **tvirtintojas arba administratorius** pažymi „Paskelbtas puslapyje“. Kelis dokumentus galima pažymėti iš karto: sąraše pažymėkite eilutes ir pasirinkite redagavimą.
+
+Angliškame puslapyje rodomi tik dokumentai, turintys anglišką pavadinimą.
+
+**Iš senosios svetainės perkelti dokumentai** įkelti nepaskelbti. Prieš skelbdami patikrinkite pavadinimą (kai kurie nukirsti arba kartojasi), ar dokumentas dar aktualus ir ar jame nėra neskelbtinų asmens duomenų.
 
 ## Skelbimas (tvirtintojams)
 

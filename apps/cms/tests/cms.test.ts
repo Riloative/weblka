@@ -42,7 +42,7 @@ describe.skipIf(!hasDb)("CMS rules", () => {
   beforeAll(async () => {
     const { default: config } = await import("../src/payload.config");
     payload = await getPayload({ config });
-    for (const collection of ["news", "events", "videos", "pages", "media", "users"] as const) {
+    for (const collection of ["news", "events", "videos", "pages", "media", "documents", "users"] as const) {
       await payload.delete({ collection, where: { id: { exists: true } } });
     }
     for (const role of ["author", "translator", "approver", "admin", "builder"] as const) {
@@ -312,6 +312,83 @@ describe.skipIf(!hasDb)("CMS rules", () => {
         ...as("author"),
       }),
     ).rejects.toThrow();
+  });
+
+  it("a document is listed on a page only by someone who may publish", async () => {
+    const pdf = Buffer.from("%PDF-1.4\nxref\n0 0\ntrailer\n<<>>\nstartxref\n9\n%%EOF\n");
+    const file = { data: pdf, mimetype: "application/pdf", name: "ataskaita.pdf", size: pdf.length };
+    const doc = await payload.create({
+      collection: "documents",
+      // An author asks for "listed" and does not get it.
+      data: { title: "Ataskaita", page: "/administracine-informacija/", group: "2026 m.", listed: true },
+      file,
+      locale: "lt",
+      ...as("author"),
+    });
+    expect(doc).toMatchObject({ page: "/administracine-informacija/", group: "2026 m.", listed: false });
+    const tried = await payload.update({
+      collection: "documents",
+      id: doc.id,
+      data: { listed: true },
+      locale: "lt",
+      ...as("author"),
+    });
+    expect(tried.listed).toBe(false);
+    const listed = await payload.update({
+      collection: "documents",
+      id: doc.id,
+      data: { listed: true },
+      locale: "lt",
+      ...as("approver"),
+    });
+    expect(listed.listed).toBe(true);
+    // The page is written as an address of the Lithuanian site, nothing else.
+    for (const page of ["administracine-informacija", "/Apie/", "https://example.test/", "/a/../b/"]) {
+      await expect(
+        payload.update({
+          collection: "documents",
+          id: doc.id,
+          data: { page },
+          locale: "lt",
+          ...as("approver"),
+        }),
+      ).rejects.toThrow();
+    }
+  });
+
+  it("a story keeps a gallery of pictures in the editor's order", async () => {
+    const picture = async (alt: string) =>
+      payload.create({
+        collection: "media",
+        data: { alt },
+        file: {
+          data: await sharp({ create: { width: 40, height: 30, channels: 3, background: "#760038" } })
+            .png()
+            .toBuffer(),
+          mimetype: "image/png",
+          name: `${alt}.png`,
+          size: 1,
+        },
+        locale: "lt",
+        ...as("author"),
+      });
+    const [a, b, c] = [await picture("pirma"), await picture("antra"), await picture("trecia")];
+    const story = await payload.create({
+      collection: "news",
+      data: {
+        title: "Su galerija",
+        lead: "Įvadas.",
+        publishedAt: "2026-12-09T10:00:00.000Z",
+        category: "academy",
+        image: a.id,
+        gallery: [c.id, b.id],
+      },
+      locale: "lt",
+      draft: true,
+      depth: 0,
+      ...as("author"),
+    });
+    expect(story.gallery).toEqual([c.id, b.id]);
   });
 
   it("scheduled publishing runs with the rights of whoever scheduled it", async () => {

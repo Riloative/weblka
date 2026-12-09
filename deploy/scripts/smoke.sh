@@ -154,6 +154,16 @@ for target in cms:3100 builder:8788 db:5432 auth:9091; do
 done
 ok "the public web server is cut off from the CMS, builder, database and sign-in service"
 
+# The file import's second container (import-content.sh --files) sees the mounted crawl folder and reaches the
+# CMS, which refuses a key it does not know.
+mkdir -p "$WORK/crawl/files"
+: >"$WORK/crawl/files-done.jsonl"
+echo '{"news":[]}' >"$WORK/import.json"
+chmod -R a+rX "$WORK/crawl" "$WORK/import.json"
+out=$(ENV_FILE=$ENV CMS_IMPORT_KEY=not-a-real-key scripts/import-content.sh "$WORK/import.json" --files "$WORK/crawl" --dry-run 2>&1 || true)
+case "$out" in *"The key was not accepted"*) ;; *) fail "the file import did not reach the CMS: $out" ;; esac
+ok "the file import reaches the CMS and is refused without a valid key"
+
 # Rebuild request: refused without the secret, accepted with it, and the new release goes live.
 before=$(compose exec -T builder node dist/cli.js list | grep live)
 code=$(compose exec -T cms node -e "fetch('http://builder:8788/hook',{method:'POST'}).then(r=>console.log(r.status))")

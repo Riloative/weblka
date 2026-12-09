@@ -4,6 +4,7 @@ import Base from "../../layouts/Base.astro";
 import Gap from "../Gap.astro";
 import CmsBody from "../page/CmsBody.astro";
 import ContentBlocks from "../page/ContentBlocks.astro";
+import PageDocuments from "../page/PageDocuments.astro";
 import ContactForm from "../page/ContactForm.astro";
 import EventList from "../page/EventList.astro";
 import PageHero from "../page/PageHero.astro";
@@ -305,6 +306,8 @@ const children = (page.children ?? []).map((id) => ({ id, lt: !hasLocale(id, loc
       )}
 
       {cms && <CmsBody locale={locale} content={cms} />}
+
+      <PageDocuments locale={locale} route={page.route} />
 
       {siblings.length > 0 && (
         <nav class="more-in-section" aria-labelledby="more-h">

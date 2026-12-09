@@ -29,10 +29,10 @@ async function request(pathname: string): Promise<Response> {
   return res;
 }
 
-async function getAll<T>(collection: string): Promise<T[]> {
+async function getAll<T>(collection: string, query = ""): Promise<T[]> {
   const docs: T[] = [];
   for (let page = 1; ; page++) {
-    const res = await request(`/api/${collection}?locale=all&depth=1&limit=100&page=${page}`);
+    const res = await request(`/api/${collection}?locale=all&depth=1&limit=100&page=${page}${query}`);
     const data = (await res.json()) as { docs: T[]; hasNextPage: boolean };
     docs.push(...data.docs);
     if (!data.hasNextPage) return docs;
@@ -123,6 +123,11 @@ export function mapImage(media: unknown): SiteImage | null {
   };
 }
 
+/** The extra pictures of a story or event, in the editor's order. */
+export function mapGallery(value: unknown): SiteImage[] {
+  return Array.isArray(value) ? value.map(mapImage).filter((i) => i !== null) : [];
+}
+
 const kb = (bytes: unknown) =>
   typeof bytes === "number" && bytes > 0
     ? bytes >= 1_048_576
@@ -174,6 +179,7 @@ export interface CmsNews {
   lead: Localized<string>;
   body?: Localized<unknown>;
   image?: unknown;
+  gallery?: unknown;
   publishedAt: string;
   category: string;
 }
@@ -196,6 +202,7 @@ export interface CmsNewsItem {
   category: string;
   bodyHtml: string;
   image: SiteImage | null;
+  gallery: SiteImage[];
   en: { slug: string; title: string; lead: string; category: string; bodyHtml: string } | null;
 }
 
@@ -212,6 +219,7 @@ export function mapNews(doc: CmsNews): CmsNewsItem | null {
     category: cat.lt,
     bodyHtml: html(doc.body?.lt, "lt"),
     image: mapImage(doc.image),
+    gallery: mapGallery(doc.gallery),
     en:
       title.en && slug.en && lead.en
         ? {
@@ -236,12 +244,14 @@ export interface CmsEvent {
   summary?: Localized<string>;
   body?: Localized<unknown>;
   image?: unknown;
+  gallery?: unknown;
 }
 export interface SiteEvent {
   id: string;
   startsAt: string;
   endsAt: string | null;
   image: SiteImage | null;
+  gallery: SiteImage[];
   /** `slug` is the last part of the event's own page address in that language. */
   text: Record<
     Lang,
@@ -268,6 +278,7 @@ export function mapEvent(doc: CmsEvent): SiteEvent | null {
     startsAt: doc.startsAt,
     endsAt: doc.endsAt ?? null,
     image: mapImage(doc.image),
+    gallery: mapGallery(doc.gallery),
     text: { lt: text("lt"), en: text("en") },
   };
 }
@@ -341,6 +352,65 @@ export function mapVideos(docs: CmsVideo[]): SiteVideo[] {
     }));
 }
 
+// ---------- documents listed on pages
+
+export interface CmsDocument {
+  title?: Localized<string>;
+  group?: Localized<string>;
+  page?: string | null;
+  listed?: boolean | null;
+  filename?: string | null;
+  filesize?: number | null;
+  createdAt: string;
+}
+export interface SiteDocument {
+  href: string;
+  size: string | null;
+  title: Record<Lang, string | null>;
+  group: Record<Lang, string>;
+}
+
+/**
+ * The documents each page lists, keyed by the page's Lithuanian address. Only documents someone with the right to
+ * publish has ticked as listed. The most recently added comes first, so a new report appears at the top.
+ */
+export function mapPageDocuments(docs: CmsDocument[]): Map<string, SiteDocument[]> {
+  const pages = new Map<string, SiteDocument[]>();
+  for (const d of [...docs].sort((a, b) => b.createdAt.localeCompare(a.createdAt))) {
+    if (d.listed !== true || !d.page || !d.title?.lt) continue;
+    const href = filePath("documents", d.filename);
+    if (!href) continue;
+    const list = pages.get(d.page) ?? [];
+    list.push({
+      href,
+      size: kb(d.filesize),
+      title: { lt: d.title.lt, en: d.title.en ?? null },
+      group: { lt: d.group?.lt ?? "", en: d.group?.en ?? d.group?.lt ?? "" },
+    });
+    pages.set(d.page, list);
+  }
+  return pages;
+}
+
+export interface DocumentGroup {
+  heading: string;
+  docs: { href: string; title: string; size: string | null }[];
+}
+
+/** A page's documents in one language, under their subheadings. English shows only documents with an English title. */
+export function documentGroups(docs: SiteDocument[], lang: Lang): DocumentGroup[] {
+  const groups: DocumentGroup[] = [];
+  for (const d of docs) {
+    const title = d.title[lang];
+    if (!title) continue;
+    const heading = d.group[lang];
+    let group = groups.find((g) => g.heading === heading);
+    if (!group) groups.push((group = { heading, docs: [] }));
+    group.docs.push({ href: d.href, title, size: d.size });
+  }
+  return groups;
+}
+
 // ---------- loading
 
 export interface CmsContent {
@@ -348,14 +418,16 @@ export interface CmsContent {
   events: SiteEvent[];
   videos: SiteVideo[];
   pages: Map<string, SitePage>;
+  documents: Map<string, SiteDocument[]>;
 }
 
 async function load(): Promise<CmsContent> {
-  const [newsDocs, eventDocs, videoDocs, pageDocs] = await Promise.all([
+  const [newsDocs, eventDocs, videoDocs, pageDocs, documentDocs] = await Promise.all([
     getAll<CmsNews>("news"),
     getAll<CmsEvent>("events"),
     getAll<CmsVideo>("videos"),
     getAll<CmsPage>("pages"),
+    getAll<CmsDocument>("documents", "&where[listed][equals]=true"),
   ]);
   // Never publish a story dated in the future, and show the newest first.
   const today = vilniusDate(new Date().toISOString());
@@ -368,6 +440,7 @@ async function load(): Promise<CmsContent> {
     events: eventDocs.map(mapEvent).filter((e) => e !== null),
     videos: mapVideos(videoDocs),
     pages: new Map(pageDocs.map((p) => [p.route, mapPage(p)])),
+    documents: mapPageDocuments(documentDocs),
   };
   await downloadFiles();
   return content;

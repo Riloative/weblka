@@ -55,6 +55,14 @@ export const Events: CollectionConfig = {
       label: { lt: "Trumpas aprašymas", en: "Summary" },
     },
     { name: "image", type: "upload", relationTo: "media", label: { lt: "Nuotrauka", en: "Image" } },
+    {
+      name: "gallery",
+      type: "upload",
+      relationTo: "media",
+      hasMany: true,
+      maxRows: 60,
+      label: { lt: "Daugiau nuotraukų (galerija po tekstu)", en: "More images (gallery below the text)" },
+    },
     { name: "body", type: "richText", localized: true, label: { lt: "Aprašymas", en: "Description" } },
   ],
 };
