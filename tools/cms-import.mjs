@@ -25,7 +25,9 @@ import { createHash, randomBytes } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 
-const args = process.argv.slice(2).filter((a) => a !== "");
+// Run as a file, the arguments start after the file's name; run inline (node -e, as import-content.sh does), right
+// after "node".
+const args = process.argv.slice(process.argv[1]?.endsWith(".mjs") ? 2 : 1).filter((a) => a !== "");
 const dryRun = args.includes("--dry-run");
 const filesAt = args.includes("--files") ? args[args.indexOf("--files") + 1] : null;
 const [base, file] = args.filter((a, i) => !a.startsWith("--") && args[i - 1] !== "--files");
