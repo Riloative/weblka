@@ -3,6 +3,7 @@ import Gallery from "../page/Gallery.astro";
 import Base from "../../layouts/Base.astro";
 import Media from "../Media.astro";
 import PageHero from "../page/PageHero.astro";
+import { eventsAreSample } from "../../data/cms-content";
 import type { SiteEvent } from "../../lib/cms";
 import { eventPath, eventWhen } from "../../lib/events";
 import { t, type Locale } from "../../lib/i18n";
@@ -41,6 +42,7 @@ const jsonLd = {
   title={text.title}
   description={text.summary || `${text.title}. ${eventWhen(event, locale)}`}
   updated={new Date(event.startsAt)}
+  noindex={eventsAreSample}
 >
   <PageHero
     locale={locale}

@@ -2,6 +2,11 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-10 — Sample events; the CMS's Lithuanian wording [impl]
+
+- **[impl]** A build without the CMS now shows six sample events (`apps/web/src/data/sample-events.ts`), as it already shows sample news: one upcoming, the rest past, some with English text and a gallery. Until now the events page and an event's own page were built only from CMS content, so the automated page, accessibility and security-policy tests never saw them. Sample pages are marked `noindex`; a build that reads the CMS shows none of them.
+- **[impl]** The CMS's built-in Lithuanian called a draft "Projektas" and a language "Lokalė" or "vietovė" (and reported a saved draft as "Juosmuo"). These labels are replaced with "Juodraštis" and "Kalba" in `payload.config.ts`.
+
 ## 2026-12-10 — Old document addresses are redirected by folder [owner + impl]
 
 - **[owner]** Make redirects from the old file addresses.

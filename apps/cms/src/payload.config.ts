@@ -45,9 +45,38 @@ export default buildConfig({
   i18n: {
     supportedLanguages: { lt, en },
     fallbackLanguage: "lt",
-    // The text editor ships no Lithuanian for these two toolbar labels.
     translations: {
-      lt: { lexical: { paragraph: { label2: "Pastraipa" }, textState: { defaultStyle: "Įprasta spalva" } } },
+      lt: {
+        // The text editor ships no Lithuanian for these two toolbar labels.
+        lexical: { paragraph: { label2: "Pastraipa" }, textState: { defaultStyle: "Įprasta spalva" } },
+        // The CMS's own Lithuanian calls a draft "a project" and a language "a locale" or "a place".
+        error: {
+          localesNotSaved_one: "Nepavyko išsaugoti šios kalbos versijos:",
+          localesNotSaved_other: "Nepavyko išsaugoti šių kalbų versijų:",
+        },
+        general: {
+          allLocales: "Visos kalbos",
+          fallbackToDefaultLocale: "Rodyti pagrindinės kalbos tekstą",
+          locale: "Kalba",
+          locales: "Kalbos",
+        },
+        localization: {
+          cannotCopySameLocale: "Negalima kopijuoti į tą pačią kalbą",
+          copyToLocale: "Kopijuoti į kitą kalbą",
+          localeToPublish: "Kalba, kuria skelbiama",
+          selectedLocales: "Pasirinktos kalbos",
+          selectLocaleToCopy: "Pasirinkite kalbą, iš kurios kopijuoti",
+          selectLocaleToDuplicate: "Pasirinkite kalbas, kurias dubliuoti",
+        },
+        version: {
+          currentDraft: "Dabartinis juodraštis",
+          draft: "Juodraštis",
+          draftSavedSuccessfully: "Juodraštis išsaugotas.",
+          publishAllLocales: "Skelbti visomis kalbomis",
+          selectLocales: "Pasirinkite kalbas, kurias rodyti",
+          showLocales: "Rodyti kalbas:",
+        },
+      },
     },
   },
   // Content languages. English is not filled from Lithuanian: an empty English field means "no English version".

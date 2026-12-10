@@ -12,7 +12,7 @@ import NewsletterConfirm from "../page/NewsletterConfirm.astro";
 import VideoList from "../page/VideoList.astro";
 import SearchBox from "../page/SearchBox.astro";
 import { admissions } from "../../data/admissions";
-import { events, fromCms, pageContent } from "../../data/cms-content";
+import { events, eventsAreSample, fromCms, pageContent } from "../../data/cms-content";
 import { contentFor } from "../../data/content";
 import { byYear } from "../../lib/events";
 import { SITE_INDEX, ancestorsOf, childrenOf, type PageDef } from "../../data/pages";
@@ -55,7 +55,12 @@ const pastYears = byYear(pastHere);
 const children = (page.children ?? []).map((id) => ({ id, lt: !hasLocale(id, locale) }));
 ---
 
-<Base locale={locale} route={page.route} title={title} noindex={page.noindex ?? false}>
+<Base
+  locale={locale}
+  route={page.route}
+  title={title}
+  noindex={(page.noindex ?? false) || (page.kind === "events" && eventsAreSample)}
+>
   <PageHero locale={locale} eyebrow={eyebrow} title={title} trail={trail} tone={page.tone ?? "ink"} compact />
   <div class="sec">
     <div class="wrap k1-doc-in generic">
