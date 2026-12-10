@@ -27,6 +27,11 @@ export function slugify(text: string): string {
     .replace(/-+$/g, "");
 }
 
+/** Admin screen parts shared by the editorial collections: the publish button is hidden from those who cannot publish. */
+export const editorialAdmin = {
+  components: { edit: { PublishButton: "/components/PublishForPublishers#PublishForPublishers" } },
+} as const;
+
 /** Drafts, autosave, version history and scheduled publishing for every editorial collection. */
 export const editorial: Pick<CollectionConfig, "access" | "hooks" | "versions"> = {
   access: {

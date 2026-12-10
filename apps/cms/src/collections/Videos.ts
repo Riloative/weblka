@@ -1,5 +1,5 @@
 import type { CollectionConfig } from "payload";
-import { editorial } from "./shared";
+import { editorial, editorialAdmin } from "./shared";
 
 const ID = /^[\w-]{11}$/;
 
@@ -36,7 +36,7 @@ export function youtubeId(input: string): string | null {
 export const Videos: CollectionConfig = {
   slug: "videos",
   labels: { singular: { lt: "Vaizdo įrašas", en: "Video" }, plural: { lt: "Vaizdo įrašai", en: "Videos" } },
-  admin: { useAsTitle: "title", defaultColumns: ["title", "year", "_status"] },
+  admin: { ...editorialAdmin, useAsTitle: "title", defaultColumns: ["title", "year", "_status"] },
   defaultSort: "-createdAt",
   ...editorial,
   fields: [

@@ -1,10 +1,10 @@
 import type { CollectionConfig } from "payload";
-import { editorial, slugField } from "./shared";
+import { editorial, editorialAdmin, slugField } from "./shared";
 
 export const Events: CollectionConfig = {
   slug: "events",
   labels: { singular: { lt: "Renginys", en: "Event" }, plural: { lt: "Renginiai", en: "Events" } },
-  admin: { useAsTitle: "title", defaultColumns: ["title", "startsAt", "_status"] },
+  admin: { ...editorialAdmin, useAsTitle: "title", defaultColumns: ["title", "startsAt", "_status"] },
   defaultSort: "startsAt",
   ...editorial,
   fields: [

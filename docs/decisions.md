@@ -2,6 +2,10 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-10 — No publish button for those who cannot publish [impl]
+
+- **[impl]** Authors and translators no longer see "Paskelbti" on stories, events, videos and pages; approvers and administrators do. The server already refused their attempt (the publish rule is unchanged and still the only thing that enforces it); the button only produced an error. Their work is saved as a draft automatically, as before.
+
 ## 2026-12-10 — Review reminders in the CMS [impl]
 
 - **[impl]** Resolution No. 480 (p. 15) asks that published information be reviewed at least every three months. The CMS's first screen now lists the pages whose "Paskutinį kartą peržiūrėta" date is missing, older than 90 days, or within 14 days of that, the most urgent first, each linking to the page. When nothing is due the panel is not shown.

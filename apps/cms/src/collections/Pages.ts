@@ -1,6 +1,6 @@
 import type { CollectionConfig } from "payload";
 import { isAdmin } from "../access/roles";
-import { editorial } from "./shared";
+import { editorial, editorialAdmin } from "./shared";
 
 /**
  * The text of the website's fixed pages. The set of pages, their addresses and their names are defined in the
@@ -39,7 +39,7 @@ export const PAGE_ROUTES = [
 export const Pages: CollectionConfig = {
   slug: "pages",
   labels: { singular: { lt: "Puslapis", en: "Page" }, plural: { lt: "Puslapiai", en: "Pages" } },
-  admin: { useAsTitle: "route", defaultColumns: ["route", "updatedAt", "_status"] },
+  admin: { ...editorialAdmin, useAsTitle: "route", defaultColumns: ["route", "updatedAt", "_status"] },
   ...editorial,
   // Pages are a fixed set: only administrators add or remove one.
   access: { ...editorial.access, create: isAdmin, delete: isAdmin },

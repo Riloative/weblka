@@ -1,5 +1,5 @@
 import type { CollectionConfig } from "payload";
-import { editorial, slugField } from "./shared";
+import { editorial, editorialAdmin, slugField } from "./shared";
 
 export const NEWS_CATEGORIES = [
   "studies",
@@ -17,7 +17,7 @@ export const NEWS_CATEGORIES = [
 export const News: CollectionConfig = {
   slug: "news",
   labels: { singular: { lt: "Naujiena", en: "News story" }, plural: { lt: "Naujienos", en: "News" } },
-  admin: { useAsTitle: "title", defaultColumns: ["title", "publishedAt", "_status"] },
+  admin: { ...editorialAdmin, useAsTitle: "title", defaultColumns: ["title", "publishedAt", "_status"] },
   defaultSort: "-publishedAt",
   ...editorial,
   fields: [

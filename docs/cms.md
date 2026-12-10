@@ -118,7 +118,6 @@ The website shows only what `apps/web/src/lib/richtext.ts` allows; alignment and
 
 ## Known rough edges
 
-- An author sees the button "Paskelbti pakeitimus" on a published item. Pressing it is refused by the server ("Jums neleidžiama atlikti šio veiksmo."), as intended, but the button should not be there.
 - Profile pictures are the built-in ones. The default would ask gravatar.com, a third party, with a hash of each editor's address.
 
 Screenshots with labelled test content: `docs/design/cms/admin/`.
