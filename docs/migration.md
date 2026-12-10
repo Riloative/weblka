@@ -77,7 +77,7 @@ The format is described at the top of the tool. Tests: `python3 -m unittest disc
 | Events, all dated | 76 | Events |
 | Standalone pages, Lithuanian | 227 | Mapped one by one to the approved sitemap (below) |
 | Standalone pages, English | 71 | The curated English subset (D10) |
-| Photo galleries (LT 118, EN 99; mostly the same pictures twice) | 217, with 7,842 pictures | Owner to decide: see open question |
+| Photo galleries (LT 118, EN 99; mostly the same pictures twice) | 217, with 7,842 pictures | Not brought over (owner, 2026-12-10) |
 | Old static archives (statutes 1919 to 1940, officer portraits) | 106 | Kept as an archive; not rebuilt page by page |
 | List pages, journal lists, the two home pages | 16 | Not imported: the new site generates its own |
 
@@ -119,7 +119,7 @@ Library resources (2026-12-08): the old site's nine resource pages (search, subs
 
 Videoteka (2026-12-08): authors' names are left out and one title that named a cadet is worded without the name. The old 2024 page showed four titles and one video; the video is listed under the title that stood next to it, the other three titles had no video to go with. A video listed twice in 2025 is listed once.
 
-Open question for the owner: **photo galleries**. 7,842 pictures of events since 2020, nearly all showing identifiable people, with no captions or descriptions. Options: bring none (news stories already carry their own pictures); bring a selection; bring all. They also fall under the photo approval (O8).
+**Photo galleries** (owner, 2026-12-10): not brought over. 7,842 pictures of events since 2020, nearly all showing identifiable people, with no captions; news stories and events carry their own pictures.
 
 ## What happens with the content afterwards
 
@@ -150,7 +150,7 @@ What the import does and does not do:
 - **Pictures** (3,604 in 332 stories and 25 events). A story's first picture becomes its main picture, the rest its gallery below the text (at most 60). The CMS re-encodes every picture, which removes camera and location data. The old site described almost none of its pictures, so each carries the headline and its number as alternative text until an editor writes a real one, and the consent box is not ticked. **Photos of identifiable people still need the owner's approval (O8) before a story is published.**
 - **Documents in stories** (22). Added at the end of the story's text as document links.
 - **Documents of pages** (609 on 24 pages; most on Leidiniai, 323, and Administracinė informacija, 173). Each goes to "Dokumentai" with the address of its new page and the heading it stood under, **not listed**. An approver or administrator checks them and ticks "Paskelbtas puslapyje" (several at once: select rows in the list and edit them together). Titles are the old link's line of text; some are cut, repeated or bare and need tidying.
-- **Left out:** Word files (14), documents linked as "CV" (85), pictures inside old text pages, the photo galleries (open question above), videos (they have their own list).
+- **Left out:** Word files (14), documents linked as "CV" (85), pictures inside old text pages, the photo galleries (owner's decision above), videos (they have their own list).
 - **A published story is not changed:** it gets a new draft with the pictures, which an approver publishes.
 - **Lithuanian only.** The 20 old English stories are not imported: they cannot be matched to their Lithuanian stories by program, and the CMS holds English as a version of a Lithuanian story.
 - **Drafts.** Nothing is published. An approver reviews and publishes each one; stories that will not be kept are deleted.

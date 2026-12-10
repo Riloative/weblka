@@ -2,6 +2,13 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-10 — Photo galleries, old photos, age limit [owner]
+
+- **[owner]** The old site's photo galleries (217 galleries, 7,842 pictures) are **not brought over**. News stories and events carry their own pictures. Old gallery addresses get no redirect (many contain a person's name).
+- **[owner]** Imported news and event pictures: **the approver decides story by story**. Nothing is approved as a whole and no extra rule is added: a story with its pictures goes public only when an approver publishes it, having checked the pictures and ticked consent where people are shown.
+- **[owner]** The admission age limit (18–28 on one old page, 18–30 on another) is **not settled**: the owner will check. Both pages keep their "LKA must confirm" marker.
+- **[owner]** No further optional work for now (old English stories, pictures in text pages, library subscription links stay as they are) until the picture and document import has been run on the server.
+
 ## 2026-12-10 — No publish button for those who cannot publish [impl]
 
 - **[impl]** Authors and translators no longer see "Paskelbti" on stories, events, videos and pages; approvers and administrators do. The server already refused their attempt (the publish rule is unchanged and still the only thing that enforces it); the button only produced an error. Their work is saved as a draft automatically, as before.
