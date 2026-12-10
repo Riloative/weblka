@@ -110,6 +110,10 @@ Vyriausybės nutarimas Nr. 480, todėl jų keisti negalima. Redaguojate tik pusl
 - Jei privalomas skyrius LKA netaikomas, pažymėkite **„Ši informacija LKA netaikoma“**: skyrius lieka, rodoma pastaba.
 - Institucinę informaciją reikia peržiūrėti **ne rečiau kaip kas 3 mėnesius**. Peržiūrėję įrašykite datą lauke **„Paskutinį kartą peržiūrėta“**, net jei nieko nekeitėte.
 
+### Peržiūros priminimai
+
+Informacija svetainėje turi būti peržiūrima ne rečiau kaip kas 3 mėnesius (Nutarimas Nr. 480). Prisijungus pirmame lange rodomas sąrašas „Puslapiai, kuriuos laikas peržiūrėti“: puslapiai, kurių peržiūros data neįrašyta, senesnė nei 90 dienų arba terminas baigsis per dvi savaites. Peržiūrėję puslapį (net jei nieko nekeitėte), įrašykite šiandienos datą lauke „Paskutinį kartą peržiūrėta“ ir išsaugokite. Kai peržiūrėti nėra ko, sąrašas nerodomas.
+
 ## Kaip rašyti
 
 - Trumpi sakiniai, aiškūs žodžiai. Svarbiausia – pirmoje pastraipoje.

@@ -2,6 +2,11 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-10 — Review reminders in the CMS [impl]
+
+- **[impl]** Resolution No. 480 (p. 15) asks that published information be reviewed at least every three months. The CMS's first screen now lists the pages whose "Paskutinį kartą peržiūrėta" date is missing, older than 90 days, or within 14 days of that, the most urgent first, each linking to the page. When nothing is due the panel is not shown.
+- **[impl]** On screen and not by email: no mail server is configured, and a list people see each time they sign in needs none. It covers pages kept in the CMS; a section still shown from the repository's text has no review date to read.
+
 ## 2026-12-10 — Sample events; the CMS's Lithuanian wording [impl]
 
 - **[impl]** A build without the CMS now shows six sample events (`apps/web/src/data/sample-events.ts`), as it already shows sample news: one upcoming, the rest past, some with English text and a gallery. Until now the events page and an event's own page were built only from CMS content, so the automated page, accessibility and security-policy tests never saw them. Sample pages are marked `noindex`; a build that reads the CMS shows none of them.

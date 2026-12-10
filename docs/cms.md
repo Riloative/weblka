@@ -113,7 +113,7 @@ The website shows only what `apps/web/src/lib/richtext.ts` allows; alignment and
 ## Not done yet
 
 - Installing on an LKA server (`docs/deployment.md`); one sign-in instead of two if LKA has an identity provider (O10).
-- Reminders to review institutional pages every 3 months (the "last reviewed" date field exists).
+- Review reminders by email (they are shown on the CMS's first screen: pages not reviewed for 90 days, or due within two weeks).
 - Password-reset email (no mail server configured: an administrator resets passwords).
 
 ## Known rough edges

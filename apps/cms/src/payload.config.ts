@@ -39,6 +39,8 @@ export default buildConfig({
     // The built-in profile picture. The default asks gravatar.com, a third party, with a hash of each editor's address.
     avatar: "default",
     importMap: { baseDir: path.resolve(dirname) },
+    // Pages whose three-monthly review is due, at the top of the first screen.
+    components: { beforeDashboard: ["/components/ReviewReminders#ReviewReminders"] },
     meta: { titleSuffix: " – LKA turinio valdymas", robots: "noindex, nofollow" },
   },
   // The admin panel speaks Lithuanian by default; each user can switch to English.
