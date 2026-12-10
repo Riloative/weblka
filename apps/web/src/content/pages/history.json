@@ -1,0 +1,350 @@
+{
+  "route": "history",
+  "sources": ["/istorija/"],
+  "lt": {
+    "intro": "Nuo 1919 m. įkurtos Karo mokyklos iki šiandienos universiteto: svarbiausios datos.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Karo mokykla, 1919–1940 m."
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "1919 m. sausio 25 d.",
+              "b": true
+            },
+            " pirmuoju Karo mokyklos viršininku paskirtas karininkas Jonas Galvydis-Bykauskas. Ši data laikoma Karo mokyklos įkūrimo diena."
+          ],
+          [
+            {
+              "s": "1929 m.",
+              "b": true
+            },
+            ", minint 10-ąsias įkūrimo metines, Respublikos Prezidentas Antanas Smetona sutiko tapti mokyklos šefu. Mokyklai įteikta kovinė vėliava, ir nuo tada ji vadinta Pirmojo Lietuvos Prezidento karo mokykla."
+          ],
+          [
+            {
+              "s": "1932 m. spalio 25 d.",
+              "b": true
+            },
+            " išleistas pirmasis žurnalo „Kariūnas“ numeris. Dabar žurnalas išeina 4 kartus per metus 1 000 egz. tiražu."
+          ],
+          [
+            {
+              "s": "Iki 1940 m.",
+              "b": true
+            },
+            " mokykla išleido 20 kadrinių karininkų ir 14 aspirantų laidų. Prasidėjus okupacijai, 1940 m. išleistos XXI ir XXII kadrinių karininkų laidos ir XV aspirantų laida."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Atkurta akademija, nuo 1992 m."
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "1992 m. birželio 16 d.",
+              "b": true
+            },
+            " Lietuvos Vyriausybė priėmė nutarimą „Dėl Krašto apsaugos akademijos steigimo“, pagal kurį įsteigta Krašto apsaugos mokykla. Ši data laikoma oficialia Lietuvos karo akademijos įkūrimo diena."
+          ],
+          [
+            {
+              "s": "1992 m. rugpjūčio 30 d.",
+              "b": true
+            },
+            " mokyklai įteikta kovinė vėliava. Joje aukso raidėmis išsiuvinėtas šūkis „Mūsų ginklas, mūsų mokslas – Lietuvai Tėvynei“."
+          ],
+          [
+            {
+              "s": "1994 m. sausio 18 d.",
+              "b": true
+            },
+            " Seimo sprendimu Krašto apsaugos mokykla reorganizuota į Lietuvos karo akademiją, gegužės 26 d. patvirtintas jos statutas."
+          ],
+          [
+            {
+              "s": "1994 m. liepos 20 d.",
+              "b": true
+            },
+            " išleista pirmoji karininkų laida: 111 absolventų suteiktas leitenanto laipsnis."
+          ],
+          [
+            {
+              "s": "1995 m.",
+              "b": true
+            },
+            " atgaivinta prieškario tradicija: suteikiant pirmąjį karininko laipsnį, kardu paliečiamas absolvento petys ir ištariami žodžiai „Be reikalo nepakelk, be garbės nenuleisk“. Nuo 2009 m. šis priesakas yra LKA moto."
+          ],
+          [
+            {
+              "s": "1998 m. sausio 21 d.",
+              "b": true
+            },
+            " pirmajai LKA absolventų laidai (18 karininkų) suteikti karybos bakalauro kvalifikaciniai laipsniai ir įteikti aukštojo mokslo diplomai."
+          ],
+          [
+            {
+              "s": "1998 m. lapkričio 20 d.",
+              "b": true
+            },
+            " akademijai suteiktas partizanų generolo Jono Žemaičio vardas."
+          ],
+          [
+            {
+              "s": "Nuo 2000 m. rugsėjo 1 d.",
+              "b": true
+            },
+            " į LKA priimamos ir merginos."
+          ],
+          [
+            {
+              "s": "Nuo 2002 m.",
+              "b": true
+            },
+            " organizuojamos dieninės magistro studijos."
+          ],
+          [
+            {
+              "s": "2003 m.",
+              "b": true
+            },
+            " pagal LKA plėtros programą atskirti karinis rengimas ir akademinės studijos, įvesta Karininko (lyderio) ugdymo programa."
+          ],
+          [
+            {
+              "s": "Nuo 2007–2008 mokslo metų",
+              "b": true
+            },
+            " LKA kartu su VGTU Antano Gustaičio aviacijos institutu rengia aviacijos specialistus – Karinių oro pajėgų karininkus."
+          ],
+          [
+            {
+              "s": "Nuo 2011–2012 mokslo metų",
+              "b": true
+            },
+            " LKA su Vytauto Didžiojo, Kauno technologijos ir Klaipėdos universitetais organizuoja politikos mokslų doktorantūros studijas. 2017 m. LKA pirmą kartą apginta daktaro disertacija."
+          ],
+          [
+            {
+              "s": "Nuo 2012–2013 mokslo metų",
+              "b": true
+            },
+            " LKA kartu su Lietuvos aukštąja jūreivystės mokykla ir Karinėmis jūrų pajėgomis vykdo bazinį jūrų pajėgų karininkų rengimą."
+          ],
+          [
+            {
+              "s": "2015 m. birželį",
+              "b": true
+            },
+            " bakalauro studijas baigė pirmoji puskarininkių laida."
+          ],
+          [
+            {
+              "s": "2019 m. sausio 25 d.",
+              "b": true
+            },
+            " LKA minėjo 100-ąsias įkūrimo metines."
+          ],
+          [
+            {
+              "s": "2022 m. birželio 16 d.",
+              "b": true
+            },
+            " minėtas Krašto apsaugos mokyklos įkūrimo 30-metis."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "Karo mokyklos ir LKA viršininkų sąrašas bus pridėtas LKA patvirtinus, kaip jį skelbti"
+      },
+      {
+        "t": "gap",
+        "c": "LKA vėliavos, generolo Jono Žemaičio ir absolvento ženklo aprašymai ankstesnėje svetainėje pateikti tik paveikslėliais; tekstą pateiks LKA"
+      }
+    ]
+  },
+  "en": {
+    "intro": "From the Military School founded in 1919 to today's university: the key dates.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The Military School, 1919–1940"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "On 25 January 1919",
+              "b": true
+            },
+            " officer Jonas Galvydis-Bykauskas was appointed the first head of the Military School. This date is considered the founding day of the Military School."
+          ],
+          [
+            {
+              "s": "In 1929",
+              "b": true
+            },
+            ", on the school's 10th anniversary, the President of the Republic, Antanas Smetona, agreed to become its patron. The school was presented with a battle flag and from then on was called the Military School of the First President of Lithuania."
+          ],
+          [
+            {
+              "s": "On 25 October 1932",
+              "b": true
+            },
+            " the first issue of the magazine \"Kariūnas\" was published. Today the magazine appears 4 times a year in 1,000 copies."
+          ],
+          [
+            {
+              "s": "By 1940",
+              "b": true
+            },
+            " the school had graduated 20 classes of regular officers and 14 classes of aspirants. After the occupation began, in 1940, the 21st and 22nd classes of regular officers and the 15th class of aspirants graduated."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The re-established academy, since 1992"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "On 16 June 1992",
+              "b": true
+            },
+            " the Government of Lithuania adopted the resolution \"On the Establishment of the National Defence Academy\", under which the National Defence School was founded. This date is considered the official founding day of the Military Academy of Lithuania."
+          ],
+          [
+            {
+              "s": "On 30 August 1992",
+              "b": true
+            },
+            " the school was presented with a battle flag. The motto \"Our weapon, our science – for Lithuania, our Motherland\" is embroidered on it in gold letters."
+          ],
+          [
+            {
+              "s": "On 18 January 1994",
+              "b": true
+            },
+            ", by decision of the Seimas, the National Defence School was reorganised into the Military Academy of Lithuania; its statute was approved on 26 May."
+          ],
+          [
+            {
+              "s": "On 20 July 1994",
+              "b": true
+            },
+            " the first class of officers graduated: 111 graduates were awarded the rank of lieutenant."
+          ],
+          [
+            {
+              "s": "In 1995",
+              "b": true
+            },
+            " a pre-war tradition was revived: when the first officer rank is awarded, a sword touches the graduate's shoulder and the words \"Do not raise it without cause, do not lower it without honour\" are spoken. Since 2009 this precept has been the LKA motto."
+          ],
+          [
+            {
+              "s": "On 21 January 1998",
+              "b": true
+            },
+            " the first LKA graduates (18 officers) were awarded bachelor's degrees in military science and higher education diplomas."
+          ],
+          [
+            {
+              "s": "On 20 November 1998",
+              "b": true
+            },
+            " the academy was given the name of the partisan general Jonas Žemaitis."
+          ],
+          [
+            {
+              "s": "Since 1 September 2000",
+              "b": true
+            },
+            " women have also been admitted to LKA."
+          ],
+          [
+            {
+              "s": "Since 2002",
+              "b": true
+            },
+            " full-time master's studies have been offered."
+          ],
+          [
+            {
+              "s": "In 2003",
+              "b": true
+            },
+            ", under the LKA development programme, military training and academic studies were separated and the Officer (Leader) Education Programme was introduced."
+          ],
+          [
+            {
+              "s": "Since the 2007–2008 academic year",
+              "b": true
+            },
+            " LKA, together with the Antanas Gustaitis Aviation Institute of VGTU, has trained aviation specialists – Air Force officers."
+          ],
+          [
+            {
+              "s": "Since the 2011–2012 academic year",
+              "b": true
+            },
+            " LKA has offered doctoral studies in political science together with Vytautas Magnus University, Kaunas University of Technology and Klaipėda University. In 2017 the first doctoral dissertation was defended at LKA."
+          ],
+          [
+            {
+              "s": "Since the 2012–2013 academic year",
+              "b": true
+            },
+            " LKA, together with the Lithuanian Maritime Academy and the Navy, has provided basic training for naval officers."
+          ],
+          [
+            {
+              "s": "In June 2015",
+              "b": true
+            },
+            " the first class of non-commissioned officers completed bachelor's studies."
+          ],
+          [
+            {
+              "s": "On 25 January 2019",
+              "b": true
+            },
+            " LKA marked the 100th anniversary of its founding."
+          ],
+          [
+            {
+              "s": "On 16 June 2022",
+              "b": true
+            },
+            " the 30th anniversary of the founding of the National Defence School was marked."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the list of heads of the Military School and of LKA will be added once LKA confirms how to publish it"
+      },
+      {
+        "t": "gap",
+        "c": "the previous website described the LKA flag, General Jonas Žemaitis and the graduate badge only in pictures; LKA will supply the text"
+      }
+    ]
+  }
+}

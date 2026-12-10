@@ -1,0 +1,385 @@
+{
+  "route": "researchGroups",
+  "sources": [
+    "/mokslo-grupes-saugumo-politikos/",
+    "/saugumo-politikos-mokslo-grupe/",
+    "/mokslo-grupes-pasaulio-politikos/",
+    "/pasaulio-politikos-mokslo-grupe/",
+    "/mokslo-grupes-gynybos-ekonomikos-ir-vadybos/",
+    "/gynybos-ekonomikos-ir-vadybos-mokslo-grupe/",
+    "/mokslo-grupes-logistikos-gynybos-technologiju-vadybos/",
+    "/logistikos-ir-gynybos-technologiju-vadybos-mokslo-grupe/",
+    "/mokslo-grupes-saugumo-instituciju-valdymo/",
+    "/saugumo-instituciju-valdymo-mokslo-grupe/"
+  ],
+  "lt": {
+    "intro": "Penkios mokslo grupės tiria mažųjų valstybių saugumą ir gynybą ir dėsto LKA studijų programose.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Saugumo politikos mokslo grupė"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Misija",
+            "b": true
+          },
+          " – atliekant fundamentinius ir taikomuosius politikos mokslų krypties ir tarpdalykinius tyrimus, užtikrinti LKA studijų kokybę ir didinti LKA, kaip nacionaliniam saugumui reikšmingo mokslinių tyrimų centro, žinomumą Lietuvoje ir pasaulyje."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Grupės nariai tiria mažųjų valstybių (tarp jų ir Lietuvos) ir kitų tarptautinių veikėjų saugumo ir gynybos politiką."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "2026–2027 m. studijas remiantys tyrimai:",
+            "b": true
+          },
+          " „Europos saugumas ir gynyba tarptautinių ir regioninių grėsmių akivaizdoje: pajėgumai, institucijos ir visuomenės atsparumo veiksnys“."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Pasaulio politikos mokslo grupė"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Misija",
+            "b": true
+          },
+          " – atliekant politikos mokslų krypties ir tarpdalykinius tyrimus, užtikrinti LKA studijų kokybę ir didinti LKA, kaip tarptautinių santykių srityje reikšmingo mokslinių tyrimų centro, prestižą ir žinomumą Lietuvoje ir pasaulyje, pirmiausia NATO šalių mokslo bendruomenėje."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Grupės nariai tiria mažųjų valstybių (su išlygomis – ir Lietuvos) ir kitų tarptautinių veikėjų inicijuojamą ir įgyvendinamą politiką."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "2026–2027 m. studijas remiantys tyrimai:",
+            "b": true
+          },
+          " „Mažosios valstybės globalioje erdvėje: pokyčiai tarptautinėje politikoje ir jų įtaka Lietuvos nacionaliniam saugumui ir gynybai“."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Gynybos ekonomikos ir vadybos mokslo grupė"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Misija",
+            "b": true
+          },
+          " – atliekant mažųjų valstybių saugumo ir gynybos socialinius-ekonominius ir vadybos tyrimus, užtikrinti LKA studijų kokybę ir didinti LKA, kaip nacionalinio saugumo ir gynybos kompetencijų centro, žinomumą Lietuvoje ir pasaulyje."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Tyrimų tematikos:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["gynybos ir saugumo ekonominių aspektų analizė mažųjų valstybių kontekste;"],
+          ["saugumo iššūkių raiška mažųjų valstybių visuomenėse ir organizacijose."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "2026–2027 m. studijas remiantys tyrimai:",
+            "b": true
+          },
+          " „Gynybos ir saugumo ekonominiai, socialiniai ir vadybos aspektai“."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Logistikos ir gynybos technologijų vadybos mokslo grupė"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Misija",
+            "b": true
+          },
+          " – atliekant aukščiausio lygio tyrimus, jungiančius pažangiausius vadybos sprendimus ir technologijas saugumo ir gynybos srityse, taikyti jų rezultatus studijose ir užtikrinti LKA, kaip nacionalinio saugumo ir gynybos kompetencijų centro, žinomumą Lietuvoje ir pasaulyje."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Tyrimų kryptys: logistikos ir šiuolaikinių tiekimo grandinių tvarumas, kibernetinis saugumas ir gynybos technologijos."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "2026–2027 m. studijas remiantys tyrimai:",
+            "b": true
+          },
+          " „Mažųjų šalių logistikos ir gynybos technologijų vadyba: šiuolaikiniai iššūkiai ir skaitmeninių sprendimų (įskaitant dirbtinį intelektą) integracija“."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Saugumo institucijų valdymo mokslo grupė"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Misija",
+            "b": true
+          },
+          " – atliekant mažųjų valstybių saugumo ir gynybos institucijų valdymo tyrimus, užtikrinti LKA studijų kokybę ir didinti LKA, kaip nacionalinio saugumo ir gynybos kompetencijų centro, žinomumą Lietuvoje ir pasaulyje."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Tyrimų tematikos:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["gynybos ir saugumo institucijų sąveikos problematika;"],
+          ["gynybos ir saugumo teisinio reguliavimo pokyčių analizė."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "2026–2027 m. studijas remiantys tyrimai:",
+            "b": true
+          },
+          " „Gynybos ir saugumo institucijų valdymo ir teisinio reguliavimo kintančių grėsmių aplinkoje tyrimai“."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Visus grupių vykdomus ir įvykdytus tyrimus rasi puslapyje ",
+          {
+            "s": "Projektai ir tyrimai",
+            "r": "researchProjects"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "grupių vadovai, nariai ir jų kontaktai bus pridėti gavus LKA sutikimą skelbti; ankstesnėje svetainėje pateikti du skirtingi narių sąrašai"
+      }
+    ]
+  },
+  "en": {
+    "intro": "Five research groups study the security and defence of small states and teach in LKA's study programmes.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Security Policy Research Group"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – by carrying out fundamental and applied research in political science and interdisciplinary research, to ensure the quality of studies at LKA and to raise the profile of LKA, in Lithuania and worldwide, as a research centre significant for national security."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Members of the group study the security and defence policy of small states (Lithuania among them) and of other international actors."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Research supporting the studies, 2026–2027:",
+            "b": true
+          },
+          " \"European security and defence in the face of international and regional threats: capabilities, institutions and the societal resilience factor\"."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "World Politics Research Group"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – by carrying out research in political science and interdisciplinary research, to ensure the quality of studies at LKA and to raise the prestige and profile of LKA, in Lithuania and worldwide, above all in the research community of NATO countries, as a research centre significant in international relations."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Members of the group study the policies initiated and implemented by small states (with reservations, Lithuania too) and by other international actors."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Research supporting the studies, 2026–2027:",
+            "b": true
+          },
+          " \"Small states in the global space: changes in international politics and their impact on Lithuania's national security and defence\"."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Defence Economics and Management Research Group"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – by carrying out socio-economic and management research on the security and defence of small states, to ensure the quality of studies at LKA and to raise the profile of LKA, in Lithuania and worldwide, as a centre of excellence for national security and defence."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Research themes:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["analysis of the economic aspects of defence and security in the context of small states;"],
+          ["how security challenges show themselves in the societies and organisations of small states."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Research supporting the studies, 2026–2027:",
+            "b": true
+          },
+          " \"Economic, social and management aspects of defence and security\"."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Logistics and Defence Technology Management Research Group"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – by carrying out research of the highest level that combines the most advanced management solutions and technologies in security and defence, to apply its results in studies and to ensure the profile of LKA, in Lithuania and worldwide, as a centre of excellence for national security and defence."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Research directions: the sustainability of logistics and modern supply chains, cyber security and defence technologies."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Research supporting the studies, 2026–2027:",
+            "b": true
+          },
+          " \"Logistics and defence technology management in small states: contemporary challenges and integration of digital solutions (including artificial intelligence)\"."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Security Institutions Management Research Group"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – by carrying out research on the management of the security and defence institutions of small states, to ensure the quality of studies at LKA and to raise the profile of LKA, in Lithuania and worldwide, as a centre of excellence for national security and defence."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Research themes:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["the interaction of defence and security institutions;"],
+          ["analysis of changes in the legal regulation of defence and security."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Research supporting the studies, 2026–2027:",
+            "b": true
+          },
+          " \"Research on the management and legal regulation of defence and security institutions in a changing threat environment\"."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "All research carried out by the groups, current and completed, is listed under ",
+          {
+            "s": "Projects and research",
+            "r": "researchProjects"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the heads and members of the groups and their contacts will be added once LKA agrees to publish them; the previous website gave two differing lists of members"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+---
+import type { Tone } from "../data/home";
+import type { SiteImage } from "../lib/cms";
+import type { Locale } from "../lib/i18n";
+
+interface Props {
+  tone?: Tone;
+  /** Frame proportions; each value has a rule in global.css. Omit when the parent sizes the frame. */
+  ratio?: "16/9" | "16/10" | "3/4" | "4/3" | "1/1";
+  /** Placeholder label shown until a real photo is supplied. */
+  label?: string;
+  class?: string;
+  /** A real photo from the CMS. When given, it replaces the placeholder and its label. */
+  image?: SiteImage | null | undefined;
+  /** Language of the alternative text. Required with `image`. */
+  locale?: Locale;
+  /** The `sizes` attribute: how wide the photo is shown. */
+  sizes?: string;
+  /** Set for the one photo at the top of a page, so it loads first. */
+  eager?: boolean;
+  /** Decorative use (the linked headline next to it already names the story): empty alternative text. */
+  decorative?: boolean;
+}
+const {
+  tone = "purple",
+  ratio,
+  label,
+  class: className,
+  image,
+  locale = "lt",
+  sizes = "100vw",
+  eager = false,
+  decorative = false,
+} = Astro.props;
+// Photo frame. Shows the CMS photo when there is one, otherwise a tinted placeholder.
+---
+
+<div class:list={["ph", `ph--${tone}`, className, image && "has-photo"]} data-ratio={ratio}>
+  {image ? (
+    <>
+      <img
+        class="photo"
+        src={image.src}
+        srcset={image.srcset}
+        sizes={sizes}
+        width={image.width}
+        height={image.height}
+        alt={decorative ? "" : image.alt[locale]}
+        loading={eager ? "eager" : "lazy"}
+        fetchpriority={eager ? "high" : undefined}
+        decoding="async"
+      />
+      {image.credit && !decorative && <span class="credit">{image.credit}</span>}
+    </>
+  ) : (
+    label && <span data-pagefind-ignore>{label}</span>
+  )}
+</div>

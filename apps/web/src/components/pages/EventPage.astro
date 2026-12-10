@@ -1,0 +1,85 @@
+---
+import Gallery from "../page/Gallery.astro";
+import Base from "../../layouts/Base.astro";
+import Media from "../Media.astro";
+import PageHero from "../page/PageHero.astro";
+import { eventsAreSample } from "../../data/cms-content";
+import type { SiteEvent } from "../../lib/cms";
+import { eventPath, eventWhen } from "../../lib/events";
+import { t, type Locale } from "../../lib/i18n";
+import { ROUTE_LABELS } from "../../lib/route-labels";
+import { href } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+  event: SiteEvent;
+}
+const { locale, event } = Astro.props;
+// The page is generated only for languages the event has text in.
+const text = event.text[locale] ?? event.text.lt;
+if (!text) throw new Error(`Event ${event.id} has no text`);
+const site = Astro.site ?? new URL("https://www.lka.lt");
+const selfPath = (locale === "lt" ? "" : "/en") + (eventPath(event, locale) ?? "");
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Event",
+  name: text.title,
+  startDate: event.startsAt,
+  ...(event.endsAt && { endDate: event.endsAt }),
+  ...(text.summary && { description: text.summary }),
+  ...(text.location && { location: { "@type": "Place", name: text.location } }),
+  ...(event.image && { image: new URL(event.image.src, site).href }),
+  inLanguage: locale,
+  url: new URL(selfPath, site).href,
+  organizer: { "@type": "CollegeOrUniversity", name: t(locale, "site.name"), url: site.href },
+};
+---
+
+<Base
+  locale={locale}
+  route="events"
+  paths={{ lt: eventPath(event, "lt"), en: eventPath(event, "en") }}
+  title={text.title}
+  description={text.summary || `${text.title}. ${eventWhen(event, locale)}`}
+  updated={new Date(event.startsAt)}
+  noindex={eventsAreSample}
+>
+  <PageHero
+    locale={locale}
+    eyebrow={t(locale, ROUTE_LABELS.events)}
+    title={text.title}
+    trail={[{ route: "events", label: t(locale, ROUTE_LABELS.events) }]}
+  >
+    <p class="lead event-facts">
+      <time datetime={event.startsAt}>{eventWhen(event, locale)}</time>
+      {text.location && <span> · {text.location}</span>}
+    </p>
+  </PageHero>
+  <article class="sec k1-article" aria-labelledby="page-h">
+    <div class="wrap k1-article-in">
+      <div class="prose">
+        {text.summary && <p class="lead">{text.summary}</p>}
+        {event.image && (
+          <figure class="media article-fig">
+            <Media
+              ratio="16/9"
+              image={event.image}
+              locale={locale}
+              sizes="(min-width: 72rem) 64rem, 100vw"
+              eager
+            />
+          </figure>
+        )}
+        {/* Built by an allowlist serializer that escapes all text (src/lib/richtext.ts). */}
+        <Fragment set:html={text.bodyHtml} />
+      </div>
+      <Gallery locale={locale} images={event.gallery} />
+      <p class="share">
+        <a class="more" href={href("events", locale)}>
+          {t(locale, "events.all")}
+        </a>
+      </p>
+    </div>
+  </article>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd).replaceAll("<", "\\u003c")} />
+</Base>

@@ -1,0 +1,1134 @@
+{
+  "route": "officerCourses",
+  "sources": [
+    "/kariniai-kursai/",
+    "/burio-vado-kursas-bvk/",
+    "/karininku-specialistu-pagrindinio-karinio-parengimo-kursas-kspkpk/",
+    "/vytauto-didziojo-karininku-kursu-vadu-ir-jaunesniuju-stabo-karininku-kursas-vjskk-l2a/",
+    "/vytauto-didziojo-karininku-kursas-vdkk-l2b/",
+    "/oro-pajegu-stabo-karininku-kursu-vadu-ir-jaunesniuju-stabo-karininku-kursas-l2a/",
+    "/oro-pajegu-stabo-karininku-kursu-oro-pajegu-vadu-ir-stabo-karininku-kursas-l2b/"
+  ],
+  "lt": {
+    "intro": "Šeši kariniai kursai profesinės karo tarnybos kariams ir karininkams: nuo pirmojo karininko laipsnio iki vyresniojo štabo karininko parengimo.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kursai trumpai"
+      },
+      {
+        "t": "table",
+        "caption": "LKA organizuojami kariniai kursai",
+        "head": true,
+        "rows": [
+          [["Kursas"], ["Kam skirtas"], ["Trukmė"], ["Kalba"]],
+          [
+            ["Būrio vado kursas (BVK)"],
+            [
+              "Aukštąjį universitetinį išsilavinimą turintiems kariams, siekiantiems būrio vado kvalifikacijos"
+            ],
+            ["32 savaitės"],
+            ["–"]
+          ],
+          [
+            ["Karininkų specialistų pagrindinio karinio parengimo kursas (KSPKPK)"],
+            ["Į profesinę karo tarnybą priimtiems aukštąjį išsilavinimą turintiems specialistams"],
+            ["6 savaitės"],
+            ["–"]
+          ],
+          [
+            ["Vadų ir jaunesniųjų štabo karininkų kursas (VJŠKK), L2A"],
+            ["Būsimiems kuopos vadams ir bataliono štabo karininkams"],
+            ["Iki 14 savaičių"],
+            ["Lietuvių"]
+          ],
+          [
+            ["Vytauto Didžiojo karininkų kursas (VDKK), L2B"],
+            ["Sausumos pajėgų vyresniesiems štabo karininkams"],
+            ["Iki 18 savaičių"],
+            ["Anglų"]
+          ],
+          [
+            ["Oro pajėgų vadų ir jaunesniųjų štabo karininkų kursas (KOP VJŠKK), L2A"],
+            ["Būsimiems baterijos ar eskadrilės vadams, Karinių oro pajėgų dalinio štabo karininkams"],
+            ["12 savaičių"],
+            ["–"]
+          ],
+          [
+            ["Oro pajėgų vadų ir štabo karininkų kursas (OPŠKK), L2B"],
+            ["Lietuvos, Latvijos ir Estijos karinių oro pajėgų štabo karininkams"],
+            ["17 savaičių"],
+            ["Anglų"]
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Apie kiekvieną kursą"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Būrio vado kursas (BVK)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas skirtas būrio vado kvalifikacijai įgyti, kad karys galėtų eiti būrio vado (karininko) pareigas. Kandidatuoti gali profesinės karo tarnybos kariai, turintys aukštąjį universitetinį išsilavinimą; kandidatai dalyvauja atrankoje. Kursas organizuojamas kartą per metus, registruojamasi savo dalinio Personalo skyriuje."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Reikalavimai kandidatui:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["baigtas skyriaus vado kursas;"],
+                  ["ne žemesnė kaip C sveikatos grupė;"],
+                  ["darbo kompiuteriu įgūdžiai (teksto, skaičiuoklių, pateikčių ir el. pašto programos);"],
+                  [
+                    "kurso metu privaloma gauti leidimą dirbti ar susipažinti su informacija, žymima slaptumo žyma „Slaptai“, ir atitinkamus NATO bei ES asmens patikimumo pažymėjimus."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " 32 savaitės: 4 savaitės – skyriaus vado rengimo etapas Lietuvos kariuomenės Sausumos pajėgų Juozo Lukšos mokymo centre, 28 savaitės – būrio vado rengimo etapas LKA. Į antrąjį etapą priimami tik sėkmingai baigusieji pirmąjį."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programa:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["Lietuvos Respublikos politinė sandara ir nacionalinis saugumas"],
+                  ["Karo teorija ir karybos istorija"],
+                  ["Padalinių valdymo procedūros"],
+                  ["Taktika"],
+                  ["Ginklai ir šaudyba"],
+                  ["Karo inžinerija"],
+                  ["CHBRB gynyba"],
+                  ["Logistika ir medicina"],
+                  ["Paviršinė oro erdvės gynyba"],
+                  ["Ryšiai"],
+                  ["Karo topografija"],
+                  ["Informacinių operacijų pagrindai ir bendravimas su žiniasklaida"],
+                  ["Lyderystė ir karo psichologija"],
+                  ["Etika"],
+                  ["Karinis rengimas ir administravimas"],
+                  ["Teisės aktai ir krašto apsaugos statutai"],
+                  ["Ginkluoto konflikto teisė"],
+                  ["Fizinis rengimas"],
+                  ["Karių mokymo metodika"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Sėkmingai baigusiems suteikiama būrio vado kvalifikacija ir įteikiamas kurso baigimo pažymėjimas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Karininkų specialistų pagrindinio karinio parengimo kursas (KSPKPK)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas skirtas į profesinę karo tarnybą priimtiems, Lietuvos kariuomenei reikalingiems specialistams, turintiems aukštąjį išsilavinimą. Jo tikslas – suteikti bazinių karinių žinių ir praktinių įgūdžių, būtinų tarnybai pagal specialybę krašto apsaugos sistemos institucijose."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " 6 savaitės. Teorinėms ir praktinėms pratyboms LKA skiriama 130 val., praktinėms pratyboms Lietuvos kariuomenės poligone – 96 val., kompleksiniam egzaminui – 6 val."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programa.",
+                    "b": true
+                  },
+                  " Karybos administravimas, tarptautinė humanitarinė teisė, karybos pagrindai ir štabo darbas, ginkluotė, topografija, ryšiai ir karo inžinerijos pagrindai. Po 4 savaičių teorinio mokymo paskutines 2 savaites vyksta praktiniai užsiėmimai poligone, pabaigoje laikomas kompleksinis egzaminas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Sėkmingai baigusiems išduodamas kurso baigimo pažymėjimas ir teisės aktų nustatyta tvarka suteikiamas pirmasis karininko laipsnis. Laipsnis suteikiamas tarnybos vietoje."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Vytauto Didžiojo karininkų kursų vadų ir jaunesniųjų štabo karininkų kursas (VJŠKK), L2A",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kuopos vadų ir bataliono štabo karininkų kursas. Šio lygmens parengimas būtinas einant kapitono (kapitono leitenanto) lygmens pareigas, siekiant šio laipsnio ir kandidatuojant į aukštesnio lygmens Vytauto Didžiojo karininkų kursą (L2B)."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Apie 75 proc. kurso laiko skiriama karinių operacijų planavimui. Klausytojai taip pat mokosi lyderystės, planuoja ir organizuoja kuopos karinį rengimą, skaito karinę grožinę literatūrą ir rengia knygos recenziją. Kursas vyksta lietuvių kalba – tai padeda plėtoti lietuvišką karinę terminiją."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Reikalavimai kandidatui:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["ne žemesnis kaip vyresniojo leitenanto laipsnis;"],
+                  ["anglų kalba ne žemesniu kaip 2 lygiu pagal STANAG 6001;"],
+                  ["išlaikytas karinio fizinio parengtumo testas;"],
+                  [
+                    "paskutinių 12 mėn. tarnybos vertinimas, atitinkantis karininkų karjeros koncepcijos reikalavimus."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " Iki 14 savaičių: apie 440 mokymo valandų ir 40 valandų savarankiškam mokymuisi."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Pagrindiniai mokymo siekiniai:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["suformuoti taktikos pagrindus planuojant ir vykdant karines operacijas;"],
+                  ["analizuoti konvencinių priešiškų pajėgų struktūrą ir taktikos pagrindus;"],
+                  ["pagrįsti sprendimą planuojant ir vykdant kuopos karines operacijas;"],
+                  ["taikyti karinio sprendimo priėmimo procesą bataliono lygmeniu;"],
+                  ["planuoti ir organizuoti kuopos karinį rengimą;"],
+                  ["planuoti žmogiškuosius išteklius einant kuopos vado ar štabo karininko pareigas."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Sėkmingai baigusiems įteikiami kursų baigimo ženklai ir pažymėjimai. Geriausiam absolventui įteikiamas LKA viršininko vardinis apdovanojimas – lietuviškas kovos kirvis, geriausio rašto darbo autoriui – vardinis rašiklis."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Vytauto Didžiojo karininkų kursas (VDKK), L2B",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Tarptautinis Sausumos pajėgų vyresniųjų štabo karininkų rengimo kursas. Jis orientuotas į Lietuvos karininkus, tačiau mokytis atvyksta ir Azerbaidžano, Estijos, Latvijos, Lenkijos, Moldovos, Sakartvelo ir Ukrainos karininkai. Kursas vyksta anglų kalba, paprastai kartą per metus."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Tikslas – parengti karininkus, gebančius vykdyti Sausumos pajėgų karininkų funkcijas nacionaliniuose ir tarptautiniuose bataliono ir brigados lygmens štabuose. Baigę kursą, gavę majoro laipsnį ir ištarnavę ne mažiau kaip 3 metus, absolventai gali būti siunčiami į aukštesnio operacinio lygmens kursus Baltijos gynybos koledže Estijoje arba jiems prilygstančius kursus kitose šalyse."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Reikalavimai kandidatui:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["kapitono (kapitono leitenanto) laipsnis;"],
+                  ["ne mažiau kaip 6 tarnybos metai nuo pirmojo karininko laipsnio suteikimo;"],
+                  ["iki išleidimo į atsargą likę ne mažiau kaip 4 metai;"],
+                  ["nacionalinis slaptumo patikimumo pažymėjimas (pageidautina ir NATO SECRET);"],
+                  ["anglų kalba ne žemesniu kaip 2222 lygiu pagal STANAG 6001."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Tarnyba kuopos vado arba bataliono ar brigados štabo karininko pareigose – privalumas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " Iki 18 savaičių: apie 600 mokymo valandų ir 50 valandų savarankiškam mokymuisi."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Pagrindiniai mokymo siekiniai:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "analizuoti ir taikyti mišrios ginkluotės (angl. ",
+                    {
+                      "s": "Combined Arms",
+                      "i": true
+                    },
+                    ") principus karinėse operacijose;"
+                  ],
+                  ["susipažinti su krizių valdymo operacijų ir teritorinės gynybos principais;"],
+                  ["taikyti taktinio planavimo procesą bataliono ir brigados lygmeniu;"],
+                  [
+                    "suprasti tikslinio vadovavimo (angl. ",
+                    {
+                      "s": "Mission Command",
+                      "i": true
+                    },
+                    ") principus;"
+                  ],
+                  [
+                    "suprasti kovinės paramos ir kovinio aprūpinimo planavimo, valdymo ir koordinavimo principus;"
+                  ],
+                  ["susipažinti su informacinių operacijų ir jungtinių operacijų principais."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Klausytojai taip pat supažindinami su saugumo teorija, projektų valdymu, lyderyste ir kario etika, karo teorija ir tarptautine humanitarine teise, parengia rašto darbą apie pasirinkto mūšio taktiką."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Sėkmingai baigusiems įteikiami kursų baigimo ženklai ir pažymėjimai. Geriausiam absolventui įteikiamas LKA viršininko vardinis apdovanojimas – peilis-durklas, geriausio rašto darbo autoriui – vardinis rašiklis."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Oro pajėgų štabo karininkų kursų vadų ir jaunesniųjų štabo karininkų kursas (KOP VJŠKK), L2A",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas organizuojamas nuo 2023 m. Jo tikslas – parengti karininkus baterijos arba eskadrilės vado, dalinio štabo karininko ar Karinių oro pajėgų (KOP) vieneto specialisto pareigoms, atitinkančioms kapitono laipsnį."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Reikalavimai kandidatui:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["vyresniojo leitenanto laipsnis, turimas ne trumpiau kaip 1 metus;"],
+                  ["aukštasis išsilavinimas arba baigta užsienio karo mokymo įstaiga;"],
+                  ["ne mažiau kaip 3 tarnybos metai nuo pirmojo karininko laipsnio suteikimo;"],
+                  ["iki išleidimo į atsargą likę ne mažiau kaip 5 metai;"],
+                  [
+                    "leidimas dirbti ar susipažinti su informacija, žymima slaptumo žyma „Slaptai“ ar aukštesne;"
+                  ],
+                  ["anglų kalba ne žemesniu kaip 2 lygiu;"],
+                  ["išlaikytas karinio fizinio parengtumo testas;"],
+                  [
+                    "paskutinių 12 mėn. tarnybos vertinimas, atitinkantis karininkų karjeros koncepcijos reikalavimus."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " 12 savaičių, iki 480 mokymo valandų. Kurso metu karininkai aplanko KOP karinius vienetus."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programa.",
+                    "b": true
+                  },
+                  " Penki mokymo dalykai: lyderio ugdymas, karinė aviacija, taktika (taktikos pagrindai, padalinių valdymo procedūros, karinio sprendimo priėmimo procesas), pajėgų lygmens oro operacijų planavimas ir karinis administravimas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Baigusieji yra pasirengę eiti baterijos arba eskadrilės vado, karinio vieneto štabo karininko ar specialisto pareigas KOP arba kituose nacionaliniuose ir NATO štabuose ir kandidatuoti į OPŠKK (L2B) arba jam prilygstančius NATO kursus. Išlaikiusiems visus testus ir egzaminus įteikiamas kurso baigimo pažymėjimas ir ženklas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Kontaktai.",
+                    "b": true
+                  },
+                  " Oro pajėgų štabo karininkų kursai: tel. ",
+                  {
+                    "s": "+370 706 76 161",
+                    "a": "tel:+37070676161"
+                  },
+                  ", el. paštas ",
+                  {
+                    "s": "AFCSC@mil.lt",
+                    "a": "mailto:AFCSC@mil.lt"
+                  },
+                  "."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Oro pajėgų štabo karininkų kursų oro pajėgų vadų ir štabo karininkų kursas (OPŠKK), L2B",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas organizuojamas nuo 2004 m. Tai vienintelis tarptautinis kursas, skirtas trijų Baltijos šalių karinių oro pajėgų karininkams rengti. Jo tikslas – rengti štabo karininkus, gebančius planuoti ir vykdyti oro operacijas komponento lygmeniu, vartoti NATO apibrėžimus ir terminus, analizuoti situaciją ir laiku priimti sprendimus. Mokoma anglų kalba."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Reikalavimai kandidatui",
+                    "b": true
+                  },
+                  " (juos nustato Baltijos šalių kariuomenių vadai):"
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["kapitono (kapitono leitenanto) laipsnis;"],
+                  ["ne mažiau kaip 6 tarnybos metai nuo pirmojo karininko laipsnio suteikimo;"],
+                  ["iki išleidimo į atsargą likę ne mažiau kaip 4 metai;"],
+                  ["NATO slaptumo patikimumo pažymėjimas (iki SECRET);"],
+                  ["anglų kalba ne žemesniu kaip 2222 lygiu pagal STANAG 6001."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Trukmė.",
+                    "b": true
+                  },
+                  " 17 savaičių: iki 500 kontaktinių mokymo valandų ir 250 valandų savarankiškam mokymuisi. Į kursą įeina 2 savaičių vizitas į NATO šalių karinių oro pajėgų dalinius ir 1 savaitė mokymų Vokietijos oro pajėgų vadovavimo ir valdymo mokymo centre."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programa.",
+                    "b": true
+                  },
+                  " Keturios mokymo sritys:"
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "operacijų planavimas komponento lygmeniu: oro operacijų analizė ir planavimas, logistika, pajėgų apsauga, karo aviacija ir jos technologijos, jūrų ir sausumos pajėgų operacijų planavimo pagrindai;"
+                  ],
+                  [
+                    "politikos studijos: tarptautinių santykių ir saugumo teorijos, nacionalinio saugumo strategija, civilių ir karių bendradarbiavimas, tarptautinės organizacijos;"
+                  ],
+                  ["projektų vadyba;"],
+                  ["lyderystė ir karinė etika, ginkluoto konflikto teisė, bendravimas su žiniasklaida."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Rezultatas.",
+                    "b": true
+                  },
+                  " Baigusieji yra pasirengę eiti vadovaujamas pareigas KOP arba kituose nacionaliniuose ir NATO štabuose iki komponento lygmens ir kandidatuoti į Baltijos gynybos koledžo jungtinius vadų ir generalinio štabo karininkų kursus ar jiems prilygstančius NATO koledžų kursus. Įteikiami kursų baigimo ženklai ir pažymėjimai."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Kontaktai.",
+                    "b": true
+                  },
+                  " Oro pajėgų štabo karininkų kursai: tel. ",
+                  {
+                    "s": "+370 706 76 161",
+                    "a": "tel:+37070676161"
+                  },
+                  ", el. paštas ",
+                  {
+                    "s": "AFCSC@mil.lt",
+                    "a": "mailto:AFCSC@mil.lt"
+                  },
+                  "."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "artimiausių kursų datos ir registracijos terminai – pateiks LKA (ankstesnėje svetainėje nurodyta tik 2024 m. BVK registracija)"
+      },
+      {
+        "t": "gap",
+        "c": "BVK, KSPKPK, VJŠKK ir VDKK kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      },
+      {
+        "t": "gap",
+        "c": "BVK, KSPKPK ir KOP VJŠKK mokymo kalba ankstesnėje svetainėje nenurodyta"
+      }
+    ]
+  },
+  "en": {
+    "intro": "Six military courses for soldiers and officers of professional military service: from the first officer rank to the training of a senior staff officer.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The courses in brief"
+      },
+      {
+        "t": "table",
+        "caption": "Military courses run by LKA",
+        "head": true,
+        "rows": [
+          [["Course"], ["For whom"], ["Duration"], ["Language"]],
+          [
+            ["Platoon Commander Course (BVK)"],
+            ["Soldiers with university education seeking the platoon commander qualification"],
+            ["32 weeks"],
+            ["–"]
+          ],
+          [
+            ["Basic Military Training Course for Specialist Officers (KSPKPK)"],
+            ["Specialists with higher education admitted to professional military service"],
+            ["6 weeks"],
+            ["–"]
+          ],
+          [
+            ["Commanders and Junior Staff Officers Course (VJŠKK), L2A"],
+            ["Future company commanders and battalion staff officers"],
+            ["Up to 14 weeks"],
+            ["Lithuanian"]
+          ],
+          [
+            ["Vytautas the Great Officers Course (VDKK), L2B"],
+            ["Senior staff officers of the Land Force"],
+            ["Up to 18 weeks"],
+            ["English"]
+          ],
+          [
+            ["Air Force Commanders and Junior Staff Officers Course (KOP VJŠKK), L2A"],
+            ["Future battery or squadron commanders and staff officers of Air Force units"],
+            ["12 weeks"],
+            ["–"]
+          ],
+          [
+            ["Air Force Commanders and Staff Officers Course (OPŠKK), L2B"],
+            ["Staff officers of the air forces of Lithuania, Latvia and Estonia"],
+            ["17 weeks"],
+            ["English"]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["The abbreviations are the Lithuanian ones."]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "About each course"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Platoon Commander Course (BVK)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The course gives the platoon commander qualification, so that a soldier can hold the post of platoon commander (officer). Soldiers of professional military service with university education can be candidates; candidates take part in selection. The course is run once a year, and registration is at the Personnel Section of the candidate's unit."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Requirements for candidates:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["the Squad Leader Course completed;"],
+                  ["health group C or higher;"],
+                  ["computer skills (word processing, spreadsheets, presentations and e-mail);"],
+                  [
+                    "during the course it is compulsory to obtain permission to work with or have access to information classified \"Secret\", and the corresponding NATO and EU personnel security clearance certificates."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Duration.",
+                    "b": true
+                  },
+                  " 32 weeks: 4 weeks of the squad leader training stage at the Juozas Lukša Training Centre of the Land Force of the Lithuanian Armed Forces, and 28 weeks of the platoon commander training stage at LKA. Only those who have successfully completed the first stage are admitted to the second."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programme:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["the political structure of the Republic of Lithuania and national security"],
+                  ["theory of war and history of warfare"],
+                  ["troop leading procedures"],
+                  ["tactics"],
+                  ["weapons and marksmanship"],
+                  ["military engineering"],
+                  ["CBRN defence"],
+                  ["logistics and medicine"],
+                  ["ground-based air defence"],
+                  ["communications"],
+                  ["military topography"],
+                  ["fundamentals of information operations and dealing with the media"],
+                  ["leadership and military psychology"],
+                  ["ethics"],
+                  ["military training and administration"],
+                  ["legal acts and statutes of national defence"],
+                  ["law of armed conflict"],
+                  ["physical training"],
+                  ["methods of training soldiers"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Result.",
+                    "b": true
+                  },
+                  " Those who complete the course successfully are awarded the platoon commander qualification and receive a certificate of completion."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Basic Military Training Course for Specialist Officers (KSPKPK)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The course is for specialists with higher education who are needed by the Lithuanian Armed Forces and have been admitted to professional military service. Its aim is to give the basic military knowledge and practical skills needed for service in their speciality in institutions of the national defence system."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Duration.",
+                    "b": true
+                  },
+                  " 6 weeks. 130 hours are given to theoretical and practical exercises at LKA, 96 hours to practical exercises at a training area of the Lithuanian Armed Forces, and 6 hours to the comprehensive examination."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programme.",
+                    "b": true
+                  },
+                  " Military administration, international humanitarian law, fundamentals of warfare and staff work, armament, topography, communications and fundamentals of military engineering. After 4 weeks of theoretical training, the last 2 weeks are practical sessions at the training area, with a comprehensive examination at the end."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Result.",
+                    "b": true
+                  },
+                  " Those who complete the course successfully receive a certificate of completion and, in the manner set by legal acts, are awarded the first officer rank. The rank is awarded at the place of service."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Commanders and Junior Staff Officers Course of the Vytautas the Great Officers Courses (VJŠKK), L2A",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "A course for company commanders and battalion staff officers. Training at this level is required for holding posts at the level of captain (lieutenant commander), for seeking that rank and for becoming a candidate for the higher-level Vytautas the Great Officers Course (L2B)."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "About 75 per cent of the course time is given to planning military operations. Participants also study leadership, plan and organise the military training of a company, read military fiction and write a book review. The course is taught in Lithuanian, which helps to develop Lithuanian military terminology."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Requirements for candidates:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["the rank of first lieutenant or higher;"],
+                  ["English at level 2 or higher under STANAG 6001;"],
+                  ["the military physical fitness test passed;"],
+                  [
+                    "an assessment of service over the last 12 months that meets the requirements of the officer career concept."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Duration.",
+                    "b": true
+                  },
+                  " Up to 14 weeks: about 440 training hours and 40 hours of self-study."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Main learning objectives:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["to form the fundamentals of tactics in planning and conducting military operations;"],
+                  ["to analyse the structure and basic tactics of conventional hostile forces;"],
+                  ["to justify a decision when planning and conducting a company's military operations;"],
+                  ["to apply the military decision-making process at battalion level;"],
+                  ["to plan and organise the military training of a company;"],
+                  ["to plan human resources in the post of company commander or staff officer."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Result.",
+                    "b": true
+                  },
+                  " Those who complete the course successfully receive course badges and certificates. The best graduate receives a personal award of the Chief of LKA – a Lithuanian battle axe – and the author of the best written paper a personalised pen."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Vytautas the Great Officers Course (VDKK), L2B",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "An international course for training senior staff officers of the Land Force. It is aimed at Lithuanian officers, but officers from Azerbaijan, Estonia, Georgia, Latvia, Moldova, Poland and Ukraine also come to study. The course is taught in English, usually once a year."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The aim is to prepare officers able to carry out the functions of Land Force officers in national and international staffs at battalion and brigade level. After completing the course, receiving the rank of major and serving at least 3 years, graduates may be sent to courses at the higher operational level at the Baltic Defence College in Estonia or to equivalent courses in other countries."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Requirements for candidates:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["the rank of captain (lieutenant commander);"],
+                  ["at least 6 years of service since the first officer rank was awarded;"],
+                  ["at least 4 years remaining before release into the reserve;"],
+                  ["a national security clearance certificate (preferably NATO SECRET as well);"],
+                  ["English at level 2222 or higher under STANAG 6001."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Service as a company commander or as a battalion or brigade staff officer is an advantage."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Duration.",
+                    "b": true
+                  },
+                  " Up to 18 weeks: about 600 training hours and 50 hours of self-study."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Main learning objectives:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["to analyse and apply combined arms principles in military operations;"],
+                  [
+                    "to become familiar with the principles of crisis management operations and territorial defence;"
+                  ],
+                  ["to apply the tactical planning process at battalion and brigade level;"],
+                  ["to understand the principles of mission command;"],
+                  [
+                    "to understand the principles of planning, controlling and coordinating combat support and combat service support;"
+                  ],
+                  ["to become familiar with the principles of information operations and joint operations."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Participants are also introduced to security theory, project management, leadership and military ethics, the theory of war and international humanitarian law, and write a paper on the tactics of a battle of their choice."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Result.",
+                    "b": true
+                  },
+                  " Those who complete the course successfully receive course badges and certificates. The best graduate receives a personal award of the Chief of LKA – a dagger – and the author of the best written paper a personalised pen."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Commanders and Junior Staff Officers Course of the Air Force Staff Officers Courses (KOP VJŠKK), L2A",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The course has been run since 2023. Its aim is to prepare officers for the posts of battery or squadron commander, unit staff officer or specialist of an Air Force unit that correspond to the rank of captain."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Requirements for candidates:",
+                    "b": true
+                  }
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["the rank of first lieutenant, held for at least 1 year;"],
+                  ["higher education, or a foreign military educational institution completed;"],
+                  ["at least 3 years of service since the first officer rank was awarded;"],
+                  ["at least 5 years remaining before release into the reserve;"],
+                  ["permission to work with or have access to information classified \"Secret\" or higher;"],
+                  ["English at level 2 or higher;"],
+                  ["the military physical fitness test passed;"],
+                  [
+                    "an assessment of service over the last 12 months that meets the requirements of the officer career concept."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Duration.",
+                    "b": true
+                  },
+                  " 12 weeks, up to 480 training hours. During the course the officers visit military units of the Air Force."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programme.",
+                    "b": true
+                  },
+                  " Five subjects: leader development, military aviation, tactics (fundamentals of tactics, troop leading procedures, the military decision-making process), planning of air operations at force level, and military administration."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Result.",
+                    "b": true
+                  },
+                  " Graduates are ready to hold the posts of battery or squadron commander, or staff officer or specialist of a military unit, in the Air Force or in other national and NATO staffs, and to be candidates for the OPŠKK (L2B) or equivalent NATO courses. Those who pass all the tests and examinations receive a certificate of completion and a badge."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Contacts.",
+                    "b": true
+                  },
+                  " Air Force Staff Officers Courses: tel. ",
+                  {
+                    "s": "+370 706 76 161",
+                    "a": "tel:+37070676161"
+                  },
+                  ", e-mail ",
+                  {
+                    "s": "AFCSC@mil.lt",
+                    "a": "mailto:AFCSC@mil.lt"
+                  },
+                  "."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Air Force Commanders and Staff Officers Course of the Air Force Staff Officers Courses (OPŠKK), L2B",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The course has been run since 2004. It is the only international course for training officers of the air forces of the three Baltic states. Its aim is to prepare staff officers able to plan and conduct air operations at component level, to use NATO definitions and terms, to analyse the situation and to take decisions in time. It is taught in English."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Requirements for candidates",
+                    "b": true
+                  },
+                  " (set by the commanders of the armed forces of the Baltic states):"
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["the rank of captain (lieutenant commander);"],
+                  ["at least 6 years of service since the first officer rank was awarded;"],
+                  ["at least 4 years remaining before release into the reserve;"],
+                  ["a NATO security clearance certificate (up to SECRET);"],
+                  ["English at level 2222 or higher under STANAG 6001."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Duration.",
+                    "b": true
+                  },
+                  " 17 weeks: up to 500 contact training hours and 250 hours of self-study. The course includes a 2-week visit to air force units of NATO countries and 1 week of training at the German Air Force's command and control training centre."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Programme.",
+                    "b": true
+                  },
+                  " Four areas of training:"
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "operations planning at component level: analysis and planning of air operations, logistics, force protection, military aviation and its technologies, fundamentals of planning naval and land force operations;"
+                  ],
+                  [
+                    "political studies: theories of international relations and security, national security strategy, civil-military cooperation, international organisations;"
+                  ],
+                  ["project management;"],
+                  ["leadership and military ethics, the law of armed conflict, dealing with the media."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Result.",
+                    "b": true
+                  },
+                  " Graduates are ready to hold command posts in the Air Force or in other national and NATO staffs up to component level, and to be candidates for the Joint Command and General Staff Course of the Baltic Defence College or equivalent courses at NATO colleges. Course badges and certificates are awarded."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Contacts.",
+                    "b": true
+                  },
+                  " Air Force Staff Officers Courses: tel. ",
+                  {
+                    "s": "+370 706 76 161",
+                    "a": "tel:+37070676161"
+                  },
+                  ", e-mail ",
+                  {
+                    "s": "AFCSC@mil.lt",
+                    "a": "mailto:AFCSC@mil.lt"
+                  },
+                  "."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the dates of the next courses and registration deadlines will be supplied by LKA (the previous website gave only the 2024 registration for the BVK)"
+      },
+      {
+        "t": "gap",
+        "c": "contacts for the BVK, KSPKPK, VJŠKK and VDKK will be added once LKA agrees to publish them"
+      },
+      {
+        "t": "gap",
+        "c": "the previous website did not give the language of instruction of the BVK, KSPKPK and KOP VJŠKK"
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the courses are translations; LKA will confirm the official ones"
+      }
+    ]
+  }
+}

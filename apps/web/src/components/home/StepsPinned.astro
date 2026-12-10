@@ -1,0 +1,78 @@
+---
+import Gap from "../Gap.astro";
+import Media from "../Media.astro";
+import { registration, steps } from "../../data/home";
+import { formatDate, t, type Locale } from "../../lib/i18n";
+import { href } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+const two = (n: number) => String(n).padStart(2, "0");
+// The page holds while the steps slide sideways (CSS scroll-driven animation + sticky).
+// With reduced motion, or without browser support, this is an ordinary ordered list.
+---
+
+<section class="pin-h" id="kelias" aria-labelledby="path-h">
+  <div class="pin-sticky">
+    <div class="pin-head">
+      <div>
+        <p class="eyebrow">
+          {t(locale, "steps.eyebrow", { steps: t(locale, "plural.step", { count: steps.length }) })}
+        </p>
+        <h2 id="path-h">{t(locale, "steps.title")}</h2>
+      </div>
+      <div class="pin-meta">
+        <p class="pin-intro muted">
+          {t(locale, "steps.registration")}
+          {registration.opens && registration.closes ? (
+            <>
+              <time datetime={registration.opens}>{formatDate(new Date(registration.opens), locale)}</time>–
+              <time datetime={registration.closes}>{formatDate(new Date(registration.closes), locale)}</time>
+            </>
+          ) : (
+            <Gap>{t(locale, "steps.datesPending")}</Gap>
+          )}
+        </p>
+        <div class="progress" aria-hidden="true">
+          <span></span>
+        </div>
+        <a class="btn btn-gold" href={href("admissions", locale, "#registracija")}>
+          {t(locale, "cta.register")}
+          <svg width="20" height="20" aria-hidden="true">
+            <use href="#i-arrow"></use>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <ol class="pin-track" role="list">
+      {steps.map((s, i) => (
+        <li class="panel">
+          <Media tone={s.tone} class="panel-media" label={t(locale, "media.placeholder")} />
+          <div class="panel-body">
+            <span class="step-n" aria-hidden="true">
+              {two(i + 1)}
+            </span>
+            <h3>{t(locale, s.title)}</h3>
+            <p>{s.desc ? t(locale, s.desc) : <Gap>{t(locale, "steps.descPending")}</Gap>}</p>
+            <p class="steps-date">
+              {s.date ? (
+                <time datetime={s.date}>{formatDate(new Date(s.date), locale)}</time>
+              ) : (
+                <Gap>{t(locale, "steps.datePending")}</Gap>
+              )}
+            </p>
+          </div>
+        </li>
+      ))}
+    </ol>
+    <div class="pin-foot">
+      <p>
+        {t(locale, "steps.help")}
+        <a href="tel:+37068231072">+370 682 31 072</a> ·{" "}
+        <a href="mailto:lka.atranka@mil.lt">lka.atranka@mil.lt</a>
+      </p>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,771 @@
+{
+  "route": "partTime",
+  "sources": [
+    "/istestines-bakalauro-studijos/",
+    "/istestines-bakalauro-studijos-gynybos-institucijos-istestines-studijos/"
+  ],
+  "lt": {
+    "intro": "Bakalauro studijos tarnaujantiems ir dirbantiems krašto apsaugos sistemoje: 4,5 metų, programa „Gynybos institucijos“, visuomenės saugumo bakalauro laipsnis.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas gali stoti"
+      },
+      {
+        "t": "p",
+        "c": ["Į ištęstines pirmosios pakopos studijas konkurso tvarka priimami vidurinį išsilavinimą įgiję:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "profesinės karo tarnybos kariai, turintys Lietuvos kariuomenės vado sprendimą leisti stoti į LKA;"
+          ],
+          [
+            "kariai savanoriai, krašto apsaugos sistemos valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis, turintys krašto apsaugos ministro arba jo įgalioto asmens sprendimą leisti stoti į LKA;"
+          ],
+          [
+            "kitų valstybės institucijų valstybės tarnautojai – pagal Krašto apsaugos ministerijos susitarimus su tomis institucijomis."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariai savanoriai prašymą dėl leidimo stoti teikia rinktinės, kurioje tarnauja, Personalo skyriui."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Stojimo eiga"
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "Leidimas stoti.",
+              "b": true
+            },
+            " Gaunamas Lietuvos kariuomenės vado arba krašto apsaugos ministro (jo įgalioto asmens) sprendimas."
+          ],
+          [
+            {
+              "s": "Prašymas.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Dokumentų pateikimas.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Stojimo rezultatai.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Studijų sutartis.",
+              "b": true
+            }
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "kito priėmimo terminai – pateiks LKA; 2026 m. priėmimui leidimą stoti reikėjo gauti iki balandžio 30 d."
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Reikalavimai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Stojantysis turi būti įgijęs vidurinį išsilavinimą, turėti leidimą stoti ir neišnaudotą valstybės finansuojamą vietą. Brandos egzaminų reikalavimai priklauso nuo to, kada įgytas vidurinis išsilavinimas."
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Vidurinis išsilavinimas įgytas 2015–2023 m.",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Išlaikytas lietuvių kalbos ir literatūros valstybinis brandos egzaminas."],
+                  [
+                    "Jei išsilavinimas įgytas 2015–2018 m. – išlaikytas užsienio kalbos (anglų, vokiečių ar prancūzų) valstybinis brandos egzaminas arba įskaitomas tarptautinis užsienio kalbos egzaminas ne žemesniu kaip B1 lygiu."
+                  ],
+                  [
+                    "Jei išsilavinimas įgytas 2016–2023 m. – išlaikytas matematikos valstybinis brandos egzaminas."
+                  ],
+                  [
+                    "Jei išsilavinimas įgytas 2019–2023 m. – išlaikytas dar vienas laisvai pasirenkamas valstybinis brandos egzaminas (ne matematikos ir ne lietuvių kalbos ir literatūros)."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Vidurinis išsilavinimas įgytas 2024 m.",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Išlaikyti ne mažiau kaip trys valstybiniai brandos egzaminai: lietuvių kalbos ir literatūros, matematikos ir stojančiojo pasirinktas egzaminas."
+                  ],
+                  [
+                    "Šių trijų egzaminų įvertinimų aritmetinis vidurkis švietimo, mokslo ir sporto ministro nustatyta tvarka prilygsta pagrindiniam mokymosi pasiekimų lygiui."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Vidurinis išsilavinimas įgytas 2025 m. ir vėliau",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Išlaikyti ne mažiau kaip trys valstybiniai brandos egzaminai: lietuvių kalbos ir literatūros (bendruoju (B) arba išplėstiniu (A) kursu), matematikos (B arba A kursu) ir stojančiojo pasirinktas egzaminas."
+                  ],
+                  [
+                    "Šių trijų egzaminų įvertinimų aritmetinis vidurkis švietimo, mokslo ir sporto ministro nustatyta tvarka prilygsta pagrindiniam mokymosi pasiekimų lygiui."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Mažiausias konkursinis balas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Įgijusiems vidurinį išsilavinimą iki 2024 m. imtinai mažiausias konkursinis balas – 4,00. Įgijusiems vidurinį išsilavinimą nuo 2025 m. jis nustatomas pagal konkursinio balo sandarą ir Mokslo ir studijų įstatyme nurodytų trijų dalykų mažiausius pagrindinio mokymosi pasiekimų lygio valstybinių brandos egzaminų įvertinimus."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "stojimo taisyklių dokumentas bus pridėtas vėliau"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programa „Gynybos institucijos“"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Programos tikslas – sudaryti sąlygas tobulinti tarnyboje įgytus įgūdžius: remiantis teorija ir moksliniais įrodymais analizuoti, vertinti ir priimti pagrįstus sprendimus, kurie didina gynybos institucijų veiksmingumą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Programa rengia gynybos specialistus Lietuvos nacionalinio saugumo sistemai. Ji taip pat ugdo kompetencijas, pritaikomas įvairiose saugumo ir gynybos sektoriaus veiklose, todėl atveria platesnes ilgalaikės karjeros galimybes."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "Studijų programos „Gynybos institucijos“ duomenys",
+        "rows": [
+          [["Studijų krypties grupė"], ["Visuomenės saugumas (S)"]],
+          [["Studijų kryptis"], ["Gynybos studijos (S01)"]],
+          [["Suteikiama kvalifikacija"], ["Visuomenės saugumo bakalauras"]],
+          [["Valstybinis kodas"], ["6121SX002"]],
+          [["Kodas pagal ISCED"], ["6450310"]],
+          [["Studijų forma"], ["Ištęstinė"]],
+          [["Trukmė"], ["4,5 metų"]],
+          [["Apimtis"], ["210 ECTS kreditų"]],
+          [["Akredituota"], ["Iki 2030 m. sausio 17 d."]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Ką veiksi baigęs"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Visi absolventai tęsia tarnybą Lietuvos krašto apsaugos sistemoje. Išėjus į atsargą, programa suteikia galimybių siekti karjeros su viešuoju administravimu susijusiose institucijose."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Baigusieji yra pasirengę tęsti gynybos ar gretimų krypčių ",
+          {
+            "s": "magistrantūros studijas",
+            "r": "masters"
+          },
+          " LKA arba kituose universitetuose."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Studijų dalykai"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "I semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Lietuvos politinė sistema (5 ECTS)"],
+                  ["Saugumo ir gynybos vadyba (5 ECTS)"],
+                  ["Teisės pagrindai (5 ECTS)"],
+                  ["Filosofija (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "II semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Viešasis valdymas (5 ECTS)"],
+                  ["Tarptautinė humanitarinė teisė (5 ECTS)"],
+                  ["Karo istorija (5 ECTS)"],
+                  ["Kursinis darbas (5 ECTS)"],
+                  ["Kalbos kultūra ir akademinis rašymas (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "III semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Saugumo ir gynybos institucijų strateginis valdymas (5 ECTS)"],
+                  ["Lyderystė (5 ECTS)"],
+                  ["Bendroji ir karo psichologija (5 ECTS)"],
+                  ["Ekonomika (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "IV semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Etika (5 ECTS)"],
+                  ["Gynybos ekonomika (5 ECTS)"],
+                  ["Žmonių išteklių vadyba (5 ECTS)"],
+                  ["Kursinis darbas 2 (5 ECTS)"],
+                  ["Socialinių tyrimų metodologija (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "V semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Bendroji ir karo sociologija (5 ECTS)"],
+                  ["Tarptautinis ir nacionalinis saugumas (5 ECTS)"],
+                  ["Gynybos sektoriaus administracinis teisinis reguliavimas (5 ECTS)"],
+                  ["Finansų valdymas (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "VI semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Projektų vadyba gynybos sektoriuje (5 ECTS)"],
+                  ["Informacijos saugumas (5 ECTS)"],
+                  ["Socialinė statistika (5 ECTS)"],
+                  ["Karo teorija (5 ECTS)"],
+                  ["Kursinis darbas 3 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "VII semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Darnioji plėtra ir energetinis saugumas (5 ECTS)"],
+                  ["Gynybos technologijų raida (5 ECTS)"],
+                  ["Nepaprastųjų situacijų valdymas (5 ECTS)"],
+                  [
+                    "Laisvai pasirenkamas dalykas: Asmeninės karjeros valdymas arba Organizacinė elgsena (5 ECTS)"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "VIII semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Viešoji ir strateginė komunikacija (5 ECTS)"],
+                  ["Gynybos inovacijų vadyba (5 ECTS)"],
+                  ["Kibernetinis saugumas (5 ECTS)"],
+                  [
+                    "Laisvai pasirenkamas dalykas: Asmeninių finansų valdymas arba Korupcijos prevencija ir nediskriminavimas (5 ECTS)"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "IX semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [["Specialybės praktika (15 ECTS)"], ["Bakalauro baigiamasis darbas (20 ECTS)"]]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kur kreiptis"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijų skyrius: tel. ",
+          {
+            "s": "+370 706 84 597",
+            "a": "tel:+37070684597"
+          },
+          ", el. paštas ",
+          {
+            "s": "priemimo.komisija@mil.lt",
+            "a": "mailto:priemimo.komisija@mil.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "programos vadovo kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      }
+    ]
+  },
+  "en": {
+    "intro": "Bachelor's studies for those serving and working in the national defence system: 4.5 years, the Defence Institutions programme, a Bachelor of Public Security degree.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Who can apply"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Admission to part-time first-cycle studies is by competition and is open to the following people with secondary education:"
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "soldiers of professional military service who have a decision of the Commander of the Lithuanian Armed Forces allowing them to apply to LKA;"
+          ],
+          [
+            "volunteer soldiers, and civil servants and employees under employment contracts of the national defence system, who have a decision of the Minister of National Defence or a person authorised by the Minister allowing them to apply to LKA;"
+          ],
+          [
+            "civil servants of other state institutions – under agreements between the Ministry of National Defence and those institutions."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Volunteer soldiers submit the request for permission to apply to the Personnel Section of the unit in which they serve."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Admission steps"
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "Permission to apply.",
+              "b": true
+            },
+            " A decision of the Commander of the Lithuanian Armed Forces or of the Minister of National Defence (or a person authorised by the Minister) is obtained."
+          ],
+          [
+            {
+              "s": "Application.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Submitting documents.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Admission results.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Study agreement.",
+              "b": true
+            }
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the dates of the next admission will be supplied by LKA; for admission in 2026, permission to apply had to be obtained by 30 April"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Requirements"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The applicant must have secondary education, permission to apply and an unused state-funded place. The matriculation examination requirements depend on when secondary education was completed."
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Secondary education completed in 2015–2023",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["The state matriculation examination in Lithuanian language and literature passed."],
+                  [
+                    "If education was completed in 2015–2018: the state matriculation examination in a foreign language (English, German or French) passed, or a recognised international foreign language examination at level B1 or higher."
+                  ],
+                  [
+                    "If education was completed in 2016–2023: the state matriculation examination in mathematics passed."
+                  ],
+                  [
+                    "If education was completed in 2019–2023: one more state matriculation examination of the applicant's choice passed (not mathematics and not Lithuanian language and literature)."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Secondary education completed in 2024",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "At least three state matriculation examinations passed: Lithuanian language and literature, mathematics and an examination chosen by the applicant."
+                  ],
+                  [
+                    "The arithmetic mean of the marks for these three examinations corresponds, in the manner set by the Minister of Education, Science and Sport, to the basic level of learning achievement."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Secondary education completed in 2025 or later",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "At least three state matriculation examinations passed: Lithuanian language and literature (general (B) or extended (A) course), mathematics (B or A course) and an examination chosen by the applicant."
+                  ],
+                  [
+                    "The arithmetic mean of the marks for these three examinations corresponds, in the manner set by the Minister of Education, Science and Sport, to the basic level of learning achievement."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Lowest competitive score",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "For those who completed secondary education up to and including 2024 the lowest competitive score is 4.00. For those who completed it from 2025 it is set according to the structure of the competitive score and the lowest marks at the basic level of learning achievement in the state matriculation examinations of the three subjects named in the Law on Higher Education and Research."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the admission rules document will be added later"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The Defence Institutions programme"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The aim of the programme is to make it possible to improve skills gained in service: to analyse, assess and take well-founded decisions, based on theory and scientific evidence, that make defence institutions more effective."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The programme educates defence specialists for Lithuania's national security system. It also develops competences that can be applied in various activities of the security and defence sector, and so opens up wider long-term career opportunities."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "Details of the Defence Institutions study programme",
+        "rows": [
+          [["Group of study fields"], ["Public security (S)"]],
+          [["Study field"], ["Defence studies (S01)"]],
+          [["Qualification awarded"], ["Bachelor of Public Security"]],
+          [["State code"], ["6121SX002"]],
+          [["ISCED code"], ["6450310"]],
+          [["Mode of study"], ["Part-time"]],
+          [["Duration"], ["4.5 years"]],
+          [["Volume"], ["210 ECTS credits"]],
+          [["Accredited"], ["Until 17 January 2030"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "After graduation"
+      },
+      {
+        "t": "p",
+        "c": [
+          "All graduates continue their service in Lithuania's national defence system. After release into the reserve, the programme gives opportunities for a career in institutions related to public administration."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Graduates are ready to continue with ",
+          {
+            "s": "master's studies",
+            "r": "masters"
+          },
+          " in defence or related fields at LKA or at other universities."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Subjects"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Semester 1",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Political System of Lithuania (5 ECTS)"],
+                  ["Security and Defence Management (5 ECTS)"],
+                  ["Fundamentals of Law (5 ECTS)"],
+                  ["Philosophy (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 2",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Public Governance (5 ECTS)"],
+                  ["International Humanitarian Law (5 ECTS)"],
+                  ["Military History (5 ECTS)"],
+                  ["Term Paper (5 ECTS)"],
+                  ["Language Culture and Academic Writing (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 3",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Strategic Management of Security and Defence Institutions (5 ECTS)"],
+                  ["Leadership (5 ECTS)"],
+                  ["General and Military Psychology (5 ECTS)"],
+                  ["Economics (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 4",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Ethics (5 ECTS)"],
+                  ["Defence Economics (5 ECTS)"],
+                  ["Human Resource Management (5 ECTS)"],
+                  ["Term Paper 2 (5 ECTS)"],
+                  ["Social Research Methodology (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 5",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["General and Military Sociology (5 ECTS)"],
+                  ["International and National Security (5 ECTS)"],
+                  ["Administrative Legal Regulation of the Defence Sector (5 ECTS)"],
+                  ["Financial Management (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 6",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Project Management in the Defence Sector (5 ECTS)"],
+                  ["Information Security (5 ECTS)"],
+                  ["Social Statistics (5 ECTS)"],
+                  ["Theory of War (5 ECTS)"],
+                  ["Term Paper 3 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 7",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Sustainable Development and Energy Security (5 ECTS)"],
+                  ["Development of Defence Technologies (5 ECTS)"],
+                  ["Emergency Management (5 ECTS)"],
+                  ["Elective: Personal Career Management or Organisational Behaviour (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 8",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Public and Strategic Communication (5 ECTS)"],
+                  ["Defence Innovation Management (5 ECTS)"],
+                  ["Cyber Security (5 ECTS)"],
+                  [
+                    "Elective: Personal Finance Management or Corruption Prevention and Non-discrimination (5 ECTS)"
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 9",
+            "a": [
+              {
+                "t": "list",
+                "items": [["Professional Practice (15 ECTS)"], ["Bachelor's Thesis (20 ECTS)"]]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the programme and its subjects are translations; LKA will confirm the official ones"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Where to ask"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Study Section: tel. ",
+          {
+            "s": "+370 706 84 597",
+            "a": "tel:+37070684597"
+          },
+          ", e-mail ",
+          {
+            "s": "priemimo.komisija@mil.lt",
+            "a": "mailto:priemimo.komisija@mil.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the contacts of the head of the programme will be added once LKA agrees to publish them"
+      }
+    ]
+  }
+}

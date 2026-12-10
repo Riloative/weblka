@@ -1,0 +1,164 @@
+{
+  "route": "instAdministrative",
+  "sources": ["/finansines-ataskaitos/", "/viesieji-pirkimai/", "/teisines-bazes-dokumentai/"],
+  "lt": {
+    "intro": "Kaip finansuojama LKA, kas vykdo viešuosius pirkimus ir kur bus skelbiamos ataskaitos.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Finansavimas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA lėšas sudaro Lietuvos Respublikos valstybės biudžeto ir kitos teisėtai gaunamos lėšos. Biudžeto lėšos LKA skiriamos iš krašto apsaugos sistemai finansuoti skirtų asignavimų, vadovaujantis krašto apsaugos sistemos prioritetais, LKA uždaviniais ir bendraisiais krašto apsaugos sistemos struktūrinių vienetų finansavimo principais ir normatyvais."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA įstatymų ir kitų teisės aktų nustatyta tvarka planuoja, tvarko ir naudoja biudžeto ir kitas gaunamas lėšas. Laikydamasi krašto apsaugos ministro nustatyto tikslinio lėšų paskirstymo ir sandorių sudarymo apribojimų, LKA turi teisę įsigyti reikiamų medžiagų, prekių ir paslaugų, sudaryti kitus civilinius sandorius."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Ginkluote, šaudmenimis, sprogmenimis, imitacinėmis priemonėmis, kovos, specialiąja, kompiuterine ir kitokia technika, programine ir kitokia įranga, transporto ir kitomis priemonėmis, apranga ir amunicija, kitais specialiais karinių studijų reikmenimis LKA aprūpinama krašto apsaugos ministro ir Lietuvos kariuomenės vado nustatyta tvarka."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["LKA finansinė ir ūkinė veikla tikrinama Lietuvos Respublikos įstatymų nustatyta tvarka."]
+      },
+      {
+        "t": "gap",
+        "c": "biudžeto vykdymo ir finansinių ataskaitų rinkiniai bus pridėti, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Viešieji pirkimai"
+      },
+      {
+        "t": "p",
+        "c": ["LKA viešuosius pirkimus vykdo Įsigijimų skyrius."]
+      },
+      {
+        "t": "gap",
+        "c": "metiniai viešųjų pirkimų planai ir jų pakeitimai bus pridėti, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Darbo užmokestis"
+      },
+      {
+        "t": "gap",
+        "c": "darbo apmokėjimo tvarkos aprašas ir darbuotojų darbo užmokesčio vidurkiai bus pridėti, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Lėšos veiklai viešinti"
+      },
+      {
+        "t": "gap",
+        "c": "duomenys apie lėšas, skirtas LKA veiklai viešinti, bus pridėti, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Rekvizitai"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Generolo Jono Žemaičio Lietuvos karo akademija, Šilo g. 5A, LT-10322 Vilnius"],
+          ["Kodas 211959040, PVM mokėtojo kodas LT119590416"]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "How LKA is funded, who carries out public procurement and where reports will be published.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Funding"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA's funds consist of the state budget of the Republic of Lithuania and other lawfully received funds. Budget funds are allocated to LKA from the appropriations for financing the national defence system, in line with the priorities of the national defence system, LKA's tasks and the general principles and norms for financing the structural units of the national defence system."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA plans, manages and uses budget and other funds received in the manner laid down by laws and other legal acts. Within the earmarked distribution of funds and the restrictions on transactions set by the Minister of National Defence, LKA has the right to buy the materials, goods and services it needs and to conclude other civil transactions."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA is supplied with armament, ammunition, explosives, simulation devices, combat, special, computer and other equipment, software and other equipment, vehicles and other means, clothing and kit, and other special requisites for military studies in the manner set by the Minister of National Defence and the Commander of the Lithuanian Armed Forces."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA's financial and economic activity is audited in the manner laid down by the laws of the Republic of Lithuania."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the sets of budget execution and financial statements will be added when documents are moved"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Public procurement"
+      },
+      {
+        "t": "p",
+        "c": ["LKA's public procurement is carried out by the Acquisitions Section."]
+      },
+      {
+        "t": "gap",
+        "c": "the annual public procurement plans and their amendments will be added when documents are moved"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Remuneration"
+      },
+      {
+        "t": "gap",
+        "c": "the remuneration procedure and the average pay of employees will be added when documents are moved"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Funds for publicising activities"
+      },
+      {
+        "t": "gap",
+        "c": "data on the funds allocated to publicising LKA's activities will be added when documents are moved"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Details"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["General Jonas Žemaitis Military Academy of Lithuania, Šilo g. 5A, LT-10322 Vilnius, Lithuania"],
+          ["Code 211959040, VAT payer code LT119590416"]
+        ]
+      }
+    ]
+  }
+}

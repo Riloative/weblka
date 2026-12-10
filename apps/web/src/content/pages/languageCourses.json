@@ -1,0 +1,308 @@
+{
+  "route": "languageCourses",
+  "sources": ["/uzsienio-kalbu-kursai/"],
+  "lt": {
+    "intro": "Anglų ir kitų užsienio kalbų kursai krašto apsaugos sistemos kariams ir darbuotojams. Juos organizuoja LKA Užsienio kalbų centras.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Kursai skirti krašto apsaugos sistemos ir kitų institucijų atstovams, kurie dalyvauja daugianacionalinėse NATO, Jungtinių Tautų ar Europos Sąjungos misijose ir operacijose, kelia kvalifikaciją užsienyje ar atlieka užduotis, kurioms reikia užsienio kalbų. Kalbos mokėjimo lygiai nustatomi pagal standartą LKS STANAG 6001."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Bendrieji anglų kalbos kursai"
+      },
+      {
+        "t": "table",
+        "caption": "Bendrieji anglų kalbos kursai ir jų trukmė",
+        "head": true,
+        "rows": [
+          [["Kursas"], ["Trukmė"], ["Tikslas"]],
+          [
+            ["Papildomo įvadinio lygio"],
+            ["6 savaitės"],
+            [
+              "Susipažinti su pagrindiniais gramatikos ir žodyno principais (0+ lygis). Skirta nesimokiusiems anglų kalbos ir per testą AKAT surinkusiems 0–30 balų"
+            ]
+          ],
+          [
+            ["Įvadinio lygio"],
+            ["4 savaitės"],
+            [
+              "Įtvirtinti pagrindinius gramatikos ir žodyno principus (0+ lygis). Sudėtinė Pirmo lygio kursų dalis: baigusieji iškart tęsia Pirmo lygio kursus"
+            ]
+          ],
+          [["Pirmo lygio"], ["14 savaičių"], ["Pasiekti pirmą kalbos mokėjimo lygį"]],
+          [
+            ["Pirmo lygio kartojimo"],
+            ["6 savaitės"],
+            ["Pakartoti Pirmo lygio medžiagą pagal sutrumpintą programą"]
+          ],
+          [["Antro lygio"], ["18 savaičių"], ["Pasiekti antrą kalbos mokėjimo lygį"]],
+          [
+            ["Antro lygio kartojimo"],
+            ["6 savaitės"],
+            ["Pakartoti Antro lygio medžiagą pagal sutrumpintą programą"]
+          ],
+          [
+            ["Trečio lygio"],
+            ["24 savaitės: du etapai po 12 savaičių su pertrauka (iki 6 savaičių)"],
+            ["Pasiekti trečią kalbos mokėjimo lygį"]
+          ],
+          [
+            ["Trečio lygio kartojimo"],
+            ["6 savaitės"],
+            ["Pakartoti Trečio lygio medžiagą pagal sutrumpintą programą"]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pirmo, antro ir trečio lygio kursuose vienodai ugdomos visos keturios kalbinės veiklos rūšys: klausymas, kalbėjimas, skaitymas ir rašymas. Per kursus klausytojai laiko pažangos testus, kurių rezultatų vidurkis sudaro įvertinimą. Trečio lygio kursų paskutinę savaitę laikomas LKS STANAG 6001 testas, kurį vykdo Mokymo ir doktrinų valdybos štabo Anglų kalbos testavimo skyrius."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Tarptautiniai antro ir trečio lygio anglų kalbos kursai organizuojami pagal tuos pačius reikalavimus; juose abiejų lygių klausytojai vertinami taip, kaip Trečio lygio kursuose."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Specialieji anglų kalbos kursai"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "IMET anglų kalbos kursai",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursai pagal Jungtinių Amerikos Valstijų tarptautinio karinio mokymo ir rengimo programą (IMET) skirti kariams ir valstybės tarnautojams, atrinktiems mokytis JAV. Mokoma pagal JAV karinio kalbų instituto metodiką. Trukmė – iki 16 savaičių, atsižvelgiant į AKAT balus. Klausytojus testuoja Mokymo ir doktrinų valdybos štabo Anglų kalbos testavimo skyrius."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Specializuoti anglų kalbos kursai",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Skirti tam tikros srities anglų kalbos terminijai, specialiosioms žinioms ir įgūdžiams tobulinti. Vertinama testais kas savaitę arba taip, kaip numatyta kursų programoje; pabaigoje išvedamas rezultatų vidurkis."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Parengiamieji kursai karininkams, vykstantiems į karjeros kursus užsienyje (BDCL)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Tikslas – pagerinti akademinio rašymo, skaitymo ir pristatymų rengimo įgūdžius. Trukmė – 5 savaitės. Siunčiami Lietuvos kariuomenės karininkai, vykstantys mokytis į karjeros kursus užsienyje (taip pat atsarginiai kandidatai), turintys antrą anglų kalbos mokėjimo lygį. Pabaigoje vertinamas akademinio rašymo darbas ir nurodyta tema parengtas pristatymas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Jungtinės paramos ugnimi valdymo specialistų kursai (JPUVS)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Tikslas – pasiekti trečią anglų kalbos mokėjimo lygį, ypač daug dėmesio skiriant klausymui ir kalbėjimui. Trukmė – 6 savaitės. Siunčiami Specialiųjų operacijų pajėgų jungtinės paramos ugnimi valdymo specialistai ar kandidatai (esant laisvų vietų – ir kitų Lietuvos kariuomenės vienetų), turintys antrą anglų kalbos mokėjimo lygį. Paskutinę savaitę laikomas LKS STANAG 6001 testas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Parengiamieji kursai vykstantiems tarnauti į užsienį (PKU)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Tikslas – tobulinti turimas anglų kalbos žinias, ypatingą dėmesį skiriant kalbėjimui. Trukmė – 5 savaitės. Siunčiamas krašto apsaugos sistemos personalas, atrinktas tarnauti užsienio valstybėse (taip pat atsarginiai kandidatai), turintis antrą anglų kalbos mokėjimo lygį. Vertinama pagal pažangos testų rezultatų vidurkį."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kitų užsienio kalbų kursai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kursai suteikia bazinių kitų užsienio kalbų žinių arba padeda tobulinti turimas. Jie organizuojami pagal Europos Tarybos „Bendruosius Europos kalbų mokymosi, mokymo ir vertinimo metmenis“. Trukmė – nuo 6 iki 18 savaičių, pagal atitinkamos kalbos poreikį. Prieš kursus Užsienio kalbų centras patikrina klausytojų žinias ir paskirsto juos į grupes pagal lygį. Žinios tikrinamos testais viso kurso metu, pabaigoje išvedamas rezultatų vidurkis."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "kaip patekti į kursus (kas siunčia, kur kreiptis) ir artimiausių kursų tvarkaraštis – pateiks LKA"
+      }
+    ]
+  },
+  "en": {
+    "intro": "English and other foreign language courses for soldiers and employees of the national defence system. They are run by the LKA Foreign Language Centre.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "The courses are for representatives of the national defence system and other institutions who take part in multinational NATO, United Nations or European Union missions and operations, improve their qualifications abroad or carry out tasks that require foreign languages. Language proficiency levels are set under the standard LKS STANAG 6001."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "General English courses"
+      },
+      {
+        "t": "table",
+        "caption": "General English courses and their duration",
+        "head": true,
+        "rows": [
+          [["Course"], ["Duration"], ["Aim"]],
+          [
+            ["Additional introductory level"],
+            ["6 weeks"],
+            [
+              "To become familiar with the basic principles of grammar and vocabulary (level 0+). For those who have not learned English and scored 0–30 points in the AKAT test"
+            ]
+          ],
+          [
+            ["Introductory level"],
+            ["4 weeks"],
+            [
+              "To consolidate the basic principles of grammar and vocabulary (level 0+). An integral part of the Level 1 courses: those who complete it continue straight on to Level 1"
+            ]
+          ],
+          [["Level 1"], ["14 weeks"], ["To reach language proficiency level 1"]],
+          [
+            ["Level 1 refresher"],
+            ["6 weeks"],
+            ["To revise the Level 1 material under a shortened programme"]
+          ],
+          [["Level 2"], ["18 weeks"], ["To reach language proficiency level 2"]],
+          [
+            ["Level 2 refresher"],
+            ["6 weeks"],
+            ["To revise the Level 2 material under a shortened programme"]
+          ],
+          [
+            ["Level 3"],
+            ["24 weeks: two stages of 12 weeks with a break (of up to 6 weeks)"],
+            ["To reach language proficiency level 3"]
+          ],
+          [["Level 3 refresher"], ["6 weeks"], ["To revise the Level 3 material under a shortened programme"]]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "In the Level 1, 2 and 3 courses all four language skills are developed equally: listening, speaking, reading and writing. During the courses participants take progress tests, and the average of the results forms the assessment. In the last week of the Level 3 courses the LKS STANAG 6001 test is taken; it is conducted by the English Language Testing Section of the Training and Doctrine Command headquarters."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "International Level 2 and Level 3 English courses are organised under the same requirements; in them participants at both levels are assessed as in the Level 3 courses."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Special English courses"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "IMET English courses",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Courses under the United States International Military Education and Training programme (IMET) are for soldiers and civil servants selected to study in the USA. Teaching follows the methodology of the US Defense Language Institute. They last up to 16 weeks, depending on AKAT scores. Participants are tested by the English Language Testing Section of the Training and Doctrine Command headquarters."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Specialised English courses",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "For improving English terminology, special knowledge and skills in a particular field. Assessment is by weekly tests or as laid down in the course programme; an average of the results is calculated at the end."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Preparatory course for officers going to career courses abroad (BDCL)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The aim is to improve academic writing, reading and presentation skills. It lasts 5 weeks. Officers of the Lithuanian Armed Forces going to career courses abroad (and reserve candidates) who have English proficiency level 2 are sent. At the end, a piece of academic writing and a presentation on a set topic are assessed."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Course for joint fire support controllers (JPUVS)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The aim is to reach English proficiency level 3, with particular attention to listening and speaking. It lasts 6 weeks. Joint fire support controllers of the Special Operations Force or candidates (and, if there are free places, of other units of the Lithuanian Armed Forces) who have English proficiency level 2 are sent. The LKS STANAG 6001 test is taken in the last week."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Preparatory course for those going to serve abroad (PKU)",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The aim is to improve existing knowledge of English, with special attention to speaking. It lasts 5 weeks. Personnel of the national defence system selected to serve in foreign countries (and reserve candidates) who have English proficiency level 2 are sent. Assessment is by the average of progress test results."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Courses in other foreign languages"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The courses give basic knowledge of other foreign languages or help to improve existing knowledge. They are organised under the Council of Europe's Common European Framework of Reference for Languages. They last from 6 to 18 weeks, according to the need for the language concerned. Before the courses the Foreign Language Centre tests participants' knowledge and divides them into groups by level. Knowledge is tested throughout the course, and an average of the results is calculated at the end."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "how to get onto a course (who sends participants, where to ask) and the timetable of the next courses will be supplied by LKA"
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the courses and units are translations; LKA will confirm the official ones"
+      }
+    ]
+  }
+}

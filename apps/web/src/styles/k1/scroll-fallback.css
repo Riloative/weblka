@@ -1,0 +1,25 @@
+/* Browsers without scroll-driven animations (Firefox): the same effects, driven by src/scripts/scroll-effects.ts, which sets --p from 0 to 1. */
+/* Keep these rules in step with k1.css (statement) and steps.css (pinned steps); tests/e2e/scroll-effects.spec.ts checks every browser. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports not (animation-timeline: view()) {
+    .scroll-js .k1-fill span { color: rgb(255 255 255 / 0.2); background-image: linear-gradient(#fff, #fff); background-repeat: no-repeat; background-size: calc(var(--p, 1) * 100%) 100%; -webkit-background-clip: text; background-clip: text; }
+    .scroll-js .pin-h { height: 420vh; padding: 0; }
+    .scroll-js .pin-h .pin-sticky { position: sticky; top: var(--hdr-h); height: calc(100svh - var(--hdr-h)); display: flex; flex-direction: column; justify-content: center; gap: clamp(1rem, 3vh, 2rem); overflow: hidden; }
+    .scroll-js .pin-h .pin-head { margin-bottom: 0; }
+    .scroll-js .pin-h .pin-track { display: flex; width: max-content; margin: 0; padding-inline: var(--gutter); gap: var(--space-l); transform: translateX(calc(var(--p, 0) * (100vw - 100%))); }
+    .scroll-js .pin-h .panel { width: min(84vw, 62rem); height: min(54svh, 32rem); }
+    .scroll-js .pin-h .panel-media { min-height: 0; height: 100%; }
+    .scroll-js .pin-h .progress span { transform: scaleX(var(--p, 0)); }
+    @media (max-width: 47.99rem) {
+      .scroll-js .pin-h .panel { grid-template-rows: 34% 1fr; height: min(50svh, 30rem); }
+      .scroll-js .pin-h .panel-media { aspect-ratio: auto; }
+      .scroll-js .pin-h .panel-body { padding: var(--space-l); justify-content: start; }
+      .scroll-js .pin-h .panel .step-n { font-size: 3.6rem; margin-bottom: var(--space-2xs); }
+      .scroll-js .pin-h .panel h3 { font-size: 1.5rem; }
+      .scroll-js .pin-h .pin-intro { display: none; }
+      .scroll-js .pin-h .pin-head { gap: var(--space-s); }
+      .scroll-js .pin-h .pin-head h2 { font-size: 2.2rem; }
+      .scroll-js .pin-h .pin-foot { margin-top: 0; }
+    }
+  }
+}

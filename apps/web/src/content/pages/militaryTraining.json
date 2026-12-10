@@ -1,0 +1,348 @@
+{
+  "route": "militaryTraining",
+  "sources": ["/karinis-rengimas/"],
+  "lt": {
+    "intro": "Bazinio karininkų rengimo programa (L1) įgyvendinama moduliais per visus ketverius studijų metus, lygiagrečiai su universitetinėmis studijomis.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Karinio rengimo modulio metu mokymai vyksta 5 dienas per savaitę po 9 valandas per dieną. Rekomenduojama dienos struktūra: 3 teorinės ir 4 praktinės veiklos, 2 saviruošos valandos. Lauko pratybų metu praktinė veikla vyksta visą parą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariūnai mokomi taktikos, ginkluotės ir šaudybos, karo inžinerijos, ryšių, ChBRB saugos, karo topografijos, logistikos, karo teisės, medicinos, fizinio rengimo, vadovavimo ir valdymo, karių didaktinio ir metodinio rengimo, karinio administravimo."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Rengimo metu įgyjamos kvalifikacijos"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Instruktoriaus kursas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Andragogikos kursas būsimiems karininkams, kariškiams ir dėstytojams. Jo tikslas – suteikti žinių ir įgūdžių, būtinų vadovauti karių mokymui ir jį vertinti."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kursas trunka 5 dienas iš eilės ir vedamas mažoms grupėms (iki 6 klausytojų), remiantis Danijos kariuomenės Instruktoriaus kurso medžiaga ir patirtimi. Klausytojai planuoja ir veda 4 mokomuosius užsiėmimus ir po kiekvieno gauna grįžtamąjį ryšį."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Baigusieji geba savarankiškai vesti mokomąsias veiklas, taikyti refleksijos ir grįžtamojo ryšio technikas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Šaudymo vadovo kursas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas suteikia šaudyklų valdymo ir kovinio šaudymo vadovų 1–3 etapų kvalifikaciją. Jo tikslas – parengti karius, gebančius eiti šaudymo vadovo ir saugos instruktoriaus pareigas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Klausytojai įgyja teorinių žinių ir praktinių įgūdžių, būtinų savarankiškai pasiruošti ir vesti kovinio šaudymo pratybas uždarose ir atvirose šaudyklose įvairiu paros metu ir įvairiomis gamtinėmis sąlygomis."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kandidatai turi turėti pratybų vedimo patirties, būti baigę Kario lyderio kursą ir būti pasiruošę laikyti pėstininkų padalinio ginkluotės (automatinio šautuvo, lengvojo kulkosvaidžio, granatsvaidžio, pistoleto) valdymo testus."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kursas trunka 2 savaites ir vyksta LKA; praktinės šaudymo pratybos šviesiu ir tamsiu paros metu organizuojamos viename iš Lietuvos kariuomenės poligonų."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Fizinio rengimo instruktoriaus kvalifikacija",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Fizinis rengimas apima visus keturis kursus."]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    {
+                      "s": "I–II semestrai:",
+                      "b": true
+                    },
+                    " formuojami pradiniai bendrojo fizinio rengimo įgūdžiai – kovinės savigynos, atletinės gimnastikos grupiniai ir individualūs užsiėmimai."
+                  ],
+                  [
+                    {
+                      "s": "III–IV semestrai:",
+                      "b": true
+                    },
+                    " Fizinio rengimo instruktoriaus kursas, sudėtinė karinio rengimo dalis. Teorinėje dalyje supažindinama su fizinių ypatybių lavinimo, užsiėmimų vedimo ir testavimo metodikomis, praktinėje – kariūnai patys organizuoja užsiėmimus."
+                  ],
+                  [
+                    {
+                      "s": "V–VIII semestrai:",
+                      "b": true
+                    },
+                    " kariūnai fizinį aktyvumą planuoja savarankiškai; prireikus Fizinio rengimo centras organizuoja individualias ar grupines treniruotes."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Baigę kursą kariūnai geba vesti fizinio rengimo užsiėmimus kariams ir vykdyti bendrojo fizinio pasirengimo testavimą."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kasmet vyksta kariūnų žaidynės LKA viršininko taurei laimėti, kariūnai varžosi dėl apdovanojimų „Už geriausius metinius KFPT rezultatus“, „Už valią laimėti“ ir „Metų sportininkas“."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Karinių pratybų aplinkos apsaugos kursas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kurso tikslas – parengti karius, gebančius taikyti aplinkos apsaugos reikalavimus ir vykdyti kario, atsakingo už aplinkos apsaugą karinėse pratybose, pareigas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Kursas vyksta nuotoliniu būdu: 23,5 valandos (5 dienos), po 4 valandas per dieną savarankiškai."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Programa sudaryta pagal Lietuvos kariuomenės vado 2020 m. rugpjūčio 26 d. įsakymą Nr. V-1000. Baigusiems įteikiamas kurso baigimo pažymėjimas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Pirmosios medicinos pagalbos kursas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kursas suteikia žinių ir praktinių įgūdžių teikti pirmąją medicinos pagalbą: prieinamomis priemonėmis sugrąžinti ar palaikyti nukentėjusiojo gyvybines funkcijas, kol bus suteikta kvalifikuota pagalba."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Kursas trunka iki 4 dienų (apie 30 valandų)."]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Programa sudaryta pagal Lietuvos kariuomenės vado 2015 m. gegužės 22 d. įsakymą Nr. V-655 ir 2011 m. spalio 20 d. įsakymą Nr. V-1067. Baigusiems išduodamas kurso baigimo pažymėjimas."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "The Basic Officer Training Programme (L1) is delivered in modules over all four years of study, in parallel with university studies.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "During a military training module, training takes place 5 days a week, 9 hours a day. The recommended structure of the day is 3 theoretical and 4 practical activities and 2 hours of self-study. During field exercises practical activity goes on around the clock."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Cadets are taught tactics, armament and marksmanship, military engineering, communications, CBRN protection, military topography, logistics, the law of war, medicine, physical training, command and control, didactic and methodological training of soldiers, and military administration."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Qualifications gained during training"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Instructor course",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "An andragogy course for future officers, military personnel and lecturers. Its aim is to give the knowledge and skills needed to lead and assess soldiers' training."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The course lasts 5 consecutive days and is taught to small groups (up to 6 participants), drawing on the material and experience of the Danish armed forces' Instructor Course. Participants plan and lead 4 training sessions and receive feedback after each."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Graduates can lead training activities independently and apply reflection and feedback techniques."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Range officer course",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The course gives the qualification of range management and live-fire range officer, stages 1–3. Its aim is to prepare soldiers able to act as range officer and safety instructor."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Participants gain the theoretical knowledge and practical skills needed to prepare and conduct live-fire exercises independently at indoor and outdoor ranges, at any time of day and in various natural conditions."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Candidates must have experience of conducting exercises, have completed the Soldier Leader Course and be ready to take tests in handling the armament of an infantry unit (automatic rifle, light machine gun, grenade launcher, pistol)."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The course lasts 2 weeks and takes place at LKA; practical firing exercises in daylight and darkness are held at one of the training areas of the Lithuanian Armed Forces."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Physical training instructor qualification",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Physical training covers all four years."]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    {
+                      "s": "Semesters 1–2:",
+                      "b": true
+                    },
+                    " basic general physical training skills are formed – group and individual sessions in combat self-defence and athletic gymnastics."
+                  ],
+                  [
+                    {
+                      "s": "Semesters 3–4:",
+                      "b": true
+                    },
+                    " the Physical Training Instructor Course, an integral part of military training. The theoretical part introduces methods of developing physical qualities, conducting sessions and testing; in the practical part cadets organise sessions themselves."
+                  ],
+                  [
+                    {
+                      "s": "Semesters 5–8:",
+                      "b": true
+                    },
+                    " cadets plan their physical activity independently; where needed, the Physical Training Centre organises individual or group training."
+                  ]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "After the course cadets can lead physical training sessions for soldiers and carry out general physical fitness testing."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Every year the cadets' games for the Chief of LKA's Cup are held, and cadets compete for the awards \"For the best annual physical fitness test results\", \"For the will to win\" and \"Athlete of the year\"."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Environmental protection in military exercises course",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The aim of the course is to prepare soldiers able to apply environmental protection requirements and to act as the soldier responsible for environmental protection in military exercises."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The course is taught remotely: 23.5 hours (5 days), 4 hours a day of independent work."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The programme follows order No. V-1000 of the Commander of the Lithuanian Armed Forces of 26 August 2020. Graduates receive a certificate of completion."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "First aid course",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The course gives the knowledge and practical skills to give first aid: to restore or maintain a casualty's vital functions with the means available until qualified help arrives."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["The course lasts up to 4 days (about 30 hours)."]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The programme follows orders No. V-655 of 22 May 2015 and No. V-1067 of 20 October 2011 of the Commander of the Lithuanian Armed Forces. Graduates receive a certificate of completion."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the courses are translations; LKA will confirm the official ones"
+      }
+    ]
+  }
+}

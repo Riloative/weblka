@@ -1,0 +1,43 @@
+---
+import { t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  /** Shown when the form was accepted. */
+  success: string;
+  /** Shown when the service answers "unavailable"; defaults to the generic error. */
+  unavailable?: string;
+  /** Shown when no option of the `list` checkbox group is chosen. */
+  list?: string;
+}
+const { locale, success, unavailable, list } = Astro.props;
+// The honeypot is a field people never see or reach; bots that fill every field give themselves away.
+// The status line is a live region: screen readers announce the outcome without moving focus.
+---
+
+<div class="hp" aria-hidden="true">
+  <label>
+    {t(locale, "form.honeypot")}
+    <input type="text" name="website" tabindex="-1" autocomplete="off" />
+  </label>
+</div>
+<p
+  class="form-status"
+  role="status"
+  data-status
+  data-sending={t(locale, "form.sending")}
+  data-ok={success}
+  data-error={t(locale, "form.errorGeneric")}
+  data-rate={t(locale, "form.errorRate")}
+  data-unavailable={unavailable ?? t(locale, "form.errorGeneric")}
+  data-fields={t(locale, "form.errorFields")}
+  data-field-required={t(locale, "form.fieldRequired")}
+  data-field-invalid={t(locale, "form.fieldInvalid")}
+  data-field-too_long={t(locale, "form.fieldTooLong")}
+  data-field-list={list}
+></p>
+
+<script>
+  import { enhanceForms } from "../../scripts/forms";
+  enhanceForms();
+</script>

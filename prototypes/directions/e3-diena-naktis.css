@@ -1,0 +1,79 @@
+/* E3 "Diena ir naktis": cinematic dark sections alternate with light "day" sections for reading;
+   the admission steps play as chapters: the screen holds still and one step at a time fades in. */
+
+/* ---------- Light ("day") sections ---------- */
+.light { background: var(--lka-paper); color: var(--lka-ink); --muted: #5a5455; --rule: rgb(35 31 32 / 0.14); --focus-color: var(--lka-purple); }
+.light .eyebrow, .light .more, .light .aud-index .n, .light .news-card time, .light .events time, .light .res-list svg, .light .aud-index svg { color: var(--lka-purple); }
+.light .aud-index a:hover, .light .aud-index a:focus-visible { color: #fff; --focus-color: var(--lka-gold); }
+.light .aud-index a:hover .n { color: var(--lka-gold); }
+.light .res-list a:hover { color: var(--lka-purple); }
+.light .news-card:hover h3 { text-decoration-color: var(--lka-purple); }
+.light .events { border-color: var(--rule); }
+.research.light { background: #fff; }
+
+/* ---------- Chapters: base (fallback) is a plain list ---------- */
+.pin { background: radial-gradient(90% 70% at 80% 40%, #3a0a22 0%, #1f000f 45%, var(--bg) 100%); padding-block: var(--space-3xl); }
+.chap-grid { display: grid; gap: var(--space-2xl); }
+.chap-side { display: grid; gap: var(--space-l); align-content: start; }
+.chap-side h2 { font-size: clamp(2.2rem, 1rem + 4.4vw, 5.2rem); }
+.path-intro { color: var(--muted); }
+.chap-rail { display: none; }
+.chapters { display: grid; gap: var(--space-2xl); }
+.chapter { display: grid; gap: var(--space-m); align-content: center; }
+.chapter .step-n { font-size: clamp(6rem, 3rem + 12vw, 16rem); font-weight: 700; line-height: 0.78; letter-spacing: -0.07em; color: transparent; -webkit-text-stroke: 2px var(--lka-gold); }
+.chapter h3 { font-size: clamp(2rem, 1rem + 3vw, 3.6rem); }
+.chapter p { color: var(--muted); max-width: 40ch; margin-top: var(--space-xs); }
+.chapter .date { color: var(--lka-gold); font-weight: 700; }
+.chapter-media { aspect-ratio: 16 / 9; border-radius: 20px; }
+@media (min-width: 64rem) {
+  .chap-grid { grid-template-columns: 4fr 8fr; align-items: center; }
+  .chapter { grid-template-columns: auto 1fr; grid-template-areas: "n body" "media media"; column-gap: var(--space-xl); align-items: end; }
+  .chapter .step-n { grid-area: n; }
+  .chapter-body { grid-area: body; padding-bottom: var(--space-s); }
+  .chapter-media { grid-area: media; aspect-ratio: 21 / 9; }
+}
+
+/* ---------- Enhanced: pinned chapters ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .pin--c { height: 440vh; padding: 0; view-timeline-name: --chap; }
+    .pin--c .pin-sticky { position: sticky; top: 64px; height: calc(100svh - 64px); display: grid; align-items: center; overflow: hidden; padding-block: var(--space-l); }
+    .pin--c .chapters { display: grid; }
+    .pin--c .chapter { grid-area: 1 / 1; animation: chap linear both; animation-timeline: --chap; }
+    .pin--c .chapter:nth-child(1) { animation-name: chap-first; animation-range: contain 0% contain 25%; }
+    .pin--c .chapter:nth-child(2) { animation-range: contain 25% contain 50%; }
+    .pin--c .chapter:nth-child(3) { animation-range: contain 50% contain 75%; }
+    .pin--c .chapter:nth-child(4) { animation-name: chap-last; animation-range: contain 75% contain 100%; }
+    @keyframes chap { 0% { opacity: 0; transform: translateY(10vh); } 22%, 78% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-10vh); } }
+    @keyframes chap-first { 0%, 78% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-10vh); } }
+    @keyframes chap-last { 0% { opacity: 0; transform: translateY(10vh); } 22%, 100% { opacity: 1; transform: none; } }
+
+    /* Progress rail: each step lights up in its quarter */
+    .pin--c .chap-rail { display: grid; gap: var(--space-s); border-left: 2px solid var(--rule); padding-left: var(--space-m); }
+    .chap-rail li { position: relative; color: var(--muted); font-weight: 700; animation: rail-on linear both; animation-timeline: --chap; }
+    .chap-rail .dot { position: absolute; left: calc(-1 * var(--space-m) - 7px); top: 0.45em; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--lka-gold); }
+    .chap-rail li:nth-child(1) { animation-range: contain 0% contain 25%; }
+    .chap-rail li:nth-child(2) { animation-range: contain 25% contain 50%; }
+    .chap-rail li:nth-child(3) { animation-range: contain 50% contain 75%; }
+    .chap-rail li:nth-child(4) { animation-range: contain 75% contain 100%; animation-name: rail-last; }
+    @keyframes rail-on { 0% { color: var(--muted); } 10%, 90% { color: #fff; } 100% { color: var(--muted); } }
+    @keyframes rail-last { 0% { color: var(--muted); } 10%, 100% { color: #fff; } }
+    .chap-rail li .dot { animation: dot-on linear both; animation-timeline: --chap; animation-range: inherit; }
+    .chap-rail li:nth-child(1) .dot { animation-range: contain 0% contain 25%; }
+    .chap-rail li:nth-child(2) .dot { animation-range: contain 25% contain 50%; }
+    .chap-rail li:nth-child(3) .dot { animation-range: contain 50% contain 75%; }
+    .chap-rail li:nth-child(4) .dot { animation-range: contain 75% contain 100%; }
+    @keyframes dot-on { 0% { background: var(--bg); } 10%, 100% { background: var(--lka-gold); } }
+
+    @media (max-width: 63.99rem) {
+      .pin--c .chap-grid { gap: var(--space-m); align-content: center; height: 100%; }
+      .pin--c .chap-side { gap: var(--space-s); }
+      .pin--c .chap-side h2 { font-size: clamp(1.9rem, 1rem + 4vw, 3rem); }
+      .pin--c .chap-side .path-intro, .pin--c .chap-side .help { display: none; }
+      .pin--c .chap-rail { grid-auto-flow: column; border: 0; padding: 0; gap: var(--space-xs); font-size: 0.72rem; }
+      .pin--c .chap-rail .dot { position: static; display: block; margin-bottom: 4px; }
+      .pin--c .chapter .step-n { font-size: 5.5rem; }
+      .pin--c .chapter-media { aspect-ratio: 16 / 8; }
+    }
+  }
+}

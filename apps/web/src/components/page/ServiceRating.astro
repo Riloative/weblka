@@ -1,0 +1,34 @@
+---
+import FormStatus from "./FormStatus.astro";
+import { t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  /** Identifier of what is rated; must be listed in the forms API's FORMS_RATING_SERVICES. */
+  service: string;
+}
+const { locale, service } = Astro.props;
+// Resolution 480, p. 23: visitors can rate service information. One anonymous vote, no text:
+// the forms API stores only a count per day.
+---
+
+<section class="rating" aria-labelledby="rating-title" data-pagefind-ignore>
+  <h2 id="rating-title">{t(locale, "rating.title")}</h2>
+  <form class="form" action="/api/forms/rating/" method="post" data-form="rating" data-once>
+    <input type="hidden" name="locale" value={locale} />
+    <input type="hidden" name="service" value={service} />
+    <fieldset>
+      <legend>{t(locale, "rating.question")}</legend>
+      <div class="rating-buttons" data-buttons>
+        <button class="btn btn-line" type="submit" name="helpful" value="yes">
+          {t(locale, "rating.yes")}
+        </button>
+        <button class="btn btn-line" type="submit" name="helpful" value="no">
+          {t(locale, "rating.no")}
+        </button>
+      </div>
+    </fieldset>
+    <FormStatus locale={locale} success={t(locale, "rating.thanks")} />
+    <p class="notice">{t(locale, "rating.note")}</p>
+  </form>
+</section>

@@ -1,0 +1,268 @@
+{
+  "route": "academicEthics",
+  "sources": ["/akademine-etika/"],
+  "lt": {
+    "intro": "Akademinis sąžiningumas, teisingumas, pasitikėjimas, pagarba, atsakomybė ir lygiateisiškumas – principai, kuriais grindžiamos LKA studijos ir mokslas.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "LKA įsipareigojimai"
+      },
+      {
+        "t": "p",
+        "c": ["Siekdama puoselėti tvirtą, atvirą, dorą ir atsakingą bendruomenę, LKA įsipareigoja:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "šviesti bendruomenę akademinės etikos srityje, aiškiai informuoti apie akademinio sąžiningumo reikalavimus ir užtikrinti, kad visi jos nariai jų laikytųsi;"
+          ],
+          [
+            "skatinti akademinį sąžiningumą kaip vertybę, o ne vien sankcijomis užtikrinamą taisyklę; taikyti auklėjamąsias priemones, ypač kai pažeidimas netyčinis arba padarytas pirmą kartą;"
+          ],
+          [
+            "siekti, kad kiekvienas bendruomenės narys suvoktų savo atsakomybę, laikytųsi akademinio sąžiningumo principų ir atsakingai atliktų pareigas;"
+          ],
+          [
+            "užtikrinti ir nuolat gerinti studijų ir mokslinės veiklos skaidrumą, vadovaujantis Mokslo ir studijų įstatymu, LKA statutu, LKA akademinės etikos kodeksu ir kitais teisės aktais bei gairėmis."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Dėstytojo nešališkumas vertinant darbus, pagarba kariūnų privatumui ir nuomonių raiškai yra esminiai tinkamo dėstymo reikalavimai. Kariūnai, studentai ir klausytojai privalo vengti plagijavimo, nusirašinėjimo ir svetimo darbo pateikimo kaip savo. Akademinio sąžiningumo ypač svarbu laikytis ir mokslo tiriamojoje veikloje."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Akademinės etikos kodekso pažeidimų nagrinėjimo tvarką nustato LKA akademinės etikos komiteto reglamentas."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip kreiptis į Akademinės etikos komitetą"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kas gali kreiptis?",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Kiekvienas LKA bendruomenės narys."]
+              }
+            ]
+          },
+          {
+            "q": "Dėl ko galiu kreiptis?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Svarbiausi netinkamo akademinio elgesio atvejai įvardyti LKA akademinės etikos kodekse. Komitetas nagrinėja LKA dirbančių ar studijuojančių akademinės bendruomenės narių – kariūnų, dėstytojų, administracijos darbuotojų – pranešimus."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Kada galiu kreiptis?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Sužinojus apie galimą akademinės etikos pažeidimą, komitetui reikia pranešti nedelsiant. Senaties terminas akademinės etikos pažeidimams netaikomas."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Ką turiu padaryti?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Užpildyk nustatytos formos pranešimą apie galimą akademinės etikos pažeidimą, patvirtink jį elektroniniu arba paprastu parašu ir išsiųsk el. paštu ",
+                  {
+                    "s": "etika@lka.lt",
+                    "a": "mailto:etika@lka.lt"
+                  },
+                  "."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Pranešime turi būti:"]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "pranešėjo pareigybė, vardas ir pavardė, telefono numeris ir LKA suteiktas el. pašto adresas;"
+                  ],
+                  [
+                    "pažeidimo apibūdinimas ir jį patvirtinančios aplinkybės (arba pridėta informacija apie jas);"
+                  ],
+                  ["konkretus prašymas;"],
+                  ["parašas."]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Ar galiu kreiptis anonimiškai?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Taip, anoniminiai pranešimai nagrinėjami. Juos reikia pateikti popieriuje į LKA pranešimų dėžutę."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "LKA akademinės etikos kodeksas, komiteto reglamentas, mokslinių tyrimų etikos vertinimo gairės ir pranešimo forma bus pridėti vėliau"
+      }
+    ]
+  },
+  "en": {
+    "intro": "Academic integrity, justice, trust, respect, responsibility and equality are the principles on which studies and research at LKA are based.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "LKA's commitments"
+      },
+      {
+        "t": "p",
+        "c": ["To foster a strong, open, honest and responsible community, LKA undertakes to:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "educate the community in academic ethics, inform it clearly about the requirements of academic integrity and ensure that all its members observe them;"
+          ],
+          [
+            "promote academic integrity as a value rather than merely a rule enforced by sanctions; apply measures with an educational effect, especially where a breach is unintentional or a first one;"
+          ],
+          [
+            "see that every member of the community understands their responsibility, observes the principles of academic integrity and carries out their duties responsibly;"
+          ],
+          [
+            "ensure and keep improving the transparency of studies and research, in accordance with the Law on Higher Education and Research, the LKA Statute, the LKA Code of Academic Ethics and other legal acts and guidelines."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "A lecturer's impartiality in assessing work and respect for cadets' privacy and expression of opinion are essential requirements of proper teaching. Cadets, students and course participants must avoid plagiarism, copying and presenting someone else's work as their own. Observing academic integrity is especially important in research as well."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The procedure for examining breaches of the Code of Academic Ethics is set out in the regulations of the LKA Academic Ethics Committee."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "How to apply to the Academic Ethics Committee"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Who can apply?",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Every member of the LKA community."]
+              }
+            ]
+          },
+          {
+            "q": "What can I apply about?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The main cases of improper academic conduct are named in the LKA Code of Academic Ethics. The Committee examines reports from members of the academic community who work or study at LKA – cadets, teaching staff and administrative staff."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "When can I apply?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "On learning of a possible breach of academic ethics, report it to the Committee without delay. No limitation period applies to breaches of academic ethics."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "What do I have to do?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Fill in the report form on a possible breach of academic ethics, sign it electronically or by hand and send it by e-mail to ",
+                  {
+                    "s": "etika@lka.lt",
+                    "a": "mailto:etika@lka.lt"
+                  },
+                  "."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["The report must contain:"]
+              },
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "the reporting person's position, name and surname, telephone number and the e-mail address provided by LKA;"
+                  ],
+                  [
+                    "a description of the breach and the circumstances confirming it (or attached information about them);"
+                  ],
+                  ["a specific request;"],
+                  ["a signature."]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Can I apply anonymously?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Yes, anonymous reports are examined. They must be submitted on paper to the LKA report box."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the LKA Code of Academic Ethics, the Committee's regulations, the guidelines for assessing research ethics and the report form will be added later"
+      }
+    ]
+  }
+}

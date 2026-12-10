@@ -1,0 +1,17 @@
+---
+import EventPage from "../../../components/pages/EventPage.astro";
+import { allEvents } from "../../../data/cms-content";
+import type { SiteEvent } from "../../../lib/cms";
+
+export function getStaticPaths() {
+  return allEvents.flatMap((event) =>
+    event.text.en ? [{ params: { slug: event.text.en.slug }, props: { event } }] : [],
+  );
+}
+interface Props {
+  event: SiteEvent;
+}
+const { event } = Astro.props;
+---
+
+<EventPage locale="en" event={event} />

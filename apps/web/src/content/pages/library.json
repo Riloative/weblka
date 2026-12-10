@@ -1,0 +1,396 @@
+{
+  "route": "library",
+  "sources": ["/apie-biblioteka/", "/darbo-laikas/", "/misija-vizija/", "/veikla/", "/biblioteka-kontaktai/"],
+  "lt": {
+    "intro": "LKA biblioteka kaupia didžiausią šalyje karo mokslo leidinių fondą. Jos viešoji dalis Vilniaus senamiestyje atvira visiems.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kur ir kada"
+      },
+      {
+        "t": "table",
+        "caption": "Bibliotekos padaliniai ir darbo laikas",
+        "head": true,
+        "rows": [
+          [["Vieta"], ["Kam skirta"], ["Darbo laikas"]],
+          [
+            ["Skaitykla, Šilo g. 5A (K3 korpusas, II aukštas)"],
+            ["Kariūnams ir akademinei bendruomenei"],
+            ["Pirmadienį–ketvirtadienį 8–17 val., penktadienį 8–16.45 val."]
+          ],
+          [
+            ["Generolo Jono Galvydžio-Bykausko (karinės literatūros) skaitykla, K4 korpusas, 230 kab."],
+            ["Kariūnams"],
+            ["Visą parą, kasdien"]
+          ],
+          [
+            ["Viešoji bibliotekos dalis, Šv. Ignoto g. 6, Vilnius"],
+            ["Visiems miesto gyventojams ir svečiams"],
+            ["–"]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Šeštadienį ir sekmadienį biblioteka nedirba. Prieššventinėmis dienomis darbo laikas trumpinamas 1 val."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "penktadienio darbo laikas ankstesnėje svetainėje nurodytas dvejopai (iki 16.45 ir iki 15.45 val.), o viešosios dalies Šv. Ignoto g. darbo laikas nenurodytas – patikslins LKA"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Skaitykloje"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["atvirasis leidinių fondas – daugiau kaip 6 300 leidinių;"],
+          ["7 kompiuterizuotos darbo vietos;"],
+          ["12 darbo vietų, pritaikytų dirbti su mobiliaisiais įrenginiais;"],
+          ["neformalaus bendravimo erdvės."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Teminiai bibliotekininkai konsultuoja informacijos paieškos klausimais. Karinės literatūros skaitykloje galima savarankiškai kopijuoti dokumentus."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijoms reikalingus leidinius galima užsisakyti atvykus į biblioteką arba bet kuriuo metu nuotoliniu būdu ",
+          {
+            "s": "virtualiojoje bibliotekoje",
+            "a": "https://virtualibiblioteka.lka.lt/discovery/search?vid=370LABT_LKA:LKA"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas gali naudotis"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Bibliotekos vartotojais gali būti krašto apsaugos sistemoje dirbantys, tarnaujantys ar studijuojantys asmenys. Viešojoje dalyje (Šv. Ignoto g. 6) gali lankytis visi skaitytojai ir naudotis skaitykla bei atviru spaudinių fondu."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Misija ir vizija"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Misija",
+            "b": true
+          },
+          " – tenkinti akademijos ir visos krašto apsaugos sistemos bendruomenės studijų ir mokslo informacijos poreikius ir formuoti unikalų, didžiausią šalyje karo mokslo leidinių fondą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Vizija",
+            "b": true
+          },
+          " – modernus ir dinamiškas studijų ir mokslo informacijos išteklių centras, kuriame puoselėjama studijoms ir mokslui palanki informacinė aplinka, teikiamos paslaugos ir prieiga prie reikalingų informacijos šaltinių, vykdomos paramos leidybai funkcijos."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Veikla"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Teikia bibliotekos paslaugas akademijos bendruomenei ir kitų krašto apsaugos sistemos institucijų kariams bei darbuotojams."
+          ],
+          ["Kaupia pagrindinį Lietuvos karo mokslų informacijos išteklių fondą ir atveria jį visuomenei."],
+          [
+            "Organizuoja leidybą ir viešina mokslinę produkciją; LKA ",
+            {
+              "s": "mokslo žurnalai",
+              "r": "journals"
+            },
+            " skelbiami atvirosios prieigos leidybos platformoje."
+          ],
+          ["Populiarina akademijos mokslinių tyrimų rezultatus ir karo mokslus."],
+          ["Teikia metodinę paramą Lietuvos kariuomenės vienetams, atliekantiems bibliotekų funkcijas."],
+          [
+            "Atstovauja LKA Lietuvos akademinės elektroninės bibliotekos (eLABa) konsorciume, Lietuvos mokslinių bibliotekų asociacijoje, Lietuvos mokslo periodikos asociacijoje, Lietuvos akademinių leidyklų asociacijoje."
+          ],
+          [
+            "Bendradarbiauja su Lietuvos šaulių sąjunga, Lietuvos didžiosios kunigaikštienės Birutės karininkų šeimų moterų sąjunga ir atminties institucijomis – Vytauto Didžiojo karo muziejumi, Lietuvos centriniu valstybės archyvu ir kitomis."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kontaktai"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Šilo g. 5A, LT-10322 Vilnius: tel. ",
+            {
+              "s": "+370 706 84 799",
+              "a": "tel:+37070684799"
+            },
+            "."
+          ],
+          [
+            "Šv. Ignoto g. 6, LT-01144 Vilnius: tel. ",
+            {
+              "s": "+370 5 262 2181",
+              "a": "tel:+37052622181"
+            },
+            "."
+          ],
+          [
+            "El. paštas ",
+            {
+              "s": "biblioteka@lka.lt",
+              "a": "mailto:biblioteka@lka.lt"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "bibliotekos vartotojų aptarnavimo taisyklės bus pridėtos vėliau"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Ištekliai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Prenumeruojamos ir laisvos prieigos duomenų bazės, elektroninė periodika, naudingos nuorodos ir virtualios parodos surinktos puslapyje ",
+          {
+            "s": "Bibliotekos ištekliai",
+            "r": "libraryResources"
+          },
+          "."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "The LKA library holds the country's largest collection of military science publications. Its public branch in Vilnius Old Town is open to everyone.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Where and when"
+      },
+      {
+        "t": "table",
+        "caption": "Library branches and opening hours",
+        "head": true,
+        "rows": [
+          [["Place"], ["For whom"], ["Opening hours"]],
+          [
+            ["Reading room, Šilo g. 5A (building K3, 2nd floor)"],
+            ["Cadets and the academic community"],
+            ["Monday to Thursday 8:00–17:00, Friday 8:00–16:45"]
+          ],
+          [
+            ["General Jonas Galvydis-Bykauskas (military literature) reading room, building K4, room 230"],
+            ["Cadets"],
+            ["Around the clock, every day"]
+          ],
+          [
+            ["Public branch of the library, Šv. Ignoto g. 6, Vilnius"],
+            ["All residents and visitors of the city"],
+            ["–"]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The library is closed on Saturdays and Sundays. On the eve of public holidays it closes 1 hour earlier."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the previous website gave the Friday closing time in two ways (16:45 and 15:45) and no opening hours for the public branch at Šv. Ignoto g.; LKA will confirm"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "In the reading room"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["an open-access collection of more than 6,300 publications;"],
+          ["7 computer workstations;"],
+          ["12 workplaces for working with mobile devices;"],
+          ["spaces for informal meetings."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Subject librarians advise on searching for information. In the military literature reading room documents can be copied on a self-service basis."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Publications needed for studies can be ordered at the library or remotely at any time in the ",
+          {
+            "s": "virtual library",
+            "a": "https://virtualibiblioteka.lka.lt/discovery/search?vid=370LABT_LKA:LKA"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Who can use the library"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Library users may be people who work, serve or study in the national defence system. The public branch (Šv. Ignoto g. 6) is open to all readers, who may use the reading room and the open collection of printed publications."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Mission and vision"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Mission",
+            "b": true
+          },
+          " – to meet the study and research information needs of the academy and of the whole national defence community, and to build a unique collection of military science publications, the largest in the country."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Vision",
+            "b": true
+          },
+          " – a modern and dynamic centre of study and research information resources that fosters an information environment favourable to study and research, provides services and access to the information sources needed, and supports publishing."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Activities"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Provides library services to the academy's community and to soldiers and staff of other institutions of the national defence system."
+          ],
+          [
+            "Builds Lithuania's main collection of military science information resources and opens it to the public."
+          ],
+          [
+            "Organises publishing and publicises research output; LKA's ",
+            {
+              "s": "academic journals",
+              "r": "journals"
+            },
+            " are published on an open-access publishing platform."
+          ],
+          ["Promotes the results of the academy's research and military science."],
+          [
+            "Gives methodological support to units of the Lithuanian Armed Forces that perform library functions."
+          ],
+          [
+            "Represents LKA in the consortium of the Lithuanian Academic Electronic Library (eLABa), the Lithuanian Research Library Association, the Association of Lithuanian Serials and the Lithuanian Academic Publishers Association."
+          ],
+          [
+            "Cooperates with the Lithuanian Riflemen's Union, the Union of Women of Officers' Families named after Grand Duchess Birutė of Lithuania, and memory institutions – the Vytautas the Great War Museum, the Lithuanian Central State Archives and others."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Contacts"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Šilo g. 5A, LT-10322 Vilnius: tel. ",
+            {
+              "s": "+370 706 84 799",
+              "a": "tel:+37070684799"
+            },
+            "."
+          ],
+          [
+            "Šv. Ignoto g. 6, LT-01144 Vilnius: tel. ",
+            {
+              "s": "+370 5 262 2181",
+              "a": "tel:+37052622181"
+            },
+            "."
+          ],
+          [
+            "E-mail ",
+            {
+              "s": "biblioteka@lka.lt",
+              "a": "mailto:biblioteka@lka.lt"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the library's user service rules will be added later"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Resources"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Subscribed and open-access databases, electronic periodicals, useful links and virtual exhibitions are gathered on the page ",
+          {
+            "s": "Library resources",
+            "r": "libraryResources"
+          },
+          "."
+        ]
+      }
+    ]
+  }
+}

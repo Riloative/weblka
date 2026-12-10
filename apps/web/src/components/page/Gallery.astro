@@ -1,0 +1,62 @@
+---
+import type { SiteImage } from "../../lib/cms";
+import { t, type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  images: SiteImage[];
+}
+const { locale, images } = Astro.props;
+// More photos of a story or event, below its text. Each is a link to its larger file; src/scripts/gallery.ts
+// turns the click into a viewer on the page.
+---
+
+{images.length > 0 && (
+  <section class="gallery" aria-labelledby="gallery-h" data-gallery>
+    <h2 id="gallery-h">{t(locale, "gallery.heading")}</h2>
+    <ul role="list">
+      {images.map((image) => (
+        <li>
+          <a
+            href={image.src}
+            aria-label={`${t(locale, "gallery.open")}: ${image.alt[locale]}`}
+            data-gallery-item
+          >
+            <img
+              src={image.src}
+              srcset={image.srcset}
+              sizes="(min-width: 64rem) 20rem, (min-width: 40rem) 33vw, 50vw"
+              width={image.width}
+              height={image.height}
+              alt={image.alt[locale]}
+              loading="lazy"
+              decoding="async"
+            />
+          </a>
+        </li>
+      ))}
+    </ul>
+    <dialog class="lightbox" aria-label={t(locale, "gallery.heading")}>
+      <div class="lightbox-in">
+        <img alt="" />
+        <div class="lightbox-bar">
+          <button type="button" data-gallery-prev aria-label={t(locale, "gallery.prev")}>
+            <span aria-hidden="true">←</span>
+          </button>
+          <p data-gallery-count aria-live="polite" />
+          <button type="button" data-gallery-next aria-label={t(locale, "gallery.next")}>
+            <span aria-hidden="true">→</span>
+          </button>
+          <button type="button" class="lightbox-close" data-gallery-close>
+            {t(locale, "gallery.close")}
+          </button>
+        </div>
+      </div>
+    </dialog>
+  </section>
+)}
+
+<script>
+  import { enhanceGalleries } from "../../scripts/gallery";
+  enhanceGalleries();
+</script>

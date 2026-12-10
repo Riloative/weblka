@@ -1,0 +1,279 @@
+{
+  "route": "instFaq",
+  "sources": ["/d-u-k/"],
+  "lt": {
+    "intro": "Trumpi atsakymai į klausimus, kuriuos LKA gauna dažniausiai.",
+    "blocks": [
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kokie amžiaus apribojimai taikomi stojant į Lietuvos karo akademiją?",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Į LKA gali stoti vaikinai ir merginos – 18–28 metų Lietuvos Respublikos piliečiai."]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Ar stojant į Tarptautinių santykių programą taip pat reikia dalyvauti pažintiniame pokalbyje?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Taip. Stojant į visas LKA studijų programas, konkurse dalyvauja tik tie, kurie dalyvavo pažintiniame pokalbyje ir surinko ne mažiau kaip 5,4 balo."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Girdėjau, kad Lietuvos karo akademijoje vien studijos, o praktikos labai mažai. Ar tai tiesa?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kariūnai studijuoja pagal LKA universitetinių studijų programas, kurios derinamos su Bazinio karinio rengimo programa. Baigusieji įgyja būrio vado kvalifikaciją, leitenanto laipsnį ir bakalauro kvalifikacinį laipsnį."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Būrio vado karinis rengimas trunka ketverius metus – nuo pirmos dienos LKA iki kvalifikacinio egzamino paskutinę studijų savaitę – ir vyksta lygiagrečiai su universitetinėmis studijomis (universitetinės studijos trunka 3,5 metų, karinės – 4 metus)."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Pasirinkę Gynybos technologijų vadybos programą, po pirmo semestro kariūnai gali tęsti studijas kitose Lietuvos aukštosiose mokyklose ir rinktis Karinių jūrų pajėgų arba Karinių oro pajėgų karininko specialybę. Būsimieji Karinių jūrų pajėgų karininkai (laivavedžiai, laivų mechanikai-inžinieriai, elektromechanikai, logistikos specialistai) mokosi Lietuvos aukštojoje jūreivystės mokykloje ir karinio rengimo programą baigia Karinių jūrų pajėgų mokymo centre Klaipėdoje. Būsimieji Karinių oro pajėgų karininkai (pilotai, skrydžių vadovai, inžinieriai) studijuoja Vilniaus Gedimino technikos universiteto Antano Gustaičio aviacijos institute."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Daugiau – puslapyje ",
+                  {
+                    "s": "„Karinis rengimas“",
+                    "r": "militaryTraining"
+                  },
+                  "."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kokios stojimo į LKA magistrantūros studijas taisyklės?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Stojantysis turi turėti bet kurios krypties bakalauro diplomą ir, jei reikiamų dalykų nėra studijavęs, privalo išlaikyti pasirinktos programos privalomųjų dalykų egzaminus."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Studijuoti priimami tik profesinės karo tarnybos kariai, krašto apsaugos sistemos valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis, taip pat kitų valstybės institucijų valstybės tarnautojai (pagal Krašto apsaugos ministerijos susitarimus su tomis institucijomis)."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Daugiau – puslapyje ",
+                  {
+                    "s": "„Magistrantūra“",
+                    "r": "masters"
+                  },
+                  "."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kokie renginiai, per kuriuos pristatomos studijų programos, vyksta LKA ir kada?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Aplankyti LKA, susipažinti su kariūnų kasdienybe ir studijų programomis galima per Atvirų durų dieną. Ji rengiama kasmet, vieną pavasario savaitgalį, ir trunka visą dieną."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "LKA taip pat dalyvauja studijų mugėse ir parodose. Visi, kas domisi studijomis LKA, yra laukiami."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Ar LKA rengia karinius mokymus 40-mečiams Vilniuje ne darbo metu?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Ne, tokių kursų LKA nerengia. Siūlome stoti į Lietuvos šaulių sąjungą – ji padės geriau pasirengti ginti šalį."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "senosios svetainės stojimo puslapyje nurodytas kitas amžius (18–30 m. imtinai): teisingą turi patvirtinti LKA"
+      }
+    ]
+  },
+  "en": {
+    "intro": "Short answers to the questions LKA is asked most often.",
+    "blocks": [
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "What age limits apply when applying to the Military Academy of Lithuania?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Young men and women who are citizens of the Republic of Lithuania aged 18–28 can apply to LKA."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Do I also have to take part in the introductory interview when applying to the International Relations programme?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Yes. For all LKA study programmes, only those who took part in the introductory interview and scored at least 5.4 points take part in the competition."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "I have heard that at the Military Academy of Lithuania it is all study and very little practice. Is that true?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Cadets study under LKA's university study programmes, which are combined with the Basic Military Training Programme. Graduates gain the platoon commander qualification, the rank of lieutenant and a bachelor's degree."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The military training of a platoon commander lasts four years – from the first day at LKA to the qualification examination in the last week of studies – and runs in parallel with university studies (university studies last 3.5 years, military training 4 years)."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Cadets who choose the Defence Technology Management programme can, after the first semester, continue their studies at other Lithuanian higher education institutions and choose the speciality of a Navy or Air Force officer. Future Navy officers (navigators, ship mechanical engineers, electromechanics, logistics specialists) study at the Lithuanian Maritime Academy and complete the military training programme at the Navy Training Centre in Klaipėda. Future Air Force officers (pilots, air traffic controllers, engineers) study at the Antanas Gustaitis Aviation Institute of Vilnius Gediminas Technical University."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "More on the page ",
+                  {
+                    "s": "Military training",
+                    "r": "militaryTraining"
+                  },
+                  "."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "What are the rules for admission to LKA's master's studies?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The applicant must hold a bachelor's diploma in any field and, if they have not studied the required subjects, must pass examinations in the compulsory subjects of the chosen programme."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Only soldiers of professional military service, civil servants and employees under employment contracts of the national defence system, and civil servants of other state institutions (under agreements between the Ministry of National Defence and those institutions) are admitted."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "More on the page ",
+                  {
+                    "s": "Master's studies",
+                    "r": "masters"
+                  },
+                  "."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Which events presenting the study programmes are held at LKA, and when?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "You can visit LKA and get to know cadets' everyday life and the study programmes at the Open Day. It is held every year, on one weekend in spring, and lasts all day."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "LKA also takes part in study fairs and exhibitions. Everyone interested in studying at LKA is welcome."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Does LKA run military training for people in their forties in Vilnius outside working hours?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "No, LKA does not run such courses. We suggest joining the Lithuanian Riflemen's Union – it will help you prepare better to defend the country."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the admissions page of the previous website gives a different age (18–30 inclusive): LKA must confirm the correct one"
+      }
+    ]
+  }
+}

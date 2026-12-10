@@ -1,0 +1,245 @@
+{
+  "route": "accreditation",
+  "sources": ["/akademijos-akreditacija/", "/akredituotu-studiju-krypciu-studiju-programos/"],
+  "lt": {
+    "intro": "2023 m. LKA akredituota septyneriems metams – tai ilgiausias galimas terminas.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Institucinis vertinimas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Aukštosios mokyklos veikla išoriškai vertinama ne rečiau kaip kartą per 7 metus. Vertinimą inicijuoja švietimo, mokslo ir sporto ministras, organizuoja Studijų kokybės vertinimo centras (SKVC). Vertinimo tikslas – sudaryti prielaidas aukštosios mokyklos veiklai gerinti, skatinti jos kokybės kultūrą ir informuoti steigėjus, akademinę bendruomenę ir visuomenę apie veiklos kokybę."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Vertinimo etapai:"]
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          ["Savianalizės suvestinės parengimas."],
+          ["Ekspertų grupės sudarymas ir savianalizės suvestinės nagrinėjimas."],
+          ["Ekspertų grupės vizitas į aukštąją mokyklą."],
+          ["Vertinimo išvadų parengimas ir paskelbimas."],
+          ["Paskesnė veikla."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "2023 m. spalio 6 d. SKVC priėmė sprendimą teigiamai įvertinti LKA veiklą; akademija akredituota 7 metams 2023 m. spalio 26 d. įsakymu Nr. SV6-60, akreditavimo data – 2023 m. spalio 28 d. LKA veiklą vertino tarptautinė ekspertų grupė. Ji išskyrė gerosios patirties pavyzdžius ir pateikė rekomendacijų veiklai tobulinti."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "2023 m. institucinio vertinimo rezultatai pagal sritis",
+        "head": true,
+        "rows": [
+          [["Vertinamoji sritis"], ["Balas"], ["Rekomendacijos"], ["Gerosios praktikos pavyzdžiai"]],
+          [
+            ["Valdymas"],
+            ["4 – plėtojama labai gerai nacionaliniame kontekste ir tarptautinėje erdvėje, be jokių trūkumų"],
+            ["4"],
+            ["3"]
+          ],
+          [["Kokybės užtikrinimas"], ["3 – plėtojama sistemiškai, be esminių trūkumų"], ["8"], ["3"]],
+          [["Studijos ir mokslo veikla"], ["3 – plėtojama sistemiškai, be esminių trūkumų"], ["5"], ["3"]],
+          [
+            ["Poveikis regiono ir visos šalies raidai"],
+            ["4 – plėtojama labai gerai nacionaliniame kontekste ir tarptautinėje erdvėje, be jokių trūkumų"],
+            ["3"],
+            ["4"]
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Akredituotos studijų kryptys"
+      },
+      {
+        "t": "p",
+        "c": ["LKA vykdo tik akredituotų studijų krypčių programas."]
+      },
+      {
+        "t": "table",
+        "caption": "Akredituotos studijų kryptys ir jų programos",
+        "head": true,
+        "rows": [
+          [["Studijų kryptis"], ["Programos (valstybinis kodas)"], ["Akredituota"], ["SKVC įsakymas"]],
+          [
+            ["Gynybos studijos (S01)"],
+            [
+              "Nacionalinis saugumas ir gynyba (6121SX001); Gynybos studijos (6121SX003); Gynybos technologijos (6121SX004); Gynybos institucijos (6121SX002); Gynybos studijos, magistrantūra (6211SX001)"
+            ],
+            ["Iki 2030 m. sausio 17 d."],
+            ["2023-01-17, Nr. SV6-2"]
+          ],
+          [
+            ["Vadyba (L02)"],
+            ["Gynybos technologijų vadyba (6121LX004); Gynybos išteklių vadyba (6211LX098)"],
+            ["Iki 2031 m. sausio 22 d."],
+            ["2024-01-22, Nr. SV6-2"]
+          ],
+          [
+            ["Viešasis administravimas (L07)"],
+            ["Gynyba ir viešoji vadyba (6121LX001)"],
+            ["Iki 2030 m. kovo 1 d."],
+            ["2023-03-01, Nr. SV6-10"]
+          ],
+          [
+            ["Politikos mokslai (J02)"],
+            ["Tarptautiniai santykiai (6121JX001); Karinė diplomatija (6211JX001)"],
+            ["Iki 2032 m. rugsėjo 1 d."],
+            ["2025-09-01, Nr. SV6-31"]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kaip akademija užtikrina kokybę, skaityk puslapyje ",
+          {
+            "s": "Studijų ir veiklos kokybė",
+            "r": "quality"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "vertinimo sprendimas, išvados, rekomendacijų įgyvendinimo planas, krypčių vertinimo išvados ir pažangos ataskaitos bus pridėti vėliau"
+      }
+    ]
+  },
+  "en": {
+    "intro": "In 2023 LKA was accredited for seven years – the longest term possible.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Institutional evaluation"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The activities of a higher education institution are evaluated externally at least once every 7 years. The evaluation is initiated by the Minister of Education, Science and Sport and organised by the Centre for Quality Assessment in Higher Education (SKVC). Its purpose is to create conditions for improving the institution's activities, to promote its quality culture, and to inform the founders, the academic community and society about the quality of its activities."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Stages of the evaluation:"]
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          ["Preparation of a self-evaluation report."],
+          ["Formation of an expert group and examination of the self-evaluation report."],
+          ["Visit of the expert group to the institution."],
+          ["Preparation and publication of the evaluation conclusions."],
+          ["Follow-up activities."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "On 6 October 2023 SKVC decided to evaluate the activities of LKA positively; the academy was accredited for 7 years by order No. SV6-60 of 26 October 2023, with 28 October 2023 as the accreditation date. LKA was evaluated by an international group of experts, who singled out examples of good practice and made recommendations for improvement."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "Results of the 2023 institutional evaluation by area",
+        "head": true,
+        "rows": [
+          [["Evaluation area"], ["Score"], ["Recommendations"], ["Examples of good practice"]],
+          [
+            ["Governance"],
+            [
+              "4 – developing very well in the national context and internationally, without any shortcomings"
+            ],
+            ["4"],
+            ["3"]
+          ],
+          [
+            ["Quality assurance"],
+            ["3 – developing systematically, without significant shortcomings"],
+            ["8"],
+            ["3"]
+          ],
+          [
+            ["Study and research activities"],
+            ["3 – developing systematically, without significant shortcomings"],
+            ["5"],
+            ["3"]
+          ],
+          [
+            ["Impact on the development of the region and the country"],
+            [
+              "4 – developing very well in the national context and internationally, without any shortcomings"
+            ],
+            ["3"],
+            ["4"]
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Accredited fields of study"
+      },
+      {
+        "t": "p",
+        "c": ["LKA offers programmes only in accredited fields of study."]
+      },
+      {
+        "t": "table",
+        "caption": "Accredited fields of study and their programmes",
+        "head": true,
+        "rows": [
+          [["Field of study"], ["Programmes (state code)"], ["Accredited"], ["SKVC order"]],
+          [
+            ["Defence studies (S01)"],
+            [
+              "National Security and Defence (6121SX001); Defence Studies (6121SX003); Defence Technologies (6121SX004); Defence Institutions (6121SX002); Defence Studies, master's (6211SX001)"
+            ],
+            ["Until 17 January 2030"],
+            ["17 January 2023, No. SV6-2"]
+          ],
+          [
+            ["Management (L02)"],
+            ["Defence Technology Management (6121LX004); Defence Resources Management (6211LX098)"],
+            ["Until 22 January 2031"],
+            ["22 January 2024, No. SV6-2"]
+          ],
+          [
+            ["Public administration (L07)"],
+            ["Defence and Public Management (6121LX001)"],
+            ["Until 1 March 2030"],
+            ["1 March 2023, No. SV6-10"]
+          ],
+          [
+            ["Political science (J02)"],
+            ["International Relations (6121JX001); Military Diplomacy (6211JX001)"],
+            ["Until 1 September 2032"],
+            ["1 September 2025, No. SV6-31"]
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the study programmes are translations; LKA will confirm the official ones"
+      },
+      {
+        "t": "gap",
+        "c": "the evaluation decision, conclusions, the plan for implementing the recommendations, field evaluation conclusions and progress reports will be added later"
+      }
+    ]
+  }
+}

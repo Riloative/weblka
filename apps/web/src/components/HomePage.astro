@@ -1,0 +1,58 @@
+---
+import Base from "../layouts/Base.astro";
+import Audiences from "./home/Audiences.astro";
+import Media from "./Media.astro";
+import News from "./home/News.astro";
+import Newsletter from "./home/Newsletter.astro";
+import Proof from "./home/Proof.astro";
+import StepsPinned from "./home/StepsPinned.astro";
+import Stories from "./home/Stories.astro";
+import { t, type Locale } from "../lib/i18n";
+import { href } from "../lib/routes";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<Base locale={locale} route="home">
+  <section class="k1-hero" aria-labelledby="hero-h">
+    <Media tone="purple" class="k1-hero-media" label={t(locale, "media.heroPlaceholder")} />
+    <div class="wrap k1-hero-in">
+      <p class="eyebrow">{t(locale, "home.eyebrow")}</p>
+      <h1 id="hero-h">{t(locale, "home.title")}</h1>
+      <div class="k1-hero-row">
+        <p class="lead">{t(locale, "home.lead")}</p>
+        <div class="actions">
+          <a class="btn btn-gold" href={href("admissions", locale, "#registracija")}>
+            {t(locale, "cta.register")}
+            <svg width="20" height="20" aria-hidden="true">
+              <use href="#i-arrow"></use>
+            </svg>
+          </a>
+          <a class="btn btn-line" href={href("admissions", locale, "#kelias")}>
+            {t(locale, "cta.howToApply")}
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="sec k1-statement" aria-label={t(locale, "nav.about")}>
+    <div class="wrap">
+      <p class="k1-fill">
+        <span>{t(locale, "home.statement")}</span>
+      </p>
+    </div>
+  </section>
+  <Audiences locale={locale} />
+  <StepsPinned locale={locale} />
+  <Proof locale={locale} />
+  <Stories locale={locale} />
+  <News locale={locale} />
+  <Newsletter locale={locale} />
+</Base>
+
+<script>
+  import "../scripts/scroll-effects";
+</script>

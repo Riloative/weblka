@@ -1,0 +1,105 @@
+---
+import { isoDate, t, type Locale, type MessageKey } from "../lib/i18n";
+import { href, linkLocale, type RouteId } from "../lib/routes";
+
+interface Props {
+  locale: Locale;
+  updated: Date;
+}
+const { locale, updated } = Astro.props;
+
+// Section names fixed by Government Resolution No. 480, p. 13 (docs/compliance-480.md). Never rename the Lithuanian ones.
+const institutional: { key: MessageKey; route: RouteId }[] = [
+  { key: "inst.structure", route: "instStructure" },
+  { key: "inst.legal", route: "instLegal" },
+  { key: "inst.activities", route: "instActivities" },
+  { key: "inst.whistleblowers", route: "instWhistleblowers" },
+  { key: "inst.anticorruption", route: "instAnticorruption" },
+  { key: "inst.administrative", route: "instAdministrative" },
+  { key: "inst.services", route: "instServices" },
+  { key: "inst.openData", route: "instOpenData" },
+  { key: "inst.dataProtection", route: "instDataProtection" },
+  { key: "inst.links", route: "instLinks" },
+  { key: "inst.faq", route: "instFaq" },
+  { key: "inst.consultation", route: "instConsultation" },
+  { key: "inst.careers", route: "instCareers" },
+];
+---
+
+<footer class="ftr">
+  <div class="wrap">
+    <p class="slogan" lang="lt">
+      {t(locale, "footer.slogan")}
+    </p>
+    <div class="ftr-grid">
+      <div class="identity">
+        <img src="/brand/lka-emblem.svg" alt="" width="48" height="55" loading="lazy" />
+        <p class="f-name">
+          {t(locale, "site.nameLine1")}
+          <br />
+          {t(locale, "site.nameLine2")}
+        </p>
+        <p>{t(locale, "footer.address")}</p>
+        <p>
+          {t(locale, "footer.phone")}
+          <a href="tel:+37052126313">+370 5 212 6313</a>
+          <br />
+          {t(locale, "footer.email")}
+          <a href="mailto:lka@mil.lt">lka@mil.lt</a>
+        </p>
+        <p>{t(locale, "footer.entityCode")}</p>
+      </div>
+      <nav aria-labelledby="f-inst">
+        <h2 id="f-inst" class="f-h">
+          {t(locale, "footer.institutional")}
+        </h2>
+        <ul role="list" class="two-col">
+          {institutional.map((item) => (
+            <li>
+              <a href={href(item.route, locale)} hreflang={linkLocale(item.route, locale)}>
+                {t(locale, item.key)}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+      <div>
+        <h2 class="f-h">{t(locale, "footer.follow")}</h2>
+        <ul role="list">
+          <li>
+            <a href="https://www.facebook.com/" rel="noopener">
+              Facebook
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/" rel="noopener">
+              Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/" rel="noopener">
+              YouTube
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <p>{t(locale, "footer.rights", { year: updated.getFullYear() })}</p>
+      <ul role="list">
+        <li>
+          <a href={href("accessibility", locale)}>{t(locale, "footer.accessibilityStatement")}</a>
+        </li>
+        <li>
+          <a href={href("siteIndex", locale)}>{t(locale, "nav.siteIndex")}</a>
+        </li>
+        <li>
+          <a href={href("cookies", locale)}>{t(locale, "footer.cookies")}</a>
+        </li>
+      </ul>
+      <p>
+        {t(locale, "footer.updated")} <time datetime={isoDate(updated)}>{isoDate(updated)}</time>
+      </p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,41 @@
+---
+import { t, type Locale } from "../../lib/i18n";
+import { href, type RouteId } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+  /** Ancestors, nearest last. Home is added automatically. */
+  trail?: { route: RouteId; label: string }[];
+  current: string;
+}
+const { locale, trail = [], current } = Astro.props;
+const site = Astro.site ?? new URL("https://www.lka.lt");
+const items = [{ route: "home" as RouteId, label: t(locale, "crumbs.home") }, ...trail];
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    ...items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.label,
+      item: new URL(href(item.route, locale), site).href,
+    })),
+    { "@type": "ListItem", position: items.length + 1, name: current },
+  ],
+};
+---
+
+<nav class="crumbs" aria-label={t(locale, "crumbs.label")}>
+  <ol role="list">
+    {items.map((item) => (
+      <li>
+        <a href={href(item.route, locale)}>{item.label}</a>
+      </li>
+    ))}
+    <li>
+      <span aria-current="page">{current}</span>
+    </li>
+  </ol>
+</nav>
+<script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)} />

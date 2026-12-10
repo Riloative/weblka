@@ -1,0 +1,158 @@
+{
+  "route": "strategy",
+  "sources": ["/akademijos-strategija/"],
+  "lt": {
+    "intro": "Mūsų ginklas, mūsų mokslas – Lietuvai Tėvynei.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Misija"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Generolo Jono Žemaičio Lietuvos karo akademija yra išskirtinis Lietuvos universitetas, kuriame harmoningai derinamos universitetinės studijos ir karinis rengimas, kokybiškai rengiami ir ugdomi visapusiškai išsilavinę ir atsakingi karininkai lyderiai, vykdomi moksliniai tyrimai ir užtikrinamas mokymosi visą gyvenimą principų įgyvendinimas pagal Lietuvos Respublikos krašto apsaugos sistemos poreikius."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Vizija"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA – inovatyvus, tarptautiniu lygiu pripažintas, karininkus lyderius rengiantis nacionalinio saugumo, gynybos, karinių studijų universitetas ir kompetencijų centras, kuriame vykdomos aktualios ir patrauklios universitetinių studijų programos, aukšto lygio moksliniai tyrimai ir sukurtas veiksmingas bendradarbiavimo su socialiniais ir akademiniais partneriais tinklas."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Uždavinys"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Rengti, ugdyti ir įkvėpti kompetentingus, motyvuotus ir išsilavinusius Lietuvos karininkus lyderius vadovauti šiandienos ir ateities mūšio lauke."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Rengimo ir ugdymo pagrindas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kario priesaika, Lietuvos kariuomenės vertybės, kariūno credo, generolo Jono Žemaičio tarnyba ir edukacinė filosofija."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kariūno credo"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Aš esu Generolo Jono Žemaičio Lietuvos karo akademijos kariūnas – karys, tarnaujantis Lietuvos Respublikai."
+          ],
+          [
+            "Aš rengiuosi tapti karininku, sugebančiu vadovauti šiandienos ir rytojaus mūšio lauke, ginančiu Lietuvos valstybę, jos laisvę ir nepriklausomybę."
+          ],
+          ["Mane įkvepia priesaika Tėvynei, Lietuvos kariuomenės vertybės ir garbinga Lietuvos istorija."],
+          [
+            "Tarnybinei užduočiai atlikti skiriu visas jėgas, nes mano prioritetai – užduotis, mano kariai ir aš."
+          ],
+          ["Siekiu tapti profesionaliu, drausmingu ir iniciatyviu, plataus akiračio lyderiu."],
+          ["Siekiu nuolat tobulinti karininkui reikalingas žinias, kompetencijas ir įgūdžius."],
+          ["Mano šūkis – „Mūsų ginklas, mūsų mokslas – Lietuvai Tėvynei“."]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "dokumentai „LKA strategija 2030“ ir 2021–2025 m. veiklos ataskaitos bus pridėti vėliau"
+      }
+    ]
+  },
+  "en": {
+    "intro": "Our weapon, our science – for Lithuania, our Motherland.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Mission"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The General Jonas Žemaitis Military Academy of Lithuania is an exceptional Lithuanian university that harmoniously combines university studies and military training, trains and educates comprehensively educated and responsible officer leaders to a high standard, conducts research and ensures that the principles of lifelong learning are put into practice in line with the needs of the National Defence System of the Republic of Lithuania."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Vision"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA is an innovative, internationally recognised university and centre of excellence for national security, defence and military studies that trains officer leaders. It offers relevant and attractive university study programmes, high-level research and an effective network of cooperation with social and academic partners."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Task"
+      },
+      {
+        "t": "p",
+        "c": [
+          "To prepare, educate and inspire competent, motivated and educated Lithuanian officer leaders to lead on the battlefields of today and the future."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The basis for training and education"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The soldier's oath, the values of the Lithuanian Armed Forces, the cadet's creed, the service of General Jonas Žemaitis and educational philosophy."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Cadet's creed"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "I am a cadet of the General Jonas Žemaitis Military Academy of Lithuania – a soldier serving the Republic of Lithuania."
+          ],
+          [
+            "I am preparing to become an officer capable of leading on the battlefields of today and tomorrow, defending the State of Lithuania, its freedom and independence."
+          ],
+          [
+            "I am inspired by my oath to the Motherland, the values of the Lithuanian Armed Forces and the honourable history of Lithuania."
+          ],
+          [
+            "I give all my strength to carrying out my duty, for my priorities are the mission, my soldiers and myself."
+          ],
+          ["I strive to become a professional, disciplined and proactive leader with a broad outlook."],
+          ["I strive to keep improving the knowledge, competences and skills an officer needs."],
+          ["My motto is \"Our weapon, our science – for Lithuania, our Motherland\"."]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the documents \"LKA Strategy 2030\" and the 2021–2025 activity reports will be added later"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1224 @@
+{
+  "route": "libraryResources",
+  "sources": [
+    "/paieska-bibliotekoje/",
+    "/prenumeruojamos-duomenu-bazes/",
+    "/laisvos-prieigos-duomenu-bazes/",
+    "/elektronine-periodika/",
+    "/elektronines-knygos/",
+    "/naudingos-nuorodos/",
+    "/mokomoji-medziaga/",
+    "/lka-virsininkas-rekomenduoja/",
+    "/virtualios-parodos/"
+  ],
+  "lt": {
+    "intro": "Bibliotekos elektroniniai ištekliai vienoje vietoje: paieška, prenumeruojamos ir laisvos prieigos duomenų bazės, elektroninė periodika, naudingos nuorodos ir virtualios parodos.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Paieška"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Leidinių ieškokite ir juos užsisakykite ",
+          {
+            "s": "LKA virtualiojoje bibliotekoje",
+            "a": "https://virtualibiblioteka.lka.lt/discovery/search?vid=370LABT_LKA:LKA"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Prenumeruojamos duomenų bazės"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Dauguma duomenų bazių iš LKA kompiuterių tinklo pasiekiamos be slaptažodžio. Jungdamiesi iš kitų tinklų naudokitės ",
+          {
+            "s": "EZproxy",
+            "a": "https://login.ezproxy.lka.lt/login"
+          },
+          " paslauga."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "Prenumeruojamos duomenų bazės",
+        "head": true,
+        "rows": [
+          [["Duomenų bazė"], ["Kas joje"], ["Prieiga"]],
+          [
+            [
+              {
+                "s": "O’Reilly for Higher Education",
+                "a": "https://www.oreilly.com/library-access/"
+              }
+            ],
+            [
+              "Tarptautinė elektroninių knygų ir skaitmeninių mokymosi išteklių platforma: informacinės technologijos, programavimas, dirbtinis intelektas, duomenų mokslas, kibernetinis saugumas, vadyba."
+            ],
+            [
+              "Institucijų sąraše pasirinkite Generolo Jono Žemaičio Lietuvos karo akademiją ir prisijunkite instituciniu el. pašto adresu (@lka.lt, @edu.lka.lt). Atskiros paskyros kurti nereikia."
+            ]
+          ],
+          [
+            [
+              {
+                "s": "Oxford Academic",
+                "a": "https://academic.oup.com/"
+              }
+            ],
+            [
+              "„Oxford University Press“ leidyklos duomenų bazė: šimtai recenzuojamų žurnalų – nuo medicinos, biologijos ir chemijos iki socialinių ir humanitarinių mokslų, teisės ir ekonomikos. ",
+              {
+                "s": "Žurnalų sąrašas",
+                "a": "https://academic.oup.com/journals/pages/journals_a_to_z"
+              },
+              "."
+            ],
+            ["Iš LKA kompiuterių tinklo be slaptažodžio."]
+          ],
+          [
+            [
+              {
+                "s": "Oxford Handbooks Online",
+                "a": "https://academic.oup.com/pages/oxford-handbooks"
+              }
+            ],
+            [
+              "Autoritetingų akademinių straipsnių kolekcija, apimanti įvairias mokslo sritis: naujausi tyrimai ir pagrindinės teorinės įžvalgos."
+            ],
+            ["Iš LKA kompiuterių tinklo be slaptažodžio."]
+          ],
+          [
+            [
+              {
+                "s": "Oxford Bibliographies Online",
+                "a": "https://www.oxfordbibliographies.com/"
+              }
+            ],
+            [
+              "Ekspertų parengti tyrimų gidai, padedantys greitai rasti svarbiausius akademinius šaltinius ir orientuotis mokslo sričių literatūroje."
+            ],
+            ["Iš LKA kompiuterių tinklo be slaptažodžio."]
+          ],
+          [
+            [
+              {
+                "s": "Oxford Research Encyclopedias",
+                "a": "https://academic.oup.com/oxford-research-encyclopedias"
+              }
+            ],
+            ["Ekspertų parengti apžvalginiai akademinių temų straipsniai."],
+            ["Iš LKA kompiuterių tinklo be slaptažodžio."]
+          ],
+          [
+            [
+              {
+                "s": "SAGE Journals",
+                "a": "https://journals.sagepub.com/"
+              }
+            ],
+            ["„SAGE Publications“ leidyklos mokslinių žurnalų duomenų bazė."],
+            ["Iš LKA kompiuterių tinklo be slaptažodžio."]
+          ],
+          [
+            [
+              {
+                "s": "Wiley Online Library",
+                "a": "https://onlinelibrary.wiley.com/"
+              }
+            ],
+            ["Viso teksto mokslinių žurnalų duomenų bazė."],
+            ["Iš LKA kompiuterių tinklo be slaptažodžio."]
+          ],
+          [
+            [
+              {
+                "s": "ProQuest Ebook Central",
+                "a": "https://ebookcentral.proquest.com/lib/lkalt"
+              }
+            ],
+            ["Visatekstės elektroninės knygos: daugiau kaip 1 mln. knygų, daugiau kaip 750 leidėjų."],
+            ["Per platformos nuorodą; iš kitų tinklų – per EZproxy."]
+          ],
+          [
+            [
+              {
+                "s": "Taylor & Francis",
+                "a": "https://www.tandfonline.com/"
+              }
+            ],
+            ["Viso teksto duomenų bazė: įvairios tematikos žurnalai nuo 1997 metų."],
+            ["Iš LKA ir krašto apsaugos kompiuterių tinklų be slaptažodžio."]
+          ],
+          [
+            [
+              {
+                "s": "EBSCO eBooks",
+                "a": "https://search.ebscohost.com/login.aspx?authtype=ip,uid&groupid=main&profile=ehost&defaultdb=nlebk"
+              }
+            ],
+            ["Visatekstės elektroninės knygos."],
+            ["Iš LKA kompiuterių tinklo be slaptažodžio."]
+          ],
+          [
+            [
+              {
+                "s": "EBSCO Publishing",
+                "a": "https://search.ebscohost.com/"
+              }
+            ],
+            [
+              "Viso teksto mokslinių straipsnių duomenų bazių paketas: žurnalai, monografijos, konferencijų medžiaga – humanitariniai, socialiniai ir gamtos mokslai, rinkodara, vadyba, finansai, medicina ir kt. ",
+              {
+                "s": "Naudojimo vadovas",
+                "a": "https://connect.ebsco.com/s/article/Advanced-Search-on-EBSCO-Interfaces-Guided-Style?language=en_US"
+              },
+              "."
+            ],
+            ["Iš LKA ir krašto apsaugos kompiuterių tinklų be slaptažodžio."]
+          ],
+          [
+            [
+              {
+                "s": "Springer Journals",
+                "a": "https://link.springer.com/brands/springer/journals"
+              }
+            ],
+            [
+              "Leidyklų „Springer Verlag“ ir „Kluwer Academic Press“ visateksčiai moksliniai žurnalai: biomedicina, klinikinė medicina, gamtos mokslai, fizika, matematika, inžinerija, kompiuterija, humanitariniai ir socialiniai mokslai. ",
+              {
+                "s": "Žurnalų sąrašas",
+                "a": "https://link.springer.com/journals/a/1"
+              },
+              "."
+            ],
+            ["Iš LKA kompiuterių tinklo be slaptažodžio."]
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "žurnalų sąrašai, „Taylor & Francis“ naudojimo vadovas ir prisijungimo per EZproxy instrukcija (PDF) bus pridėti vėliau; laikinos bandomosios prieigos į šį sąrašą neįtraukiamos"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Elektroninė periodika"
+      },
+      {
+        "t": "p",
+        "c": ["2026 metais LKA prenumeruoja šiuos elektroninius leidinius:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "15min",
+              "a": "https://www.15min.lt/"
+            },
+            ", ",
+            {
+              "s": "Verslo žinios",
+              "a": "https://www.vz.lt/premium"
+            },
+            " – reikia užsiregistruoti darbo el. pašto adresu per bibliotekos suteikiamą nuorodą;"
+          ],
+          [
+            {
+              "s": "Delfi",
+              "a": "https://www.delfi.lt/"
+            },
+            ", ELTA, ",
+            {
+              "s": "Valstybė",
+              "a": "https://www.valstybe.eu/"
+            },
+            ", ",
+            {
+              "s": "Financial Times",
+              "a": "https://www.ft.com/"
+            },
+            " – skaitomi bibliotekos skaitykloje;"
+          ],
+          [
+            {
+              "s": "Admin. Network and Security",
+              "a": "https://www.sparkhaus-shop.com/customer/account/login"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "The Diplomat",
+              "a": "https://thediplomat.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Economist Intelligence",
+              "a": "https://www.eiu.com/n/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "The Economist",
+              "a": "https://www.economist.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Foreign Affairs",
+              "a": "https://www.foreignaffairs.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "FP. Foreign Policy",
+              "a": "https://foreignpolicy.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Globalsecurity.org",
+              "a": "https://www.globalsecurity.org/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Jane’s Defence and Intelligence Review",
+              "a": "https://emagazines.janes.com/login"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Janes Defence Weekly",
+              "a": "https://emagazines.janes.com/login"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "New Eastern Europe",
+              "a": "https://neweasterneurope.eu/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "New York Times",
+              "a": "https://www.nytimes.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Scientific American",
+              "a": "https://www.scientificamerican.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Stratfor",
+              "a": "https://worldview.stratfor.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Telegraph",
+              "a": "https://www.telegraph.co.uk/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Wall Street Journal",
+              "a": "https://www.wsj.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Washington Post",
+              "a": "https://www.washingtonpost.com/"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Iš institucinių kompiuterių nevaržomai galima skaityti žinių agentūros ",
+          {
+            "s": "BNS",
+            "a": "https://www.bns.lt/"
+          },
+          " (Baltic News Service) naujienas."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Dėl prisijungimo prie elektroninių leidinių kreipkitės į biblioteką el. paštu ",
+          {
+            "s": "biblioteka@lka.lt",
+            "a": "mailto:biblioteka@lka.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Elektroninės knygos"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Leidyklos „The Lightning Press“ knygos karine tematika prieinamos tik Generolo Jono Galvydžio-Bykausko skaityklos kompiuteryje."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "„The Lightning Press“ knygų sąrašas (PDF) bus pridėtas vėliau"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Laisvos prieigos duomenų bazės"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "DOAJ – atvirosios prieigos žurnalų katalogas",
+              "a": "https://www.doaj.org/"
+            }
+          ],
+          [
+            {
+              "s": "DOAB – atvirosios prieigos knygų katalogas",
+              "a": "https://www.doabooks.org/"
+            }
+          ],
+          [
+            {
+              "s": "Google Scholar",
+              "a": "https://scholar.google.lt/"
+            }
+          ],
+          [
+            {
+              "s": "„Taylor & Francis“ atvirosios prieigos žurnalai",
+              "a": "https://www.tandfonline.com/page/openaccess/openjournals"
+            }
+          ],
+          [
+            {
+              "s": "epaveldas.lt",
+              "a": "https://www.epaveldas.lt/main"
+            }
+          ],
+          [
+            {
+              "s": "Encyclopedia.com",
+              "a": "https://www.encyclopedia.com/"
+            }
+          ],
+          [
+            {
+              "s": "Anglų kalbos karinių terminų žodynas",
+              "a": "https://english-military-dictionary.org.ua/"
+            }
+          ],
+          [
+            {
+              "s": "Project Gutenberg",
+              "a": "https://www.gutenberg.org/"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "ankstesnėje svetainėje dar buvo nuorodos į „Wiley“ atvirosios prieigos žurnalus ir Mykolo Romerio universiteto elektronines knygas nesaugiais (http) adresais – LKA patikslins, ar jos tebeveikia"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Naudingos nuorodos"
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "NATO dokumentai"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Strateginiai NATO dokumentai",
+              "a": "https://nato.mfa.lt/dokumentai/strateginiai-nato-dokumentai/29"
+            }
+          ],
+          [
+            {
+              "s": "NATO dokumentų bazė",
+              "a": "https://www.nato.int/en/about-us/official-texts-and-resources"
+            }
+          ],
+          [
+            {
+              "s": "NATO standartizacijos biuras",
+              "a": "https://nso.nato.int/nso/home/main/home"
+            }
+          ],
+          [
+            {
+              "s": "NATO biblioteka",
+              "a": "https://natolibguides.info/natolibrary"
+            }
+          ],
+          [
+            {
+              "s": "Allied Joint Publications (rinkinys)",
+              "a": "https://www.gov.uk/government/collections/allied-joint-publication-ajp"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Mokslininkams"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Lietuvos akademinė elektroninė biblioteka (eLABa)",
+              "a": "https://www.elaba.lt/elaba-portal/"
+            }
+          ],
+          [
+            {
+              "s": "Bibliografinė duomenų bazė „Scopus“",
+              "a": "https://www.scopus.com/home.uri"
+            },
+            " – joje galima ieškoti ir žurnalų straipsniams publikuoti"
+          ],
+          [
+            {
+              "s": "Emerging Sources Citation Index (ESCI)",
+              "a": "https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/emerging-sources-citation-index/"
+            }
+          ],
+          [
+            {
+              "s": "The International Statistical Institute (ISI)",
+              "a": "https://www.isi-web.org"
+            }
+          ],
+          [
+            {
+              "s": "Pasaulio išradimai – „Espacenet“ patentų paieška",
+              "a": "https://worldwide.espacenet.com/patent/"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Mokomoji medžiaga"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Teminiai bibliotekininkai parengė atmintinę „Nuorodų pateikimas tekste ir literatūros sąrašo sudarymas pagal APA 7“."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "atmintinė (PDF) ir leidinių sąrašas „LKA viršininkas rekomenduoja“ (PDF) bus pridėti vėliau"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Virtualios parodos"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Jonas Žemaitis-Vytautas (1909–1954)",
+              "a": "https://virtualios-parodos.archyvai.lt/lt/virtualios-parodos/34/lietuvos-laisves-kovos-sajudzio-tarybos-1949-m.-vasario-16-d.-deklaracija-ir-jos-signatarai-lya/exh-122/ii-jonas-zemaitis/case-635"
+            },
+            " – Lietuvos laisvės kovos sąjūdžio tarybos 1949 m. vasario 16 d. deklaracijos signataras. Parodą parengė Lietuvos ypatingasis archyvas."
+          ],
+          [
+            {
+              "s": "Skelbiama KGB sudaryta Jono Žemaičio-Vytauto baudžiamoji byla",
+              "a": "https://virtualios-parodos.archyvai.lt/lt/virtualios-parodos/34/skelbiama-kgb-sudaryta-jono-zemaicio-vytauto-baudziamoji-byla-lya/exh-129/skelbiama-kgb-sudaryta-jono-zemaicio-vytauto-baudziamoji-byla/case-673"
+            },
+            " – 13 tomų ir 7 priedų byla, kurioje saugomas vienintelis žinomas 1949 m. vasario 16 d. deklaracijos originalas. Parengė Lietuvos ypatingasis archyvas."
+          ],
+          [
+            {
+              "s": "Tarpukario Lietuvos uniformos",
+              "a": "https://virtualios-parodos.archyvai.lt/lt/virtualios-parodos/34/uniformos-tarpukario-lietuvoje-lcva/exh-229/uniformos-tarpukario-lietuvoje-lcva/case-1151#slide1"
+            },
+            " – daugiausia Lietuvos Respublikos kariuomenės uniformų projektų piešiniai. Parengė Lietuvos centrinis valstybės archyvas."
+          ],
+          [
+            {
+              "s": "Tarpukario Lietuvos kariniai statutai (1919–1940)",
+              "b": true
+            },
+            " – statutai, reglamentavę viršininkų ir pavaldinių santykius, tvarką, karių teises, pareigas, drausmę ir atsakomybę. Partneriai – Lietuvos centrinis valstybės archyvas, Lietuvos nacionalinė Martyno Mažvydo biblioteka, Kauno technologijos universiteto biblioteka."
+          ],
+          [
+            {
+              "s": "1918–1953 metų Lietuvos kariuomenės karininkai",
+              "b": true
+            },
+            " – nuotraukos ir dokumentai apie dvi karininkų kartas: Nepriklausomybės kovų karininkus ir Karo mokyklos išugdytus karininkus."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "LKA bibliotekos parengtos parodos apie karinius statutus ir Lietuvos kariuomenės karininkus bus perkeltos vėliau"
+      }
+    ]
+  },
+  "en": {
+    "intro": "The library's electronic resources in one place: search, subscribed and open-access databases, electronic periodicals, useful links and virtual exhibitions.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Search"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Search for publications and order them in the ",
+          {
+            "s": "LKA virtual library",
+            "a": "https://virtualibiblioteka.lka.lt/discovery/search?vid=370LABT_LKA:LKA"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Subscribed databases"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Most databases open without a password from the LKA computer network. From other networks, use the ",
+          {
+            "s": "EZproxy",
+            "a": "https://login.ezproxy.lka.lt/login"
+          },
+          " service."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "Subscribed databases",
+        "head": true,
+        "rows": [
+          [["Database"], ["What it holds"], ["Access"]],
+          [
+            [
+              {
+                "s": "O’Reilly for Higher Education",
+                "a": "https://www.oreilly.com/library-access/"
+              }
+            ],
+            [
+              "An international platform of e-books and digital learning resources: information technology, programming, artificial intelligence, data science, cyber security, management."
+            ],
+            [
+              "Choose General Jonas Žemaitis Military Academy of Lithuania in the list of institutions and sign in with your institutional e-mail address (@lka.lt, @edu.lka.lt). No separate account is needed."
+            ]
+          ],
+          [
+            [
+              {
+                "s": "Oxford Academic",
+                "a": "https://academic.oup.com/"
+              }
+            ],
+            [
+              "The Oxford University Press database: hundreds of peer-reviewed journals, from medicine, biology and chemistry to social sciences, humanities, law and economics. ",
+              {
+                "s": "List of journals",
+                "a": "https://academic.oup.com/journals/pages/journals_a_to_z"
+              },
+              "."
+            ],
+            ["From the LKA computer network, no password."]
+          ],
+          [
+            [
+              {
+                "s": "Oxford Handbooks Online",
+                "a": "https://academic.oup.com/pages/oxford-handbooks"
+              }
+            ],
+            [
+              "A collection of authoritative academic articles across many fields: the latest research and key theoretical insights."
+            ],
+            ["From the LKA computer network, no password."]
+          ],
+          [
+            [
+              {
+                "s": "Oxford Bibliographies Online",
+                "a": "https://www.oxfordbibliographies.com/"
+              }
+            ],
+            [
+              "Research guides written by experts that help to find the most important academic sources quickly."
+            ],
+            ["From the LKA computer network, no password."]
+          ],
+          [
+            [
+              {
+                "s": "Oxford Research Encyclopedias",
+                "a": "https://academic.oup.com/oxford-research-encyclopedias"
+              }
+            ],
+            ["Overview articles on academic topics written by experts."],
+            ["From the LKA computer network, no password."]
+          ],
+          [
+            [
+              {
+                "s": "SAGE Journals",
+                "a": "https://journals.sagepub.com/"
+              }
+            ],
+            ["The database of academic journals of SAGE Publications."],
+            ["From the LKA computer network, no password."]
+          ],
+          [
+            [
+              {
+                "s": "Wiley Online Library",
+                "a": "https://onlinelibrary.wiley.com/"
+              }
+            ],
+            ["A full-text database of academic journals."],
+            ["From the LKA computer network, no password."]
+          ],
+          [
+            [
+              {
+                "s": "ProQuest Ebook Central",
+                "a": "https://ebookcentral.proquest.com/lib/lkalt"
+              }
+            ],
+            ["Full-text e-books: more than 1 million books from more than 750 publishers."],
+            ["Through the platform link; from other networks through EZproxy."]
+          ],
+          [
+            [
+              {
+                "s": "Taylor & Francis",
+                "a": "https://www.tandfonline.com/"
+              }
+            ],
+            ["A full-text database: journals on various subjects since 1997."],
+            ["From the LKA and national defence computer networks, no password."]
+          ],
+          [
+            [
+              {
+                "s": "EBSCO eBooks",
+                "a": "https://search.ebscohost.com/login.aspx?authtype=ip,uid&groupid=main&profile=ehost&defaultdb=nlebk"
+              }
+            ],
+            ["Full-text e-books."],
+            ["From the LKA computer network, no password."]
+          ],
+          [
+            [
+              {
+                "s": "EBSCO Publishing",
+                "a": "https://search.ebscohost.com/"
+              }
+            ],
+            [
+              "A package of full-text databases of academic articles: journals, monographs, conference materials in the humanities, social and natural sciences, marketing, management, finance, medicine and more. ",
+              {
+                "s": "User guide",
+                "a": "https://connect.ebsco.com/s/article/Advanced-Search-on-EBSCO-Interfaces-Guided-Style?language=en_US"
+              },
+              "."
+            ],
+            ["From the LKA and national defence computer networks, no password."]
+          ],
+          [
+            [
+              {
+                "s": "Springer Journals",
+                "a": "https://link.springer.com/brands/springer/journals"
+              }
+            ],
+            [
+              "Full-text academic journals of Springer Verlag and Kluwer Academic Press: biomedicine, clinical medicine, natural sciences, physics, mathematics, engineering, computing, humanities and social sciences. ",
+              {
+                "s": "List of journals",
+                "a": "https://link.springer.com/journals/a/1"
+              },
+              "."
+            ],
+            ["From the LKA computer network, no password."]
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the lists of journals, the Taylor & Francis user guide and the EZproxy sign-in instructions (PDF) will be added later; temporary trial access is not listed here"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Electronic periodicals"
+      },
+      {
+        "t": "p",
+        "c": ["In 2026 LKA subscribes to these electronic publications:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "15min",
+              "a": "https://www.15min.lt/"
+            },
+            ", ",
+            {
+              "s": "Verslo žinios",
+              "a": "https://www.vz.lt/premium"
+            },
+            " – register with your work e-mail address through a link the library provides;"
+          ],
+          [
+            {
+              "s": "Delfi",
+              "a": "https://www.delfi.lt/"
+            },
+            ", ELTA, ",
+            {
+              "s": "Valstybė",
+              "a": "https://www.valstybe.eu/"
+            },
+            ", ",
+            {
+              "s": "Financial Times",
+              "a": "https://www.ft.com/"
+            },
+            " – read in the library's reading room;"
+          ],
+          [
+            {
+              "s": "Admin. Network and Security",
+              "a": "https://www.sparkhaus-shop.com/customer/account/login"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "The Diplomat",
+              "a": "https://thediplomat.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Economist Intelligence",
+              "a": "https://www.eiu.com/n/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "The Economist",
+              "a": "https://www.economist.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Foreign Affairs",
+              "a": "https://www.foreignaffairs.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "FP. Foreign Policy",
+              "a": "https://foreignpolicy.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Globalsecurity.org",
+              "a": "https://www.globalsecurity.org/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Jane’s Defence and Intelligence Review",
+              "a": "https://emagazines.janes.com/login"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Janes Defence Weekly",
+              "a": "https://emagazines.janes.com/login"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "New Eastern Europe",
+              "a": "https://neweasterneurope.eu/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "New York Times",
+              "a": "https://www.nytimes.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Scientific American",
+              "a": "https://www.scientificamerican.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Stratfor",
+              "a": "https://worldview.stratfor.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Telegraph",
+              "a": "https://www.telegraph.co.uk/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Wall Street Journal",
+              "a": "https://www.wsj.com/"
+            },
+            ";"
+          ],
+          [
+            {
+              "s": "Washington Post",
+              "a": "https://www.washingtonpost.com/"
+            },
+            "."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "News from the ",
+          {
+            "s": "BNS",
+            "a": "https://www.bns.lt/"
+          },
+          " (Baltic News Service) agency can be read freely on the institution's computers."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "For access to the electronic publications, write to the library at ",
+          {
+            "s": "biblioteka@lka.lt",
+            "a": "mailto:biblioteka@lka.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "E-books"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Military books by The Lightning Press are available only on the computer in the General Jonas Galvydis-Bykauskas reading room."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the list of The Lightning Press books (PDF) will be added later"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Open-access databases"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "DOAJ – Directory of Open Access Journals",
+              "a": "https://www.doaj.org/"
+            }
+          ],
+          [
+            {
+              "s": "DOAB – Directory of Open Access Books",
+              "a": "https://www.doabooks.org/"
+            }
+          ],
+          [
+            {
+              "s": "Google Scholar",
+              "a": "https://scholar.google.lt/"
+            }
+          ],
+          [
+            {
+              "s": "Taylor & Francis open-access journals",
+              "a": "https://www.tandfonline.com/page/openaccess/openjournals"
+            }
+          ],
+          [
+            {
+              "s": "epaveldas.lt",
+              "a": "https://www.epaveldas.lt/main"
+            },
+            " (Lithuanian digital heritage)"
+          ],
+          [
+            {
+              "s": "Encyclopedia.com",
+              "a": "https://www.encyclopedia.com/"
+            }
+          ],
+          [
+            {
+              "s": "English military dictionary",
+              "a": "https://english-military-dictionary.org.ua/"
+            }
+          ],
+          [
+            {
+              "s": "Project Gutenberg",
+              "a": "https://www.gutenberg.org/"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the previous website also linked to Wiley open-access journals and to the e-books of Mykolas Romeris University at insecure (http) addresses; LKA will confirm whether they still work"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Useful links"
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "NATO documents"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Strategic NATO documents",
+              "a": "https://nato.mfa.lt/dokumentai/strateginiai-nato-dokumentai/29"
+            },
+            " (in Lithuanian)"
+          ],
+          [
+            {
+              "s": "NATO official texts and resources",
+              "a": "https://www.nato.int/en/about-us/official-texts-and-resources"
+            }
+          ],
+          [
+            {
+              "s": "NATO Standardization Office",
+              "a": "https://nso.nato.int/nso/home/main/home"
+            }
+          ],
+          [
+            {
+              "s": "NATO library",
+              "a": "https://natolibguides.info/natolibrary"
+            }
+          ],
+          [
+            {
+              "s": "Allied Joint Publications (collection)",
+              "a": "https://www.gov.uk/government/collections/allied-joint-publication-ajp"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "For researchers"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Lithuanian Academic Electronic Library (eLABa)",
+              "a": "https://www.elaba.lt/elaba-portal/"
+            }
+          ],
+          [
+            {
+              "s": "Scopus bibliographic database",
+              "a": "https://www.scopus.com/home.uri"
+            },
+            ", also a tool for finding journals to publish in"
+          ],
+          [
+            {
+              "s": "Emerging Sources Citation Index (ESCI)",
+              "a": "https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/emerging-sources-citation-index/"
+            }
+          ],
+          [
+            {
+              "s": "The International Statistical Institute (ISI)",
+              "a": "https://www.isi-web.org"
+            }
+          ],
+          [
+            {
+              "s": "Inventions of the world – Espacenet patent search",
+              "a": "https://worldwide.espacenet.com/patent/"
+            }
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Study aids"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The subject librarians have prepared a guide to in-text citations and reference lists in APA 7 style (in Lithuanian)."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the guide (PDF) and the reading list \"Recommended by the Commandant of LKA\" (PDF) will be added later"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Virtual exhibitions"
+      },
+      {
+        "t": "p",
+        "c": ["The exhibitions are in Lithuanian."]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Jonas Žemaitis-Vytautas (1909–1954)",
+              "a": "https://virtualios-parodos.archyvai.lt/lt/virtualios-parodos/34/lietuvos-laisves-kovos-sajudzio-tarybos-1949-m.-vasario-16-d.-deklaracija-ir-jos-signatarai-lya/exh-122/ii-jonas-zemaitis/case-635"
+            },
+            " – a signatory of the Declaration of 16 February 1949 of the Council of the Movement of the Struggle for Freedom of Lithuania. Prepared by the Lithuanian Special Archives."
+          ],
+          [
+            {
+              "s": "The criminal case against Jonas Žemaitis-Vytautas compiled by the KGB",
+              "a": "https://virtualios-parodos.archyvai.lt/lt/virtualios-parodos/34/skelbiama-kgb-sudaryta-jono-zemaicio-vytauto-baudziamoji-byla-lya/exh-129/skelbiama-kgb-sudaryta-jono-zemaicio-vytauto-baudziamoji-byla/case-673"
+            },
+            " – a case of 13 volumes and 7 annexes that holds the only known original of the Declaration of 16 February 1949. Prepared by the Lithuanian Special Archives."
+          ],
+          [
+            {
+              "s": "Uniforms of interwar Lithuania",
+              "a": "https://virtualios-parodos.archyvai.lt/lt/virtualios-parodos/34/uniformos-tarpukario-lietuvoje-lcva/exh-229/uniformos-tarpukario-lietuvoje-lcva/case-1151#slide1"
+            },
+            " – mostly design drawings of the uniforms of the army of the Republic of Lithuania. Prepared by the Lithuanian Central State Archives."
+          ],
+          [
+            {
+              "s": "Military statutes of interwar Lithuania (1919–1940)",
+              "b": true
+            },
+            " – the statutes that governed relations between superiors and subordinates, order, and soldiers' rights, duties, discipline and responsibility. Partners: the Lithuanian Central State Archives, the Martynas Mažvydas National Library of Lithuania, the library of Kaunas University of Technology."
+          ],
+          [
+            {
+              "s": "Officers of the Lithuanian army, 1918–1953",
+              "b": true
+            },
+            " – photographs and documents about two generations of officers: those of the Wars of Independence and those trained by the War School."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the exhibitions prepared by the LKA library on the military statutes and on the officers of the Lithuanian army will be brought over later"
+      }
+    ]
+  }
+}

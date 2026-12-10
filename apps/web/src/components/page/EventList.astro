@@ -1,0 +1,49 @@
+---
+import type { SiteEvent } from "../../lib/cms";
+import { eventPath, eventWhen } from "../../lib/events";
+import { type Locale } from "../../lib/i18n";
+
+interface Props {
+  locale: Locale;
+  events: SiteEvent[];
+  /** "cards": date, title, place and summary. "rows": one line per event, for long lists of past events. */
+  variant?: "cards" | "rows";
+  /** Heading level of the titles in "cards". */
+  level?: "h3" | "h4";
+}
+const { locale, events, variant = "cards", level: H = "h3" } = Astro.props;
+// English lists only events that have an English version (D10). Each links to the event's own page.
+const items = events.flatMap((e) => {
+  const text = e.text[locale];
+  const path = eventPath(e, locale);
+  return text && path ? [{ e, text, url: (locale === "lt" ? "" : "/en") + path }] : [];
+});
+---
+
+{variant === "cards" ? (
+  <ul class="event-cards" role="list">
+    {items.map(({ e, text, url }) => (
+      <li>
+        <p class="event-when">
+          <time datetime={e.startsAt}>{eventWhen(e, locale)}</time>
+          {text.location && <span> · {text.location}</span>}
+        </p>
+        <H>
+          <a href={url}>{text.title}</a>
+        </H>
+        {text.summary && <p class="event-sum">{text.summary}</p>}
+      </li>
+    ))}
+  </ul>
+) : (
+  <ul class="event-rows" role="list">
+    {items.map(({ e, text, url }) => (
+      <li>
+        <time datetime={e.startsAt}>
+          {eventWhen({ startsAt: e.startsAt, endsAt: null }, locale).split(",")[0]}
+        </time>
+        <a href={url}>{text.title}</a>
+      </li>
+    ))}
+  </ul>
+)}

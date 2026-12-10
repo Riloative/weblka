@@ -1,0 +1,1023 @@
+{
+  "route": "instAnticorruption",
+  "sources": [
+    "/korupcijos-prevencija/",
+    "/dovanu-politika/",
+    "/viesuju-ir-privaciu-interesu-derinimas/",
+    "/lobistines-veiklos-prieziura/",
+    "/mokymo-platforma/",
+    "/pranesk-apie-korupcija/",
+    "/teises-aktai/",
+    "/korupcijos-rizikos-analize/",
+    "/korupcinio-pobudzio-pazeidimu-tyrimai/",
+    "/teises-aktu-projektu-antikorupcinis-vertinimas/",
+    "/korupcijos-prevencijos-veiksmu-planas/",
+    "/lka-personalo-skaidrumas/"
+  ],
+  "lt": {
+    "intro": "LKA taiko nulinę dovanų politiką ir kviečia pranešti apie kiekvieną galimą korupcijos atvejį.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip pranešti apie korupciją"
+      },
+      {
+        "t": "p",
+        "c": ["Informaciją apie korupcinio pobūdžio teisės pažeidimą gali pateikti:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "el. paštu ",
+            {
+              "s": "pranesk@kam.lt",
+              "a": "mailto:pranesk@kam.lt"
+            },
+            ";"
+          ],
+          [
+            "užpildęs ",
+            {
+              "s": "formą Krašto apsaugos ministerijos svetainėje",
+              "a": "https://kam.lt/pranesimas-apie-korupcinio-pobudzio-teises-pazeidima"
+            },
+            ";"
+          ],
+          [
+            "atvykęs į Krašto apsaugos ministerijos Korupcijos prevencijos ir tyrimų skyrių (Totorių g. 25, Vilnius)."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kaip pranešti apie korupcinio pobūdžio nusikalstamas veikas, taip pat aprašyta ",
+          {
+            "s": "Specialiųjų tyrimų tarnybos svetainėje",
+            "a": "https://www.stt.lt/naujienos/7464/del-informacijos-pateikimo-budu-apie-korupcijos-atvejus:2897"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pranešusiems apie korupcinio pobūdžio nusikalstamas veikas gali būti taikomos pagalbos, apsaugos ir skatinimo priemonės. Pranešimą pagal Pranešėjų apsaugos įstatymą galima pateikti kaip aprašyta skyriuje ",
+          {
+            "s": "„Pranešėjų apsauga“",
+            "r": "instWhistleblowers"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Viešojo sektoriaus darbuotojas privalo pranešti apie jam žinomą korupcinio pobūdžio nusikalstamą veiką, jeigu gavo duomenų, leidžiančių pagrįstai manyti, kad ji buvo padaryta, daroma ar rengiamasi ją padaryti, ir jeigu teisės aktai neriboja tokios informacijos atskleidimo. Ši pareiga, nustatyta ",
+          {
+            "s": "Korupcijos prevencijos įstatymo 9 straipsnyje",
+            "a": "https://www.e-tar.lt/portal/lt/legalAct/TAR.4DBDE27621A2/CEpBZyANDj"
+          },
+          ", netaikoma veikai, kurią galbūt padarė, daro ar rengiasi padaryti darbuotojo artimieji giminaičiai ar šeimos nariai."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Informacija, kurioje nėra duomenų apie galimus korupcinio pobūdžio pažeidimus, nagrinėjama bendra tvarka pagal Viešojo administravimo įstatymą."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "už korupcijai atsparios aplinkos kūrimą LKA atsakingo asmens kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Sąvokos"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kas yra korupcija?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Korupcija",
+                    "b": true
+                  },
+                  " – piktnaudžiavimas įgaliojimais siekiant naudos sau ar kitam asmeniui viešajame ar privačiame sektoriuje."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Korupcinio pobūdžio teisės pažeidimas",
+                    "b": true
+                  },
+                  " – administracinis nusižengimas, darbo pareigų pažeidimas ar tarnybinis nusižengimas, padaromas piktnaudžiaujant įgaliojimais ir tiesiogiai ar netiesiogiai siekiant naudos sau ar kitam asmeniui, taip pat korupcinio pobūdžio nusikalstama veika."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kokios veikos laikomos korupcinio pobūdžio nusikalstamomis veikomis?",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Kyšininkavimas, prekyba poveikiu, papirkimas ir piktnaudžiavimas."]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Taip pat nusikalstamos veikos, padaromos viešajame sektoriuje arba teikiant administracines ar viešąsias paslaugas piktnaudžiaujant įgaliojimais ir tiesiogiai ar netiesiogiai siekiant naudos sau ar kitam asmeniui:"
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["neteisėtas teisių į daiktą įregistravimas;"],
+                  ["tarnybos pareigų neatlikimas;"],
+                  ["valstybės paslapties, tarnybos paslapties ar komercinės paslapties atskleidimas;"],
+                  ["neteisėtas politinių partijų ir politinių kampanijų finansavimas;"],
+                  ["sukčiavimas, turto pasisavinimas, turto iššvaistymas;"],
+                  ["nusikalstamu būdu gauto turto legalizavimas;"],
+                  ["neteisingų duomenų apie pajamas, pelną ar turtą pateikimas;"],
+                  [
+                    "kišimasis į valstybės tarnautojo ar viešojo administravimo funkcijas atliekančio asmens veiklą;"
+                  ],
+                  ["dokumento suklastojimas ar disponavimas suklastotu dokumentu;"],
+                  [
+                    "kitos nusikalstamos veikos, kuriomis siekiama kyšio, papirkimo arba nuslėpti ar užmaskuoti kyšininkavimą, prekybą poveikiu ar papirkimą."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kas yra korupcijos prevencija?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Sisteminga veikla, kuria siekiama didinti viešojo ir privataus sektorių subjektų atsparumą korupcijai. Ji apima korupcijos rizikos veiksnių nustatymą, įvertinimą, šalinimą ir (ar) mažinimą, sudarant ir įgyvendinant korupcijai atsparios aplinkos kūrimo priemonių sistemą."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Nulinė dovanų politika"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA nepriimamos jokios dovanos, išskyrus reprezentacines dovanas ir dovanas, gautas pagal tarptautinį protokolą ar tradicijas. Atsiųstos ar paliktos dovanos grąžinamos jas dovanojusiems asmenims."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariai, krašto apsaugos sistemos valstybės tarnautojai ir darbuotojai už jiems pavestas funkcijas gauna darbo užmokestį ir jokio papildomo atlygio gauti neturi teisės."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Viešųjų ir privačių interesų derinimo įstatymo",
+            "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.41669/asr"
+          },
+          " 13 straipsnis nustato:"
+        ]
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            "Deklaruojantis asmuo ar jam artimas asmuo negali priimti dovanų ar paslaugų, jeigu tai susiję su deklaruojančio asmens tarnybine padėtimi ar tarnybinėmis pareigomis."
+          ],
+          [
+            "Šis apribojimas netaikomas ne didesnės kaip 150 eurų vertės dovanoms, gautoms pagal tarptautinį protokolą ar tradicijas, kurios įprastai susijusios su deklaruojančio asmens tarnybinėmis pareigomis, taip pat reprezentacijai skirtoms dovanoms su valstybės, įstaigos ir kitokia simbolika arba kai paslaugomis naudojamasi tarnybiniais tikslais."
+          ],
+          [
+            "Kai tokios dovanos vertė viršija 150 eurų, ji laikoma valstybės ar savivaldybės nuosavybe. Tokia dovana įvertinama ir saugoma institucijos ar įstaigos vadovo nustatyta tvarka."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Kaip atskirti dovaną nuo kyšio"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pagrindinis dovanos bruožas – neatlygintinumas: dovanojant nesitikima nieko mainais. Pagrindinis kyšio bruožas – neteisėtas atlygis už pageidaujamą valstybės tarnautojo ar jam prilyginto asmens teisėtą ar neteisėtą veikimą arba neveikimą vykdant pareigas."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Svarbiausias klausimas – už ką „dovana“ priimama ar teikiama. Jei ko nors tikimasi ir „dovana“ teikiama už atliktus, atliekamus ar būsimus veiksmus (neveikimą), tai jau ne dovana, o neteisėtas atlygis."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Keturi mitai apie dovanas ir kyšius"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "1 mitas. Kyšis yra tik pinigai, o visa kita – dovanos arba padėkos",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kyšiu gali būti ne tik pinigai, daiktai, maisto produktai ar alkoholis, bet ir paslaugos, nuolaidos, dovanų čekiai, akcijos, nekilnojamasis turtas, atleidimas nuo turtinių įsipareigojimų ir kt."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "2 mitas. Kyšis yra tik tada, kai duodamas prieš veiksmus ar sprendimus, o jei po jų – tai dovana",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Laikas, kada kyšis duodamas, pažadamas, siūlomas ar perduodamas, visiškai nesvarbus. Atlygio davimas ar priėmimas prieš veiksmus ar sprendimus, per juos ar po jų gali būti nusikaltimas."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "3 mitas. Jei pas mane rado kyšį, bet aš nesitariau, kad jį atneštų, esu nekaltas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Teismų praktikoje aktyvių veiksmų neatlikimas vertinamas kaip sutikimas priimti kyšį ar kyšio priėmimo fakto slėpimas. Todėl apie tai privalu pranešti iš karto."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "4 mitas. Už kyšį atsakoma tik jį davus ar paėmus",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Pagal įstatymą kyšio siūlymas, susitarimas jį priimti, kyšio provokavimas ar reikalavimas jau yra nusikaltimas."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Viešųjų ir privačių interesų derinimas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Privačių interesų deklaravimo tikslas – sudaryti sąlygas atskleisti deklaruojančių asmenų privačius interesus, užtikrinti, kad priimant sprendimus pirmenybė būtų teikiama viešiesiems interesams, ir užkirsti kelią interesų konfliktams bei korupcijai."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Privatūs interesai",
+              "b": true
+            },
+            " – deklaruojančio asmens (ar jam artimo asmens) suinteresuotumas asmenine turtine ar neturtine nauda, moralinė skola, moralinis įsipareigojimas ar kitas panašaus pobūdžio interesas deklaruojančiam asmeniui atliekant tarnybines pareigas."
+          ],
+          [
+            {
+              "s": "Viešieji interesai",
+              "b": true
+            },
+            " – visuomenės suinteresuotumas, kad deklaruojantys asmenys visus sprendimus priimtų nešališkai ir teisingai."
+          ],
+          [
+            {
+              "s": "Interesų konfliktas",
+              "b": true
+            },
+            " – situacija, kai deklaruojantis asmuo, atlikdamas tarnybines pareigas ar vykdydamas tarnybinį pavedimą, turi priimti sprendimą, dalyvauti jį priimant arba įvykdyti pavedimą, kurie susiję ir su jo privačiais interesais."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Privatūs interesai deklaruojami Vyriausiajai tarnybinės etikos komisijai (VTEK) arba kitiems ",
+          {
+            "s": "Viešųjų ir privačių interesų derinimo įstatyme",
+            "a": "https://www.e-tar.lt/portal/lt/legalAct/TAR.C0E550D6ADF0/asr"
+          },
+          " nurodytiems subjektams, pateikiant privačių interesų deklaraciją."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Lobistinės veiklos priežiūra"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Lobistinė veikla – dėl interesų ar naudos daroma įtaka priimant teisės aktus. Ji neteisėta, jeigu nėra deklaruota Lobistinės veiklos įstatymo nustatyta tvarka arba jeigu lobistas nėra užsiregistravęs."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Ne lobistinė veikla:",
+              "b": true
+            },
+            " asmuo, neįvardydamas konkrečių siūlymų keisti teisės aktą, išdėsto problemas bendrais bruožais, siūlo pasikalbėti ar padiskutuoti bendromis temomis arba pristato mokslinius tyrimus."
+          ],
+          [
+            {
+              "s": "Lobistinė veikla:",
+              "b": true
+            },
+            " asmuo žodžiu, raštu ar elektroninėmis ryšio priemonėmis pateikia konkrečius siūlymus dėl konkretaus teisės akto priėmimo, nepriėmimo, keitimo ar papildymo."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Konkrečius siūlymus dėl konkretaus teisės akto gali teikti tik į oficialų lobistų sąrašą įrašytas asmuo. Lobisto statusą galima patikrinti ",
+          {
+            "s": "VTEK svetainės",
+            "a": "https://www.vtek.lt"
+          },
+          " sistemoje SKAIDRIS. Jei asmuo į sąrašą neįrašytas, jis vykdo neteisėtą lobistinę veiklą; apie tai ne vėliau kaip per 3 darbo dienas raštu arba elektroniniu paštu privaloma informuoti Korupcijos prevencijos ir tyrimų skyrių."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Lietuvos karių etikos kodeksas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kodeksas apibrėžia pagrindines karių etikos normas, kurių privaloma laikytis tarnaujant Lietuvos karo tarnyboje ir tarnybos, ir ne tarnybos metu. Juo siekiama:"
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["formuoti aukštą karių moralę;"],
+          ["ugdyti dvasines karių savybes;"],
+          ["tobulinti karių tarpusavio santykius;"],
+          ["didinti karo tarnybos efektyvumą ir gerinti jos kokybę;"],
+          ["užtikrinti geranorišką ir drausmingą karo tarnybos aplinką;"],
+          ["stiprinti karių autoritetą, reputaciją ir kilnų pašaukimą – ginti Tėvynę ir jos nepriklausomybę."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Antikorupciniai mokymai"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Specialiųjų tyrimų tarnybos (STT) ",
+          {
+            "s": "e. mokymo platformoje",
+            "a": "https://emokymai.stt.lt"
+          },
+          " skelbiama antikorupcinio švietimo medžiaga valstybės tarnautojams ir visiems, kurie domisi antikorupcinės aplinkos kūrimu. Temos: korupcijos samprata, korupcinio pobūdžio nusikalstamos veikos, interesų konfliktai, dovanų politika, pranešėjų apsauga, viešieji pirkimai, sveikatos apsauga, savivalda, tarptautinis papirkinėjimas (taip pat anglų kalba), privatus sektorius, personalo patikimumo užtikrinimas, nacionalinė antikorupcinė sistema, korupcijos prevencija visuomenei, ūkio subjektų priežiūra ir švietimo įstaigos."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Vertinimai ir tyrimai"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Korupcijos rizikos analizė.",
+              "b": true
+            },
+            " Ją pagal Korupcijos prevencijos įstatymą atlieka Specialiųjų tyrimų tarnyba. Duomenų apie tokią analizę LKA šiuo metu nėra."
+          ],
+          [
+            {
+              "s": "Korupcinio pobūdžio pažeidimų tyrimai.",
+              "b": true
+            },
+            " 2023 m. ir 2024 m. I–III ketvirčiais LKA korupcinio pobūdžio pažeidimų nenustatyta."
+          ],
+          [
+            {
+              "s": "Teisės aktų projektų antikorupcinis vertinimas.",
+              "b": true
+            },
+            " LKA šiuo metu nėra atlikta nė vieno teisės akto antikorupcinio vertinimo."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "senojoje svetainėje pažeidimų tyrimų duomenys baigiasi 2024 m. III ketvirčiu: reikia naujesnių duomenų"
+      },
+      {
+        "t": "gap",
+        "c": "korupcijos prevencijos veiksmų planas, personalo skaidrumo dokumentai ir paskaitų medžiaga bus pridėti, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Teisės aktai"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Jungtinių Tautų konvencija prieš korupciją",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.289015"
+            }
+          ],
+          [
+            {
+              "s": "Korupcijos prevencijos įstatymas",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.168154/tiwPcUANAT"
+            }
+          ],
+          [
+            {
+              "s": "Viešųjų ir privačių interesų derinimo įstatymas",
+              "a": "https://www.e-tar.lt/portal/lt/legalAct/TAR.C0E550D6ADF0/asr"
+            }
+          ],
+          [
+            {
+              "s": "Pranešėjų apsaugos įstatymas",
+              "a": "https://www.e-tar.lt/portal/lt/legalAct/2986b360db3611e7910a89ac20768b0f/asr"
+            }
+          ],
+          [
+            {
+              "s": "Lobistinės veiklos įstatymas",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104674/asr"
+            }
+          ],
+          [
+            {
+              "s": "Baudžiamasis kodeksas (225–230 straipsniai)",
+              "a": "https://www.e-tar.lt/portal/lt/legalAct/TAR.2B866DFF7D43/asr"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "LKA applies a zero gift policy and asks that every possible case of corruption be reported.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "How to report corruption"
+      },
+      {
+        "t": "p",
+        "c": ["You can report a corruption-related offence:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "by e-mail to ",
+            {
+              "s": "pranesk@kam.lt",
+              "a": "mailto:pranesk@kam.lt"
+            },
+            ";"
+          ],
+          [
+            "by filling in the ",
+            {
+              "s": "form on the website of the Ministry of National Defence (in Lithuanian)",
+              "a": "https://kam.lt/pranesimas-apie-korupcinio-pobudzio-teises-pazeidima"
+            },
+            ";"
+          ],
+          [
+            "in person at the Corruption Prevention and Investigation Section of the Ministry of National Defence (Totorių g. 25, Vilnius)."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "How to report corruption-related criminal acts is also described on the ",
+          {
+            "s": "website of the Special Investigation Service (in Lithuanian)",
+            "a": "https://www.stt.lt/naujienos/7464/del-informacijos-pateikimo-budu-apie-korupcijos-atvejus:2897"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Measures of assistance, protection and encouragement may be applied to those who report corruption-related criminal acts. A report under the Law on the Protection of Whistleblowers can be made as described in the section ",
+          {
+            "s": "Whistleblower protection",
+            "r": "instWhistleblowers"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "A public sector employee must report a corruption-related criminal act known to them if they have received information that gives reasonable grounds to believe it has been, is being or is about to be committed, and if legal acts do not restrict the disclosure of such information. This duty, laid down in ",
+          {
+            "s": "Article 9 of the Law on the Prevention of Corruption (in Lithuanian)",
+            "a": "https://www.e-tar.lt/portal/lt/legalAct/TAR.4DBDE27621A2/CEpBZyANDj"
+          },
+          ", does not apply to an act that may have been, is being or is about to be committed by the employee's close relatives or family members."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Information that contains no data about possible corruption-related offences is examined in the ordinary way under the Law on Public Administration."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the contacts of the person responsible at LKA for creating a corruption-resistant environment will be added once LKA agrees to publish them"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Terms"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "What is corruption?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Corruption",
+                    "b": true
+                  },
+                  " is the abuse of powers to gain a benefit for oneself or another person in the public or private sector."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "A corruption-related offence",
+                    "b": true
+                  },
+                  " is an administrative offence, a breach of work duties or an official misconduct committed by abusing powers and seeking, directly or indirectly, a benefit for oneself or another person, as well as a corruption-related criminal act."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Which acts are corruption-related criminal acts?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Bribery (accepting a bribe), trading in influence, bribery (giving a bribe) and abuse of office."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Also criminal acts committed in the public sector or in providing administrative or public services by abusing powers and seeking, directly or indirectly, a benefit for oneself or another person:"
+                ]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["unlawful registration of rights to an item of property;"],
+                  ["failure to perform official duties;"],
+                  ["disclosure of a state secret, an official secret or a commercial secret;"],
+                  ["unlawful financing of political parties and political campaigns;"],
+                  ["fraud, misappropriation of property, squandering of property;"],
+                  ["laundering of property obtained by crime;"],
+                  ["submitting false data about income, profit or property;"],
+                  [
+                    "interfering with the work of a civil servant or a person carrying out public administration functions;"
+                  ],
+                  ["forging a document or possessing a forged document;"],
+                  [
+                    "other criminal acts by which a bribe is sought or which are meant to hide or disguise the accepting or giving of a bribe or trading in influence."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "What is corruption prevention?",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Systematic activity that aims to make public and private sector bodies more resistant to corruption. It covers identifying, assessing, removing and (or) reducing corruption risk factors by drawing up and carrying out a system of measures for creating a corruption-resistant environment."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Zero gift policy"
+      },
+      {
+        "t": "p",
+        "c": [
+          "No gifts are accepted at LKA, except representational gifts and gifts received under international protocol or traditions. Gifts that are sent or left are returned to the persons who gave them."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Soldiers and civil servants and employees of the national defence system receive pay for the functions assigned to them and have no right to receive any additional reward."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Article 13 of the ",
+          {
+            "s": "Law on the Adjustment of Public and Private Interests (in Lithuanian)",
+            "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.41669/asr"
+          },
+          " lays down:"
+        ]
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            "A declaring person or a person close to them may not accept gifts or services if this is related to the declaring person's official position or official duties."
+          ],
+          [
+            "This restriction does not apply to gifts worth no more than EUR 150 received under international protocol or traditions that are usually related to the declaring person's official duties, nor to representational gifts bearing state, institutional or other symbols, nor when services are used for official purposes."
+          ],
+          [
+            "Where the value of such a gift exceeds EUR 150, it is the property of the state or municipality. Such a gift is valued and kept in the manner set by the head of the institution or body."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "How to tell a gift from a bribe"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The main feature of a gift is that it is given for nothing: nothing is expected in return. The main feature of a bribe is unlawful reward for the desired lawful or unlawful action or inaction of a civil servant, or a person treated as one, in performing their duties."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The most important question is what the \"gift\" is accepted or given for. If something is expected and the \"gift\" is given for past, present or future actions (or inaction), it is no longer a gift but an unlawful reward."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 3,
+        "c": "Four myths about gifts and bribes"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Myth 1. A bribe is only money; everything else is a gift or a thank-you",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "A bribe can be not only money, objects, food or alcohol but also services, discounts, gift vouchers, shares, real estate, release from property obligations and so on."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Myth 2. It is a bribe only when given before actions or decisions; given afterwards it is a gift",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The time when a bribe is given, promised, offered or handed over does not matter at all. Giving or accepting a reward before, during or after actions or decisions may be a crime."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Myth 3. If a bribe was found with me but I had not arranged for it to be brought, I am innocent",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "In court practice, failing to take active steps is treated as consent to accept a bribe or as hiding the fact that a bribe was accepted. It must therefore be reported at once."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Myth 4. You are liable for a bribe only once it has been given or taken",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Under the law, offering a bribe, agreeing to accept one, and provoking or demanding a bribe are already a crime."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Adjustment of public and private interests"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The purpose of declaring private interests is to make it possible to disclose the private interests of declaring persons, to make sure that public interests are given priority when decisions are taken, and to prevent conflicts of interest and corruption."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Private interests",
+              "b": true
+            },
+            " – the interest of a declaring person (or a person close to them) in a personal material or non-material benefit, a moral debt, a moral obligation or another interest of a similar kind when the declaring person performs official duties."
+          ],
+          [
+            {
+              "s": "Public interests",
+              "b": true
+            },
+            " – society's interest that declaring persons take all decisions impartially and fairly."
+          ],
+          [
+            {
+              "s": "Conflict of interest",
+              "b": true
+            },
+            " – a situation in which a declaring person, in performing official duties or carrying out an official assignment, has to take a decision, take part in taking it or carry out an assignment that is also related to their private interests."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Private interests are declared to the Chief Official Ethics Commission (VTEK) or to the other bodies named in the ",
+          {
+            "s": "Law on the Adjustment of Public and Private Interests (in Lithuanian)",
+            "a": "https://www.e-tar.lt/portal/lt/legalAct/TAR.C0E550D6ADF0/asr"
+          },
+          ", by submitting a declaration of private interests."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Oversight of lobbying"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Lobbying is influence exerted on the adoption of legal acts for the sake of interests or benefit. It is unlawful if it has not been declared in the manner laid down by the Law on Lobbying Activities or if the lobbyist is not registered."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Not lobbying:",
+              "b": true
+            },
+            " a person, without naming specific proposals to change a legal act, sets out problems in general terms, proposes to talk or discuss general topics, or presents research."
+          ],
+          [
+            {
+              "s": "Lobbying:",
+              "b": true
+            },
+            " a person makes, orally, in writing or by electronic means, specific proposals on adopting, not adopting, amending or supplementing a specific legal act."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Only a person entered in the official list of lobbyists may make specific proposals on a specific legal act. A lobbyist's status can be checked in the SKAIDRIS system on the ",
+          {
+            "s": "VTEK website",
+            "a": "https://www.vtek.lt"
+          },
+          ". If the person is not on the list, they are lobbying unlawfully; the Corruption Prevention and Investigation Section must be informed of this in writing or by e-mail within 3 working days."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Code of Ethics of Lithuanian Soldiers"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The Code sets out the main norms of soldiers' ethics that must be observed when serving in Lithuania's military service, both on and off duty. It aims:"
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["to form high morale among soldiers;"],
+          ["to develop soldiers' qualities of character;"],
+          ["to improve relations between soldiers;"],
+          ["to make military service more effective and improve its quality;"],
+          ["to ensure a well-meaning and disciplined environment in military service;"],
+          [
+            "to strengthen soldiers' authority, reputation and noble calling – to defend the Motherland and its independence."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Anti-corruption training"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The ",
+          {
+            "s": "e-learning platform of the Special Investigation Service (STT)",
+            "a": "https://emokymai.stt.lt"
+          },
+          " publishes anti-corruption education material for civil servants and for everyone interested in creating an anti-corruption environment. Topics: the concept of corruption, corruption-related criminal acts, conflicts of interest, gift policy, whistleblower protection, public procurement, health care, local government, foreign bribery (also in English), the private sector, ensuring the reliability of personnel, the national anti-corruption system, corruption prevention for the public, supervision of businesses, and educational institutions."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Assessments and investigations"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Corruption risk analysis.",
+              "b": true
+            },
+            " Under the Law on the Prevention of Corruption it is carried out by the Special Investigation Service. LKA currently has no data on such an analysis."
+          ],
+          [
+            {
+              "s": "Investigations of corruption-related offences.",
+              "b": true
+            },
+            " In 2023 and in the first three quarters of 2024 no corruption-related offences were found at LKA."
+          ],
+          [
+            {
+              "s": "Anti-corruption assessment of draft legal acts.",
+              "b": true
+            },
+            " No anti-corruption assessment of a legal act has been carried out at LKA so far."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "on the previous website the data on investigations of offences end with the third quarter of 2024: newer data are needed"
+      },
+      {
+        "t": "gap",
+        "c": "the corruption prevention action plan, personnel transparency documents and lecture material will be added when documents are moved"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Legal acts"
+      },
+      {
+        "t": "p",
+        "c": ["The texts are in Lithuanian."]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "United Nations Convention against Corruption",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.289015"
+            }
+          ],
+          [
+            {
+              "s": "Law on the Prevention of Corruption",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.168154/tiwPcUANAT"
+            }
+          ],
+          [
+            {
+              "s": "Law on the Adjustment of Public and Private Interests",
+              "a": "https://www.e-tar.lt/portal/lt/legalAct/TAR.C0E550D6ADF0/asr"
+            }
+          ],
+          [
+            {
+              "s": "Law on the Protection of Whistleblowers",
+              "a": "https://www.e-tar.lt/portal/lt/legalAct/2986b360db3611e7910a89ac20768b0f/asr"
+            }
+          ],
+          [
+            {
+              "s": "Law on Lobbying Activities",
+              "a": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.104674/asr"
+            }
+          ],
+          [
+            {
+              "s": "Criminal Code (Articles 225–230)",
+              "a": "https://www.e-tar.lt/portal/lt/legalAct/TAR.2B866DFF7D43/asr"
+            }
+          ]
+        ]
+      }
+    ]
+  }
+}

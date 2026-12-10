@@ -1,0 +1,316 @@
+{
+  "route": "masters",
+  "sources": ["/magistrantura/"],
+  "lt": {
+    "intro": "Ištęstinės magistrantūros studijos tarnaujantiems ir dirbantiems krašto apsaugos sistemoje: dveji metai, dvi programos, magistro diplomas.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programos"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Gynybos studijos",
+              "r": "masterDefence"
+            },
+            " – visuomenės saugumo magistras."
+          ],
+          [
+            {
+              "s": "Karinė diplomatija",
+              "r": "masterDiplomacy"
+            },
+            " – socialinių mokslų magistras."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas gali stoti"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Į ištęstines antrosios pakopos studijas konkurso tvarka priimami pirmosios pakopos universitetines studijas baigę:"
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "profesinės karo tarnybos kariai, turintys Lietuvos kariuomenės vado sprendimą leisti stoti į LKA;"
+          ],
+          [
+            "kariai savanoriai, krašto apsaugos sistemos valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis, turintys krašto apsaugos ministro arba jo įgalioto asmens sprendimą leisti stoti į LKA;"
+          ],
+          [
+            "kitų valstybės institucijų valstybės tarnautojai – pagal Krašto apsaugos ministerijos susitarimus su tomis institucijomis."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariai savanoriai prašymą dėl leidimo stoti teikia rinktinės, kurioje tarnauja, Personalo skyriui."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Stojimo eiga"
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "Leidimas stoti.",
+              "b": true
+            },
+            " Gaunamas Lietuvos kariuomenės vado arba krašto apsaugos ministro (jo įgalioto asmens) sprendimas."
+          ],
+          [
+            {
+              "s": "Prašymas.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Dokumentų pateikimas.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Papildomi egzaminai",
+              "b": true
+            },
+            " – jei jų reikia."
+          ],
+          [
+            {
+              "s": "Stojimo rezultatai.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Studijų sutartis.",
+              "b": true
+            }
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "kito priėmimo terminai – pateiks LKA; 2026 m. priėmimui leidimą stoti reikėjo gauti iki kovo 15 d."
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Reikalavimai"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Baigtos pirmosios pakopos universitetinės studijos."],
+          [
+            "Baigusiems pirmosios pakopos neuniversitetines studijas – akredituotoje Lietuvos aukštojoje mokykloje sėkmingai baigta papildoma studijų programa."
+          ],
+          [
+            "Jei magistrantūros studijų kryptis nesutampa su baigtų bakalauro studijų kryptimi – LKA viršininko nustatyta tvarka išlaikyti trūkstamų papildomųjų studijų dalykų egzaminai. Papildomąsias studijas sudaro privalomieji bakalauro studijų pagrindų dalykai, būtini sėkmingoms magistrantūros studijoms."
+          ],
+          ["Leidimas stoti į LKA."]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "stojimo taisyklių dokumentas bus pridėtas vėliau"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kur kreiptis"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijų skyrius: tel. ",
+          {
+            "s": "+370 706 84 597",
+            "a": "tel:+37070684597"
+          },
+          ", el. paštas ",
+          {
+            "s": "priemimo.komisija@mil.lt",
+            "a": "mailto:priemimo.komisija@mil.lt"
+          },
+          "."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "Part-time master's studies for those serving and working in the national defence system: two years, two programmes, a master's diploma.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programmes"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Defence Studies",
+              "r": "masterDefence"
+            },
+            " – Master of Public Security."
+          ],
+          [
+            {
+              "s": "Military Diplomacy",
+              "r": "masterDiplomacy"
+            },
+            " – Master of Social Sciences."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Who can apply"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Admission to part-time second-cycle studies is by competition and is open to the following people who have completed first-cycle university studies:"
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "soldiers of professional military service who have a decision of the Commander of the Lithuanian Armed Forces allowing them to apply to LKA;"
+          ],
+          [
+            "volunteer soldiers, and civil servants and employees under employment contracts of the national defence system, who have a decision of the Minister of National Defence or a person authorised by the Minister allowing them to apply to LKA;"
+          ],
+          [
+            "civil servants of other state institutions – under agreements between the Ministry of National Defence and those institutions."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Volunteer soldiers submit the request for permission to apply to the Personnel Section of the unit in which they serve."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Admission steps"
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "Permission to apply.",
+              "b": true
+            },
+            " A decision of the Commander of the Lithuanian Armed Forces or of the Minister of National Defence (or a person authorised by the Minister) is obtained."
+          ],
+          [
+            {
+              "s": "Application.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Submitting documents.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Additional examinations",
+              "b": true
+            },
+            " – if they are needed."
+          ],
+          [
+            {
+              "s": "Admission results.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Study agreement.",
+              "b": true
+            }
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the dates of the next admission will be supplied by LKA; for admission in 2026, permission to apply had to be obtained by 15 March"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Requirements"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["First-cycle university studies completed."],
+          [
+            "For those who completed first-cycle non-university studies: an additional study programme successfully completed at an accredited Lithuanian higher education institution."
+          ],
+          [
+            "If the field of the master's studies differs from the field of the completed bachelor's studies: examinations in the missing bridging-course subjects passed in the manner set by the Chief of LKA. Bridging studies consist of the compulsory foundation subjects of bachelor's studies that are necessary for successful master's studies."
+          ],
+          ["Permission to apply to LKA."]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the admission rules document will be added later"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Where to ask"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Study Section: tel. ",
+          {
+            "s": "+370 706 84 597",
+            "a": "tel:+37070684597"
+          },
+          ", e-mail ",
+          {
+            "s": "priemimo.komisija@mil.lt",
+            "a": "mailto:priemimo.komisija@mil.lt"
+          },
+          "."
+        ]
+      }
+    ]
+  }
+}

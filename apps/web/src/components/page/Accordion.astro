@@ -1,0 +1,35 @@
+---
+import Gap from "../Gap.astro";
+
+interface Props {
+  /** `body: null` means the text has not been supplied yet; a gap marker is shown. */
+  /** `list` adds bullet points under the text; `note` adds a marker for something LKA has yet to confirm. */
+  items: { title: string; body: string | null; list?: string[] | undefined; note?: string | undefined }[];
+  pendingLabel: string;
+}
+const { items, pendingLabel } = Astro.props;
+// Native <details>: works without JavaScript and is keyboard- and screen-reader-accessible by default.
+---
+
+<div class="acc">
+  {items.map((item) => (
+    <details>
+      <summary>{item.title}</summary>
+      <div class="acc-body">
+        <p>{item.body ?? <Gap>{pendingLabel}</Gap>}</p>
+        {item.list && (
+          <ul class="acc-list">
+            {item.list.map((li) => (
+              <li>{li}</li>
+            ))}
+          </ul>
+        )}
+        {item.note && (
+          <p>
+            <Gap>{item.note}</Gap>
+          </p>
+        )}
+      </div>
+    </details>
+  ))}
+</div>

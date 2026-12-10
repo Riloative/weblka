@@ -1,0 +1,31 @@
+---
+import { audiences } from "../../data/home";
+import { t, type Locale } from "../../lib/i18n";
+import { href } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+---
+
+<section class="sec k1-posters" aria-labelledby="aud-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">{t(locale, "home.audEyebrow")}</p>
+        <h2 id="aud-h">{t(locale, "home.audTitle")}</h2>
+      </div>
+    </div>
+    <ul class="rail" role="list" aria-label={t(locale, "home.audRail")}>
+      {audiences.map((a) => (
+        <li>
+          <a class:list={["poster", "ph", `ph--${a.tone}`]} href={href(a.route, locale)}>
+            <strong>{t(locale, a.title)}</strong>
+            <span class="p-d">{t(locale, a.desc)}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>

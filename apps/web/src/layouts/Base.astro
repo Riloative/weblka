@@ -1,0 +1,110 @@
+---
+import "../styles/tokens.css";
+import "../styles/global.css";
+import "../styles/k1/media.css";
+import "../styles/k1/rail.css";
+import "../styles/k1/reveal.css";
+import "../styles/k1/base.css";
+import "../styles/k1/buttons.css";
+import "../styles/k1/header.css";
+import "../styles/k1/breadcrumbs.css";
+import "../styles/k1/layout.css";
+import "../styles/k1/facts.css";
+import "../styles/k1/accordion.css";
+import "../styles/k1/forms.css";
+import "../styles/k1/steps.css";
+import "../styles/k1/news.css";
+import "../styles/k1/side-card.css";
+import "../styles/k1/footer.css";
+import "../styles/k1/shared.css";
+import "../styles/k1/newsletter.css";
+import "../styles/k1/k1.css";
+import "../styles/k1/pages.css";
+import "../styles/k1/scroll-fallback.css";
+import Icons from "../components/Icons.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import { LOCALES, t, type Locale } from "../lib/i18n";
+import { hasLocale, href, type RouteId } from "../lib/routes";
+import { statsSiteId } from "../lib/analytics";
+
+interface Props {
+  locale: Locale;
+  /** Which page this is (src/lib/routes.ts). Drives canonical, hreflang and the language switcher. */
+  route: RouteId;
+  title?: string;
+  description?: string;
+  /**
+   * For pages generated from content (news articles): this page's own path per language, without the /en prefix.
+   * `null` means the page does not exist in that language. Overrides the route table for canonical, hreflang
+   * and the language switcher.
+   */
+  paths?: Record<Locale, string | null>;
+  /** Keep out of search engines (error pages, drafts). */
+  noindex?: boolean;
+  updated?: Date;
+}
+const {
+  locale,
+  route,
+  paths,
+  title,
+  description = t(locale, "site.description"),
+  noindex = false,
+  updated = new Date(),
+} = Astro.props;
+
+const site = Astro.site ?? new URL("https://www.lka.lt");
+const pathIn = (l: Locale): string | null => {
+  if (paths) return paths[l] === null ? null : (l === "lt" ? "" : "/en") + paths[l];
+  return hasLocale(route, l) ? href(route, l) : null;
+};
+const availableIn = LOCALES.filter((l) => pathIn(l) !== null);
+const abs = (l: Locale) => new URL(pathIn(l) ?? href("home", l), site).href;
+// Language switcher: the twin page, or the other language's home page when there is none.
+const switchTo = { lt: pathIn("lt") ?? href("home", "lt"), en: pathIn("en") ?? href("home", "en") };
+// Visitor statistics are on only when the build is given the site's identifier (docs/analytics.md).
+const statsSite = statsSiteId(process.env.ANALYTICS_WEBSITE_ID);
+const fullTitle = title ? `${title} – ${t(locale, "site.name")}` : t(locale, "site.name");
+---
+
+<!doctype html>
+<html lang={locale} class="no-js" data-stats-site={statsSite}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={abs(locale)} />
+    {availableIn.map((l) => (
+      <link rel="alternate" hreflang={l} href={abs(l)} />
+    ))}
+    {availableIn.includes("lt") && <link rel="alternate" hreflang="x-default" href={abs("lt")} />}
+    <link rel="icon" href="/brand/lka-emblem.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/arimo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={abs(locale)} />
+    <meta property="og:locale" content={locale === "lt" ? "lt_LT" : "en_GB"} />
+    <meta name="theme-color" content="#0e0c0d" />
+    <script is:inline>
+      document.documentElement.classList.remove("no-js");
+    </script>
+  </head>
+  <body>
+    <Icons />
+    <a class="skip-link" href="#turinys">
+      {t(locale, "a11y.skip")}
+    </a>
+    <Header locale={locale} switchTo={switchTo} />
+    <main id="turinys" data-pagefind-body>
+      <slot />
+    </main>
+    <Footer locale={locale} updated={updated} />
+    {statsSite && <script>
+      import "../scripts/analytics";
+    </script>}
+  </body>
+</html>

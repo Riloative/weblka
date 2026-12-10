@@ -1,0 +1,88 @@
+---
+import Base from "../../layouts/Base.astro";
+import Media from "../Media.astro";
+import PageHero from "../page/PageHero.astro";
+import { enPath, ltPath, news, newsIsSample, yearOf } from "../../data/news";
+import { formatDate, t, type Locale } from "../../lib/i18n";
+import { ROUTE_LABELS } from "../../lib/route-labels";
+import { href } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+// English shows only the curated selection that has an English version (D10).
+const items = news
+  .filter((n) => locale === "lt" || n.en)
+  .map((n) => ({
+    date: n.date,
+    year: yearOf(n),
+    tone: n.tone,
+    image: n.image,
+    title: locale === "lt" ? n.title : (n.en?.title ?? n.title),
+    lead: locale === "lt" ? n.lead : (n.en?.lead ?? n.lead),
+    url: locale === "lt" ? ltPath(n) : `/en${enPath(n)}`,
+  }));
+const years = [...new Set(items.map((i) => i.year))];
+---
+
+<Base locale={locale} route="news" title={t(locale, "news.listTitle")} noindex={newsIsSample}>
+  <PageHero
+    locale={locale}
+    eyebrow={t(locale, "news.eyebrow")}
+    title={t(locale, "news.listTitle")}
+    tone="ink"
+    compact
+  >
+    <nav aria-label={t(locale, "news.byYear")}>
+      <ul class="chips" role="list">
+        {years.map((y) => (
+          <li>
+            <a href={`#y-${y}`}>{y}</a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  </PageHero>
+  <div class="sec">
+    <div class="wrap">
+      <p class="news-also">
+        <a class="more" href={href("events", locale)}>
+          {t(locale, ROUTE_LABELS.events)}
+        </a>
+        <a class="more" href={href("videos", locale)}>
+          {t(locale, ROUTE_LABELS.videos)}
+        </a>
+      </p>
+      {newsIsSample && <p class="muted sample-note">{t(locale, "news.sampleNotice")}</p>}
+      {years.map((y) => (
+        <section class="news-year" aria-labelledby={`y-${y}`}>
+          <h2 id={`y-${y}`}>{y}</h2>
+          <ul class="news-list" role="list">
+            {items
+              .filter((i) => i.year === y)
+              .map((i) => (
+                <li>
+                  <article>
+                    <a href={i.url} class="news-card">
+                      <Media
+                        tone={i.tone}
+                        ratio="16/10"
+                        label={t(locale, "media.placeholder")}
+                        image={i.image}
+                        sizes="(min-width: 64rem) 30vw, (min-width: 40rem) 46vw, 100vw"
+                        decorative
+                      />
+                      <time datetime={i.date}>{formatDate(new Date(i.date), locale)}</time>
+                      <h3>{i.title}</h3>
+                      <p class="muted">{i.lead}</p>
+                    </a>
+                  </article>
+                </li>
+              ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </div>
+</Base>

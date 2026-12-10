@@ -1,0 +1,63 @@
+/* E1 "Naktis": E's palette; admission steps pin and slide horizontally as the visitor scrolls down.
+   Without scroll-driven animation support, or with reduced motion, the steps are a plain vertical list. */
+
+/* Hero word drifts sideways with page scroll (decorative) */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    .hero-word { animation: drift linear both; animation-timeline: scroll(root); animation-range: 0 100vh; }
+    @keyframes drift { from { transform: translateX(-50%); } to { transform: translateX(-75%); } }
+  }
+}
+
+/* Base (fallback) layout */
+.pin { background: linear-gradient(180deg, var(--bg), #1f000f 30%, #1f000f 70%, var(--bg)); padding-block: var(--space-3xl); }
+.pin-head, .pin-track, .pin-foot { width: min(100% - 2 * var(--gutter), var(--container)); margin-inline: auto; }
+.pin-head { display: grid; gap: var(--space-l); margin-bottom: var(--space-xl); }
+.pin-head h2 { font-size: clamp(2.4rem, 1rem + 5vw, 6rem); }
+.pin-meta { display: grid; gap: var(--space-m); align-content: end; }
+.pin .progress { display: block; }
+.path-intro { color: var(--muted); }
+.pin-track { display: grid; gap: var(--space-m); }
+.panel { display: grid; border-radius: 24px; border: 1px solid var(--rule); background: rgb(255 255 255 / 0.035); overflow: hidden; }
+.panel-media { aspect-ratio: 16 / 10; }
+.panel-body { padding: var(--space-xl) var(--space-l); display: flex; flex-direction: column; justify-content: center; gap: var(--space-s); }
+.panel .step-n { display: block; font-size: clamp(4.5rem, 2.5rem + 8vw, 10rem); font-weight: 700; line-height: 0.8; letter-spacing: -0.06em; color: transparent; -webkit-text-stroke: 1.5px var(--lka-gold); margin-bottom: var(--space-m); }
+.panel h3 { font-size: clamp(1.8rem, 1rem + 2.6vw, 3.2rem); }
+.panel p { color: var(--muted); max-width: 40ch; }
+.panel .date { color: var(--lka-gold); font-weight: 700; }
+.pin-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-m); margin-top: var(--space-l); }
+.scroll-hint { display: none; color: var(--lka-gold); font-weight: 700; font-size: var(--step--1); letter-spacing: 0.1em; text-transform: uppercase; }
+@media (min-width: 48rem) {
+  .panel { grid-template-columns: 1.1fr 1fr; }
+  .panel-media { aspect-ratio: auto; min-height: 22rem; }
+}
+@media (min-width: 64rem) { .pin-head { grid-template-columns: 1fr 1fr; align-items: end; } }
+
+/* Enhanced: pinned horizontal scroll */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .pin--h { height: 420vh; padding: 0; view-timeline-name: --pin; }
+    .pin--h .pin-sticky { position: sticky; top: 64px; height: calc(100svh - 64px); display: flex; flex-direction: column; justify-content: center; gap: clamp(1rem, 3vh, 2rem); overflow: hidden; }
+    .pin--h .pin-head { margin-bottom: 0; }
+    .pin--h .pin-head h2 { font-size: clamp(2.2rem, 1rem + 4vw, 5rem); }
+    .pin--h .pin-track { display: flex; width: max-content; margin: 0; padding-inline: var(--gutter); gap: var(--space-l); animation: pin-slide linear both; animation-timeline: --pin; animation-range: contain 0% contain 100%; }
+    .pin--h .panel { width: min(84vw, 62rem); height: min(56svh, 32rem); }
+    .pin--h .panel-media { min-height: 0; height: 100%; }
+    .pin--h .progress span { animation: pin-grow linear both; animation-timeline: --pin; animation-range: contain 0% contain 100%; }
+    .pin--h .scroll-hint { display: block; }
+    @keyframes pin-slide { to { transform: translateX(calc(-100% + 100vw)); } }
+    @keyframes pin-grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @media (max-width: 47.99rem) {
+      .pin--h .panel { grid-template-rows: 36% 1fr; height: min(50svh, 30rem); }
+      .pin--h .panel-media { aspect-ratio: auto; }
+      .pin--h .panel-body { padding: var(--space-l); justify-content: start; }
+      .pin--h .panel .step-n { font-size: 4rem; margin-bottom: var(--space-xs); }
+      .pin--h .panel h3 { font-size: 1.55rem; }
+      .pin--h .path-intro { display: none; }
+      .pin--h .pin-meta .btn { min-height: 46px; justify-self: start; }
+      .pin--h .pin-head { gap: var(--space-s); }
+      .pin--h .pin-foot { margin-top: 0; font-size: var(--step--1); }
+      .pin--h .scroll-hint { display: none; }
+    }
+  }
+}

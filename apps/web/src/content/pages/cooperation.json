@@ -1,0 +1,197 @@
+{
+  "route": "cooperation",
+  "sources": [
+    "/bendradarbiavimas/",
+    "/tarpinstitucinis-bendradarbiavimas/",
+    "/tarptautiskumas/",
+    "/dvisalis-bendradarbiavimas/"
+  ],
+  "lt": {
+    "intro": "LKA bendradarbiauja su valstybės institucijomis, nevyriausybinėmis organizacijomis, Lietuvos mokyklomis ir universitetais, užsienio karinėmis mokymo įstaigomis.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Lietuvoje"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA nuolat stiprina bendradarbiavimą su Lietuvos mokyklomis ir universitetais. Jis apima bendras mokymosi ir praktikos veiklas, patalpų suteikimą mokymams, karinius ir akademinius seminarus bei konferencijas."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA dalijasi patirtimi su švietimo ir gynybos sektoriaus atstovais – taip jie įgyja ir teorinių žinių, ir praktinių įgūdžių. Ypač daug dėmesio skiriama moksleiviams ir studentams įtraukti į karinius mokymus ir vadovavimo programas, kad būtų ugdomi būsimi lyderiai. Viena tokių programų – ",
+          {
+            "s": "Jaunesniųjų karininkų vadų mokymai",
+            "r": "jkvm"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Toks bendradarbiavimas padeda tobulėti LKA ir jos partneriams, skatina aukštojo mokslo plėtrą ir stiprina visuomenės supratimą apie nacionalinį saugumą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA vyksta daug renginių: susitikimai su žymiais žmonėmis, knygų ir filmų pristatymai, parodų atidarymai, Atvirų durų dienos, ekskursijos moksleiviams ir studentams. Apie kursus ir mokymus – puslapyje ",
+          {
+            "s": "„Parama krašto apsaugos sistemai ir visuomenei“",
+            "r": "support"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Su užsienio partneriais"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariūnai ir karininkai dalyvauja užsienio šalių rengiamose tarptautinėse savaitėse, LKA lankosi kitų šalių kariūnai. LKA rengiami tarptautiniai anglų kalbos ir karjeros kursai, kuriuose kartu su Lietuvos kariuomenės atstovais mokosi užsienio šalių karininkai."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "Dvišalių susitarimų partneriai",
+        "head": true,
+        "rows": [
+          [["Kryptis"], ["Partneriai"], ["Veiklos"]],
+          [
+            ["Baltijos regionas"],
+            [
+              "Estijos karo akademija, Latvijos nacionalinė gynybos akademija, Baltijos gynybos koledžas, Generolo Tado Kosciuškos sausumos pajėgų karo akademija"
+            ],
+            ["Kariūnų, karių ir akademinio personalo mainai, mokslo publikacijos"]
+          ],
+          [
+            ["NATO"],
+            [
+              "JAV karo akademija (West Point), Šiaurės Džordžijos universitetas, Virdžinijos karo institutas"
+            ],
+            ["LKA kariūnų studijos ir pratybos JAV karo universitetuose"]
+          ],
+          [
+            ["Parama Ukrainai"],
+            ["Odesos karo akademija, Ukrainos karo akademija, Žytomyro S. P. Koroliovo karo institutas"],
+            [
+              "Partnerių kariūnų priėmimas į tarptautinių semestrų studijas ir LKA tarptautinius renginius, anglų kalbos mokymas"
+            ]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Apie kariūnų ir personalo mainus – puslapyje ",
+          {
+            "s": "„Tarptautinės studijos ir „Erasmus+“",
+            "r": "international"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "nuotraukos bus pridėtos vėliau"
+      }
+    ]
+  },
+  "en": {
+    "intro": "LKA cooperates with state institutions, non-governmental organisations, Lithuanian schools and universities, and military education institutions abroad.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "In Lithuania"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA keeps strengthening its cooperation with Lithuanian schools and universities. It includes joint learning and practice activities, provision of facilities for training, and military and academic seminars and conferences."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA shares its experience with representatives of the education and defence sectors, helping them gain both theoretical knowledge and practical skills. Particular attention is paid to involving school pupils and students in military training and leadership programmes, in order to develop future leaders."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Such cooperation helps LKA and its partners improve, promotes the development of higher education and strengthens public understanding of national security."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA hosts many events: meetings with well-known people, book and film presentations, exhibition openings, Open Days, and excursions for school pupils and students."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "With partners abroad"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Cadets and officers take part in international weeks organised in other countries, and cadets from other countries visit LKA. LKA also runs international English language and career courses, where officers from other countries study alongside members of the Lithuanian Armed Forces."
+        ]
+      },
+      {
+        "t": "table",
+        "caption": "Partners under bilateral agreements",
+        "head": true,
+        "rows": [
+          [["Area"], ["Partners"], ["Activities"]],
+          [
+            ["Baltic region"],
+            [
+              "Estonian Military Academy, National Defence Academy of Latvia, Baltic Defence College, General Tadeusz Kościuszko Military University of Land Forces"
+            ],
+            ["Exchanges of cadets, military personnel and academic staff; research publications"]
+          ],
+          [
+            ["NATO"],
+            [
+              "United States Military Academy (West Point), University of North Georgia, Virginia Military Institute"
+            ],
+            ["Studies and exercises of LKA cadets at US military universities"]
+          ],
+          [
+            ["Support for Ukraine"],
+            ["Odesa Military Academy, Ukrainian Military Academy, Zhytomyr S. P. Korolev Military Institute"],
+            [
+              "Admission of partner cadets to international semesters and LKA international events; English language teaching"
+            ]
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "For cadet and staff exchanges see ",
+          {
+            "s": "International studies and Erasmus+",
+            "r": "international"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "photographs will be added later"
+      }
+    ]
+  }
+}

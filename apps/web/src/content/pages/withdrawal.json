@@ -1,0 +1,159 @@
+{
+  "route": "withdrawal",
+  "sources": ["/studiju-nutraukimas/"],
+  "lt": {
+    "intro": "Ką svarbu žinoti prieš stojant: kada studijas galima nutraukti be finansinių įsipareigojimų ir kada tenka atlyginti mokymo išlaidas.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Finansiniai įsipareigojimai"
+      },
+      {
+        "t": "table",
+        "caption": "Kada reikia atlyginti mokymo išlaidas",
+        "head": true,
+        "rows": [
+          [["Atvejis"], ["Finansiniai įsipareigojimai"]],
+          [["Kariūnas pats nusprendžia netęsti studijų iki antro kurso pradžios"], ["Nėra"]],
+          [
+            ["Kariūnas pats nusprendžia netęsti studijų vėliau"],
+            ["Privalo atlyginti mokymo išlaidas, išskyrus pirmo kurso"]
+          ],
+          [["Kariūnas pašalinamas iš LKA"], ["Privalo atlyginti mokymo išlaidas, išskyrus pirmo kurso"]],
+          [["Kariūnas atleidžiamas iš LKA"], ["Nėra"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kada kariūnas pašalinamas"
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Už nepažangumą, įskaitant karinio rengimo programos ir fizinio rengimo dalyko skolas."],
+          ["Netekęs Lietuvos Respublikos pilietybės."],
+          [
+            "Įsiteisėjus teismo nuosprendžiui, kuriuo jis nuteisiamas už tyčinį nusikaltimą arba jam skiriama bausmė, dėl kurios negalima tęsti studijų."
+          ],
+          ["Pažeidęs Akademijos etikos kodekso nuostatas."],
+          ["Už drausmės pažeidimus Lietuvos kariuomenės drausmės statute nustatytais atvejais."],
+          [
+            "Dėl savo kaltės netekęs teisės susipažinti su įslaptinta informacija ir ja naudotis arba kai tokia teisė jam negali būti suteikta."
+          ],
+          ["Nutraukęs studijas ar karinį rengimą dėl svarbiomis nepripažintų aplinkybių."],
+          ["Negrįžęs po akademinių atostogų."],
+          [
+            "Pašalintas iš Lietuvos aukštosios mokyklos, į kurią buvo išsiųstas studijuoti ir įgyti krašto apsaugos sistemai reikalingos specialybės."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kada kariūnas atleidžiamas"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Negali tęsti kariūno tarnybos dėl sveikatos būklės (karinės medicinos ekspertizės komisijos sprendimu)."
+          ],
+          ["Du kartus per studijų laikotarpį atestuojamas neigiamai."],
+          ["Iki antrųjų studijų metų pradžios pats nusprendžia netęsti studijų."],
+          [
+            "Pateikia rašytinį prašymą dėl šeimos nario – sutuoktinio, vaiko (įvaikio), motinos, tėvo (įmotės, įtėvio) – mirties."
+          ],
+          ["Dėl kitų svarbiomis pripažintų, nuo kariūno valios nepriklausančių ir nepašalinamų aplinkybių."]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "kaip apskaičiuojamos atlygintinos mokymo išlaidos, senojoje svetainėje nenurodyta: patikslins LKA"
+      }
+    ]
+  },
+  "en": {
+    "intro": "What it is important to know before applying: when studies can be ended without financial obligations and when training costs have to be repaid.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Financial obligations"
+      },
+      {
+        "t": "table",
+        "caption": "When training costs have to be repaid",
+        "head": true,
+        "rows": [
+          [["Case"], ["Financial obligations"]],
+          [["The cadet decides not to continue before the start of the second year"], ["None"]],
+          [
+            ["The cadet decides not to continue later"],
+            ["Must repay the training costs, except those of the first year"]
+          ],
+          [
+            ["The cadet is expelled from LKA"],
+            ["Must repay the training costs, except those of the first year"]
+          ],
+          [["The cadet is discharged from LKA"], ["None"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "When a cadet is expelled"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "For failing academically, including outstanding requirements in the military training programme and in physical training."
+          ],
+          ["On losing the citizenship of the Republic of Lithuania."],
+          [
+            "When a court judgment takes effect convicting the cadet of an intentional crime or imposing a penalty that makes it impossible to continue studies."
+          ],
+          ["For breaching the provisions of the academy's Code of Ethics."],
+          [
+            "For disciplinary offences in the cases laid down in the Disciplinary Statute of the Lithuanian Armed Forces."
+          ],
+          [
+            "On losing, through their own fault, the right to access and use classified information, or when such a right cannot be granted."
+          ],
+          ["On breaking off studies or military training for reasons not recognised as important."],
+          ["On failing to return after academic leave."],
+          [
+            "On being expelled from the Lithuanian higher education institution to which the cadet was sent to study and gain a speciality needed by the national defence system."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "When a cadet is discharged"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Cannot continue cadet service because of their state of health (by decision of the military medical examination board)."
+          ],
+          ["Is assessed negatively twice during the period of study."],
+          ["Decides not to continue before the start of the second year of study."],
+          [
+            "Submits a written request on the death of a family member – spouse, child (adopted child), mother, father (adoptive mother, adoptive father)."
+          ],
+          [
+            "Because of other circumstances recognised as important, beyond the cadet's control and impossible to remove."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the previous website did not say how the training costs to be repaid are calculated; LKA will confirm"
+      }
+    ]
+  }
+}

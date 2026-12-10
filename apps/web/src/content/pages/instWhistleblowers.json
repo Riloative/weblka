@@ -1,0 +1,351 @@
+{
+  "route": "instWhistleblowers",
+  "sources": ["/praneseju-apsauga/", "/pranesk-apie-korupcija/"],
+  "lt": {
+    "intro": "Jei LKA ar kitoje krašto apsaugos sistemos institucijoje susidūrei su pažeidimu, apie jį gali pranešti konfidencialiai.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip pranešti"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Užpildyk pranešimo apie pažeidimą formą ir atsiųsk ją el. paštu ",
+          {
+            "s": "pranesk@kam.lt",
+            "a": "mailto:pranesk@kam.lt"
+          },
+          ". Krašto apsaugos sistemos (KAS) vidinį informacijos apie pažeidimus teikimo kanalą administruoja Krašto apsaugos ministerijos Korupcijos prevencijos ir tyrimų skyrius. Daugiau – ",
+          {
+            "s": "Krašto apsaugos ministerijos svetainėje",
+            "a": "https://kam.lt/praneseju-apsauga-informacijos-apie-pazeidimus-teikimas/"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pranešimą taip pat galima pateikti ",
+          {
+            "s": "Lietuvos Respublikos prokuratūrai",
+            "a": "https://www.prokuraturos.lt/lt/praneseju-apsauga/5954"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "pranešimo apie pažeidimą forma bus pridėta, kai bus keliami dokumentai"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas gali pranešti"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Esami ir buvę kariai, darbuotojai ir asmenys, sutartiniais santykiais (konsultavimo, rangos, stažuotės, praktikos, savanorystės ir pan.) susiję su LKA ar kitomis KAS institucijomis."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pagal Pranešėjų apsaugos įstatymą informaciją apie pažeidimą pateikiantis asmuo – fizinis asmuo, kuris apie pažeidimą įstaigoje sužinojo iš turimų ar turėtų tarnybos, darbo ar sutartinių santykių su ta įstaiga arba įdarbinimo ar kitų ikisutartinių santykių metu. Tai gali būti ir savarankiškai dirbantis asmuo, akcininkas, įmonės administracinio, valdymo ar priežiūros organo narys, savanoris, apmokamas ar neapmokamas stažuotojas, taip pat asmuo, dirbantis prižiūrint ir vadovaujant rangovams, subrangovams ar tiekėjams."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Apie ką pranešti"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Apie LKA ar kitose KAS institucijose galbūt rengiamą, daromą ar padarytą nusikalstamą veiką, administracinį nusižengimą, tarnybinį nusižengimą ar darbo pareigų pažeidimą, šiurkštų privalomų profesinės etikos normų pažeidimą ar kitą grėsmę viešajam interesui keliantį arba jį pažeidžiantį teisės pažeidimą, apie kurį sužinojai iš tarnybos, darbo ar sutartinių santykių."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Informacija teikiama dėl:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["pavojaus visuomenės saugumui ar sveikatai, asmens gyvybei ar sveikatai;"],
+          ["pavojaus aplinkai;"],
+          [
+            "kliudymo teisėsaugos institucijų tyrimams ar teismams vykdant teisingumą arba neteisėto poveikio jiems;"
+          ],
+          ["neteisėtos veiklos finansavimo;"],
+          ["neteisėto ar neskaidraus viešųjų lėšų ar turto naudojimo;"],
+          ["neteisėtu būdu įgyto turto;"],
+          ["padaryto pažeidimo padarinių slėpimo, trukdymo nustatyti padarinių mastą;"],
+          ["kito grėsmę viešajam interesui keliančio arba jį pažeidžiančio teisės pažeidimo."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Informacijos pateikimas siekiant apginti išskirtinai asmeninius interesus nelaikomas pranešimu."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Konfidencialumas ir apsauga"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Informaciją apie pažeidimą pateikusio asmens konfidencialumas užtikrinamas nepaisant to, kokie yra tyrimo rezultatai. Konfidencialumo nebūtina užtikrinti, kai to raštu prašo pats informaciją pateikęs asmuo arba kai žinoma, kad jo pateikta informacija yra melaginga."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Pateikusiems informaciją apie pažeidimus gali būti taikomos apsaugos, skatinimo ir pagalbos priemonės, nustatytos ",
+          {
+            "s": "Pranešėjų apsaugos įstatyme",
+            "a": "https://www.e-tar.lt/portal/lt/legalAct/2986b360db3611e7910a89ac20768b0f/LkUuyHnlnl"
+          },
+          " ir ",
+          {
+            "s": "kituose teisės aktuose",
+            "a": "https://www.prokuraturos.lt/lt/praneseju-apsauga/5954"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Už šmeižtą, melagingą kito asmens kaltinimą padarius nusikalstamą veiką, valstybės, tarnybos ar profesinės paslapties atskleidimą numatyta teisinė atsakomybė."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Teisinis pagrindas"
+      },
+      {
+        "t": "p",
+        "c": [
+          {
+            "s": "Pranešėjų apsaugos įstatymas",
+            "a": "https://www.e-tar.lt/portal/lt/legalAct/2986b360db3611e7910a89ac20768b0f/asr"
+          },
+          " įtvirtina asmenų, pateikusių informaciją apie pažeidimą įstaigoje, su kuria juos sieja ar siejo tarnybos, darbo ar sutartiniai santykiai, apsaugos mechanizmą. Jis nustato šių asmenų teises ir pareigas, teisinės apsaugos pagrindus ir formas, apsaugos, skatinimo ir pagalbos priemones."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Informacijos apie teisės pažeidimus teikimą ir administravimą KAS institucijose, taip pat ir LKA, reglamentuoja krašto apsaugos ministro 2023 m. sausio 2 d. įsakymu Nr. V-2 patvirtintas ",
+          {
+            "s": "Pranešėjų apsaugos įgyvendinimo krašto apsaugos sistemoje tvarkos aprašas",
+            "a": "https://www.teisesakturegistras.lt/portal/lt/legalAct/f3644e908b5d11ed8df094f359a60216"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Kiti pranešėjui aktualūs teisės aktai:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Pranešimų apie pažeidimus įstaigose pateikimo Lietuvos Respublikos prokuratūrai tvarkos aprašas",
+              "a": "https://www.e-tar.lt/portal/lt/legalAct/ad3c8de0784a11e8ae2bfd1913d66d57"
+            }
+          ],
+          [
+            {
+              "s": "Nutarimas dėl Pranešėjų apsaugos įstatymo įgyvendinimo",
+              "a": "https://e-tar.lt/portal/lt/legalAct/c5d99180ed8a11e88568e724760eeafa"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "If you have come across a breach at LKA or another institution of the national defence system, you can report it confidentially.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "How to report"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Fill in the breach report form and send it by e-mail to ",
+          {
+            "s": "pranesk@kam.lt",
+            "a": "mailto:pranesk@kam.lt"
+          },
+          ". The internal channel of the national defence system for reporting breaches is administered by the Corruption Prevention and Investigation Section of the Ministry of National Defence. More on the ",
+          {
+            "s": "website of the Ministry of National Defence (in Lithuanian)",
+            "a": "https://kam.lt/praneseju-apsauga-informacijos-apie-pazeidimus-teikimas/"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "A report can also be made to the ",
+          {
+            "s": "Prosecution Service of the Republic of Lithuania (in Lithuanian)",
+            "a": "https://www.prokuraturos.lt/lt/praneseju-apsauga/5954"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the breach report form will be added when documents are moved"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Who can report"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Current and former soldiers, employees and persons connected with LKA or other institutions of the national defence system by contractual relations (consultancy, contracting, traineeship, practice, volunteering and the like)."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Under the Law on the Protection of Whistleblowers, a person reporting a breach is a natural person who learned of the breach at an institution from their current or past service, employment or contractual relations with that institution, or during recruitment or other pre-contractual relations. This may also be a self-employed person, a shareholder, a member of a company's administrative, management or supervisory body, a volunteer, a paid or unpaid trainee, or a person working under the supervision and direction of contractors, subcontractors or suppliers."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "What to report"
+      },
+      {
+        "t": "p",
+        "c": [
+          "A criminal act, administrative offence, official misconduct or breach of work duties, a gross breach of binding norms of professional ethics, or another breach of law that threatens or harms the public interest, which may be being prepared, is being committed or has been committed at LKA or other institutions of the national defence system and which you learned of from service, employment or contractual relations."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Information is reported about:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["danger to public safety or health, or to a person's life or health;"],
+          ["danger to the environment;"],
+          [
+            "obstructing investigations by law enforcement institutions or courts administering justice, or unlawful influence on them;"
+          ],
+          ["financing of unlawful activity;"],
+          ["unlawful or non-transparent use of public funds or property;"],
+          ["property acquired unlawfully;"],
+          ["hiding the consequences of a breach or hindering the establishment of their extent;"],
+          ["another breach of law that threatens or harms the public interest."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Giving information solely to defend personal interests is not treated as a report."]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Confidentiality and protection"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The confidentiality of a person who has reported a breach is ensured whatever the results of the investigation. Confidentiality need not be ensured when the person who gave the information asks for this in writing, or when it is known that the information they gave is false."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Measures of protection, encouragement and assistance laid down in the ",
+          {
+            "s": "Law on the Protection of Whistleblowers (in Lithuanian)",
+            "a": "https://www.e-tar.lt/portal/lt/legalAct/2986b360db3611e7910a89ac20768b0f/LkUuyHnlnl"
+          },
+          " and ",
+          {
+            "s": "other legal acts (in Lithuanian)",
+            "a": "https://www.prokuraturos.lt/lt/praneseju-apsauga/5954"
+          },
+          " may be applied to those who have reported breaches."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Legal liability is provided for defamation, for falsely accusing another person of a criminal act, and for disclosing a state, official or professional secret."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Legal basis"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The ",
+          {
+            "s": "Law on the Protection of Whistleblowers (in Lithuanian)",
+            "a": "https://www.e-tar.lt/portal/lt/legalAct/2986b360db3611e7910a89ac20768b0f/asr"
+          },
+          " establishes the mechanism for protecting persons who have reported a breach at an institution with which they have or had service, employment or contractual relations. It lays down these persons' rights and duties, the grounds and forms of legal protection, and the measures of protection, encouragement and assistance."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The reporting and handling of information about breaches of law in institutions of the national defence system, including LKA, is governed by the ",
+          {
+            "s": "Description of the Procedure for Implementing Whistleblower Protection in the National Defence System (in Lithuanian)",
+            "a": "https://www.teisesakturegistras.lt/portal/lt/legalAct/f3644e908b5d11ed8df094f359a60216"
+          },
+          ", approved by order No. V-2 of the Minister of National Defence of 2 January 2023."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Other legal acts relevant to a whistleblower (in Lithuanian):"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Description of the Procedure for Submitting Reports of Breaches in Institutions to the Prosecution Service of the Republic of Lithuania",
+              "a": "https://www.e-tar.lt/portal/lt/legalAct/ad3c8de0784a11e8ae2bfd1913d66d57"
+            }
+          ],
+          [
+            {
+              "s": "Resolution on the Implementation of the Law on the Protection of Whistleblowers",
+              "a": "https://e-tar.lt/portal/lt/legalAct/c5d99180ed8a11e88568e724760eeafa"
+            }
+          ]
+        ]
+      }
+    ]
+  }
+}

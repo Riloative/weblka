@@ -1,0 +1,134 @@
+{
+  "route": "instCareers",
+  "sources": ["/konkursai-eiti-pareigas/", "/akademinis-personalas/", "/neakademinis-personalas/"],
+  "lt": {
+    "intro": "LKA dirba dėstytojai, mokslo darbuotojai, kariai ir civiliai specialistai.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kur skelbiamos laisvos pareigos"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Konkursai eiti pareigas.",
+              "b": true
+            },
+            " Skelbiami Valstybės tarnybos portale ",
+            {
+              "s": "dirbuvalstybei.vva.lt",
+              "a": "https://dirbuvalstybei.vva.lt"
+            },
+            ". Dokumentai teikiami elektroniniu būdu per portalo prašymo teikimo modulį iki skelbime nurodytos dienos."
+          ],
+          [
+            {
+              "s": "Akademinis personalas.",
+              "b": true
+            },
+            " LKA skelbia laisvų dėstytojų ir mokslo darbuotojų pareigybių suvestinę."
+          ],
+          [
+            {
+              "s": "Neakademinis personalas.",
+              "b": true
+            },
+            " LKA skelbia laisvų neakademinių pareigybių suvestinę ir atskirus atrankų skelbimus."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "laisvų pareigybių suvestinės ir galiojantys skelbimai bus skelbiami, kai bus keliami dokumentai ir naujienos; senosios svetainės skelbimai, kurių terminas pasibaigęs, neperkelti"
+      },
+      {
+        "t": "gap",
+        "c": "personalo specialistų kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kandidatų asmens duomenys"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kaip LKA tvarko kandidatų duomenis, aprašyta skyriuje ",
+          {
+            "s": "„Asmens duomenų apsauga“",
+            "r": "instDataProtection"
+          },
+          "."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "Lecturers, researchers, soldiers and civilian specialists work at LKA.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Where vacancies are published"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Competitions for posts.",
+              "b": true
+            },
+            " Published on the civil service portal ",
+            {
+              "s": "dirbuvalstybei.vva.lt",
+              "a": "https://dirbuvalstybei.vva.lt"
+            },
+            " (in Lithuanian). Documents are submitted electronically through the portal's application module by the date given in the notice."
+          ],
+          [
+            {
+              "s": "Academic staff.",
+              "b": true
+            },
+            " LKA publishes a summary of vacant posts for lecturers and researchers."
+          ],
+          [
+            {
+              "s": "Non-academic staff.",
+              "b": true
+            },
+            " LKA publishes a summary of vacant non-academic posts and separate selection notices."
+          ]
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the summaries of vacant posts and current notices will be published when documents and news are moved; notices from the previous website whose deadline has passed have not been brought over"
+      },
+      {
+        "t": "gap",
+        "c": "the contacts of the personnel specialists will be added once LKA agrees to publish them"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Candidates' personal data"
+      },
+      {
+        "t": "p",
+        "c": [
+          "How LKA processes candidates' data is described in the section ",
+          {
+            "s": "Personal data protection",
+            "r": "instDataProtection"
+          },
+          "."
+        ]
+      }
+    ]
+  }
+}

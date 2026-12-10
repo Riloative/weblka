@@ -1,0 +1,718 @@
+{
+  "route": "doctorate",
+  "sources": ["/doktorantura/", "/politikos-mokslai/"],
+  "lt": {
+    "intro": "Jungtinė politikos mokslų doktorantūra: ketveri metai studijų, mokslinių tyrimų ir disertacijos rengimo.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "LKA politikos mokslų krypties doktorantūrą vykdo kartu su Vytauto Didžiojo universitetu (koordinuojanti institucija), Kauno technologijos universitetu ir Klaipėdos universitetu. Doktorantūra rengia aukštos kvalifikacijos mokslininkus, universitetų dėstytojus, analitikus ir ekspertus."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Pagrindiniai duomenys"
+      },
+      {
+        "t": "table",
+        "caption": "Politikos mokslų doktorantūros duomenys",
+        "rows": [
+          [["Mokslo sritis"], ["Socialiniai mokslai"]],
+          [["Mokslo kryptis"], ["Politikos mokslai (S 002)"]],
+          [["Suteikiamas laipsnis"], ["Socialinių mokslų srities politikos mokslų krypties mokslų daktaras"]],
+          [["Studijų forma ir trukmė"], ["Nuolatinės, 4 metai"]],
+          [
+            ["Reikalingas išsilavinimas"],
+            ["Magistro kvalifikacinis laipsnis arba jam prilygintas aukštasis išsilavinimas"]
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Ką apima doktorantūra"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Privalomi studijų dalykai (moduliai), kuriuos skiria doktorantūros komitetas. Jie suteikia esmines krypties žinias."
+          ],
+          [
+            "Laisvai pasirenkami krypties ar gilinamieji dalykai, leidžiantys pritaikyti studijas asmeniniams poreikiams."
+          ],
+          ["Moksliniai tyrimai, straipsnių rašymas, pranešimai konferencijose ir disertacijos rengimas."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Doktorantams sudaromos sąlygos gilinti teorines ir metodologines žinias seminaruose ir stažuotėse, atlikti savarankiškus tyrimus, dalyvauti mokslo projektuose, skaityti paskaitas ir vesti seminarus kariūnams bei studentams."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas gali stoti"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Atvirojo konkurso tvarka priimami krašto apsaugos sistemos profesinės karo tarnybos kariai, valstybės tarnautojai ir darbuotojai, dirbantys pagal darbo sutartis, kurie:"
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["yra baigę antrosios pakopos studijas ir įgiję magistro kvalifikacinį laipsnį;"],
+          [
+            "yra gavę LKA Politikos mokslų krypties doktorantūros kolegijos išvadą, kad tyrimo pasiūlymas (tematika) atitinka doktorantūros programos tikslus;"
+          ],
+          [
+            "turi leidimą stoti: profesinės karo tarnybos kariai – Lietuvos kariuomenės vado sprendimą, valstybės tarnautojai ir darbuotojai – krašto apsaugos ministro arba jo įgalioto asmens sprendimą."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Dėl tyrimo pasiūlymo konsultuoja kolegijos nariai; išvadas jie teikia iki einamųjų metų birželio 15 d."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Stojimo eiga"
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "Leidimas stoti.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Prašymas.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Dokumentų pateikimas.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Motyvacinis pokalbis.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Konkursinis balas.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Atranka.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Studijų sutartis.",
+              "b": true
+            }
+          ]
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "2026 m. priėmimo terminai",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Prašymai dėl leidimo stoti renkami padalinių personalo skyriuose iki 2026 m. gegužės 31 d."
+                  ],
+                  [
+                    "Iki tos pačios dienos teikiamas prašymas įvertinti siūlomos disertacijos temos aktualumą."
+                  ],
+                  ["Sprendimas leisti stoti priimamas iki 2026 m. birželio 30 d."],
+                  ["Prašymai dalyvauti konkurse priimami nuo 2026 m. gegužės 15 d. iki rugpjūčio 14 d."]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "2027 m. priėmimo sąlygos ir terminai bus paskelbti juos patvirtinus – pateiks LKA"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip organizuojama doktorantūra"
+      },
+      {
+        "t": "p",
+        "c": [
+          "2011 m. sausio 19 d. LKA su Vytauto Didžiojo, Kauno technologijos ir Klaipėdos universitetais sudarė bendros veiklos sutartį, ir nuo 2011–2012 mokslo metų jungtinė keturių universitetų politikos mokslų doktorantūra pradėjo darbą. Nuo 2012–2013 mokslo metų LKA kasmet turi valstybės finansuojamų doktorantūros vietų."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Jungtinis politikos mokslų doktorantūros komitetas",
+              "b": true
+            },
+            " (12 mokslininkų) atsako už doktorantūros turinį, kokybę, organizavimą ir vykdymą."
+          ],
+          [
+            {
+              "s": "Vytauto Didžiojo universitetas",
+              "b": true
+            },
+            " administruoja doktorantūros studijų eigą."
+          ],
+          [
+            {
+              "s": "LKA",
+              "b": true
+            },
+            " yra doktorantūros institucija, kurioje doktorantas studijuoja, atlieka tyrimus ir rengia disertaciją."
+          ],
+          [
+            {
+              "s": "LKA Mokslo projektų ir analizės centras",
+              "b": true
+            },
+            " koordinuoja ir organizuoja doktorantūros procesą."
+          ],
+          [
+            {
+              "s": "LKA Politikos mokslų krypties doktorantūros studijų kolegija",
+              "b": true
+            },
+            " prižiūri doktorantūros eigą, teikia metodinę pagalbą ir išvadas apie doktoranto rezultatus, organizuoja pirminius disertacijos svarstymus. Ji taip pat užtikrina, kad studijos, tyrimai ir disertacijos atitiktų krašto apsaugos sistemos poreikius."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Disertacijos gynimas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Daktaro disertacija ginama ir mokslo laipsnis suteikiamas Politikos mokslų krypties gynimo taryboje. Ji sudaroma konkrečiai disertacijai, kai ši užbaigta ir pateikta ginti."
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Dokumentai, kuriuos rengia doktorantas",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Prašymas LKA viršininkui leisti ginti daktaro disertaciją."],
+                  [
+                    "Disertacijos patikra dėl plagiato: disertacija ir santrauka įkeliamos į doktorantūros aplinką virtualioje mokymosi sistemoje."
+                  ],
+                  ["Gyvenimo, kūrybinės ir mokslo veiklos aprašymas."],
+                  ["Mokslinio vadovo ir konsultanto teikimas ginti disertaciją."],
+                  [
+                    "Disertacijos tema paskelbtų mokslinių straipsnių sąrašas ir kopijos (su žurnalo viršeliu ir turiniu)."
+                  ],
+                  ["Atspausdinta disertacija (1 egz.) ir jos santrauka (1 egz.)."],
+                  [
+                    "Disertacijos ir santraukos adresatų (bibliotekų, institucijų) sąrašas – ne mažiau kaip 15 adresatų. Jį doktorantas parengia pasitaręs su vadovu, pasirašo doktorantūros komiteto pirmininkas; pateikiamas 1,5 mėn. prieš gynimą."
+                  ],
+                  [
+                    "Pažymos iš doktorantūros institucijų bibliotekų apie disertacijos ir santraukos pateikimą."
+                  ],
+                  [
+                    "Disertacijos 1 egz. ir santraukos 2 egz. pristatomi ir į Lietuvos nacionalinę Martyno Mažvydo biblioteką."
+                  ],
+                  [
+                    "Disertacijos anotacija lietuvių ir anglų kalbomis (kiekviena iki 1500 spaudos ženklų), nurodant disertacijos pavadinimą, mokslo sritį ir kryptį abiem kalbomis."
+                  ],
+                  [
+                    "Per 2 savaites po viešo gynimo disertacija ir santrauka pateikiamos Lietuvos akademinėje elektroninėje bibliotekoje (eLABA)."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Dokumentai, kuriuos rengia LKA",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Priėmimo į doktorantūrą dokumentai."],
+                  [
+                    "LKA viršininko įsakymai (dėl vadovo ir konsultanto skyrimo, stipendijos, terminų atidėjimo)."
+                  ],
+                  ["Kasmetinės doktoranto atestacijos dokumentai."],
+                  [
+                    "Doktoranto studijų, mokslinių tyrimų, jų rezultatų skelbimo ir disertacijos rengimo programa."
+                  ],
+                  ["Egzaminų žiniaraščiai."],
+                  ["LKA viršininko įsakymas dėl disertacijos gynimo ir gynimo tarybos sudarymo."],
+                  ["Skelbimas apie viešą disertacijos gynimą."]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Kiti dokumentai",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Pirminių svarstymų protokolai, baigiamojo disertacijos įvertinimo protokolas, recenzentų atsiliepimai."
+                  ],
+                  ["Doktorantūros komiteto teikimas ginti disertaciją."],
+                  [
+                    "Gynimo tarybos narių sutikimai, jų mokslo darbų ir pastarųjų penkerių metų mokslinės veiklos sąrašai."
+                  ],
+                  ["Gynimo tarybos narių ir kiti atsiliepimai."],
+                  ["Disertacijos gynimo posėdžio protokolas ir garso įrašas."],
+                  ["Atsiskaitymas su LKA."]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Apgintos disertacijos"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "„Įstatymų leidžiamosios ir vykdomosios valdžios santykių poveikis visuotinės gynybos modelio įgyvendinimui Lietuvoje“"
+          ],
+          ["„Rusijos karinės transformacijos poveikis Baltijos šalių saugumo ir gynybos politikai“"],
+          ["„Kultūrinis veiksnys NATO valstybių karinės galios struktūroje“"],
+          ["„Karinio pokyčio identifikavimas karinėje mintyje: Rusijos karinių pajėgų atvejis“"],
+          ["„Gynybos valdysenos poveikis karinių struktūrų plėtrai: Latvijos atvejo studija (1990–2019 m.)“"],
+          [
+            "„Karinės organizacijos poveikis Rusijos politinės sistemos transformacijai į militokratinę V. Putino valdymo laikotarpiu“"
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kur kreiptis"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Mokslo projektų ir analizės centras: el. paštas ",
+          {
+            "s": "doktorantura@lka.lt",
+            "a": "mailto:doktorantura@lka.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "doktorantūros reglamentai, priėmimo taisyklės, prašymų formos, dalykų aprašai ir disertacijų tekstai bus pridėti vėliau"
+      },
+      {
+        "t": "gap",
+        "c": "ankstesnėje svetainėje tas pats padalinys vienur vadinamas Mokslo projektų ir analizės centru, kitur Mokslo projektų paramos skyriumi, o išvadą dėl tyrimo pasiūlymo teikia vienur „komitetas“, kitur „kolegija“ – patikslins LKA"
+      }
+    ]
+  },
+  "en": {
+    "intro": "Joint doctoral studies in political sciences: four years of study, research and work on the dissertation.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "LKA runs doctoral studies in the field of political sciences together with Vytautas Magnus University (the coordinating institution), Kaunas University of Technology and Klaipėda University. The doctoral studies educate highly qualified researchers, university lecturers, analysts and experts."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Key facts"
+      },
+      {
+        "t": "table",
+        "caption": "Details of the doctoral studies in political sciences",
+        "rows": [
+          [["Research area"], ["Social sciences"]],
+          [["Research field"], ["Political sciences (S 002)"]],
+          [
+            ["Degree awarded"],
+            ["Doctor of Science in the field of political sciences, area of social sciences"]
+          ],
+          [["Mode and duration of study"], ["Full-time, 4 years"]],
+          [["Education required"], ["A master's degree or equivalent higher education"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "What the doctoral studies include"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "Compulsory study subjects (modules) assigned by the doctoral committee. They give the essential knowledge of the field."
+          ],
+          [
+            "Elective subjects of the field or advanced subjects, which allow the studies to be fitted to personal needs."
+          ],
+          ["Research, writing articles, giving papers at conferences and preparing the dissertation."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Doctoral students are given the conditions to deepen their theoretical and methodological knowledge in seminars and on research visits, to carry out independent research, to take part in research projects, and to give lectures and lead seminars for cadets and students."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Who can apply"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Admission is by open competition and is open to soldiers of professional military service, civil servants and employees under employment contracts of the national defence system who:"
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["have completed second-cycle studies and hold a master's degree;"],
+          [
+            "have received a conclusion of the LKA Board of Doctoral Studies in Political Sciences that their research proposal (topic) meets the aims of the doctoral programme;"
+          ],
+          [
+            "have permission to apply: for soldiers of professional military service, a decision of the Commander of the Lithuanian Armed Forces; for civil servants and employees, a decision of the Minister of National Defence or a person authorised by the Minister."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Members of the Board advise on the research proposal; they give their conclusions by 15 June of the current year."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Admission steps"
+      },
+      {
+        "t": "list",
+        "ordered": true,
+        "items": [
+          [
+            {
+              "s": "Permission to apply.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Application.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Submitting documents.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Motivation interview.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Competitive score.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Selection.",
+              "b": true
+            }
+          ],
+          [
+            {
+              "s": "Study agreement.",
+              "b": true
+            }
+          ]
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Dates of the 2026 admission",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Requests for permission to apply are collected by the personnel sections of units until 31 May 2026."
+                  ],
+                  [
+                    "The request to assess the relevance of the proposed dissertation topic is submitted by the same date."
+                  ],
+                  ["The decision to allow applying is taken by 30 June 2026."],
+                  ["Applications to take part in the competition are accepted from 15 May to 14 August 2026."]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the conditions and dates of the 2027 admission will be published once approved; LKA will supply them"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "How the doctoral studies are organised"
+      },
+      {
+        "t": "p",
+        "c": [
+          "On 19 January 2011 LKA concluded a joint activity agreement with Vytautas Magnus University, Kaunas University of Technology and Klaipėda University, and from the 2011–2012 academic year the joint doctoral studies in political sciences of the four universities began work. Since the 2012–2013 academic year LKA has had state-funded doctoral places every year."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "The Joint Committee of Doctoral Studies in Political Sciences",
+              "b": true
+            },
+            " (12 researchers) is responsible for the content, quality, organisation and running of the doctoral studies."
+          ],
+          [
+            {
+              "s": "Vytautas Magnus University",
+              "b": true
+            },
+            " administers the course of the doctoral studies."
+          ],
+          [
+            {
+              "s": "LKA",
+              "b": true
+            },
+            " is the doctoral institution at which the doctoral student studies, does research and prepares the dissertation."
+          ],
+          [
+            {
+              "s": "The LKA Research Projects and Analysis Centre",
+              "b": true
+            },
+            " coordinates and organises the doctoral process."
+          ],
+          [
+            {
+              "s": "The LKA Board of Doctoral Studies in Political Sciences",
+              "b": true
+            },
+            " oversees the course of the doctoral studies, gives methodological help and conclusions on the doctoral student's results, and organises the preliminary discussions of the dissertation. It also makes sure that studies, research and dissertations meet the needs of the national defence system."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Defence of the dissertation"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The doctoral dissertation is defended and the degree awarded at the Defence Board in the field of political sciences. The Board is formed for a specific dissertation once it has been completed and submitted for defence."
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Documents prepared by the doctoral student",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["A request to the Chief of LKA for permission to defend the doctoral dissertation."],
+                  [
+                    "A plagiarism check of the dissertation: the dissertation and its summary are uploaded to the doctoral studies area of the virtual learning system."
+                  ],
+                  ["A description of life, creative work and research activity."],
+                  [
+                    "The recommendation of the supervisor and the consultant that the dissertation be defended."
+                  ],
+                  [
+                    "A list and copies of the research articles published on the topic of the dissertation (with the journal's cover and table of contents)."
+                  ],
+                  ["A printed dissertation (1 copy) and its summary (1 copy)."],
+                  [
+                    "A list of the addressees of the dissertation and summary (libraries, institutions) – at least 15 addressees. The doctoral student draws it up after consulting the supervisor, and the chair of the doctoral committee signs it; it is submitted 1.5 months before the defence."
+                  ],
+                  [
+                    "Certificates from the libraries of the doctoral institutions that the dissertation and summary have been deposited."
+                  ],
+                  [
+                    "1 copy of the dissertation and 2 copies of the summary are also delivered to the Martynas Mažvydas National Library of Lithuania."
+                  ],
+                  [
+                    "An abstract of the dissertation in Lithuanian and in English (each up to 1,500 characters), giving the title of the dissertation and the research area and field in both languages."
+                  ],
+                  [
+                    "Within 2 weeks of the public defence the dissertation and summary are deposited in the Lithuanian Academic Electronic Library (eLABA)."
+                  ]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Documents prepared by LKA",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Documents of admission to doctoral studies."],
+                  [
+                    "Orders of the Chief of LKA (on appointing the supervisor and consultant, the stipend, postponing deadlines)."
+                  ],
+                  ["Documents of the doctoral student's annual assessment."],
+                  [
+                    "The doctoral student's programme of studies, research, publication of results and preparation of the dissertation."
+                  ],
+                  ["Examination records."],
+                  [
+                    "The order of the Chief of LKA on the defence of the dissertation and the formation of the Defence Board."
+                  ],
+                  ["The announcement of the public defence of the dissertation."]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Other documents",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Minutes of the preliminary discussions, minutes of the final assessment of the dissertation, reviewers' reports."
+                  ],
+                  ["The recommendation of the doctoral committee that the dissertation be defended."],
+                  [
+                    "The consents of the members of the Defence Board and lists of their research works and of their research activity over the last five years."
+                  ],
+                  ["Reports of the members of the Defence Board and other reports."],
+                  ["The minutes and audio recording of the defence meeting."],
+                  ["Settlement of accounts with LKA."]
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Dissertations defended"
+      },
+      {
+        "t": "p",
+        "c": ["The titles are translated from Lithuanian."]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "\"The effect of relations between the legislature and the executive on the implementation of the total defence model in Lithuania\""
+          ],
+          [
+            "\"The effect of Russia's military transformation on the security and defence policy of the Baltic states\""
+          ],
+          ["\"The cultural factor in the structure of the military power of NATO states\""],
+          ["\"Identifying military change in military thought: the case of Russia's armed forces\""],
+          [
+            "\"The effect of defence governance on the development of military structures: a case study of Latvia (1990–2019)\""
+          ],
+          [
+            "\"The effect of the military organisation on the transformation of Russia's political system into a militocracy during the rule of V. Putin\""
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Where to ask"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Research Projects and Analysis Centre: e-mail ",
+          {
+            "s": "doktorantura@lka.lt",
+            "a": "mailto:doktorantura@lka.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the doctoral regulations, admission rules, application forms, subject descriptions and dissertation texts will be added later"
+      },
+      {
+        "t": "gap",
+        "c": "on the previous website the same unit is called the Research Projects and Analysis Centre in one place and the Research Projects Support Section in another, and the conclusion on the research proposal is given by \"the committee\" in one place and \"the board\" in another; LKA will confirm"
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the bodies and units are translations; LKA will confirm the official ones"
+      }
+    ]
+  }
+}

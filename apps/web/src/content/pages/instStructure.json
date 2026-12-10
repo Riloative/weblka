@@ -1,0 +1,266 @@
+{
+  "route": "instStructure",
+  "sources": ["/struktura/", "/struktura-ir-kontaktai-kontaktai/", "/finansines-ataskaitos/"],
+  "lt": {
+    "intro": "Pagrindiniai LKA kontaktai pagal tai, kokiu klausimu kreipiesi.",
+    "blocks": [
+      {
+        "t": "table",
+        "caption": "Kontaktai pagal klausimą",
+        "head": true,
+        "rows": [
+          [["Klausimas"], ["Padalinys"], ["Telefonas"], ["El. paštas"]],
+          [
+            ["Stojantiesiems"],
+            ["Kompetencijų vertinimo ir komplektavimo centras"],
+            [
+              {
+                "s": "+370 682 31 072",
+                "a": "tel:+37068231072"
+              }
+            ],
+            [
+              {
+                "s": "lka.atranka@mil.lt",
+                "a": "mailto:lka.atranka@mil.lt"
+              }
+            ]
+          ],
+          [
+            ["Studijuojantiesiems"],
+            ["Studijų skyrius"],
+            [
+              {
+                "s": "+370 706 84 597",
+                "a": "tel:+37070684597"
+              }
+            ],
+            [
+              {
+                "s": "priemimo.komisija@mil.lt",
+                "a": "mailto:priemimo.komisija@mil.lt"
+              }
+            ]
+          ],
+          [
+            ["Alumnams"],
+            ["G9 skyrius"],
+            [
+              {
+                "s": "+370 706 76 141",
+                "a": "tel:+37070676141"
+              }
+            ],
+            [
+              {
+                "s": "karo.akademija@lka.lt",
+                "a": "mailto:karo.akademija@lka.lt"
+              }
+            ]
+          ],
+          [
+            ["Asmens duomenų apsauga"],
+            ["Duomenų apsaugos pareigūnas"],
+            ["–"],
+            [
+              {
+                "s": "dap.lka@mil.lt",
+                "a": "mailto:dap.lka@mil.lt"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Budėtojas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA budėtojas dirba visą parą: ",
+          {
+            "s": "+370 706 84 688",
+            "a": "tel:+37070684688"
+          },
+          ", ",
+          {
+            "s": "+370 650 03 688",
+            "a": "tel:+37065003688"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Rekvizitai"
+      },
+      {
+        "t": "p",
+        "c": ["Generolo Jono Žemaičio Lietuvos karo akademija"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Adresas: Šilo g. 5A, LT-10322 Vilnius"],
+          ["Kodas 211959040"],
+          ["PVM mokėtojo kodas LT119590416"]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kaip atvykti ir kiti kontaktai – puslapyje ",
+          {
+            "s": "„Kontaktai“",
+            "r": "contacts"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "struktūros schema bus pridėta, kai bus keliami paveikslai"
+      },
+      {
+        "t": "gap",
+        "c": "vadovybės, padalinių vadovų ir darbuotojų (žiniasklaidai, darbuotojams, tarptautiniam bendradarbiavimui, MTEP projektams) vardai ir kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      }
+    ]
+  },
+  "en": {
+    "intro": "The main LKA contacts, by the matter you are getting in touch about.",
+    "blocks": [
+      {
+        "t": "table",
+        "caption": "Contacts by matter",
+        "head": true,
+        "rows": [
+          [["Matter"], ["Unit"], ["Telephone"], ["E-mail"]],
+          [
+            ["For applicants"],
+            ["Competence Assessment and Recruitment Centre"],
+            [
+              {
+                "s": "+370 682 31 072",
+                "a": "tel:+37068231072"
+              }
+            ],
+            [
+              {
+                "s": "lka.atranka@mil.lt",
+                "a": "mailto:lka.atranka@mil.lt"
+              }
+            ]
+          ],
+          [
+            ["For students"],
+            ["Study Section"],
+            [
+              {
+                "s": "+370 706 84 597",
+                "a": "tel:+37070684597"
+              }
+            ],
+            [
+              {
+                "s": "priemimo.komisija@mil.lt",
+                "a": "mailto:priemimo.komisija@mil.lt"
+              }
+            ]
+          ],
+          [
+            ["For alumni"],
+            ["G9 Section"],
+            [
+              {
+                "s": "+370 706 76 141",
+                "a": "tel:+37070676141"
+              }
+            ],
+            [
+              {
+                "s": "karo.akademija@lka.lt",
+                "a": "mailto:karo.akademija@lka.lt"
+              }
+            ]
+          ],
+          [
+            ["Personal data protection"],
+            ["Data protection officer"],
+            ["–"],
+            [
+              {
+                "s": "dap.lka@mil.lt",
+                "a": "mailto:dap.lka@mil.lt"
+              }
+            ]
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Duty officer"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The LKA duty officer is on duty around the clock: ",
+          {
+            "s": "+370 706 84 688",
+            "a": "tel:+37070684688"
+          },
+          ", ",
+          {
+            "s": "+370 650 03 688",
+            "a": "tel:+37065003688"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Details"
+      },
+      {
+        "t": "p",
+        "c": ["General Jonas Žemaitis Military Academy of Lithuania"]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Address: Šilo g. 5A, LT-10322 Vilnius, Lithuania"],
+          ["Code 211959040"],
+          ["VAT payer code LT119590416"]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "How to get here and other contacts are on the ",
+          {
+            "s": "Contacts",
+            "r": "contacts"
+          },
+          " page."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the structure chart will be added when pictures are moved"
+      },
+      {
+        "t": "gap",
+        "c": "the names and contacts of the leadership, heads of units and staff (for the media, for employees, for international cooperation, for R&D projects) will be added once LKA agrees to publish them"
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the units are translations; LKA will confirm the official ones"
+      }
+    ]
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "route": "cadetLife",
+  "sources": [
+    "/pasirenkamoji-veikla/",
+    "/neformalus-ugdymas-kariunu-savivalda/",
+    "/sportas/",
+    "/chorai-kariunas-ir-carmina-bellum/",
+    "/kariunu-vokaline-muzikos-grupe-vetra/",
+    "/sokiu-burelis-sokte-mars/",
+    "/dronu-burelis/",
+    "/neformalus-svietimas/",
+    "/neformalus-ugdymas/",
+    "/visuomenine-veikla/"
+  ],
+  "lt": {
+    "intro": "Studijos ir karinis rengimas – ne viskas. Kariūnai sportuoja, dainuoja, groja, šoka, konstruoja dronus ir dalyvauja visuomeninėje veikloje.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Apie apgyvendinimą, maitinimą, aprangą ir stipendiją skaityk puslapyje ",
+          {
+            "s": "Kodėl LKA",
+            "r": "whyLka"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "kariūno dienos aprašymas (dienotvarkė, laisvas laikas) – parengs LKA"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Sportas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariūnams sudarytos išskirtinės sąlygos sportuoti: galima tęsti savo pasirinktą sporto šaką arba prisijungti prie kitų šakų treniruočių ir komandų. Kariūnai skatinami kelti meistriškumą, kad galėtų dalyvauti Lietuvos kariuomenės, miesto ir šalies varžybose ir varžytis tarptautiniu lygiu."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Chorai „Kariūnas“ ir „Carmina Bellum“"
+      },
+      {
+        "t": "p",
+        "c": [
+          "„Kariūnas“ – vienintelis kariškas vyrų choras Lietuvoje. Kolektyvas yra konkursų ir festivalių („Dainuokime, kariai“, „Sidabriniai balsai“ ir kt.) laureatas. 2001 m. choras ir jo vokalinė grupė tapo geriausiu metų debiutantu ir pelnė „Aukso paukštės“ apdovanojimą, 2002 m. Lietuvos chorų konkurse iškovojo pirmąją vietą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Choras koncertavo Latvijoje, Jungtinėse Amerikos Valstijose, Austrijoje, surengė koncertinį turą Italijoje (2016 m.), dalyvavo Baltijos valstybių studentų chorų festivalyje „Gaudeamus“ Estijoje (2018 m.), o 2024 m. – Lietuvos kultūros sezono Prancūzijoje atidarymo renginiuose Paryžiuje. Jis nuolat dalyvauja televizijos projektuose, studentų chorų festivaliuose, Dainų šventėse ir krašto apsaugos sistemos renginiuose."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Merginų choras „Carmina Bellum“ įkurtas 2021 m. Kolektyvas dalyvauja respublikinėse šventėse, televizijos projektuose, Dainų šventėse ir krašto apsaugos sistemos renginiuose, o 2024 m. taip pat pasirodė Lietuvos kultūros sezono Prancūzijoje atidaryme Paryžiuje."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Muzikos grupė „Vėtra“"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariūnų muzikos grupė susikūrė 2013 m. rudenį, tuomet pavadinta „Vytis“. 2014 m. sausį ji surengė pirmą viešą pasirodymą Vilniaus karininkų ramovėje. Nuo 2021 mokslo metų, atėjus naujam kariūnų kursui, pasikeitė grupės sudėtis, repertuaras ir pavadinimas – dabar tai „Vėtra“."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Grupė koncertuoja kariuomenės daliniuose, prie Nepriklausomybės laužo ant Stalo kalno, LKA šventėse ir kultūros renginiuose."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Repeticijos vyksta 2 kartus per savaitę."],
+          ["Stilius: rokas, metalas, instrumentinė muzika."],
+          ["Repertuaras: dainų perkūriniai ir sava kūryba."],
+          ["Instrumentai: būgnai, vokalas, bosas, ritmo ir solinė gitaros."],
+          ["Nauji atlikėjai priimami pagal grupės poreikį, vykdoma atranka."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Šokių būrelis „Šokte marš“"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kariūnai mokosi ne tik dainuoti, bet ir šokti: nuo lėto valso ir tango iki lotyniškojo ča ča ča. Žiūrovus dažnai užburia rokenrolo ritmu atliekami sportiniai šokiai. Kariūnų partnerės – Vilniaus aukštųjų mokyklų studentės."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Užsiėmimai vyksta 2 kartus per savaitę."],
+          ["Stilius: klasikiniai pramoginiai ir sportiniai šokiai."],
+          ["Kolektyvas dalyvauja sporto mėgėjų festivalyje „Sportas visiems“."],
+          ["Atrenkama ne daugiau kaip 20 porų."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Dronų būrelis"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Antro kurso kariūnai kartą per savaitę (3 val.) neformaliojo švietimo būdu gilina žinias ir įgūdžius konstruodami ir valdydami nuotoliu valdomus bepiločius orlaivius. Patalpomis ir įranga kariūnai gali naudotis ir laisvu laiku."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Estetinis lavinimas"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Neformalusis kariūnų ugdymas – kryptinga papildoma veikla, tenkinanti būsimojo karininko pažinimo, lavinimosi ir saviraiškos poreikius. Jo tikslas – formuoti papildomas karininko kompetencijas, skiepyti Lietuvos kariuomenės vertybes ir ugdyti plataus akiračio karininką lyderį."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Antro ir trečio kurso kariūnai privalomai lanko šešis estetinio lavinimo fakultatyvus: dailės, teatro, kino, muzikos, literatūros ir architektūros. Kiekvienam skiriama 10 akademinių valandų; trys veiklos vyksta III–IV, kitos trys – V–VI semestrais. Fakultatyvus veda kviestiniai dėstytojai iš Vilniaus universiteto, Lietuvos muzikos ir teatro akademijos ir Vilniaus dailės akademijos."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kariūnų savivalda"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Akademijos studentų atstovybė – viešas, pelno nesiekiantis juridinis asmuo, vienijantis visus Akademijos kariūnus ir studentus. Tai iš kariūnų sudarytas savivaldos organas, Lietuvos studentų sąjungos narys. Atstovybė reiškia kariūnų nuomonę jiems rūpimais klausimais ir organizuoja daugelį Akademijos bendruomenės renginių."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Vizija",
+              "b": true
+            },
+            " – vieninga ir pilietiška Akademijos bendruomenė."
+          ],
+          [
+            {
+              "s": "Misija",
+              "b": true
+            },
+            " – veiksmingai atstovauti Akademijoje studijuojantiems kariūnams ir studentams, skatinti pilietiškumą ir visuomeniškumą."
+          ],
+          [
+            {
+              "s": "Vertybės",
+              "b": true
+            },
+            " – patriotizmas, ištikimybė, pasiaukojimas, sąžiningumas, drąsa, pagarba, garbė."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Atstovybės veikla:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Savanorystė:",
+              "b": true
+            },
+            " pagalba Vilniaus arkivyskupijos „Caritui“, gyvūnų prieglaudai „Tautmilės globa“, maskuojamųjų tinklų pynimas Ukrainai su „Vilniaus vorais“."
+          ],
+          [
+            {
+              "s": "Veikla Lietuvos studentų sąjungoje:",
+              "b": true
+            },
+            " mokymai, sąskrydžiai, konferencijos, dalyvavimas kitų aukštųjų mokyklų pirmakursių stovyklose."
+          ],
+          [
+            {
+              "s": "Tradiciniai renginiai:",
+              "b": true
+            },
+            " Nepriklausomybės laužai Kovo 11-ąją ant Stalo kalno, Lietuvos partizanų pagerbimo šventė, Tarptautinė diena su „Erasmus+“ kadetais, Kariūnų Kalėdos su padėkomis dėstytojams, vadams ir instruktoriams."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Visuomeninė veikla"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Būsimi karininkai aktyviai dalyvauja visuomeninėje veikloje ir socialinėse akcijose, o meno būreliuose gali atskleisti savo kūrybinius gebėjimus."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "Studies and military training are not everything. Cadets do sport, sing, play music, dance, build drones and take part in community work.",
+    "blocks": [
+      {
+        "t": "gap",
+        "c": "a description of the cadet's day (daily routine, free time) will be prepared by LKA"
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Sport"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Cadets have exceptional conditions for sport: you can continue with your own sport or join the training sessions and teams of other sports. Cadets are encouraged to raise their level so that they can take part in competitions of the Lithuanian Armed Forces, the city and the country, and compete internationally."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The choirs \"Kariūnas\" and \"Carmina Bellum\""
+      },
+      {
+        "t": "p",
+        "c": [
+          "\"Kariūnas\" is the only military men's choir in Lithuania. It is a laureate of competitions and festivals (\"Dainuokime, kariai\", \"Sidabriniai balsai\" and others). In 2001 the choir and its vocal group were named the best debut of the year and received the \"Aukso paukštė\" award; in 2002 it won first place in the Lithuanian choir competition."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The choir has performed in Latvia, the United States and Austria, toured Italy (2016), took part in the Baltic students' choir festival \"Gaudeamus\" in Estonia (2018) and, in 2024, in the opening events of the Lithuanian Season in France in Paris. It regularly takes part in television projects, student choir festivals, the Song Festivals and events of the national defence system."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The women's choir \"Carmina Bellum\" was founded in 2021. It takes part in national celebrations, television projects, the Song Festivals and events of the national defence system, and in 2024 also performed at the opening of the Lithuanian Season in France in Paris."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The band \"Vėtra\""
+      },
+      {
+        "t": "p",
+        "c": [
+          "The cadets' band was formed in autumn 2013, then under the name \"Vytis\". In January 2014 it gave its first public performance at the Vilnius Officers' Club. From the 2021 academic year, with a new class of cadets, the band's line-up, repertoire and name changed – it is now \"Vėtra\"."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The band plays at military units, at the Independence bonfire on Stalas Hill, and at LKA celebrations and cultural events."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Rehearsals are held twice a week."],
+          ["Style: rock, metal, instrumental music."],
+          ["Repertoire: cover versions and original songs."],
+          ["Instruments: drums, vocals, bass, rhythm and lead guitars."],
+          ["New members are taken on as the band needs them, by audition."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "The dance club \"Šokte marš\""
+      },
+      {
+        "t": "p",
+        "c": [
+          "Cadets learn not only to sing but also to dance: from the slow waltz and tango to the Latin cha-cha-cha. Audiences are often captivated by sport dances performed to rock and roll. The cadets' partners are students of Vilnius higher education institutions."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          ["Sessions are held twice a week."],
+          ["Style: classical ballroom and sport dances."],
+          ["The club takes part in the amateur sports festival \"Sportas visiems\"."],
+          ["No more than 20 couples are selected."]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Drone club"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Once a week (3 hours), second-year cadets deepen their knowledge and skills in non-formal education by building and flying remotely piloted unmanned aircraft. Cadets can also use the premises and equipment in their free time."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Aesthetic education"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Non-formal education of cadets is purposeful additional activity that meets a future officer's needs for knowledge, development and self-expression. Its aim is to build an officer's additional competences, instil the values of the Lithuanian Armed Forces and educate an officer leader with a broad outlook."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Second- and third-year cadets attend six compulsory aesthetic education electives: fine art, theatre, cinema, music, literature and architecture. Each is given 10 academic hours; three take place in semesters 3–4 and the other three in semesters 5–6. The electives are led by visiting lecturers from Vilnius University, the Lithuanian Academy of Music and Theatre and the Vilnius Academy of Arts."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Cadet self-government"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The academy's Students' Representation is a public, non-profit legal entity that unites all the academy's cadets and students. It is a self-governing body made up of cadets and a member of the Lithuanian National Union of Students. The Representation voices cadets' opinions on matters that concern them and organises many events of the academy's community."
+        ]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Vision",
+              "b": true
+            },
+            " – a united and civic-minded academy community."
+          ],
+          [
+            {
+              "s": "Mission",
+              "b": true
+            },
+            " – to represent effectively the cadets and students studying at the academy and to encourage civic-mindedness and community spirit."
+          ],
+          [
+            {
+              "s": "Values",
+              "b": true
+            },
+            " – patriotism, loyalty, self-sacrifice, honesty, courage, respect, honour."
+          ]
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["What the Representation does:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Volunteering:",
+              "b": true
+            },
+            " helping Caritas of the Archdiocese of Vilnius and the animal shelter \"Tautmilės globa\", weaving camouflage nets for Ukraine with \"Vilniaus vorai\"."
+          ],
+          [
+            {
+              "s": "Work in the Lithuanian National Union of Students:",
+              "b": true
+            },
+            " training, gatherings, conferences, taking part in first-year camps of other higher education institutions."
+          ],
+          [
+            {
+              "s": "Traditional events:",
+              "b": true
+            },
+            " the Independence bonfires on 11 March on Stalas Hill, the celebration honouring Lithuania's partisans, the International Day with Erasmus+ cadets, and the Cadets' Christmas with thanks to lecturers, commanders and instructors."
+          ]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Community work"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Future officers take an active part in community work and social campaigns, and can show their creative abilities in the arts clubs."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "@weblka/forms",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/server.js",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "keygen": "tsx scripts/keygen.ts",
+    "export-registrations": "tsx scripts/export-registrations.ts",
+    "export-messages": "tsx scripts/export-messages.ts",
+    "rating-report": "tsx scripts/rating-report.ts"
+  },
+  "dependencies": {
+    "@hono/node-server": "^2.1.11",
+    "altcha-lib": "^2.10.0",
+    "hono": "^4.13.23",
+    "nodemailer": "^10.6.3",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/nodemailer": "^8.0.2",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.15",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

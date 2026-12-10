@@ -1,0 +1,340 @@
+---
+import { statsSiteId } from "../../lib/analytics";
+import Base from "../../layouts/Base.astro";
+import Gap from "../Gap.astro";
+import CmsBody from "../page/CmsBody.astro";
+import ContentBlocks from "../page/ContentBlocks.astro";
+import PageDocuments from "../page/PageDocuments.astro";
+import ContactForm from "../page/ContactForm.astro";
+import EventList from "../page/EventList.astro";
+import PageHero from "../page/PageHero.astro";
+import NewsletterConfirm from "../page/NewsletterConfirm.astro";
+import VideoList from "../page/VideoList.astro";
+import SearchBox from "../page/SearchBox.astro";
+import { admissions } from "../../data/admissions";
+import { events, eventsAreSample, fromCms, pageContent } from "../../data/cms-content";
+import { contentFor } from "../../data/content";
+import { byYear } from "../../lib/events";
+import { SITE_INDEX, ancestorsOf, childrenOf, type PageDef } from "../../data/pages";
+import { isoDate, t, type Locale } from "../../lib/i18n";
+import { ROUTE_LABELS } from "../../lib/route-labels";
+import { hasLocale, href, linkLocale, type RouteId } from "../../lib/routes";
+
+interface Props {
+  locale: Locale;
+  page: PageDef;
+}
+const { locale, page } = Astro.props;
+const label = (id: RouteId) => t(locale, ROUTE_LABELS[id]);
+const title = label(page.route);
+const eyebrow = page.parent ? label(page.parent) : t(locale, "site.nameLine2");
+const trail = ancestorsOf(page.route).map((route) => ({ route, label: label(route) }));
+// Text written by editors in the CMS, when there is any for this page and language.
+const cms = pageContent(page.route, locale);
+// These pages have a built-in draft body, which the editors' text replaces. Elsewhere it is added below.
+// DRAFT copy, shown only when statistics are switched on; the data protection officer must approve it.
+const statsOn = statsSiteId(process.env.ANALYTICS_WEBSITE_ID) !== null;
+const replaces = ["pending", "article", "accessibility", "easyRead", "signLanguage", "cookies"].includes(
+  page.kind,
+);
+// Text kept in the repository (src/content/pages), for pages of kind "article".
+const article = page.kind === "article" ? contentFor(page.route, locale) : null;
+// Other pages of the same section, for moving sideways without going back to the hub.
+const siblings =
+  page.kind === "article" && page.parent
+    ? childrenOf(page.parent).filter((id) => id !== page.route && (locale === "lt" || hasLocale(id, locale)))
+    : [];
+const builtIn = !(cms && replaces);
+const updated = cms ? new Date(cms.updated) : new Date();
+const hasEvents = (list: typeof events.upcoming) => list.some((e) => e.text[locale]);
+// The events page: the latest few past events as cards, then every past event by year, folded.
+const pastHere = events.past.filter((e) => e.text[locale]);
+const recentPast = pastHere.slice(0, 3);
+const pastYears = byYear(pastHere);
+// On English pages, list only children that exist in English, plus Lithuanian-only ones marked as such.
+const children = (page.children ?? []).map((id) => ({ id, lt: !hasLocale(id, locale) }));
+---
+
+<Base
+  locale={locale}
+  route={page.route}
+  title={title}
+  noindex={(page.noindex ?? false) || (page.kind === "events" && eventsAreSample)}
+>
+  <PageHero locale={locale} eyebrow={eyebrow} title={title} trail={trail} tone={page.tone ?? "ink"} compact />
+  <div class="sec">
+    <div class="wrap k1-doc-in generic">
+      {page.kind === "hub" && (
+        <>
+          {children.length > 0 && (
+            <nav aria-label={t(locale, "hub.inThisSection")}>
+              <ul class="hub-list" role="list">
+                {children.map((c) => (
+                  <li>
+                    <a href={href(c.id, locale)} hreflang={linkLocale(c.id, locale)}>
+                      <span>{label(c.id)}</span>
+                      {c.lt && <span class="lang-tag">LT</span>}
+                      <svg width="24" height="24" aria-hidden="true">
+                        <use href="#i-arrow" />
+                      </svg>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
+          {!cms && (
+            <p>
+              <Gap>{t(locale, "hub.morePending")}</Gap>
+            </p>
+          )}
+        </>
+      )}
+
+      {(page.kind === "pending" || (page.kind === "article" && !article)) && builtIn && (
+        <p>
+          <Gap>{t(locale, "page.contentDraft")}</Gap>
+        </p>
+      )}
+
+      {article && builtIn && (
+        <div class="prose article">
+          {article.intro && <p class="lead">{article.intro}</p>}
+          <ContentBlocks locale={locale} blocks={article.blocks} />
+          <p class="muted" data-pagefind-ignore>
+            <Gap>{t(locale, "page.fromOldSite")}</Gap>
+          </p>
+        </div>
+      )}
+
+      {page.route === "videos" && <VideoList locale={locale} />}
+
+      {page.kind === "contacts" && (
+        <div class="contact-grid">
+          <section aria-labelledby="c-general">
+            <h2 id="c-general">{t(locale, "contacts.general")}</h2>
+            <address>
+              {t(locale, "site.name")}
+              <br />
+              {t(locale, "footer.address")}
+            </address>
+            <p>
+              {t(locale, "footer.phone")} <a href="tel:+37052126313">+370 5 212 6313</a>
+              <br />
+              {t(locale, "footer.email")} <a href="mailto:lka@mil.lt">lka@mil.lt</a>
+            </p>
+            <p>
+              {t(locale, "contacts.dutyOfficer")}:{" "}
+              <a href="mailto:akademijos.budetojas@mil.lt">akademijos.budetojas@mil.lt</a>
+            </p>
+            <p>{t(locale, "footer.entityCode")}</p>
+            <p>
+              <Gap>{t(locale, "contacts.hoursPending")}</Gap>
+            </p>
+          </section>
+          <section aria-labelledby="c-adm">
+            <h2 id="c-adm">{t(locale, "contacts.admissions")}</h2>
+            <p>
+              <a href={admissions.phoneHref}>{admissions.phone}</a>
+              <br />
+              <a href={`mailto:${admissions.email}`}>{admissions.email}</a>
+            </p>
+            <p>
+              <a class="btn btn-gold" href={href("admissions", locale, "#registracija")}>
+                {t(locale, "cta.register")}
+              </a>
+            </p>
+          </section>
+          <section aria-labelledby="c-press">
+            <h2 id="c-press">{label("press")}</h2>
+            <p>
+              <Gap>{t(locale, "contacts.pressPending")}</Gap>
+            </p>
+          </section>
+          <p>
+            <a
+              class="more"
+              href={href("instStructure", locale)}
+              hreflang={linkLocale("instStructure", locale)}
+            >
+              {t(locale, "contacts.structureLink")}
+              <svg width="20" height="20" aria-hidden="true">
+                <use href="#i-arrow" />
+              </svg>
+            </a>
+          </p>
+        </div>
+      )}
+      {page.kind === "contacts" && (
+        <section class="contact-form" id="rasykite" aria-labelledby="c-form">
+          <h2 id="c-form">{t(locale, "contact.formTitle")}</h2>
+          <p>{t(locale, "contact.formIntro")}</p>
+          <ContactForm locale={locale} />
+        </section>
+      )}
+
+      {page.kind === "community" && (
+        <>
+          <p>
+            <a class="btn btn-gold" href="https://mano.lka.lt/" rel="noopener">
+              {t(locale, "community.login")}
+            </a>
+          </p>
+          <p>
+            <Gap>{t(locale, "community.linksPending")}</Gap>
+          </p>
+        </>
+      )}
+
+      {page.kind === "events" && (
+        <>
+          {hasEvents(events.upcoming) ? (
+            <section aria-labelledby="ev-up">
+              <h2 id="ev-up">{t(locale, "events.upcoming")}</h2>
+              <EventList locale={locale} events={events.upcoming} />
+            </section>
+          ) : (
+            <p class="lead">{t(locale, "events.none")}</p>
+          )}
+          {pastYears.length > 0 && (
+            <section aria-labelledby="ev-past">
+              <h2 id="ev-past">{t(locale, "events.past")}</h2>
+              <EventList locale={locale} events={recentPast} />
+              {/* Everything older folds away by year, one line per event, so the page stays short. */}
+              <div class="acc event-years">
+                {pastYears.map(({ year, events: list }) => (
+                  <details>
+                    <summary>
+                      {year} <span class="muted event-count">{list.length}</span>
+                    </summary>
+                    <div class="acc-body">
+                      <EventList locale={locale} events={list} variant="rows" />
+                    </div>
+                  </details>
+                ))}
+              </div>
+            </section>
+          )}
+          {!fromCms && (
+            <p>
+              <Gap>{t(locale, "events.sourcePending")}</Gap>
+            </p>
+          )}
+        </>
+      )}
+
+      {page.kind === "search" && <SearchBox locale={locale} />}
+
+      {page.kind === "newsletterConfirm" && <NewsletterConfirm locale={locale} />}
+
+      {page.kind === "siteIndex" && (
+        <>
+          <p class="lead">{t(locale, "siteIndex.intro")}</p>
+          {SITE_INDEX.map((group) => (
+            <section aria-labelledby={`si-${group.heading}`}>
+              <h2 id={`si-${group.heading}`}>{t(locale, group.heading)}</h2>
+              <ul class="index-list" role="list">
+                {group.routes
+                  .filter((id) => locale === "lt" || hasLocale(id, "en"))
+                  .map((id) => (
+                    <li>
+                      <a href={href(id, locale)}>{label(id)}</a>
+                    </li>
+                  ))}
+              </ul>
+            </section>
+          ))}
+        </>
+      )}
+
+      {page.kind === "accessibility" && builtIn && (
+        <div class="prose">
+          <p class="lead">{t(locale, "a11y.statementIntro")}</p>
+          <h2>{t(locale, "a11y.statusTitle")}</h2>
+          <p>{t(locale, "a11y.standard")}</p>
+          <p>
+            <Gap>{t(locale, "a11y.statusPending")}</Gap>
+          </p>
+          <h2>{t(locale, "a11y.feedbackTitle")}</h2>
+          <p>{t(locale, "a11y.feedback")}</p>
+          <p>
+            <Gap>{t(locale, "a11y.feedbackContactPending")}</Gap>
+          </p>
+          <p>
+            <a href={href("contacts", locale, "#rasykite")}>{t(locale, "contact.a11yLink")}</a>
+          </p>
+          <h2>{t(locale, "a11y.enforcementTitle")}</h2>
+          <p>{t(locale, "a11y.enforcement")}</p>
+          <h2>{t(locale, "a11y.preparedTitle")}</h2>
+          <p>
+            <Gap>{t(locale, "a11y.preparedPending")}</Gap>
+          </p>
+        </div>
+      )}
+
+      {page.kind === "easyRead" && builtIn && (
+        <div class="prose easy">
+          <p class="lead">{t(locale, "easy.intro")}</p>
+          <p>
+            <strong>{t(locale, "site.name")}</strong>
+          </p>
+          <p>{t(locale, "footer.address")}</p>
+          <p>
+            {t(locale, "footer.phone")} <a href="tel:+37052126313">+370 5 212 6313</a>
+          </p>
+          <p>
+            {t(locale, "footer.email")} <a href="mailto:lka@mil.lt">lka@mil.lt</a>
+          </p>
+          <p>
+            <Gap>{t(locale, "easy.textPending")}</Gap>
+          </p>
+        </div>
+      )}
+
+      {page.kind === "signLanguage" && builtIn && (
+        <div class="prose">
+          <p class="lead">{t(locale, "sign.intro")}</p>
+          <p>
+            <Gap>{t(locale, "sign.videoPending")}</Gap>
+          </p>
+        </div>
+      )}
+
+      {page.kind === "cookies" && builtIn && (
+        <div class="prose">
+          <p class="lead">{t(locale, "cookies.intro")}</p>
+          {statsOn && <p>{t(locale, "cookies.stats")}</p>}
+          <p>
+            <Gap>{t(locale, "cookies.reviewPending")}</Gap>
+          </p>
+        </div>
+      )}
+
+      {cms && <CmsBody locale={locale} content={cms} />}
+
+      <PageDocuments locale={locale} route={page.route} />
+
+      {siblings.length > 0 && (
+        <nav class="more-in-section" aria-labelledby="more-h">
+          <h2 id="more-h">{t(locale, "page.moreInSection")}</h2>
+          <ul class="hub-list" role="list">
+            {siblings.map((id) => (
+              <li>
+                <a href={href(id, locale)}>
+                  <span>{label(id)}</span>
+                  <svg width="24" height="24" aria-hidden="true">
+                    <use href="#i-arrow" />
+                  </svg>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+
+      <p class="muted updated" data-pagefind-ignore>
+        {t(locale, "page.updated")} <time datetime={isoDate(updated)}>{isoDate(updated)}</time>
+      </p>
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,401 @@
+{
+  "route": "progTech",
+  "sources": ["/bakalauro-studijos-gynybos-technologijos/"],
+  "lt": {
+    "intro": "Vienintelė Lietuvoje studijų programa, orientuota į kariuomenėje naudojamos technikos ir technologijų vadybą.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Programa rengia karininkus, išmanančius gynybos sektoriaus politinius, vadybos, ekonominius, socialinius ir istorinius aspektus ir gebančius efektyviai naudoti sudėtingą kariuomenės techniką ir technologijas."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijos derinamos su kariniu rengimu: kartu su pasirinkta programa kariūnai išeina Bazinį karininko kursą. Baigus suteikiamas ir bakalauro laipsnis, ir pirmasis karininko laipsnis. Programos rezultatai suderinti su Europos Sąjungos kvalifikaciniais reikalavimais karininko laipsnio siekiantiems asmenims."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programos duomenys"
+      },
+      {
+        "t": "table",
+        "caption": "Studijų programos „Gynybos technologijos“ duomenys",
+        "rows": [
+          [["Studijų krypties grupė"], ["Visuomenės saugumas (S)"]],
+          [["Studijų kryptis"], ["Gynybos studijos (S01)"]],
+          [["Suteikiama kvalifikacija"], ["Visuomenės saugumo bakalauras"]],
+          [["Valstybinis kodas"], ["6121SX004"]],
+          [["Kodas pagal ISCED"], ["6450310"]],
+          [["Studijų forma"], ["Nuolatinė"]],
+          [["Trukmė"], ["4 metai"]],
+          [["Apimtis"], ["210 ECTS kreditų"]],
+          [["Akredituota"], ["Iki 2030 m. sausio 17 d."]],
+          [["Priimta 2025 m."], ["69 kariūnai"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Ką veiksi baigęs"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Visuomenės saugumo bakalauro laipsnis užtikrina karininko pareigas Lietuvos kariuomenėje ir sudaro sąlygas tolesnei karininko karjerai."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Baigusieji taip pat gali dirbti krašto apsaugos sistemoje transporto, logistikos ir kibernetinio saugumo specialistais, logistikos paslaugų sektoriuje ir informacinių technologijų įmonėse."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Baigusieji pasirengę tęsti vadybos ar gretimų krypčių magistrantūros studijas LKA arba kitose aukštosiose mokyklose."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Studijų dalykai"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "I semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Matematika (5 ECTS)"],
+                  ["Informacinių technologijų pagrindai (5 ECTS)"],
+                  ["Technologijų fizikiniai pagrindai (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "II semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Karo istorija (5 ECTS)"],
+                  ["Specialybės anglų kalba 1 (5 ECTS)"],
+                  ["Kritinis mąstymas ir sprendimų priėmimas (5 ECTS)"],
+                  ["Politikos mokslų pagrindai (5 ECTS)"],
+                  ["Etika (5 ECTS)"],
+                  ["Kalbos kultūra ir akademinis rašymas (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "III semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Specialybės anglų kalba 2 (5 ECTS)"],
+                  ["Gynybos ekonomika (5 ECTS)"],
+                  ["Vadybos pagrindai (5 ECTS)"],
+                  ["Kiekybiniai ir kokybiniai tyrimų metodai (5 ECTS)"],
+                  ["Didaktika (5 ECTS)"],
+                  ["Teisės pagrindai (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "IV semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Lietuvos užsienio, saugumo ir gynybos politika (5 ECTS)"],
+                  ["Bendroji ir karo psichologija (5 ECTS)"],
+                  ["Komunikacijos pagrindai ir informacinis karas (5 ECTS)"],
+                  ["Tarptautinė humanitarinė teisė (5 ECTS)"],
+                  ["Kursinis darbas 1 (5 ECTS)"],
+                  ["Specialybės praktika 1 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "V semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Karo teorija (5 ECTS)"],
+                  ["Šiuolaikinės karinės kampanijos ir operacijos (5 ECTS)"],
+                  ["Logistikos pagrindai (5 ECTS)"],
+                  ["Kibernetinio saugumo pagrindai (5 ECTS)"],
+                  ["Gynybos technologijų pagrindai (5 ECTS)"],
+                  ["Kovos platformų technologijų raida (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "VI semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Sandėlių logistikos pagrindai (5 ECTS)"],
+                  ["Transporto technikos eksploatavimas (5 ECTS)"],
+                  ["Transportavimo technologijos (5 ECTS)"],
+                  ["Kompiuterių tinklai (5 ECTS)"],
+                  ["Etiškas įsilaužimas (5 ECTS)"],
+                  ["Kursinis darbas 2 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "VII semestras",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Laisvai pasirenkamųjų dalykų modulis iš Gynybos technologijų studijų modulio dalykų (15 ECTS)"
+                  ],
+                  ["Mokslinių darbų rengimo pratybos (5 ECTS)"],
+                  ["Specialybės praktika 2 (10 ECTS)"],
+                  ["Bakalauro baigiamasis darbas (15 ECTS)"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "Konkretūs modulio dalykai siūlomi atsižvelgiant į einamųjų metų dėstytojų ir mokslo darbuotojų pedagoginį krūvį."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Konkursinis balas"
+      },
+      {
+        "t": "gap",
+        "c": "konkursinio balo sandaros lentelė ankstesnėje svetainėje pateikta paveikslėliu; ji bus perkelta kaip tekstas"
+      },
+      {
+        "t": "gap",
+        "c": "programos vadovo kontaktai bus pridėti gavus LKA sutikimą skelbti"
+      }
+    ]
+  },
+  "en": {
+    "intro": "The only study programme in Lithuania focused on the management of the equipment and technologies used in the armed forces.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "The programme trains officers who understand the political, management, economic, social and historical aspects of the defence sector and can make effective use of the complex equipment and technologies of the armed forces."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studies are combined with military training: alongside the chosen programme, cadets complete the Basic Officer Course. Graduates are awarded both a bachelor's degree and the first officer rank. The programme's outcomes are aligned with the European Union's qualification requirements for those seeking an officer's rank."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Programme data"
+      },
+      {
+        "t": "table",
+        "caption": "Data of the study programme \"Defence Technologies\"",
+        "rows": [
+          [["Group of study fields"], ["Public security (S)"]],
+          [["Field of study"], ["Defence studies (S01)"]],
+          [["Qualification awarded"], ["Bachelor of Public Security"]],
+          [["State code"], ["6121SX004"]],
+          [["ISCED code"], ["6450310"]],
+          [["Mode of study"], ["Full-time"]],
+          [["Duration"], ["4 years"]],
+          [["Volume"], ["210 ECTS credits"]],
+          [["Accredited"], ["Until 17 January 2030"]],
+          [["Admitted in 2025"], ["69 cadets"]]
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "What you can do after graduating"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The Bachelor of Public Security degree secures an officer's post in the Lithuanian Armed Forces and opens the way to a further officer career."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Graduates can also work in the national defence system as transport, logistics and cybersecurity specialists, in the logistics services sector and in information technology companies."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Graduates are prepared to continue with master's studies in management or related fields at LKA or other higher education institutions."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Subjects"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Semester 1",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Mathematics (5 ECTS)"],
+                  ["Fundamentals of Information Technology (5 ECTS)"],
+                  ["Physical Fundamentals of Technologies (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 2",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Military History (5 ECTS)"],
+                  ["English for Specific Purposes 1 (5 ECTS)"],
+                  ["Critical Thinking and Decision-Making (5 ECTS)"],
+                  ["Fundamentals of Political Science (5 ECTS)"],
+                  ["Ethics (5 ECTS)"],
+                  ["Language Culture and Academic Writing (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 3",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["English for Specific Purposes 2 (5 ECTS)"],
+                  ["Defence Economics (5 ECTS)"],
+                  ["Fundamentals of Management (5 ECTS)"],
+                  ["Quantitative and Qualitative Research Methods (5 ECTS)"],
+                  ["Didactics (5 ECTS)"],
+                  ["Fundamentals of Law (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 4",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Lithuanian Foreign, Security and Defence Policy (5 ECTS)"],
+                  ["General and Military Psychology (5 ECTS)"],
+                  ["Fundamentals of Communication and Information Warfare (5 ECTS)"],
+                  ["International Humanitarian Law (5 ECTS)"],
+                  ["Term Paper 1 (5 ECTS)"],
+                  ["Professional Practice 1 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 5",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Theory of War (5 ECTS)"],
+                  ["Contemporary Military Campaigns and Operations (5 ECTS)"],
+                  ["Fundamentals of Logistics (5 ECTS)"],
+                  ["Fundamentals of Cybersecurity (5 ECTS)"],
+                  ["Fundamentals of Defence Technologies (5 ECTS)"],
+                  ["Development of Combat Platform Technologies (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 6",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  ["Fundamentals of Warehouse Logistics (5 ECTS)"],
+                  ["Operation of Transport Equipment (5 ECTS)"],
+                  ["Transportation Technologies (5 ECTS)"],
+                  ["Computer Networks (5 ECTS)"],
+                  ["Ethical Hacking (5 ECTS)"],
+                  ["Term Paper 2 (5 ECTS)"]
+                ]
+              }
+            ]
+          },
+          {
+            "q": "Semester 7",
+            "a": [
+              {
+                "t": "list",
+                "items": [
+                  [
+                    "Free elective module from the subjects of the Defence Technologies study module (15 ECTS)"
+                  ],
+                  ["Research Paper Writing Workshop (5 ECTS)"],
+                  ["Professional Practice 2 (10 ECTS)"],
+                  ["Bachelor's Final Thesis (15 ECTS)"]
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  "The specific subjects of the module are offered depending on the teaching load of teaching and research staff in the current year."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the English names of the programme and its subjects are translations; LKA will confirm the official ones"
+      },
+      {
+        "t": "gap",
+        "c": "the previous website showed the structure of the competitive score as a picture; it will be brought over as text"
+      },
+      {
+        "t": "gap",
+        "c": "contacts of the head of the programme will be added once LKA agrees to publish them"
+      }
+    ]
+  }
+}

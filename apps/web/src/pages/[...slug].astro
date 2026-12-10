@@ -1,0 +1,18 @@
+---
+import GenericPage from "../components/pages/GenericPage.astro";
+import { PAGES, type PageDef } from "../data/pages";
+import { ROUTES } from "../lib/routes";
+
+export function getStaticPaths() {
+  return PAGES.map((page) => ({
+    params: { slug: ROUTES[page.route].lt.replace(/^\/|\/$/g, "") },
+    props: { page },
+  }));
+}
+interface Props {
+  page: PageDef;
+}
+const { page } = Astro.props;
+---
+
+<GenericPage locale="lt" page={page} />

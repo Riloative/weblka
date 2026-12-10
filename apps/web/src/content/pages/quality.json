@@ -1,0 +1,287 @@
+{
+  "route": "quality",
+  "sources": ["/studiju-kokybe/", "/veiklos-kokybe/"],
+  "lt": {
+    "intro": "Kaip LKA užtikrina studijų, karinio rengimo ir visos veiklos kokybę.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Studijų kokybė"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA, remdamasi savo vizija, misija, vertybėmis ir strateginiais tikslais, atsako už studijų kokybės užtikrinimą ir gerinimą. Siekiama, kad kokybės užtikrinimo principai atitiktų nacionalinius ir tarptautinius reikalavimus ir tenkintų studentų, dėstytojų, administracijos ir socialinių partnerių poreikius."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Kas už ką atsako:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "studijų įgyvendinimą koordinuoja prorektorius studijoms ir mokslui, prižiūri Mokslo ir studijų kolegija;"
+          ],
+          [
+            "programos vykdymo kokybę užtikrina studijų programos vadovas, prižiūri atitinkamos krypties studijų programos komitetas;"
+          ],
+          ["studijų procesą organizuoja ir administruoja Studijų skyrius."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studentų atstovai ir socialiniai partneriai dalyvauja pagrindiniuose LKA valdymo organuose – Taryboje, Senate, studijų programų komitetuose ir darbo grupėse."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Studijų kokybė vertinama periodiškai – išoriškai ir viduje. Renkami statistiniai duomenys, vykdomos apklausos, rengiami susitikimai su studentais ir akademiniu personalu. Surinkta informacija analizuojama, pagal ją priimami sprendimai, o išvados skelbiamos bendruomenei. Išorinio vertinimo rezultatai – puslapyje ",
+          {
+            "s": "Akreditacija",
+            "r": "accreditation"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Veiklos kokybė"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kokybės užtikrinimas apima visas LKA strategines kryptis: vertybėmis grįstą karinę lyderystę ir patriotiškumo ugdymą, karinio rengimo ir universitetinių studijų kokybę, kitų paslaugų ir viso LKA valdymo kokybę. Svarbiausia užtikrinant kokybę – edukacinės filosofijos įgyvendinimas ir veiklos valdymo kokybė."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA nuolat tobulina veiklos valdymo kokybės sistemą: procesais grįstą ir standartinėmis veiklos procedūromis įgyvendinamą valdymą, kuris nukreipia personalą į tikslingą darbą siekiant strateginių tikslų."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Edukacinės filosofijos principai"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "Individualus požiūris į kiekvieną kariūną, studentą ir klausytoją.",
+              "b": true
+            },
+            " Žinių ir gebėjimų lygis studijų pradžioje skiriasi, todėl kiekvienam skiriama individualaus dėmesio, nuolat stebima pažanga ir laiku teikiama parama. Visose programose taikomi metodai, skatinantys skaityti, apmąstyti, kritiškai vertinti, aptarti ir rašyti."
+          ],
+          [
+            {
+              "s": "Pagrindinis ugdymo veikėjas – dėstytojas ir instruktorius.",
+              "b": true
+            },
+            " LKA investuoja į jų kompetencijas, pasitiki jais ir palieka laisvę pasirinkti tinkamiausius metodus, skatina dalytis gerąja dėstymo patirtimi."
+          ],
+          [
+            {
+              "s": "Žinios nėra suteikiamos – žinios yra įgyjamos.",
+              "b": true
+            },
+            " Studijų sėkmę lemia smalsumas ir motyvacija mokytis."
+          ]
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "Kaip įgyvendinama edukacinė filosofija",
+            "a": [
+              {
+                "t": "list",
+                "ordered": true,
+                "items": [
+                  [
+                    "Studijos tobulinamos vadovaujantis NATO sisteminiu požiūriu į mokymą (angl. ",
+                    {
+                      "s": "Systems Approach to Training",
+                      "i": true
+                    },
+                    ")."
+                  ],
+                  [
+                    "Dėstytojai ir instruktoriai analizuoja kariūnų, studentų ir klausytojų pasiekimus ir prireikus atlieka arba inicijuoja pokyčius."
+                  ],
+                  [
+                    "Studijų programų direktoriai ir kursų viršininkai koordinuoja programos vientisumą ir modulių nuoseklumą, laiku inicijuoja programos pokyčius ir teikia išteklių poreikį."
+                  ],
+                  [
+                    "Studijų skyrius konsultuoja dėstytojus ir instruktorius ir teikia administracinę paramą programų direktoriams ir kursų viršininkams."
+                  ],
+                  [
+                    "Senatas svarsto universitetinių studijų programų tikslus, rezultatus ir krypties dalykų pakeitimus, teikia juos tvirtinti LKA viršininkui ir užtikrina programų atitiktį LKA uždaviniui, strategijai, teisės aktų ir akreditacijos reikalavimams."
+                  ],
+                  [
+                    "LKA taryba LKA viršininko pavedimu tvirtina studijų ir kursų programų tikslų, rezultatų ir krypties dalykų pakeitimus ir skiria išteklių veiklai tobulinti."
+                  ],
+                  [
+                    "Veiklos paramos padaliniai užtikrina tinkamą aplinką lyderystės ugdymui, kariniam rengimui, universitetinėms studijoms ir paramai krašto apsaugos sistemai bei visuomenei."
+                  ],
+                  [
+                    "Visose studijose taikomas sektorinis karininko profesijos kvalifikacijų aprašas (SQF-MILOF)."
+                  ],
+                  [
+                    "Universitetinės studijos vykdomos laikantis Europos aukštojo mokslo erdvės kokybės užtikrinimo nuostatų ir gairių (ESG), Europos kreditų perkėlimo sistemos (ECTS), Europos kvalifikacijų sandaros (EQF), Europos tyrėjų chartijos, nacionalinių studijų krypčių aprašų ir kitų reikalavimų."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "How LKA assures the quality of its studies, military training and all its activities.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Quality of studies"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Guided by its vision, mission, values and strategic goals, LKA is responsible for assuring and improving the quality of studies. The aim is for the quality assurance principles to meet national and international requirements and the needs of students, teaching staff, administration and social partners."
+        ]
+      },
+      {
+        "t": "p",
+        "c": ["Who is responsible for what:"]
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            "the delivery of studies is coordinated by the Vice-Rector for Studies and Research and overseen by the Research and Studies Board;"
+          ],
+          [
+            "the quality of a programme's delivery is ensured by the head of the study programme and overseen by the study programme committee of the relevant field;"
+          ],
+          ["the study process is organised and administered by the Studies Office."]
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Student representatives and social partners take part in the main governing bodies of LKA – the Council, the Senate, study programme committees and working groups."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "The quality of studies is evaluated periodically, both externally and internally. Statistical data are collected, surveys are carried out, and meetings are held with students and academic staff. The information gathered is analysed, decisions are based on it, and the conclusions are shared with the community. For the results of external evaluation see ",
+          {
+            "s": "Accreditation",
+            "r": "accreditation"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Quality of operations"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Quality assurance covers all strategic directions of LKA: values-based military leadership and the fostering of patriotism, the quality of military training and university studies, and the quality of other services and of the management of LKA as a whole. What matters most in assuring quality is putting the educational philosophy into practice and the quality of performance management."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA keeps improving its performance management quality system: process-based management, implemented through standard operating procedures, that directs staff towards purposeful work on the strategic goals."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Principles of the educational philosophy"
+      },
+      {
+        "t": "list",
+        "items": [
+          [
+            {
+              "s": "An individual approach to every cadet, student and course participant.",
+              "b": true
+            },
+            " Levels of knowledge and ability differ at the start of studies, so each person receives individual attention, progress is monitored continuously and support is given in time. All programmes use methods that encourage reading, reflection, critical evaluation, discussion and writing."
+          ],
+          [
+            {
+              "s": "The lecturer and the instructor are the key figures in education.",
+              "b": true
+            },
+            " LKA invests in their competences, trusts them, leaves them free to choose the most suitable methods and encourages them to share good teaching practice."
+          ],
+          [
+            {
+              "s": "Knowledge is not given – knowledge is acquired.",
+              "b": true
+            },
+            " Success in studies depends on curiosity and the motivation to learn."
+          ]
+        ]
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "How the educational philosophy is put into practice",
+            "a": [
+              {
+                "t": "list",
+                "ordered": true,
+                "items": [
+                  ["Studies are improved following NATO's Systems Approach to Training."],
+                  [
+                    "Lecturers and instructors analyse the achievements of cadets, students and course participants and, where needed, make or initiate changes."
+                  ],
+                  [
+                    "Study programme directors and course chiefs coordinate the integrity of the programme and the consistency of its modules, initiate programme changes in time and state the resources needed."
+                  ],
+                  [
+                    "The Studies Office advises lecturers and instructors and gives administrative support to programme directors and course chiefs."
+                  ],
+                  [
+                    "The Senate considers the aims and outcomes of university study programmes and changes to field subjects, submits them to the Chief of LKA for approval, and ensures that the programmes comply with LKA's task and strategy and with legal and accreditation requirements."
+                  ],
+                  [
+                    "The LKA Council, on the instruction of the Chief of LKA, approves changes to the aims, outcomes and field subjects of study and course programmes and allocates resources for improvement."
+                  ],
+                  [
+                    "The operational support units ensure a suitable environment for leadership development, military training, university studies, and support to the national defence system and society."
+                  ],
+                  [
+                    "The Sectoral Qualifications Framework for the Military Officer Profession (SQF-MILOF) is applied in all studies."
+                  ],
+                  [
+                    "University studies follow the Standards and Guidelines for Quality Assurance in the European Higher Education Area (ESG), the European Credit Transfer and Accumulation System (ECTS), the European Qualifications Framework (EQF), the European Charter for Researchers, the national descriptors of study fields and other requirements."
+                  ]
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

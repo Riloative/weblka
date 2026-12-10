@@ -1,0 +1,134 @@
+{
+  "route": "equalOpportunities",
+  "sources": ["/lygios-galimybes/"],
+  "lt": {
+    "intro": "LKA kuria tarnybos, studijų ir darbo aplinką, kurioje gerbiamas kiekvieno žmogaus orumas ir visiems užtikrinamos lygios galimybės.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Nuostatos"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA vadovaujasi Lygių galimybių užtikrinimo ir diskriminacijos prevencijos nuostatais. Jų tikslas – aplinka, kurioje pripažįstami ir vertinami bendruomenės narių individualūs skirtumai, skatinama pagarba kiekvieno žmogaus orumui ir užtikrinamos bendruomenės narių bei suinteresuotųjų šalių atstovų lygios galimybės. Akademija siekia organizacinės kultūros, kurioje visi jaustųsi saugūs, galėtų puoselėti savo individualumą ir realizuoti potencialą."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA rūpinasi bendruomenės narių fiziniu, psichologiniu ir seksualiniu saugumu ir vienoda padėtimi nepaisant lyties, rasės, tautybės, pilietybės, kalbos, kilmės, socialinės ar šeiminės padėties, ketinimo turėti vaiką (vaikų), tikėjimo, įsitikinimų ar pažiūrų, amžiaus, lytinės orientacijos, negalios, etninės priklausomybės, religijos ir kitų tapatybės bruožų."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Bendruomenės nariai vadovaujasi lyčių lygybės, nediskriminavimo ir smurto bei priekabiavimo draudimo principais, nustatytais Darbo kodekse, Lygių galimybių įstatyme, Moterų ir vyrų lygių galimybių įstatyme, Mokslo ir studijų įstatyme, Administracinių nusižengimų kodekse ir kituose teisės aktuose."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kas atsako"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Už lygių galimybių politikos priemones atsako LKA Lygių galimybių ir diskriminacijos prevencijos komitetas."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Kaip pranešti apie pažeidimą"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Patyrus galimą diskriminaciją, smurtą, priekabiavimą ar kitą lygių galimybių pažeidimą, taip pat sužinojus ar įtarus tokį pažeidimą, reikia nedelsiant pranešti komitetui el. paštu ",
+          {
+            "s": "lygiosgalimybes@lka.lt",
+            "a": "mailto:lygiosgalimybes@lka.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Viskas, kas nurodoma pranešime, yra konfidencialu ir neatskleidžiama asmenims, nesusijusiems su galimo pažeidimo tyrimu."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "nuostatų dokumentas ir pranešimo forma bus pridėti vėliau"
+      }
+    ]
+  },
+  "en": {
+    "intro": "LKA builds an environment for service, study and work in which every person's dignity is respected and equal opportunities are ensured for all.",
+    "blocks": [
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Regulations"
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA follows its Regulations on Ensuring Equal Opportunities and Preventing Discrimination. Their aim is an environment in which the individual differences of community members are recognised and valued, respect for every person's dignity is encouraged, and equal opportunities are ensured for community members and representatives of interested parties. The academy strives for an organisational culture in which everyone feels safe, can nurture their individuality and can fulfil their potential."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "LKA looks after the physical, psychological and sexual safety of community members and their equal standing regardless of gender, race, nationality, citizenship, language, origin, social or family status, intention to have a child (children), faith, convictions or views, age, sexual orientation, disability, ethnicity, religion and other aspects of identity."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Community members are guided by the principles of gender equality, non-discrimination and the prohibition of violence and harassment laid down in the Labour Code, the Law on Equal Opportunities, the Law on Equal Opportunities for Women and Men, the Law on Higher Education and Research, the Code of Administrative Offences and other legal acts."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "Who is responsible"
+      },
+      {
+        "t": "p",
+        "c": [
+          "The LKA Equal Opportunities and Discrimination Prevention Committee is responsible for equal opportunities policy measures."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "How to report a breach"
+      },
+      {
+        "t": "p",
+        "c": [
+          "Anyone who experiences possible discrimination, violence, harassment or another breach of equal opportunities, or who learns of or suspects such a breach, should report it to the Committee without delay by e-mail at ",
+          {
+            "s": "lygiosgalimybes@lka.lt",
+            "a": "mailto:lygiosgalimybes@lka.lt"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Everything stated in a report is confidential and is not disclosed to persons unconnected with the investigation of the possible breach."
+        ]
+      },
+      {
+        "t": "gap",
+        "c": "the regulations and the report form will be added later"
+      }
+    ]
+  }
+}

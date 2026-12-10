@@ -1,0 +1,396 @@
+{
+  "route": "whyLka",
+  "sources": ["/kodel-lka/"],
+  "lt": {
+    "intro": "Lietuvos karo akademijoje įgyjamas dvigubas – karinis ir aukštasis – išsilavinimas, o studijų metu valstybė pasirūpina mokslu, stipendija, apgyvendinimu ir tarnybos vieta po studijų.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "Akademijoje ugdomi lyderiai, gebantys priimti atsakingus sprendimus, vadovauti komandai ir tarnauti Lietuvai tiek taikos, tiek krizės metu. Čia žinios paremtos praktika, o charakteris užgrūdinamas iššūkių."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Galima rinktis vieną iš dviejų studijų programų: ",
+          {
+            "s": "Gynybos studijas",
+            "r": "progDefence"
+          },
+          " arba ",
+          {
+            "s": "Gynybos technologijas",
+            "r": "progTech"
+          },
+          ". Stojimas prasideda nuo atrankos – visi žingsniai aprašyti puslapyje ",
+          {
+            "s": "Stojantiesiems",
+            "r": "admissions"
+          },
+          "."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "10 priežasčių rinktis LKA"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "1. Valstybės finansuojamos studijos",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Į Akademijos pirmosios pakopos valstybės finansuojamas nuolatines studijas konkurso tvarka priimami ir asmenys, studijavę ar studijuojantys pagal tos pačios pakopos studijų programą ir daugiau kaip pusę jos kreditų įgiję valstybės biudžeto lėšomis, taip pat studijavę ar studijuojantys pagal aukštesnės pakopos programą ir daugiau kaip pusę jos kreditų įgiję valstybės biudžeto lėšomis."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "2. Nemokamas apgyvendinimas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kariūnai gyvena Akademijos kareivinėse. Gyvenimo sąlygos nuolat gerinamos atsižvelgiant į kariūnų poreikius. Apgyvendinimas suteikiamas nemokamai."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "3. Nemokamas maitinimas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Visi kariūnai tris kartus per dieną nemokamai maitinami Akademijos teritorijoje esančioje valgykloje."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "4. Apranga ir ekipuotė",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Kaip ir visoje kariuomenėje, kariūnai gauna uniformas ir studijoms reikalingus išteklius, taip pat ir tuos, kurių reikia išvykus iš Akademijos teritorijos."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "5. Stipendija",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Kariūnams mokama 580–1 480 Eur stipendija."]
+              },
+              {
+                "t": "gap",
+                "c": "nuo ko priklauso stipendijos dydis ir kada ji mokama – patikslins LKA"
+              }
+            ]
+          },
+          {
+            "q": "6. Bakalauro diplomas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Baigus studijas suteikiamas visuomenės saugumo bakalauro laipsnis. Jis tolygus kitos aukštosios mokyklos suteiktam bakalauro laipsniui ir leidžia studijuoti magistrantūroje LKA ar kitoje aukštojoje mokykloje."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "7. Karininko laipsnis",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Po studijų suteikiamas ne tik bakalauro diplomas, bet ir leitenanto laipsnis – pirmasis karininko laipsnis."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Kariniai laipsniai (kariuomene.lt)",
+                    "a": "https://kariuomene.lt/kas-mes-esame/kariniai-laipsniai/16"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "8. Tarptautiškumas",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "LKA – vienintelė aukštoji karo mokykla Lietuvoje, kurioje universitetinės studijos derinamos su Baziniu karininko kursu. Akademija bendradarbiauja su kitų ES ir NATO šalių aukštosiomis karo mokyklomis ir dalyvauja Europos jaunųjų karininkų mainų iniciatyvoje EMILYO (European Initiative for the Exchange of Military Young Officers), jungiančioje 65 ES aukštąsias karo mokyklas."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Pagal „Erasmus+“ programą vyksta:"]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["kariūnų mobilumas semestro studijoms;"],
+                  ["kariūnų mobilumas praktikai;"],
+                  ["trumpalaikis kariūnų mobilumas;"],
+                  ["personalo mobilumas dėstymui ir mokymams."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["LKA „Erasmus+“ kodas – LT VILNIUS16."]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Apie „Erasmus+“ (Europos Komisija)",
+                    "a": "https://ec.europa.eu/programmes/erasmus-plus/"
+                  },
+                  " · ",
+                  {
+                    "s": "„Erasmus+“ mobilumo gidas",
+                    "a": "https://www.mobilumogidas.lt/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "9. Garantuota tarnybos vieta",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Įgijęs bakalauro ir karininko laipsnius, leitenantas iškart po studijų pradeda tarnybą: tarnybos vieta suteikiama atsižvelgiant į jo gebėjimus, poreikius ir galimybes."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "10. Atlyginimas po studijų",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Atlyginimas po studijų – nuo 1 560 Eur per mėnesį be priedų. Karininko atlyginimą sudaro pastovioji dalis, maistpinigiai, priedai ir, jei to reikia, apgyvendinimo išlaidos."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "Kaip atrodo kariūno laisvalaikis ir veikla po paskaitų, skaityk puslapyje ",
+          {
+            "s": "Kariūno gyvenimas",
+            "r": "cadetLife"
+          },
+          "."
+        ]
+      }
+    ]
+  },
+  "en": {
+    "intro": "At the Military Academy of Lithuania you gain a double education – military and higher – and during your studies the state takes care of tuition, a stipend, accommodation and a service post after graduation.",
+    "blocks": [
+      {
+        "t": "p",
+        "c": [
+          "The academy educates leaders who can take responsible decisions, lead a team and serve Lithuania in peace and in crisis alike. Here knowledge rests on practice, and character is tempered by challenges."
+        ]
+      },
+      {
+        "t": "p",
+        "c": [
+          "You can choose one of two study programmes: ",
+          {
+            "s": "Defence Studies",
+            "r": "progDefence"
+          },
+          " or ",
+          {
+            "s": "Defence Technologies",
+            "r": "progTech"
+          },
+          ". Admission starts with selection – all the steps are described on the ",
+          {
+            "s": "Admissions",
+            "r": "admissions"
+          },
+          " page."
+        ]
+      },
+      {
+        "t": "h",
+        "level": 2,
+        "c": "10 reasons to choose LKA"
+      },
+      {
+        "t": "faq",
+        "items": [
+          {
+            "q": "1. State-funded studies",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Persons who have studied or are studying under a programme of the same cycle and gained more than half of its credits with state budget funds, and those who have studied or are studying under a programme of a higher cycle and gained more than half of its credits with state budget funds, are also admitted by competition to the academy's state-funded full-time first-cycle studies."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "2. Free accommodation",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Cadets live in the academy's barracks. Living conditions are improved continuously in line with cadets' needs. Accommodation is free of charge."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "3. Free meals",
+            "a": [
+              {
+                "t": "p",
+                "c": ["All cadets receive three free meals a day in the canteen on the academy's grounds."]
+              }
+            ]
+          },
+          {
+            "q": "4. Clothing and equipment",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "As in the armed forces as a whole, cadets receive uniforms and the resources needed for their studies, including those needed when away from the academy."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "5. Stipend",
+            "a": [
+              {
+                "t": "p",
+                "c": ["Cadets are paid a stipend of EUR 580–1,480."]
+              },
+              {
+                "t": "gap",
+                "c": "what the amount of the stipend depends on and when it is paid will be confirmed by LKA"
+              }
+            ]
+          },
+          {
+            "q": "6. Bachelor's diploma",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "On graduation a Bachelor of Public Security degree is awarded. It is equal to a bachelor's degree awarded by any other higher education institution and allows you to continue with master's studies at LKA or elsewhere."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "7. Officer rank",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "After the studies you receive not only a bachelor's diploma but also the rank of lieutenant – the first officer rank."
+                ]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "Military ranks (kariuomene.lt, in Lithuanian)",
+                    "a": "https://kariuomene.lt/kas-mes-esame/kariniai-laipsniai/16"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "8. International outlook",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "LKA is the only military higher education institution in Lithuania where university studies are combined with the Basic Officer Course. The academy cooperates with military higher education institutions of other EU and NATO countries and takes part in the European Initiative for the Exchange of Military Young Officers (EMILYO), which brings together 65 EU military higher education institutions."
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["Under the Erasmus+ programme there is:"]
+              },
+              {
+                "t": "list",
+                "items": [
+                  ["cadet mobility for semester studies;"],
+                  ["cadet mobility for traineeships;"],
+                  ["short-term cadet mobility;"],
+                  ["staff mobility for teaching and training."]
+                ]
+              },
+              {
+                "t": "p",
+                "c": ["The Erasmus+ code of LKA is LT VILNIUS16."]
+              },
+              {
+                "t": "p",
+                "c": [
+                  {
+                    "s": "About Erasmus+ (European Commission)",
+                    "a": "https://ec.europa.eu/programmes/erasmus-plus/"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "q": "9. A guaranteed service post",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "Having gained a bachelor's degree and an officer rank, a lieutenant starts service straight after graduation: the post is assigned according to their abilities, needs and possibilities."
+                ]
+              }
+            ]
+          },
+          {
+            "q": "10. Salary after graduation",
+            "a": [
+              {
+                "t": "p",
+                "c": [
+                  "The salary after graduation starts at EUR 1,560 a month before allowances. An officer's pay consists of a fixed part, a food allowance, supplements and, where needed, accommodation costs."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
