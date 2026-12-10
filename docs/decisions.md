@@ -2,6 +2,13 @@
 
 Newest first. Owner decisions are marked **[owner]**; implementation decisions made by the developer are marked **[impl]**. Details for discovery decisions are in `docs/discovery.md` §3.
 
+## 2026-12-10 — Old document addresses are redirected by folder [owner + impl]
+
+- **[owner]** Make redirects from the old file addresses.
+- **[impl]** By folder, not by file: 74 folders of the old `/uploads/` tree each lead to the new page that lists their documents. A file's own name can hold a person's name and such addresses may never enter the list; a folder rule needs no file name, and it also covers files in those folders that the crawl did not see. One folder is left out because its own name holds a person's name, and the top documents folder because it is too general.
+- **[impl]** The visitor lands on the page, not on the PDF. A redirect straight to the file would break whenever an editor replaces or unlists the document.
+- **[impl]** In `deploy/redirects.tsv` a folder line ends with `/*` and is allowed only inside `/uploads/`; the generator writes it as a pattern after the exact addresses. Tried on a local web server: files in a folder move, sub-folders, the folder itself and pictures do not.
+
 ## 2026-12-10 — Gallery pictures open in a viewer on the page [impl]
 
 - **[impl]** A click on a gallery picture opens it large on the page (a modal `<dialog>`): previous and next by button or arrow keys, a counter, Escape or "Uždaryti" to close, focus back on the picture that opened it. The picture is always shown whole. Without JavaScript each picture stays a plain link to its file.
@@ -15,7 +22,7 @@ Newest first. Owner decisions are marked **[owner]**; implementation decisions m
 - **[impl]** Stories and events get a new field, "Daugiau nuotraukų" (a gallery, up to 60 pictures), shown as a grid below the text; each picture opens larger (see 2026-12-10). An old story's first picture becomes its main picture and the rest its gallery, because the old site showed them the same way: as a row of pictures, not placed in the text.
 - **[impl]** Alternative text: the old site described almost none of its pictures, and a description may not be invented. Imported pictures carry the story's headline and their number ("… (2 iš 7)") as a stand-in; editors replace it when reviewing. The consent box stays unticked.
 - **[impl]** Documents can now be listed on a page: a document names the page's address ("Rodyti puslapyje") and, optionally, a group, and the page shows them in a "Dokumentai" section, the most recently added first. Listing is publishing, so the box "Paskelbtas puslapyje" can be ticked only by an approver or administrator; the import (an author account) cannot tick it. This is how the 609 documents of the old pages arrive: uploaded, placed, not shown until someone checks them.
-- **[impl]** Left out: Word files (14; the CMS takes PDF only), documents linked as "CV" (85; a named person's), pictures inside old text pages (those pages are rewritten in the repository without pictures), and the photo galleries (still the owner's open question). Redirects from old file addresses are not made yet.
+- **[impl]** Left out: Word files (14; the CMS takes PDF only), documents linked as "CV" (85; a named person's), pictures inside old text pages (those pages are rewritten in the repository without pictures), and the photo galleries (still the owner's open question). Redirects from old file addresses: see 2026-12-10.
 - **[impl]** Nothing the import does changes the public site: a published story gets a new draft and its published version stays as it was (the publish rule enforces this), and page documents arrive unlisted.
 - **[impl]** Database migration `20261209_085146_files_import`; the CMS applies it when it starts.
 

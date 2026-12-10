@@ -75,6 +75,33 @@ describe("web server table", () => {
     );
   });
 
+  it("redirects a folder of old files as a pattern, after the exact addresses", () => {
+    const { redirects, problems } = parse(
+      "/uploads/Finansines%20ataskaitos/2011%20m/*\t/administracine-informacija/",
+      "/uploads/Erasmus+/*\t/studijos/tarptautines-studijos/",
+      "/lt/apie-mus/\t/apie/",
+    );
+    expect(problems).toEqual([]);
+    expect(redirects[0]).toMatchObject({ from: "/uploads/Finansines ataskaitos/2011 m/*", folder: true });
+    expect(renderCaddy(redirects).split("\n").slice(3, 7)).toEqual([
+      '\t"/lt/apie-mus" "/apie/"',
+      '\t"/lt/apie-mus/" "/apie/"',
+      '\t`~^/uploads/Erasmus\\+/[^/]+$` "/studijos/tarptautines-studijos/"',
+      '\t`~^/uploads/Finansines ataskaitos/2011 m/[^/]+$` "/administracine-informacija/"',
+    ]);
+  });
+
+  it("allows folder lines only inside the old uploads folder, and no stray pattern characters", () => {
+    for (const line of [
+      "/lt/*\t/apie/",
+      "/uploads/*\t/apie/",
+      "/uploads/a`b/*\t/apie/",
+      "/uploads/a*b.pdf\t/apie/",
+      "/lt/a b/\t/apie/",
+    ])
+      expect(parse(line).problems, line).toHaveLength(1);
+  });
+
   it("knows English pages under /en", () => {
     expect(routePaths().has("/en/admissions/")).toBe(true);
     expect(routePaths().has("/admissions/")).toBe(false);

@@ -4,8 +4,12 @@ import { ROUTES } from "./routes.ts";
  * Redirects from the old website's addresses (docs/redirects.md).
  * The list is `deploy/redirects.tsv`; this file checks it and turns it into the web server's lookup table,
  * `deploy/caddy/redirects.caddy`. Nothing here guesses an old address: every line comes from the old site's export.
+ *
+ * A line whose old address ends with "/*" is a folder of the old site's uploaded files: any file directly in that
+ * folder (not in its sub-folders) leads to the new page. Files are redirected by folder and never one by one,
+ * because a file's own name can hold a person's name.
  */
-export type Redirect = { from: string; to: string; line: number };
+export type Redirect = { from: string; to: string; line: number; folder?: true };
 export type Problem = { line: number; message: string };
 
 /** Addresses the new site owns. An old address must never shadow them. */
@@ -20,6 +24,9 @@ const OWN_PREFIXES = [
 ];
 
 /** Where a redirect may lead when the target is not a page in the route table (pages and files that come from the CMS). */
+/** Where the old site kept its uploaded files; only there may a whole folder be redirected. */
+const FILE_FOLDERS = ["/uploads/"];
+
 const CONTENT_PREFIXES = [
   "/naujienos/",
   "/en/news/",
@@ -71,8 +78,18 @@ export function parseRedirects(text: string): { redirects: Redirect[]; problems:
     const bad = (message: string) => problems.push({ line, message });
     if (from === null || to === null) return void bad("address is not valid percent-encoding");
     if (!from.startsWith("/") || from.startsWith("//")) return void bad("old address must start with one /");
-    if (/[\s"\\{}?#]|[\u0000-\u001f]/.test(from))
-      return void bad("old address has a character that cannot be matched (space, quote, \\, {, }, ? or #)");
+    const folder = from.endsWith("/*");
+    if (folder && !FILE_FOLDERS.some((p) => from.startsWith(p) && from.length > p.length + 1))
+      return void bad(`a folder line must be inside ${FILE_FOLDERS.join(" or ")}`);
+    // A folder's name may hold spaces (it is matched as a pattern, written between backticks).
+    if (
+      (folder ? /["`\\{}?#]|[\u0000-\u001f]/ : /[\s"\\{}?#*]|[\u0000-\u001f]/).test(
+        folder ? from.slice(0, -1) : from,
+      )
+    )
+      return void bad(
+        "old address has a character that cannot be matched (space, quote, \\, {, }, ?, # or *)",
+      );
     if (from === "/") return void bad("the home page cannot be redirected");
     if (ownKeys.has(key(from))) return void bad(`${from} is a page of the new site`);
     if (OWN_PREFIXES.some((p) => from.startsWith(p)))
@@ -86,7 +103,7 @@ export function parseRedirects(text: string): { redirects: Redirect[]; problems:
     const first = seen.get(key(from));
     if (first !== undefined) return void bad(`${from} is already redirected on line ${first}`);
     seen.set(key(from), line);
-    redirects.push({ from, to, line });
+    redirects.push(folder ? { from, to, line, folder } : { from, to, line });
   });
 
   // A redirect must land at once: no hop through a second redirect.
@@ -106,16 +123,25 @@ function variants(from: string): string[] {
   return [bare, bare + "/"];
 }
 
+const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
 /** The web server's lookup table. Imported by deploy/caddy/web.Caddyfile. */
 export function renderCaddy(redirects: Redirect[]): string {
   const rows = redirects
+    .filter((r) => !r.folder)
     .flatMap((r) => variants(r.from).map((from) => `\t"${from}" "${encodeURI(r.to)}"`))
+    .sort();
+  // Folders come after the exact addresses, as patterns: "~" starts one, and backticks keep it as written.
+  const folders = redirects
+    .filter((r) => r.folder)
+    .map((r) => `\t\`~^${escapeRegExp(r.from.slice(0, -1))}[^/]+$\` "${encodeURI(r.to)}"`)
     .sort();
   return [
     "# Generated from deploy/redirects.tsv by `pnpm redirects`. Do not edit by hand.",
     `# ${redirects.length} old ${redirects.length === 1 ? "address" : "addresses"}.`,
     "map {path} {moved_to} {",
     ...rows,
+    ...folders,
     '\tdefault ""',
     "}",
     "",

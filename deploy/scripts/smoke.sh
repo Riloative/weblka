@@ -50,6 +50,7 @@ VARS
 cat >"$WORK/redirects.caddy" <<'TABLE'
 map {path} {moved_to} {
 	"/lt/senas-puslapis.html" "/stojantiesiems/"
+	`~^/uploads/Seni dokumentai/2011 m/[^/]+$` "/administracine-informacija/"
 	default ""
 }
 TABLE
@@ -114,6 +115,9 @@ ok "security and cache headers, content security policy, security.txt"
 
 moved=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' "http://$WEB/lt/senas-puslapis.html?x=1")
 [ "$moved" = "301 http://$WEB/stojantiesiems/" ] || fail "old address should move for good to the new page (got $moved)"
+moved=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' "http://$WEB/uploads/Seni%20dokumentai/2011%20m/ataskaita%20I.pdf")
+[ "$moved" = "301 http://$WEB/administracine-informacija/" ] || fail "a file in an old document folder should move to its page (got $moved)"
+[ "$(status "http://$WEB/uploads/Seni%20dokumentai/2011%20m/gilyn/a.pdf")" = 404 ] || fail "a sub-folder of an old document folder must not be redirected"
 alias=$(curl -s --noproxy '*' -o /dev/null -w '%{http_code} %{redirect_url}' -H 'Host: old.weblka.test' "http://$WEB/apie/?a=1")
 [ "$alias" = "301 http://$WEB/apie/?a=1" ] || fail "another name of the site should send to the main address (got $alias)"
 for pair in "/2026-m/sena-naujiena/ /naujienos/2026/sena-naujiena/" "/naujienos-2024-m/kita-naujiena /naujienos/2024/kita-naujiena/" "/renginiai/senas-renginys/ /renginiai/" "/renginiai/senas-renginys /renginiai/"; do
@@ -121,7 +125,7 @@ for pair in "/2026-m/sena-naujiena/ /naujienos/2026/sena-naujiena/" "/naujienos-
   [ "$moved" = "301 http://$WEB${pair##* }" ] || fail "old news or event address ${pair%% *} should move to ${pair##* } (got $moved)"
 done
 [ "$(status "http://$WEB/renginiai/")" = 200 ] || fail "the events page itself must not be redirected"
-ok "redirects: old address, old news and event addresses, other site name"
+ok "redirects: old address, old document folder, old news and event addresses, other site name"
 
 [ "$(status "http://$WEB/api/forms/health")" = 404 ] || fail "forms health check must not be public"
 [ "$(status "http://$WEB/api/forms/challenge")" = 200 ] || fail "forms API through the web server"

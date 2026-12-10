@@ -4,7 +4,7 @@
 #
 # Every old address below was seen on the old site (the 2026 crawl, docs/migration.md). Nothing here may be guessed.
 # Not in the list yet: news stories, events and photo galleries (added when they are imported and have new addresses),
-# uploaded files, and old staff pages whose address contains a person's name.
+# pictures, and old staff pages whose address contains a person's name.
 
 # Old Lithuanian pages
 /2024-m/	/naujienos/videoteka/
@@ -266,3 +266,81 @@
 /videoteka-2025/	/en/news/videos/
 /working-hours/	/en/research/library/
 /world-politics-research-group/	/en/research/groups/
+
+# Folders of the old site's uploaded documents (2026-12-10). A line ending with /* means: any file directly in this
+# folder leads to the new page that lists its documents. Files are never listed one by one: a file's own name can
+# hold a person's name. Every folder below held documents linked from the old site's pages (the 2026 crawl).
+/uploads/BIBLIOTEKA/*	/mokslas/biblioteka/istekliai/
+/uploads/Destytoju%20priemimas/*	/mokslas/moksline-veikla/
+/uploads/Dokumentai/Apie%20LKA/*	/apie/akademine-etika/
+/uploads/Dokumentai/Apie%20LKA/Akademine%20etika/*	/apie/akademine-etika/
+/uploads/Dokumentai/Apie%20LKA/Akreditacija/*	/apie/akreditacija/
+/uploads/Dokumentai/Moksline%20veikla/MTEP%20projektai/NAAS/*	/mokslas/projektai/
+/uploads/Dokumentai/Moksline%20veikla/Podoktorant%C5%ABra/*	/mokslas/podoktorantura/
+/uploads/Dokumentai/Naudinga%20informacija/Darbo%20apmok%C4%97jimo%20aprasas/*	/teisine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Darbo%20konkursai/Laisvos%20pareigybes/*	/karjera/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2011%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2012%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2013%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2014%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2015%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2016%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2017%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2018%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2019%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2020%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2021%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2022%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2023%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2024%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2025%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Finansines%20ataskaitos/2026%20m/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Korupcijos%20prevencija/*	/korupcijos-prevencija/
+/uploads/Dokumentai/Naudinga%20informacija/Korupcijos%20prevencija/Korupcijos%20prevencijos%20vertinimai,%20analiz%C4%97s%20polapis/*	/korupcijos-prevencija/
+/uploads/Dokumentai/Naudinga%20informacija/Korupcijos%20prevencija/Paskaitu%20medziaga/*	/korupcijos-prevencija/
+/uploads/Dokumentai/Naudinga%20informacija/Program%C5%B3%20akreditavimas/*	/apie/akreditacija/
+/uploads/Dokumentai/Naudinga%20informacija/Teis%C4%97s%20dokumentai/*	/teisine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Viesieji%20pirkimai/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Viesieji%20pirkimai/2025%20viesieji%20pirkimai%20su%20tikslinimais/*	/administracine-informacija/
+/uploads/Dokumentai/Naudinga%20informacija/Viesieji%20pirkimai/2026%20lapkritis/*	/administracine-informacija/
+/uploads/Dokumentai/Stojantiesiems/Bakalauras/*	/stojantiesiems/
+/uploads/Dokumentai/Stojantiesiems/Doktorantura/*	/studijos/doktorantura/
+/uploads/Dokumentai/Stojantiesiems/Doktorantura/2026%20m/*	/studijos/doktorantura/
+/uploads/Dokumentai/Stojantiesiems/Doktorantura/2026%20m/2026%2011%2005/*	/studijos/doktorantura/
+/uploads/Dokumentai/Stojantiesiems/Doktorantura/reglamentai/*	/studijos/doktorantura/
+/uploads/Dokumentai/Stojantiesiems/Magistrantura/*	/studijos/magistrantura/
+/uploads/Dokumentai/Studijuojantiems/Doktorantura/*	/studijos/doktorantura/
+/uploads/Dokumentai/Studijuojantiems/Doktorantura/apgintos%20disertacijos/*	/studijos/doktorantura/
+/uploads/Dokumentai/Studijuojantiems/Erasmus+/*	/studijos/tarptautines-studijos/
+/uploads/Dokumentai/Teisiniai%20dokumentai/*	/teisine-informacija/
+/uploads/Dokumentai/Teisiniai%20dokumentai/DU%20vidurkiai/*	/teisine-informacija/
+/uploads/Dokumentai/Teisiniai%20dokumentai/Lesos%20veiklai%20viesinti/*	/teisine-informacija/
+/uploads/ECB/content_1680414857/*	/studijos/magistrantura/gynybos-studijos/
+/uploads/ECB/content_1680414867/*	/studijos/magistrantura/gynybos-studijos/
+/uploads/ECB/content_1681339004/*	/studijos/doktorantura/
+/uploads/ECB/content_1693055978/*	/apie/akademine-etika/
+/uploads/ECB/content_1730792078/*	/studijos/doktorantura/
+/uploads/ECB/content_1730792099/*	/studijos/doktorantura/
+/uploads/ECB/content_1730808445/*	/studijos/doktorantura/
+/uploads/ECB/content_1739941525/*	/apie/strategija/
+/uploads/ECB/content_1742996522/*	/apie/strategija/
+/uploads/ECB/content_1742996536/*	/apie/strategija/
+/uploads/ECB/content_1750220429/*	/mokslas/biblioteka/
+/uploads/ECB/content_1750220466/*	/mokslas/biblioteka/
+/uploads/ECB/content_1755850891/*	/apie/strategija/
+/uploads/ECB/content_1756891341/*	/studijos/magistrantura/karine-diplomatija/
+/uploads/ECB/content_1756891681/*	/studijos/magistrantura/karine-diplomatija/
+/uploads/ECB/content_1764651776/*	/apie/strategija/
+/uploads/ECB/content_1765434100/*	/apie/lygios-galimybes/
+/uploads/ECB/content_1769171023/*	/apie/akademine-etika/
+/uploads/ECB/content_1776767856/*	/apie/akademine-etika/
+/uploads/ECB/content_1788504927/*	/apie/strategija/
+/uploads/Lygios%20galimybes/*	/apie/lygios-galimybes/
+/uploads/Universitetines%20studijos%202024/*	/studijos/nuolatines-bakalauro-studijos/universitetines-studijos/
+/uploads/Universitetines%20studijos%202024/Akredituot%C5%B3%20studij%C5%B3%20kryp%C4%8Di%C5%B3/*	/apie/akreditacija/
+/uploads/chr_katalogas_92-95/*	/mokslas/leidiniai/
+/uploads/eLABa/*	/mokslas/moksline-veikla/
+/uploads/mokomieji-plakatai/*	/mokslas/leidiniai/
+/uploads/pdf/akademijos-akreditacija/*	/apie/akreditacija/
+/uploads/pdf/elektronines-knygos/*	/mokslas/biblioteka/istekliai/
+/uploads/pdf/prenumeruojamos-duomenu-bazes/*	/mokslas/biblioteka/istekliai/
