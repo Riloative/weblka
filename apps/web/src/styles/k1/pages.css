@@ -67,6 +67,18 @@
 .gallery a:hover img { transform: scale(1.03); }
 @media (min-width: 40rem) { .gallery ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) { .gallery img { transition: none; } }
+/* Gallery viewer: a modal dialog that fills the screen; the picture is never cropped. */
+.lightbox { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgb(0 0 0 / 0.94); color: #fff; }
+.lightbox::backdrop { background: rgb(0 0 0 / 0.94); }
+.lightbox-in { display: grid; grid-template-rows: minmax(0, 1fr) auto; width: 100%; height: 100%; pointer-events: none; }
+.lightbox-in > * { pointer-events: auto; }
+.lightbox img { place-self: center; width: auto; height: auto; max-width: 100%; max-height: 100%; aspect-ratio: auto; object-fit: contain; transform: none; }
+.lightbox-bar { display: flex; align-items: center; justify-content: center; gap: var(--space-s); padding: var(--space-s); }
+.lightbox-bar p { min-width: 5ch; text-align: center; font-variant-numeric: tabular-nums; }
+.lightbox-bar button { min-width: 44px; min-height: 44px; padding-inline: var(--space-s); border: 1px solid var(--gold); background: transparent; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.lightbox-bar button:hover { background: var(--gold); color: var(--lka-ink); }
+.lightbox-close { margin-left: var(--space-m); }
+html:has(.lightbox[open]) { overflow: hidden; }
 /* Events page: cards for upcoming and the latest past events, one-line rows by year for the rest. */
 .event-cards { max-width: var(--measure); }
 .event-cards li { padding-block: var(--space-m); border-bottom: 1px solid var(--rule); }

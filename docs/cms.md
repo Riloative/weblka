@@ -43,7 +43,7 @@ How the rules are enforced:
 Every upload is re-encoded to WebP on arrival and resized to at most 2560 px, with 480/960/1600 px variants.
 Re-encoding **removes EXIF and GPS data**; the original camera file is never stored (tested). SVG is refused.
 Editors must tick a box confirming consent when identifiable people are shown.
-Stories and events have a main picture and a gallery ("Daugiau nuotraukų", up to 60), shown as a grid below the text.
+Stories and events have a main picture and a gallery ("Daugiau nuotraukų", up to 60), shown as a grid below the text; a click opens a viewer on the page (`apps/web/src/scripts/gallery.ts`).
 
 ## Documents
 

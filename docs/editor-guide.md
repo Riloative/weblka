@@ -75,7 +75,7 @@ Prieš įkeldami įsitikinkite, kad įrašas „YouTube“ yra viešas ir jį le
 - Jei nuotraukoje **atpažįstami žmonės**, pažymėkite, kad jų sutikimas viešinti gautas. Be sutikimo nuotraukos nekelkite.
 - Nekelkite nuotraukų, kuriose matoma neviešinama informacija (ekranai, dokumentai, žemėlapiai, technikos detalės). Kilus abejonių, klauskite atsakingo padalinio.
 
-- **Galerija.** Naujiena ir renginys turi pagrindinę nuotrauką ir lauką „Daugiau nuotraukų“ (iki 60). Jos rodomos po tekstu tinkleliu, tokia tvarka, kokia sudėtos; paspaudus atsiveria didesnė nuotrauka.
+- **Galerija.** Naujiena ir renginys turi pagrindinę nuotrauką ir lauką „Daugiau nuotraukų“ (iki 60). Jos rodomos po tekstu tinkleliu, tokia tvarka, kokia sudėtos; paspaudus nuotrauka atsiveria didelė tame pačiame puslapyje, su mygtukais „ankstesnė“ ir „kita“.
 - **Iš senosios svetainės perkeltos nuotraukos** neturi tikro aprašo: vietoj jo įrašyta naujienos antraštė ir numeris („… (2 iš 7)“). Peržiūrėdami naujieną, pakeiskite jį tikru aprašu ir, jei matomi atpažįstami žmonės, pažymėkite sutikimą arba nuotrauką pašalinkite.
 
 ## Dokumentai

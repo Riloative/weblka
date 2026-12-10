@@ -301,5 +301,8 @@
   "videos.onYoutube": "Play here · YouTube",
   "docs.heading": "Documents",
   "gallery.heading": "Photos",
-  "gallery.open": "Open the larger photo"
+  "gallery.open": "Open the larger photo",
+  "gallery.prev": "Previous photo",
+  "gallery.next": "Next photo",
+  "gallery.close": "Close"
 }

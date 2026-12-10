@@ -301,5 +301,8 @@
   "videos.onYoutube": "Paleisti čia · „YouTube“",
   "docs.heading": "Dokumentai",
   "gallery.heading": "Nuotraukos",
-  "gallery.open": "Atverti didesnę nuotrauką"
+  "gallery.open": "Atverti didesnę nuotrauką",
+  "gallery.prev": "Ankstesnė nuotrauka",
+  "gallery.next": "Kita nuotrauka",
+  "gallery.close": "Uždaryti"
 }

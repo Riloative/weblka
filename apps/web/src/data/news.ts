@@ -35,6 +35,16 @@ const filler = {
 };
 export const sampleBody = filler;
 
+/** Plain colour tiles, so the gallery and its viewer are built and tested without real photos. */
+const sampleGallery: SiteImage[] = [1, 2, 3, 4].map((n) => ({
+  src: `/sample/pavyzdys-${n}.webp`,
+  srcset: `/sample/pavyzdys-${n}.webp 1200w`,
+  width: 1200,
+  height: 900,
+  alt: { lt: `Pavyzdinė nuotrauka ${n}`, en: `Sample photo ${n}` },
+  credit: null,
+}));
+
 const sampleNews: NewsItem[] = [
   {
     slug: "pavyzdine-naujiena-1",
@@ -43,6 +53,7 @@ const sampleNews: NewsItem[] = [
     lead: "Pavyzdinis naujienos įvadas – vienas ar du sakiniai, kurie paaiškina, kas įvyko ir kodėl tai svarbu.",
     category: "Studijos",
     tone: "warm",
+    gallery: sampleGallery,
     en: {
       slug: "sample-news-1",
       title: "Sample news headline that runs to two lines and is never cut off",
